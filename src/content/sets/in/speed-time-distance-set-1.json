@@ -1,0 +1,437 @@
+{
+  "slug": "speed-time-distance-set-1",
+  "subject": "maths",
+  "topic": "speed-time-distance",
+  "level": "medium",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Speed, time and distance practice set 1",
+    "hi": "चाल, समय और दूरी अभ्यास सेट 1"
+  },
+  "topicName": {
+    "en": "speed, time and distance",
+    "hi": "चाल, समय और दूरी"
+  },
+  "intro": {
+    "en": [
+      "Distance = speed × time. To change km/h into m/s multiply by 5/18; to change m/s into km/h multiply by 18/5.",
+      "When a train crosses a pole, it covers its own length. When it crosses a platform or a bridge, it covers its own length plus the platform's. Two objects moving towards each other close the gap at the sum of their speeds; in the same direction, at the difference."
+    ],
+    "hi": [
+      "दूरी = चाल × समय। km/h को m/s में बदलने के लिए 5/18 से गुणा करें; m/s को km/h में बदलने के लिए 18/5 से गुणा करें।",
+      "जब रेलगाड़ी किसी खंभे को पार करती है, तो वह अपनी लंबाई जितनी दूरी तय करती है। प्लेटफ़ॉर्म या पुल पार करते समय वह अपनी लंबाई और प्लेटफ़ॉर्म की लंबाई दोनों तय करती है। आमने-सामने चलने पर दूरी चालों के योग से घटती है; एक ही दिशा में, चालों के अंतर से।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "std1-01",
+      "q": {
+        "en": "A car covers 240 km in 4 hours. What is its speed?",
+        "hi": "एक कार 4 घंटे में 240 km चलती है। उसकी चाल क्या है?"
+      },
+      "options": {
+        "en": [
+          "56 km/h",
+          "60 km/h",
+          "64 km/h",
+          "48 km/h"
+        ],
+        "hi": [
+          "56 km/h",
+          "60 km/h",
+          "64 km/h",
+          "48 km/h"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Speed = distance ÷ time = 240 ÷ 4 = 60 km/h.",
+        "hi": "चाल = दूरी ÷ समय = 240 ÷ 4 = 60 km/h।"
+      },
+      "check": "240/4"
+    },
+    {
+      "id": "std1-02",
+      "q": {
+        "en": "Convert 72 km/h into m/s.",
+        "hi": "72 km/h को m/s में बदलिए।"
+      },
+      "options": {
+        "en": [
+          "25 m/s",
+          "18 m/s",
+          "259.2 m/s",
+          "20 m/s"
+        ],
+        "hi": [
+          "25 m/s",
+          "18 m/s",
+          "259.2 m/s",
+          "20 m/s"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "72 × 5/18 = 20 m/s.",
+        "hi": "72 × 5/18 = 20 m/s।"
+      },
+      "check": "72*5/18"
+    },
+    {
+      "id": "std1-03",
+      "q": {
+        "en": "A train 150 m long runs at 54 km/h. How long will it take to cross a pole?",
+        "hi": "150 m लंबी एक रेलगाड़ी 54 km/h की चाल से चल रही है। उसे एक खंभा पार करने में कितना समय लगेगा?"
+      },
+      "options": {
+        "en": [
+          "10 seconds",
+          "15 seconds",
+          "12 seconds",
+          "2.8 seconds"
+        ],
+        "hi": [
+          "10 सेकंड",
+          "15 सेकंड",
+          "12 सेकंड",
+          "2.8 सेकंड"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "54 km/h = 54 × 5/18 = 15 m/s.\nTime = 150 ÷ 15 = 10 seconds.",
+        "hi": "54 km/h = 54 × 5/18 = 15 m/s।\nसमय = 150 ÷ 15 = 10 सेकंड।"
+      },
+      "check": "150/(54*5/18)"
+    },
+    {
+      "id": "std1-04",
+      "q": {
+        "en": "A train 200 m long crosses a platform 300 m long in 25 seconds. What is the speed of the train in km/h?",
+        "hi": "200 m लंबी एक रेलगाड़ी 300 m लंबे प्लेटफ़ॉर्म को 25 सेकंड में पार करती है। रेलगाड़ी की चाल km/h में क्या है?"
+      },
+      "options": {
+        "en": [
+          "43.2 km/h",
+          "20 km/h",
+          "72 km/h",
+          "60 km/h"
+        ],
+        "hi": [
+          "43.2 km/h",
+          "20 km/h",
+          "72 km/h",
+          "60 km/h"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Distance = 200 + 300 = 500 m. Speed = 500 ÷ 25 = 20 m/s.\n20 × 18/5 = 72 km/h.\n(43.2 uses only the platform length.)",
+        "hi": "दूरी = 200 + 300 = 500 m। चाल = 500 ÷ 25 = 20 m/s।\n20 × 18/5 = 72 km/h।\n(43.2 में सिर्फ़ प्लेटफ़ॉर्म की लंबाई ली गई है।)"
+      },
+      "check": "(200+300)/25*18/5"
+    },
+    {
+      "id": "std1-05",
+      "q": {
+        "en": "A man walks at 5 km/h and reaches his office 10 minutes late. At 6 km/h he reaches 5 minutes early. How far is his office?",
+        "hi": "एक व्यक्ति 5 km/h से चलकर दफ़्तर 10 मिनट देर से पहुँचता है। 6 km/h से चलकर वह 5 मिनट जल्दी पहुँचता है। दफ़्तर कितनी दूर है?"
+      },
+      "options": {
+        "en": [
+          "6 km",
+          "5 km",
+          "7.5 km",
+          "9 km"
+        ],
+        "hi": [
+          "6 km",
+          "5 km",
+          "7.5 km",
+          "9 km"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Time difference = 10 + 5 = 15 minutes = 1/4 hour.\nd/5 − d/6 = 1/4, so d/30 = 1/4 and d = 7.5 km.",
+        "hi": "समय का अंतर = 10 + 5 = 15 मिनट = 1/4 घंटा।\nd/5 − d/6 = 1/4, तो d/30 = 1/4 और d = 7.5 km।"
+      },
+      "check": "(1/4)*30"
+    },
+    {
+      "id": "std1-06",
+      "q": {
+        "en": "Two trains 100 m and 120 m long run in opposite directions at 40 km/h and 50 km/h. How long do they take to cross each other?",
+        "hi": "100 m और 120 m लंबी दो रेलगाड़ियाँ विपरीत दिशाओं में 40 km/h और 50 km/h से चल रही हैं। एक-दूसरे को पार करने में कितना समय लगेगा?"
+      },
+      "options": {
+        "en": [
+          "8.8 seconds",
+          "79.2 seconds",
+          "10 seconds",
+          "22 seconds"
+        ],
+        "hi": [
+          "8.8 सेकंड",
+          "79.2 सेकंड",
+          "10 सेकंड",
+          "22 सेकंड"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Opposite directions: relative speed = 40 + 50 = 90 km/h = 25 m/s.\nDistance = 100 + 120 = 220 m. Time = 220 ÷ 25 = 8.8 seconds.",
+        "hi": "विपरीत दिशाएँ: सापेक्ष चाल = 40 + 50 = 90 km/h = 25 m/s।\nदूरी = 100 + 120 = 220 m। समय = 220 ÷ 25 = 8.8 सेकंड।"
+      },
+      "check": "220/(90*5/18)"
+    },
+    {
+      "id": "std1-07",
+      "q": {
+        "en": "A person goes to a place at 30 km/h and comes back at 20 km/h. What is the average speed for the whole trip?",
+        "hi": "एक व्यक्ति किसी स्थान पर 30 km/h से जाता है और 20 km/h से लौटता है। पूरी यात्रा की औसत चाल क्या है?"
+      },
+      "options": {
+        "en": [
+          "25 km/h",
+          "26 km/h",
+          "22 km/h",
+          "24 km/h"
+        ],
+        "hi": [
+          "25 km/h",
+          "26 km/h",
+          "22 km/h",
+          "24 km/h"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Same distance both ways: average speed = 2 × 30 × 20 ÷ (30 + 20) = 1,200 ÷ 50 = 24 km/h.",
+        "hi": "दोनों ओर बराबर दूरी: औसत चाल = 2 × 30 × 20 ÷ (30 + 20) = 1,200 ÷ 50 = 24 km/h।"
+      },
+      "check": "2*30*20/50"
+    },
+    {
+      "id": "std1-08",
+      "q": {
+        "en": "A thief runs at 8 km/h. A policeman starts chasing him 10 minutes later at 10 km/h. How long after starting will the policeman catch him?",
+        "hi": "एक चोर 8 km/h से भागता है। 10 मिनट बाद एक पुलिसवाला 10 km/h से उसका पीछा शुरू करता है। पीछा शुरू करने के कितने समय बाद पुलिसवाला उसे पकड़ेगा?"
+      },
+      "options": {
+        "en": [
+          "50 minutes",
+          "40 minutes",
+          "30 minutes",
+          "1 hour"
+        ],
+        "hi": [
+          "50 मिनट",
+          "40 मिनट",
+          "30 मिनट",
+          "1 घंटा"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "In 10 minutes the thief goes 8 × 10/60 = 4/3 km ahead.\nThe gap closes at 10 − 8 = 2 km/h.\nTime = (4/3) ÷ 2 = 2/3 hour = 40 minutes.",
+        "hi": "10 मिनट में चोर 8 × 10/60 = 4/3 km आगे निकल जाता है।\nदूरी 10 − 8 = 2 km/h से घटती है।\nसमय = (4/3) ÷ 2 = 2/3 घंटा = 40 मिनट।"
+      },
+      "check": "(8*10/60)/2*60"
+    },
+    {
+      "id": "std1-09",
+      "q": {
+        "en": "A boat goes 24 km downstream in 2 hours and comes back upstream in 3 hours. What is the speed of the boat in still water?",
+        "hi": "एक नाव धारा के साथ 24 km, 2 घंटे में जाती है और धारा के विरुद्ध 3 घंटे में लौटती है। शांत जल में नाव की चाल क्या है?"
+      },
+      "options": {
+        "en": [
+          "10 km/h",
+          "12 km/h",
+          "8 km/h",
+          "2 km/h"
+        ],
+        "hi": [
+          "10 km/h",
+          "12 km/h",
+          "8 km/h",
+          "2 km/h"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Downstream speed = 24 ÷ 2 = 12 km/h. Upstream = 24 ÷ 3 = 8 km/h.\nBoat speed = (12 + 8) ÷ 2 = 10 km/h. (The stream is (12 − 8) ÷ 2 = 2 km/h.)",
+        "hi": "धारा के साथ चाल = 24 ÷ 2 = 12 km/h। धारा के विरुद्ध = 24 ÷ 3 = 8 km/h।\nनाव की चाल = (12 + 8) ÷ 2 = 10 km/h। (धारा की चाल (12 − 8) ÷ 2 = 2 km/h है।)"
+      },
+      "check": "(12+8)/2"
+    },
+    {
+      "id": "std1-10",
+      "q": {
+        "en": "Walking at 3/4 of his usual speed, a man reaches 20 minutes late. What is his usual time for the journey?",
+        "hi": "अपनी सामान्य चाल की 3/4 चाल से चलकर एक व्यक्ति 20 मिनट देर से पहुँचता है। यात्रा में उसका सामान्य समय क्या है?"
+      },
+      "options": {
+        "en": [
+          "80 minutes",
+          "45 minutes",
+          "60 minutes",
+          "40 minutes"
+        ],
+        "hi": [
+          "80 मिनट",
+          "45 मिनट",
+          "60 मिनट",
+          "40 मिनट"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "At 3/4 speed the time becomes 4/3 of the usual time.\nExtra time = 1/3 of usual time = 20 minutes.\nUsual time = 60 minutes.",
+        "hi": "3/4 चाल पर समय सामान्य का 4/3 हो जाता है।\nअतिरिक्त समय = सामान्य समय का 1/3 = 20 मिनट।\nसामान्य समय = 60 मिनट।"
+      },
+      "check": "20*3"
+    },
+    {
+      "id": "std1-11",
+      "q": {
+        "en": "A cyclist covers 18 km in 45 minutes. What is his speed in km/h?",
+        "hi": "एक साइकिल सवार 45 मिनट में 18 km चलता है। उसकी चाल km/h में क्या है?"
+      },
+      "options": {
+        "en": [
+          "40 km/h",
+          "24 km/h",
+          "22.5 km/h",
+          "27 km/h"
+        ],
+        "hi": [
+          "40 km/h",
+          "24 km/h",
+          "22.5 km/h",
+          "27 km/h"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "45 minutes = 3/4 hour.\nSpeed = 18 ÷ 3/4 = 24 km/h.",
+        "hi": "45 मिनट = 3/4 घंटा।\nचाल = 18 ÷ 3/4 = 24 km/h।"
+      },
+      "check": "18/(45/60)"
+    },
+    {
+      "id": "std1-12",
+      "q": {
+        "en": "Two cars start from the same place in the same direction at 45 km/h and 60 km/h. How far apart will they be after 4 hours?",
+        "hi": "दो कारें एक ही स्थान से एक ही दिशा में 45 km/h और 60 km/h से चलती हैं। 4 घंटे बाद उनके बीच कितनी दूरी होगी?"
+      },
+      "options": {
+        "en": [
+          "420 km",
+          "105 km",
+          "15 km",
+          "60 km"
+        ],
+        "hi": [
+          "420 km",
+          "105 km",
+          "15 km",
+          "60 km"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Same direction: gap grows at 60 − 45 = 15 km/h.\nAfter 4 hours: 15 × 4 = 60 km.",
+        "hi": "एक ही दिशा: दूरी 60 − 45 = 15 km/h से बढ़ती है।\n4 घंटे बाद: 15 × 4 = 60 km।"
+      },
+      "check": "(60-45)*4"
+    },
+    {
+      "id": "std1-13",
+      "q": {
+        "en": "A train passes a man standing on a platform in 8 seconds and passes the 264 m long platform in 20 seconds. What is the length of the train?",
+        "hi": "एक रेलगाड़ी प्लेटफ़ॉर्म पर खड़े व्यक्ति को 8 सेकंड में और 264 m लंबे प्लेटफ़ॉर्म को 20 सेकंड में पार करती है। रेलगाड़ी की लंबाई क्या है?"
+      },
+      "options": {
+        "en": [
+          "160 m",
+          "220 m",
+          "132 m",
+          "176 m"
+        ],
+        "hi": [
+          "160 m",
+          "220 m",
+          "132 m",
+          "176 m"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The extra 12 seconds are spent on the platform: speed = 264 ÷ 12 = 22 m/s.\nTrain length = 22 × 8 = 176 m.",
+        "hi": "अतिरिक्त 12 सेकंड प्लेटफ़ॉर्म पर लगते हैं: चाल = 264 ÷ 12 = 22 m/s।\nरेलगाड़ी की लंबाई = 22 × 8 = 176 m।"
+      },
+      "check": "264/12*8"
+    },
+    {
+      "id": "std1-14",
+      "q": {
+        "en": "A bus covers a distance in 6 hours at 50 km/h. At what speed must it travel to cover the same distance in 5 hours?",
+        "hi": "एक बस 50 km/h से कोई दूरी 6 घंटे में तय करती है। वही दूरी 5 घंटे में तय करने के लिए उसे किस चाल से चलना होगा?"
+      },
+      "options": {
+        "en": [
+          "55 km/h",
+          "60 km/h",
+          "65 km/h",
+          "41.67 km/h"
+        ],
+        "hi": [
+          "55 km/h",
+          "60 km/h",
+          "65 km/h",
+          "41.67 km/h"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Distance = 50 × 6 = 300 km.\nSpeed = 300 ÷ 5 = 60 km/h.",
+        "hi": "दूरी = 50 × 6 = 300 km।\nचाल = 300 ÷ 5 = 60 km/h।"
+      },
+      "check": "50*6/5"
+    },
+    {
+      "id": "std1-15",
+      "q": {
+        "en": "Two stations are 300 km apart. Two trains start from them towards each other at 70 km/h and 80 km/h. After how long will they meet?",
+        "hi": "दो स्टेशन 300 km दूर हैं। उनसे दो रेलगाड़ियाँ एक-दूसरे की ओर 70 km/h और 80 km/h से चलती हैं। वे कितने समय बाद मिलेंगी?"
+      },
+      "options": {
+        "en": [
+          "2 hours",
+          "3 hours",
+          "2.5 hours",
+          "30 hours"
+        ],
+        "hi": [
+          "2 घंटे",
+          "3 घंटे",
+          "2.5 घंटे",
+          "30 घंटे"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Towards each other: closing speed = 70 + 80 = 150 km/h.\nTime = 300 ÷ 150 = 2 hours.\n(30 hours uses the difference of speeds, which is for the same direction.)",
+        "hi": "आमने-सामने: दूरी घटने की चाल = 70 + 80 = 150 km/h।\nसमय = 300 ÷ 150 = 2 घंटे।\n(30 घंटे में चालों का अंतर लिया गया है, जो एक ही दिशा के लिए होता है।)"
+      },
+      "check": "300/150"
+    }
+  ]
+}

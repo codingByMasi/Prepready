@@ -3,7 +3,7 @@ import { config } from '../../config.js';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 
-export function QuestionCard({ q, index, chosen, onChoose, t, setTitle }) {
+export function QuestionCard({ q, index, chosen, onChoose, t, setTitle, footer }) {
   const answered = chosen !== undefined;
   const right = q.options[q.answer];
   const report = config.contactEmail
@@ -35,6 +35,7 @@ export function QuestionCard({ q, index, chosen, onChoose, t, setTitle }) {
         {q.explain.split('\n').map((line, i) => <p key={i}>{line}</p>)}
       </details>
       {report && <a className="report-link" href={report}>{t('reportMistake')}</a>}
+      {footer}
     </li>
   );
 }

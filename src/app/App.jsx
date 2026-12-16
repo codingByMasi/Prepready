@@ -9,8 +9,15 @@ import { PracticeIndex } from '../pages/PracticeIndex.jsx';
 import { SetPage } from '../pages/SetPage.jsx';
 import { InfoPage } from '../pages/InfoPage.jsx';
 import { NotFound } from '../pages/NotFound.jsx';
+import { DailyPage } from '../pages/DailyPage.jsx';
+import { MarksPage } from '../pages/MarksPage.jsx';
+import { TypingPage } from '../pages/TypingPage.jsx';
+import { MockPage } from '../pages/MockPage.jsx';
 
-const pages = { world: WorldHome, country: CountryHome, exam: ExamPage, practiceIndex: PracticeIndex, set: SetPage, info: InfoPage };
+const pages = {
+  world: WorldHome, country: CountryHome, exam: ExamPage, practiceIndex: PracticeIndex, set: SetPage, info: InfoPage,
+  daily: DailyPage, marks: MarksPage, typing: TypingPage, mock: MockPage,
+};
 
 export function App({ route, data }) {
   const lang = route.lang || 'en';

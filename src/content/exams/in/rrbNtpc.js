@@ -8,7 +8,7 @@ export default {
   marksPerQuestion: 1,
   negative: { value: 1 / 3, label: { en: '−1/3 mark', hi: '−1/3 अंक' } },
   sections: [
-    { subject: 'awareness', name: { en: 'General Awareness', hi: 'सामान्य जागरूकता' }, questions: 40 },
+    { subject: 'awareness', bank: ['awareness', 'science'], name: { en: 'General Awareness', hi: 'सामान्य जागरूकता' }, questions: 40 },
     { subject: 'maths', name: { en: 'Mathematics', hi: 'गणित' }, questions: 30 },
     { subject: 'reasoning', name: { en: 'General Intelligence and Reasoning', hi: 'सामान्य बुद्धि और रीज़निंग' }, questions: 30 },
   ],

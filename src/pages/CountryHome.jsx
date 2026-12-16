@@ -1,6 +1,7 @@
 // Country home: hero, exam cards, the visitor's own progress, and sets by subject.
 import { SetList, bySubject } from '../shared/ui/SetList.jsx';
 import { MyProgress } from '../features/practice/MyProgress.jsx';
+import { ToolCards } from '../shared/ui/ToolCards.jsx';
 
 export function CountryHome({ route, data, t }) {
   const { country, lang } = route;
@@ -10,7 +11,10 @@ export function CountryHome({ route, data, t }) {
       <section className="hero">
         <h1>{t('countryHeroTitle')}</h1>
         <p className="lead">{t('countryHeroText')}</p>
-        {first && <a className="button button-primary" href={`/${country}/${lang}/practice/${first.slug}/`}>{t('countryStart')}</a>}
+        <div className="button-row">
+          <a className="button button-primary" href={`/${country}/${lang}/daily-quiz/`}>{t('countryDaily')}</a>
+          {first && <a className="button" href={`/${country}/${lang}/practice/${first.slug}/`}>{t('countryStart')}</a>}
+        </div>
       </section>
 
       <h2>{t('countryChooseExam')}</h2>
@@ -23,6 +27,21 @@ export function CountryHome({ route, data, t }) {
             </a>
           </li>
         ))}
+      </ul>
+
+      <h2>{t('countryTools')}</h2>
+      <ToolCards country={country} lang={lang} t={t} />
+
+      <h2>{t('countryMocks')}</h2>
+      <ul className="set-list">
+        {data.exams.flatMap((e) => data.mocks.map((n) => (
+          <li key={`${e.id}-${n}`}>
+            <a className="set-link" href={`/${country}/${lang}/${e.id}/mock-test-${n}/`}>
+              <span className="set-link-title">{e.name}: {t('mockName', { n })}</span>
+              <span className="set-link-meta">{t('mockCardMeta')}</span>
+            </a>
+          </li>
+        )))}
       </ul>
 
       <MyProgress sets={data.sets} country={country} lang={lang} t={t} />

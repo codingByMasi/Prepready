@@ -1,0 +1,437 @@
+{
+  "slug": "number-system-set-1",
+  "subject": "maths",
+  "topic": "number-system",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Number system, HCF and LCM practice set 1",
+    "hi": "संख्या पद्धति, HCF और LCM अभ्यास सेट 1"
+  },
+  "topicName": {
+    "en": "number system, HCF and LCM",
+    "hi": "संख्या पद्धति, HCF और LCM"
+  },
+  "intro": {
+    "en": [
+      "HCF is the largest number that divides all the given numbers; LCM is the smallest number that all of them divide. For two numbers, HCF × LCM = product of the numbers.",
+      "Divisibility rules save time: a number divides by 3 if its digit sum does, by 4 if its last two digits do, by 8 if its last three digits do, by 9 if its digit sum does, and by 11 if the difference between the sums of alternate digits is 0 or a multiple of 11."
+    ],
+    "hi": [
+      "HCF वह सबसे बड़ी संख्या है जो सभी दी गई संख्याओं को पूरा-पूरा बाँटती है; LCM वह सबसे छोटी संख्या है जिसे सभी संख्याएँ पूरा-पूरा बाँटती हैं। दो संख्याओं के लिए HCF × LCM = संख्याओं का गुणनफल।",
+      "विभाज्यता के नियम समय बचाते हैं: कोई संख्या 3 से तब बँटती है जब उसके अंकों का योग बँटे, 4 से तब जब अंतिम दो अंक बँटें, 8 से तब जब अंतिम तीन अंक बँटें, 9 से तब जब अंकों का योग बँटे, और 11 से तब जब एकांतर अंकों के योग का अंतर 0 या 11 का गुणज हो।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "ns-hcf1-01",
+      "q": {
+        "en": "What is the HCF of 36 and 48?",
+        "hi": "36 और 48 का HCF क्या है?"
+      },
+      "options": {
+        "en": [
+          "6",
+          "12",
+          "24",
+          "144"
+        ],
+        "hi": [
+          "6",
+          "12",
+          "24",
+          "144"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "36 = 2² × 3², 48 = 2⁴ × 3.\nHCF = 2² × 3 = 12.",
+        "hi": "36 = 2² × 3², 48 = 2⁴ × 3।\nHCF = 2² × 3 = 12।"
+      },
+      "check": "((a,b)=>{while(b){[a,b]=[b,a%b]}return a})(36,48)"
+    },
+    {
+      "id": "ns-hcf1-02",
+      "q": {
+        "en": "What is the LCM of 12, 15 and 20?",
+        "hi": "12, 15 और 20 का LCM क्या है?"
+      },
+      "options": {
+        "en": [
+          "120",
+          "30",
+          "180",
+          "60"
+        ],
+        "hi": [
+          "120",
+          "30",
+          "180",
+          "60"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "12 = 2² × 3, 15 = 3 × 5, 20 = 2² × 5.\nLCM = 2² × 3 × 5 = 60.",
+        "hi": "12 = 2² × 3, 15 = 3 × 5, 20 = 2² × 5।\nLCM = 2² × 3 × 5 = 60।"
+      },
+      "check": "[12,15,20].reduce((a,b)=>a*b/((a,b)=>{while(b){[a,b]=[b,a%b]}return a})(a,b))"
+    },
+    {
+      "id": "ns-hcf1-03",
+      "q": {
+        "en": "The HCF of two numbers is 8 and their LCM is 120. If one number is 24, what is the other?",
+        "hi": "दो संख्याओं का HCF 8 और LCM 120 है। यदि एक संख्या 24 है, तो दूसरी क्या है?"
+      },
+      "options": {
+        "en": [
+          "40",
+          "30",
+          "48",
+          "32"
+        ],
+        "hi": [
+          "40",
+          "30",
+          "48",
+          "32"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "HCF × LCM = product of the two numbers.\n8 × 120 = 24 × x, so x = 960 ÷ 24 = 40.",
+        "hi": "HCF × LCM = दोनों संख्याओं का गुणनफल।\n8 × 120 = 24 × x, तो x = 960 ÷ 24 = 40।"
+      },
+      "check": "8*120/24"
+    },
+    {
+      "id": "ns-hcf1-04",
+      "q": {
+        "en": "Which of these numbers is divisible by 9?",
+        "hi": "इनमें से कौन-सी संख्या 9 से विभाज्य है?"
+      },
+      "options": {
+        "en": [
+          "4,535",
+          "4,537",
+          "4,536",
+          "4,538"
+        ],
+        "hi": [
+          "4,535",
+          "4,537",
+          "4,536",
+          "4,538"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Digit sum of 4,536 = 4 + 5 + 3 + 6 = 18, which divides by 9.\nThe others have digit sums 17, 19 and 20.",
+        "hi": "4,536 के अंकों का योग = 4 + 5 + 3 + 6 = 18, जो 9 से बँटता है।\nबाक़ी के अंकों का योग 17, 19 और 20 है।"
+      },
+      "check": "[4535,4536,4537,4538].find(n=>n%9===0)"
+    },
+    {
+      "id": "ns-hcf1-05",
+      "q": {
+        "en": "What is the smallest number that leaves a remainder of 3 when divided by 6, 8 and 12?",
+        "hi": "वह सबसे छोटी संख्या कौन-सी है जिसे 6, 8 और 12 से भाग देने पर हर बार 3 शेष बचे?"
+      },
+      "options": {
+        "en": [
+          "24",
+          "51",
+          "27",
+          "21"
+        ],
+        "hi": [
+          "24",
+          "51",
+          "27",
+          "21"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "LCM of 6, 8 and 12 = 24.\nAdd the remainder: 24 + 3 = 27.",
+        "hi": "6, 8 और 12 का LCM = 24।\nशेष जोड़ें: 24 + 3 = 27।"
+      },
+      "check": "[6,8,12].reduce((a,b)=>a*b/((a,b)=>{while(b){[a,b]=[b,a%b]}return a})(a,b))+3"
+    },
+    {
+      "id": "ns-hcf1-06",
+      "q": {
+        "en": "Three bells ring at intervals of 9, 12 and 15 minutes. If they ring together at 8:00 AM, when will they next ring together?",
+        "hi": "तीन घंटियाँ 9, 12 और 15 मिनट के अंतराल पर बजती हैं। यदि वे सुबह 8:00 बजे एक साथ बजें, तो अगली बार कब एक साथ बजेंगी?"
+      },
+      "options": {
+        "en": [
+          "11:00 AM",
+          "10:00 AM",
+          "9:00 AM",
+          "12:00 PM"
+        ],
+        "hi": [
+          "सुबह 11:00",
+          "सुबह 10:00",
+          "सुबह 9:00",
+          "दोपहर 12:00"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "LCM of 9, 12, 15 = 180 minutes = 3 hours.\n8:00 AM + 3 hours = 11:00 AM.",
+        "hi": "9, 12, 15 का LCM = 180 मिनट = 3 घंटे।\nसुबह 8:00 + 3 घंटे = सुबह 11:00।"
+      },
+      "check": "8+[9,12,15].reduce((a,b)=>a*b/((a,b)=>{while(b){[a,b]=[b,a%b]}return a})(a,b))/60"
+    },
+    {
+      "id": "ns-hcf1-07",
+      "q": {
+        "en": "What is the largest number that divides 70 and 125 leaving remainders 5 and 8 respectively?",
+        "hi": "वह सबसे बड़ी संख्या कौन-सी है जो 70 और 125 को भाग देने पर क्रमशः 5 और 8 शेष छोड़े?"
+      },
+      "options": {
+        "en": [
+          "65",
+          "9",
+          "117",
+          "13"
+        ],
+        "hi": [
+          "65",
+          "9",
+          "117",
+          "13"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Remove the remainders: 70 − 5 = 65 and 125 − 8 = 117.\nHCF of 65 and 117 = 13.",
+        "hi": "शेष हटाएँ: 70 − 5 = 65 और 125 − 8 = 117।\n65 और 117 का HCF = 13।"
+      },
+      "check": "((a,b)=>{while(b){[a,b]=[b,a%b]}return a})(65,117)"
+    },
+    {
+      "id": "ns-hcf1-08",
+      "q": {
+        "en": "How many prime numbers are there between 1 and 30?",
+        "hi": "1 और 30 के बीच कितनी अभाज्य संख्याएँ हैं?"
+      },
+      "options": {
+        "en": [
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "hi": [
+          "9",
+          "10",
+          "11",
+          "12"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "They are 2, 3, 5, 7, 11, 13, 17, 19, 23, 29: ten numbers.",
+        "hi": "ये हैं 2, 3, 5, 7, 11, 13, 17, 19, 23, 29: दस संख्याएँ।"
+      },
+      "check": "Array.from({length:30},(_, i)=>i+1).filter(n=>n>1&&[...Array(n).keys()].slice(2).every(d=>n%d)).length"
+    },
+    {
+      "id": "ns-hcf1-09",
+      "q": {
+        "en": "What is the remainder when 2,468 is divided by 9?",
+        "hi": "2,468 को 9 से भाग देने पर शेषफल क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "2",
+          "3",
+          "4",
+          "8"
+        ],
+        "hi": [
+          "2",
+          "3",
+          "4",
+          "8"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Digit sum = 2 + 4 + 6 + 8 = 20. 20 ÷ 9 leaves 2.\nSo 2,468 ÷ 9 also leaves 2.",
+        "hi": "अंकों का योग = 2 + 4 + 6 + 8 = 20। 20 ÷ 9 का शेष 2।\nतो 2,468 ÷ 9 का शेष भी 2।"
+      },
+      "check": "2468%9"
+    },
+    {
+      "id": "ns-hcf1-10",
+      "q": {
+        "en": "What is the unit digit of 7⁴ × 3³?",
+        "hi": "7⁴ × 3³ का इकाई अंक क्या है?"
+      },
+      "options": {
+        "en": [
+          "1",
+          "3",
+          "7",
+          "9"
+        ],
+        "hi": [
+          "1",
+          "3",
+          "7",
+          "9"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "7⁴ = 2,401, unit digit 1. 3³ = 27, unit digit 7.\n1 × 7 = 7, so the unit digit is 7.",
+        "hi": "7⁴ = 2,401, इकाई अंक 1। 3³ = 27, इकाई अंक 7।\n1 × 7 = 7, तो इकाई अंक 7 है।"
+      },
+      "check": "(7**4*3**3)%10"
+    },
+    {
+      "id": "ns-hcf1-11",
+      "q": {
+        "en": "For 6,7x4 to be divisible by 8, what is the smallest digit x?",
+        "hi": "6,7x4 को 8 से विभाज्य होने के लिए सबसे छोटा अंक x क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "2",
+          "0",
+          "4",
+          "6"
+        ],
+        "hi": [
+          "2",
+          "0",
+          "4",
+          "6"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Check the last three digits 7x4. 704 ÷ 8 = 88, so x = 0 works.",
+        "hi": "अंतिम तीन अंक 7x4 देखें। 704 ÷ 8 = 88, तो x = 0 सही है।"
+      },
+      "check": "[0,1,2,3,4,5,6,7,8,9].find(x=>(6704+10*x)%8===0)"
+    },
+    {
+      "id": "ns-hcf1-12",
+      "q": {
+        "en": "The product of two numbers is 1,500 and their HCF is 10. What is their LCM?",
+        "hi": "दो संख्याओं का गुणनफल 1,500 और उनका HCF 10 है। उनका LCM क्या है?"
+      },
+      "options": {
+        "en": [
+          "15,000",
+          "1,490",
+          "50",
+          "150"
+        ],
+        "hi": [
+          "15,000",
+          "1,490",
+          "50",
+          "150"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "LCM = product ÷ HCF = 1,500 ÷ 10 = 150.",
+        "hi": "LCM = गुणनफल ÷ HCF = 1,500 ÷ 10 = 150।"
+      },
+      "check": "1500/10"
+    },
+    {
+      "id": "ns-hcf1-13",
+      "q": {
+        "en": "What is the sum of the first 20 natural numbers?",
+        "hi": "पहली 20 प्राकृत संख्याओं का योग क्या है?"
+      },
+      "options": {
+        "en": [
+          "200",
+          "220",
+          "190",
+          "210"
+        ],
+        "hi": [
+          "200",
+          "220",
+          "190",
+          "210"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Sum = n(n + 1) ÷ 2 = 20 × 21 ÷ 2 = 210.",
+        "hi": "योग = n(n + 1) ÷ 2 = 20 × 21 ÷ 2 = 210।"
+      },
+      "check": "20*21/2"
+    },
+    {
+      "id": "ns-hcf1-14",
+      "q": {
+        "en": "Which is the greatest 4-digit number divisible by 15, 25 and 40?",
+        "hi": "15, 25 और 40 से विभाज्य सबसे बड़ी 4 अंकों की संख्या कौन-सी है?"
+      },
+      "options": {
+        "en": [
+          "9,000",
+          "9,600",
+          "9,800",
+          "9,900"
+        ],
+        "hi": [
+          "9,000",
+          "9,600",
+          "9,800",
+          "9,900"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "LCM of 15, 25, 40 = 600.\n9,999 ÷ 600 = 16 remainder 399, so the answer is 9,999 − 399 = 9,600.",
+        "hi": "15, 25, 40 का LCM = 600।\n9,999 ÷ 600 = 16 शेष 399, तो उत्तर 9,999 − 399 = 9,600।"
+      },
+      "check": "9999-9999%600"
+    },
+    {
+      "id": "ns-hcf1-15",
+      "q": {
+        "en": "Which of these numbers is divisible by 11?",
+        "hi": "इनमें से कौन-सी संख्या 11 से विभाज्य है?"
+      },
+      "options": {
+        "en": [
+          "5,357",
+          "5,375",
+          "5,537",
+          "5,735"
+        ],
+        "hi": [
+          "5,357",
+          "5,375",
+          "5,537",
+          "5,735"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "For 5,357: (5 + 5) − (3 + 7) = 0, so it divides by 11 (5,357 = 11 × 487).",
+        "hi": "5,357 के लिए: (5 + 5) − (3 + 7) = 0, तो यह 11 से बँटती है (5,357 = 11 × 487)।"
+      },
+      "check": "[5357,5375,5537,5735].find(n=>n%11===0)"
+    }
+  ]
+}

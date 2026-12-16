@@ -9,6 +9,8 @@ Question files are turned into finished HTML pages at build time; in the browser
 - `src/app/` the page picker (`routes.js` turns an address into a page and back) and `App.jsx`.
 - `src/pages/` one component per page type.
 - `src/features/practice/` the practice set engine (answer tapping, score, saving progress).
+- `src/features/daily/`, `mock/`, `marks/`, `typing/` the daily quiz, mock tests, marks calculator and typing test. `src/app/toolData.js` builds their page data (the daily pool, each mock's questions).
+- `src/content/typing/passages.js` typing test passages, written for the site.
 - `src/shared/ui/` header, footer, layout, ad slot. `src/shared/lib/` small helpers. `src/shared/i18n/` all interface words.
 - `src/entryClient.jsx` runs in the browser. `src/entryServer.jsx` renders pages at build time.
 - `scripts/prerender.js` writes one HTML file per address. `scripts/sitemap.js` writes sitemap.xml.
@@ -22,7 +24,7 @@ Question files are turned into finished HTML pages at build time; in the browser
 Links between pages are normal links (full page loads). Pages are small and static, so this is fast and simple.
 
 ## Saving progress
-`src/features/practice/progressStore.js` keeps `{ setSlug: { best, last, total, at } }` in localStorage under one key. If storage is blocked (private mode), practice still works; only saving is skipped.
+`src/features/practice/progressStore.js` keeps `{ setSlug: { best, last, total, at } }` in localStorage under one key. The daily quiz (`readyprep.daily.v1`) and mocks (`readyprep.mocks.v1`) have their own keys. If storage is blocked (private mode), practice still works; only saving is skipped.
 
 ## Adding a country later
 A new exam is a new file in `src/content/exams/<country>/`. A new country needs its entry in `src/content/countries.js`, its languages and its sets. No engine changes.

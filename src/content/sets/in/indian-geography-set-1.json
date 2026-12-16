@@ -1,0 +1,452 @@
+{
+  "slug": "indian-geography-set-1",
+  "subject": "awareness",
+  "topic": "geography",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "General awareness: Indian geography set 1",
+    "hi": "सामान्य जागरूकता: भारत का भूगोल सेट 1"
+  },
+  "topicName": {
+    "en": "Indian geography",
+    "hi": "भारत का भूगोल"
+  },
+  "intro": {
+    "en": [
+      "These questions cover India's location, climate and rivers. Each answer was checked against the NCERT Class 11 book India: Physical Environment.",
+      "Learn the numbers that come up again and again: 82°30' E, 3.28 million sq km, 2.4 per cent, and the date the monsoon reaches Kerala."
+    ],
+    "hi": [
+      "ये प्रश्न भारत की स्थिति, जलवायु और नदियों पर हैं। हर उत्तर NCERT कक्षा 11 की पुस्तक 'भारत: भौतिक पर्यावरण' से जाँचा गया है।",
+      "बार-बार पूछे जाने वाले अंक याद करें: 82°30' पूर्व, 3.28 मिलियन वर्ग किमी, 2.4 प्रतिशत, और केरल में मानसून पहुँचने की तिथि।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "geo1-01",
+      "q": {
+        "en": "Which longitude has been chosen as the Standard Meridian of India?",
+        "hi": "भारत की मानक याम्योत्तर (स्टैंडर्ड मेरिडियन) के रूप में कौन सी देशांतर रेखा चुनी गई है?"
+      },
+      "options": {
+        "en": [
+          "68°7' E",
+          "82°30' E",
+          "97°25' E",
+          "90° E"
+        ],
+        "hi": [
+          "68°7' पूर्व",
+          "82°30' पूर्व",
+          "97°25' पूर्व",
+          "90° पूर्व"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Indian Standard Time is based on 82°30' East.",
+        "hi": "भारतीय मानक समय 82°30' पूर्व देशांतर पर आधारित है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 1 India: Location (ncert.nic.in/textbook/pdf/kegy101.pdf, read 16 Dec 2026): '82°30' E has been selected as the standard meridian of India.'"
+    },
+    {
+      "id": "geo1-02",
+      "q": {
+        "en": "Sri Lanka is separated from India by:",
+        "hi": "श्रीलंका को भारत से कौन अलग करता है?"
+      },
+      "options": {
+        "en": [
+          "Ten Degree Channel",
+          "Gulf of Khambhat",
+          "Andaman Sea",
+          "Palk Strait and Gulf of Mannar"
+        ],
+        "hi": [
+          "दस डिग्री चैनल",
+          "खंभात की खाड़ी",
+          "अंडमान सागर",
+          "पाक जलडमरूमध्य और मन्नार की खाड़ी"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The Gulf of Mannar and the Palk Strait lie between India and Sri Lanka.",
+        "hi": "मन्नार की खाड़ी और पाक जलडमरूमध्य भारत और श्रीलंका के बीच हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 1 India: Location (ncert.nic.in/textbook/pdf/kegy101.pdf, read 16 Dec 2026): 'Sri Lanka is separated from India by the Gulf of Mannar and Palk Strait.'"
+    },
+    {
+      "id": "geo1-03",
+      "q": {
+        "en": "In which sea are the Lakshadweep islands?",
+        "hi": "लक्षद्वीप द्वीप समूह किस सागर में हैं?"
+      },
+      "options": {
+        "en": [
+          "Arabian Sea",
+          "Bay of Bengal",
+          "Andaman Sea",
+          "Red Sea"
+        ],
+        "hi": [
+          "अरब सागर",
+          "बंगाल की खाड़ी",
+          "अंडमान सागर",
+          "लाल सागर"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Lakshadweep is in the Arabian Sea. The Andaman and Nicobar Islands are in the Bay of Bengal.",
+        "hi": "लक्षद्वीप अरब सागर में है। अंडमान और निकोबार द्वीप समूह बंगाल की खाड़ी में है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 1 India: Location (ncert.nic.in/textbook/pdf/kegy101.pdf, read 16 Dec 2026): 'Andaman and Nicobar located in the Bay of Bengal and the Lakshadweep in the Arabian Sea.'"
+    },
+    {
+      "id": "geo1-04",
+      "q": {
+        "en": "In which water body are the Andaman and Nicobar Islands?",
+        "hi": "अंडमान और निकोबार द्वीप समूह किस जल क्षेत्र में हैं?"
+      },
+      "options": {
+        "en": [
+          "Arabian Sea",
+          "Gulf of Mannar",
+          "Bay of Bengal",
+          "Persian Gulf"
+        ],
+        "hi": [
+          "अरब सागर",
+          "मन्नार की खाड़ी",
+          "बंगाल की खाड़ी",
+          "फ़ारस की खाड़ी"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The Andaman and Nicobar Islands are in the Bay of Bengal.",
+        "hi": "अंडमान और निकोबार द्वीप समूह बंगाल की खाड़ी में हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 1 India: Location (ncert.nic.in/textbook/pdf/kegy101.pdf, read 16 Dec 2026): 'Andaman and Nicobar located in the Bay of Bengal'."
+    },
+    {
+      "id": "geo1-05",
+      "q": {
+        "en": "What share of the world's land surface area does India have?",
+        "hi": "विश्व के स्थलीय क्षेत्रफल में भारत का हिस्सा कितना है?"
+      },
+      "options": {
+        "en": [
+          "5.2 per cent",
+          "1.2 per cent",
+          "2.4 per cent",
+          "17 per cent"
+        ],
+        "hi": [
+          "5.2 प्रतिशत",
+          "1.2 प्रतिशत",
+          "2.4 प्रतिशत",
+          "17 प्रतिशत"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "India, with 3.28 million sq km, has 2.4 per cent of the world's land area. (About 17 per cent is India's share of the world's people, not land.)",
+        "hi": "3.28 मिलियन वर्ग किमी के साथ भारत के पास विश्व के स्थलीय क्षेत्रफल का 2.4 प्रतिशत है। (लगभग 17 प्रतिशत विश्व की जनसंख्या में भारत का हिस्सा है, भूमि नहीं।)"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 1 India: Location (ncert.nic.in/textbook/pdf/kegy101.pdf, read 16 Dec 2026): 'India with its area of 3.28 million sq. km accounts for 2.4 per cent of the world's land surface area.'"
+    },
+    {
+      "id": "geo1-06",
+      "q": {
+        "en": "What is the area of India?",
+        "hi": "भारत का क्षेत्रफल कितना है?"
+      },
+      "options": {
+        "en": [
+          "3.28 million sq km",
+          "2.4 million sq km",
+          "4.5 million sq km",
+          "1.28 million sq km"
+        ],
+        "hi": [
+          "3.28 मिलियन वर्ग किमी",
+          "2.4 मिलियन वर्ग किमी",
+          "4.5 मिलियन वर्ग किमी",
+          "1.28 मिलियन वर्ग किमी"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "India's area is about 3.28 million square kilometres.",
+        "hi": "भारत का क्षेत्रफल लगभग 3.28 मिलियन वर्ग किलोमीटर है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 1 India: Location (ncert.nic.in/textbook/pdf/kegy101.pdf, read 16 Dec 2026): 'India with its area of 3.28 million sq. km'."
+    },
+    {
+      "id": "geo1-07",
+      "q": {
+        "en": "About how much is the local time difference between the easternmost and westernmost parts of India?",
+        "hi": "भारत के सबसे पूर्वी और सबसे पश्चिमी भागों के स्थानीय समय में लगभग कितना अंतर है?"
+      },
+      "options": {
+        "en": [
+          "30 minutes",
+          "4 hours",
+          "1 hour",
+          "2 hours"
+        ],
+        "hi": [
+          "30 मिनट",
+          "4 घंटे",
+          "1 घंटा",
+          "2 घंटे"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "India spans about 30° of longitude, so local time differs by nearly 2 hours from east to west.",
+        "hi": "भारत लगभग 30° देशांतर में फैला है, इसलिए पूर्व से पश्चिम तक स्थानीय समय में लगभग 2 घंटे का अंतर है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 1 India: Location (ncert.nic.in/textbook/pdf/kegy101.pdf, read 16 Dec 2026): 'a time difference of nearly two hours between the easternmost and the westernmost parts'."
+    },
+    {
+      "id": "geo1-08",
+      "q": {
+        "en": "Which place receives the highest average annual rainfall in the world?",
+        "hi": "विश्व में सबसे अधिक औसत वार्षिक वर्षा किस स्थान पर होती है?"
+      },
+      "options": {
+        "en": [
+          "Jaisalmer",
+          "Mawsynram",
+          "Shillong",
+          "Mumbai"
+        ],
+        "hi": [
+          "जैसलमेर",
+          "मासिनराम",
+          "शिलांग",
+          "मुंबई"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Mawsynram, on the Khasi hills of Meghalaya, gets the highest average annual rainfall in the world.",
+        "hi": "मेघालय की खासी पहाड़ियों पर स्थित मासिनराम में विश्व की सबसे अधिक औसत वार्षिक वर्षा होती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 4 Climate (ncert.nic.in/textbook/pdf/kegy104.pdf, read 16 Dec 2026): 'Mawsynram, located on the crest of Khasi hills, receives the highest average annual rainfall in the world.'"
+    },
+    {
+      "id": "geo1-09",
+      "q": {
+        "en": "By about which date does the southwest monsoon reach the Kerala coast?",
+        "hi": "दक्षिण-पश्चिम मानसून लगभग किस तिथि तक केरल तट पर पहुँचता है?"
+      },
+      "options": {
+        "en": [
+          "1 June",
+          "1 July",
+          "15 May",
+          "15 August"
+        ],
+        "hi": [
+          "1 जून",
+          "1 जुलाई",
+          "15 मई",
+          "15 अगस्त"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The southwest monsoon sets in over the Kerala coast by about 1 June.",
+        "hi": "दक्षिण-पश्चिम मानसून लगभग 1 जून तक केरल तट पर पहुँच जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 4 Climate (ncert.nic.in/textbook/pdf/kegy104.pdf, read 16 Dec 2026): 'The southwest monsoon sets in over the Kerala coast by 1st June.'"
+    },
+    {
+      "id": "geo1-10",
+      "q": {
+        "en": "Pre-monsoon showers in Kerala and coastal Karnataka that help mangoes ripen are called:",
+        "hi": "केरल और तटीय कर्नाटक में मानसून से पहले की वर्षा, जो आम पकाने में मदद करती है, क्या कहलाती है?"
+      },
+      "options": {
+        "en": [
+          "Kal Baisakhi",
+          "Loo",
+          "Mango showers",
+          "Western disturbance"
+        ],
+        "hi": [
+          "काल बैसाखी",
+          "लू",
+          "आम्र वर्षा (मैंगो शावर)",
+          "पश्चिमी विक्षोभ"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "These pre-monsoon showers are called mango showers because they help mangoes ripen early.",
+        "hi": "इन मानसून-पूर्व बौछारों को आम्र वर्षा कहते हैं क्योंकि ये आम को जल्दी पकाने में मदद करती हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 4 Climate (ncert.nic.in/textbook/pdf/kegy104.pdf, read 16 Dec 2026): mango showers help 'in the early ripening of mangoes'."
+    },
+    {
+      "id": "geo1-11",
+      "q": {
+        "en": "What is the 'Loo'?",
+        "hi": "'लू' क्या है?"
+      },
+      "options": {
+        "en": [
+          "A cold winter wind in the Himalayas",
+          "A hot, dry summer wind in the northern plains",
+          "A sea breeze in Kerala",
+          "A cyclone in the Bay of Bengal"
+        ],
+        "hi": [
+          "हिमालय की ठंडी शीत हवा",
+          "उत्तरी मैदानों की गर्म, शुष्क ग्रीष्म हवा",
+          "केरल की समुद्री हवा",
+          "बंगाल की खाड़ी का चक्रवात"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Loo is the hot, dry, oppressive wind that blows in the northern plains from Punjab to Bihar in summer.",
+        "hi": "लू गर्मियों में पंजाब से बिहार तक उत्तरी मैदानों में चलने वाली गर्म, शुष्क और कष्टदायक हवा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 4 Climate (ncert.nic.in/textbook/pdf/kegy104.pdf, read 16 Dec 2026): 'Hot, dry and oppressing winds blowing in the Northern plains from Punjab to Bihar' are the Loo."
+    },
+    {
+      "id": "geo1-12",
+      "q": {
+        "en": "From which glacier does the Ganga rise?",
+        "hi": "गंगा किस हिमनद से निकलती है?"
+      },
+      "options": {
+        "en": [
+          "Yamunotri",
+          "Siachen",
+          "Chemayungdung",
+          "Gangotri"
+        ],
+        "hi": [
+          "यमुनोत्री",
+          "सियाचिन",
+          "चेमायुंगडुंग",
+          "गंगोत्री"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The Ganga rises in the Gangotri glacier near Gaumukh in Uttarakhand, where it is called the Bhagirathi.",
+        "hi": "गंगा उत्तराखंड में गौमुख के पास गंगोत्री हिमनद से निकलती है, जहाँ इसे भागीरथी कहते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 3 Drainage System (ncert.nic.in/textbook/pdf/kegy103.pdf, read 16 Dec 2026): 'It rises in the Gangotri glacier near Gaumukh (3,900 m) in the Uttarkashi district of Uttarakhand.'"
+    },
+    {
+      "id": "geo1-13",
+      "q": {
+        "en": "At which place do the Bhagirathi and Alaknanda meet to form the Ganga?",
+        "hi": "भागीरथी और अलकनंदा किस स्थान पर मिलकर गंगा बनाती हैं?"
+      },
+      "options": {
+        "en": [
+          "Rudraprayag",
+          "Haridwar",
+          "Allahabad (Prayagraj)",
+          "Devprayag"
+        ],
+        "hi": [
+          "रुद्रप्रयाग",
+          "हरिद्वार",
+          "प्रयागराज",
+          "देवप्रयाग"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "At Devprayag the Bhagirathi meets the Alaknanda, and from there the river is called the Ganga.",
+        "hi": "देवप्रयाग में भागीरथी, अलकनंदा से मिलती है, और वहाँ से नदी गंगा कहलाती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 3 Drainage System (ncert.nic.in/textbook/pdf/kegy103.pdf, read 16 Dec 2026): 'At Devprayag, the Bhagirathi meets the Alaknanda; hereafter, it is known as the Ganga.'"
+    },
+    {
+      "id": "geo1-14",
+      "q": {
+        "en": "Which river is called the 'Dakshin Ganga'?",
+        "hi": "किस नदी को 'दक्षिण गंगा' कहा जाता है?"
+      },
+      "options": {
+        "en": [
+          "Krishna",
+          "Godavari",
+          "Kaveri",
+          "Narmada"
+        ],
+        "hi": [
+          "कृष्णा",
+          "गोदावरी",
+          "कावेरी",
+          "नर्मदा"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Godavari is the largest Peninsular river system and is called the Dakshin Ganga.",
+        "hi": "गोदावरी प्रायद्वीप की सबसे बड़ी नदी प्रणाली है और इसे दक्षिण गंगा कहते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 3 Drainage System (ncert.nic.in/textbook/pdf/kegy103.pdf, read 16 Dec 2026): 'The Godavari is the largest Peninsular river system. It is also called the Dakshin Ganga.'"
+    },
+    {
+      "id": "geo1-15",
+      "q": {
+        "en": "By what name is the Brahmaputra known in Tibet?",
+        "hi": "तिब्बत में ब्रह्मपुत्र को किस नाम से जाना जाता है?"
+      },
+      "options": {
+        "en": [
+          "Tsangpo",
+          "Dihang",
+          "Jamuna",
+          "Meghna"
+        ],
+        "hi": [
+          "सांपो",
+          "दिहांग",
+          "जमुना",
+          "मेघना"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "In Tibet the Brahmaputra is called the Tsangpo, meaning 'the purifier'.",
+        "hi": "तिब्बत में ब्रह्मपुत्र को सांपो कहते हैं, जिसका अर्थ है 'शुद्ध करने वाला'।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 3 Drainage System (ncert.nic.in/textbook/pdf/kegy103.pdf, read 16 Dec 2026): in Tibet 'it is known as the Tsangpo, which means the purifier.'"
+    }
+  ]
+}

@@ -32,6 +32,19 @@ export function ExamPage({ route, data, t }) {
       <p className="small">{t('examLastChecked', { date: showDate(exam.lastChecked, lang) })}<a href={exam.source.url} rel="noopener">{exam.source.name}</a></p>
       <p className="small">{t('examOfficial')}<a href={exam.official.url} rel="noopener">{exam.official.name}</a>. {t('examOfficialNote')}</p>
 
+      <h2>{t('examMocksTitle')}</h2>
+      <ul className="set-list">
+        {data.mocks.map((n) => (
+          <li key={n}>
+            <a className="set-link" href={`/${country}/${lang}/${exam.id}/mock-test-${n}/`}>
+              <span className="set-link-title">{t('mockName', { n })}</span>
+              <span className="set-link-meta">{t('mockCardMeta')}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p><a href={`/${country}/${lang}/marks-calculator/#${exam.id}`}>{t('examMarksLink', { exam: exam.name })}</a></p>
+
       <h2>{t('examPrepTitle')}</h2>
       <ul>{exam.prepTips.map((p) => <li key={p}>{p}</li>)}</ul>
 

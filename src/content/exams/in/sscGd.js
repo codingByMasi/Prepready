@@ -9,7 +9,7 @@ export default {
   negative: { value: 0.25, label: { en: '−0.25 mark', hi: '−0.25 अंक' } },
   sections: [
     { subject: 'reasoning', name: { en: 'General Intelligence and Reasoning', hi: 'सामान्य बुद्धि और रीज़निंग' }, questions: 20 },
-    { subject: 'awareness', name: { en: 'General Knowledge and General Awareness', hi: 'सामान्य ज्ञान और सामान्य जागरूकता' }, questions: 20 },
+    { subject: 'awareness', bank: ['awareness', 'science'], name: { en: 'General Knowledge and General Awareness', hi: 'सामान्य ज्ञान और सामान्य जागरूकता' }, questions: 20 },
     { subject: 'maths', name: { en: 'Elementary Mathematics', hi: 'प्रारंभिक गणित' }, questions: 20 },
     { subject: 'language', name: { en: 'English or Hindi', hi: 'अंग्रेज़ी या हिंदी' }, questions: 20 },
   ],

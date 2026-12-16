@@ -1,0 +1,437 @@
+{
+  "slug": "clock-and-calendar-set-1",
+  "subject": "reasoning",
+  "topic": "clock-calendar",
+  "level": "hard",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Clock and calendar practice set 1",
+    "hi": "घड़ी और कैलेंडर अभ्यास सेट 1"
+  },
+  "topicName": {
+    "en": "clock and calendar",
+    "hi": "घड़ी और कैलेंडर"
+  },
+  "intro": {
+    "en": [
+      "Clock: the angle between the hands at H hours and M minutes is |30H − 5.5M| degrees. If the answer is more than 180°, take 360° minus it. The minute hand moves 6° a minute and the hour hand 0.5° a minute.",
+      "Calendar: count odd days. Each full week adds nothing, so only the days left over after dividing by 7 move the weekday. An ordinary year moves the weekday by 1, a leap year by 2."
+    ],
+    "hi": [
+      "घड़ी: H घंटे M मिनट पर सुइयों के बीच का कोण |30H − 5.5M| डिग्री होता है। यदि उत्तर 180° से अधिक हो, तो 360° में से घटाएँ। मिनट की सुई 6° प्रति मिनट और घंटे की सुई 0.5° प्रति मिनट चलती है।",
+      "कैलेंडर: विषम दिन गिनें। हर पूरा सप्ताह कुछ नहीं बदलता, इसलिए 7 से भाग देने पर बचे दिन ही वार बदलते हैं। साधारण वर्ष वार को 1 दिन आगे करता है, लीप वर्ष 2 दिन।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "cc1-01",
+      "q": {
+        "en": "What is the angle between the hands of a clock at 3:00?",
+        "hi": "3:00 बजे घड़ी की सुइयों के बीच कितना कोण होता है?"
+      },
+      "options": {
+        "en": [
+          "60°",
+          "90°",
+          "120°",
+          "75°"
+        ],
+        "hi": [
+          "60°",
+          "90°",
+          "120°",
+          "75°"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "|30 × 3 − 5.5 × 0| = 90°.",
+        "hi": "|30 × 3 − 5.5 × 0| = 90°।"
+      },
+      "check": "((h,mm)=>{const a=Math.abs(30*h-5.5*mm);return a>180?360-a:a})(3,0)"
+    },
+    {
+      "id": "cc1-02",
+      "q": {
+        "en": "What is the angle between the hands at 4:20?",
+        "hi": "4:20 बजे सुइयों के बीच कितना कोण होता है?"
+      },
+      "options": {
+        "en": [
+          "0°",
+          "20°",
+          "5°",
+          "10°"
+        ],
+        "hi": [
+          "0°",
+          "20°",
+          "5°",
+          "10°"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "|30 × 4 − 5.5 × 20| = |120 − 110| = 10°.",
+        "hi": "|30 × 4 − 5.5 × 20| = |120 − 110| = 10°।"
+      },
+      "check": "((h,mm)=>{const a=Math.abs(30*h-5.5*mm);return a>180?360-a:a})(4,20)"
+    },
+    {
+      "id": "cc1-03",
+      "q": {
+        "en": "What is the angle between the hands at 9:30?",
+        "hi": "9:30 बजे सुइयों के बीच कितना कोण होता है?"
+      },
+      "options": {
+        "en": [
+          "105°",
+          "90°",
+          "120°",
+          "100°"
+        ],
+        "hi": [
+          "105°",
+          "90°",
+          "120°",
+          "100°"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "|30 × 9 − 5.5 × 30| = |270 − 165| = 105°.",
+        "hi": "|30 × 9 − 5.5 × 30| = |270 − 165| = 105°।"
+      },
+      "check": "((h,mm)=>{const a=Math.abs(30*h-5.5*mm);return a>180?360-a:a})(9,30)"
+    },
+    {
+      "id": "cc1-04",
+      "q": {
+        "en": "What is the angle between the hands at 2:15?",
+        "hi": "2:15 बजे सुइयों के बीच कितना कोण होता है?"
+      },
+      "options": {
+        "en": [
+          "30°",
+          "15°",
+          "22.5°",
+          "27.5°"
+        ],
+        "hi": [
+          "30°",
+          "15°",
+          "22.5°",
+          "27.5°"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "|30 × 2 − 5.5 × 15| = |60 − 82.5| = 22.5°.",
+        "hi": "|30 × 2 − 5.5 × 15| = |60 − 82.5| = 22.5°।"
+      },
+      "check": "((h,mm)=>{const a=Math.abs(30*h-5.5*mm);return a>180?360-a:a})(2,15)"
+    },
+    {
+      "id": "cc1-05",
+      "q": {
+        "en": "What is the smaller angle between the hands at 7:10?",
+        "hi": "7:10 बजे सुइयों के बीच छोटा कोण कितना होता है?"
+      },
+      "options": {
+        "en": [
+          "145°",
+          "165°",
+          "155°",
+          "205°"
+        ],
+        "hi": [
+          "145°",
+          "165°",
+          "155°",
+          "205°"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "|30 × 7 − 5.5 × 10| = |210 − 55| = 155°. It is under 180°, so it is the smaller angle.",
+        "hi": "|30 × 7 − 5.5 × 10| = |210 − 55| = 155°। यह 180° से कम है, इसलिए यही छोटा कोण है।"
+      },
+      "check": "((h,mm)=>{const a=Math.abs(30*h-5.5*mm);return a>180?360-a:a})(7,10)"
+    },
+    {
+      "id": "cc1-06",
+      "q": {
+        "en": "How many degrees does the minute hand turn in 20 minutes?",
+        "hi": "मिनट की सुई 20 मिनट में कितने डिग्री घूमती है?"
+      },
+      "options": {
+        "en": [
+          "120°",
+          "100°",
+          "60°",
+          "180°"
+        ],
+        "hi": [
+          "120°",
+          "100°",
+          "60°",
+          "180°"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "6° a minute × 20 = 120°.",
+        "hi": "6° प्रति मिनट × 20 = 120°।"
+      },
+      "check": "6*20"
+    },
+    {
+      "id": "cc1-07",
+      "q": {
+        "en": "How many times do the hands of a clock overlap in 12 hours?",
+        "hi": "12 घंटों में घड़ी की सुइयाँ कितनी बार एक-दूसरे पर आती हैं?"
+      },
+      "options": {
+        "en": [
+          "12",
+          "10",
+          "24",
+          "11"
+        ],
+        "hi": [
+          "12",
+          "10",
+          "24",
+          "11"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The minute hand gains 5.5° a minute on the hour hand, so they meet every 360 ÷ 5.5 = 65 5/11 minutes. In 720 minutes that is 720 ÷ 65 5/11 = 11 times.",
+        "hi": "मिनट की सुई हर मिनट घंटे की सुई से 5.5° आगे निकलती है, इसलिए वे हर 360 ÷ 5.5 = 65 5/11 मिनट में मिलती हैं। 720 मिनट में यह 720 ÷ 65 5/11 = 11 बार है।"
+      },
+      "check": "720/(360/5.5)"
+    },
+    {
+      "id": "cc1-08",
+      "q": {
+        "en": "If today is Monday, what day will it be 45 days from now?",
+        "hi": "यदि आज सोमवार है, तो आज से 45 दिन बाद कौन सा दिन होगा?"
+      },
+      "options": {
+        "en": [
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Monday"
+        ],
+        "hi": [
+          "बुधवार",
+          "गुरुवार",
+          "शुक्रवार",
+          "सोमवार"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "45 ÷ 7 = 6 weeks and 3 days left over.\nMonday + 3 days = Thursday.",
+        "hi": "45 ÷ 7 = 6 सप्ताह और 3 दिन शेष।\nसोमवार + 3 दिन = गुरुवार।"
+      },
+      "check": "['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][(1+45)%7]"
+    },
+    {
+      "id": "cc1-09",
+      "q": {
+        "en": "1 January 2025 was a Wednesday. What day was 1 January 2026?",
+        "hi": "1 जनवरी 2025 को बुधवार था। 1 जनवरी 2026 को कौन सा दिन था?"
+      },
+      "options": {
+        "en": [
+          "Thursday",
+          "Wednesday",
+          "Friday",
+          "Tuesday"
+        ],
+        "hi": [
+          "गुरुवार",
+          "बुधवार",
+          "शुक्रवार",
+          "मंगलवार"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "2025 is an ordinary year (365 days = 52 weeks + 1 day), so the day moves 1 forward.\nWednesday + 1 = Thursday.",
+        "hi": "2025 साधारण वर्ष है (365 दिन = 52 सप्ताह + 1 दिन), इसलिए दिन 1 आगे बढ़ता है।\nबुधवार + 1 = गुरुवार।"
+      },
+      "check": "['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][new Date(Date.UTC(2026,0,1)).getUTCDay()]"
+    },
+    {
+      "id": "cc1-10",
+      "q": {
+        "en": "On which day of the week was 15 August 1947?",
+        "hi": "15 अगस्त 1947 को सप्ताह का कौन सा दिन था?"
+      },
+      "options": {
+        "en": [
+          "Thursday",
+          "Saturday",
+          "Friday",
+          "Monday"
+        ],
+        "hi": [
+          "गुरुवार",
+          "शनिवार",
+          "शुक्रवार",
+          "सोमवार"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "15 August 1947 was a Friday. You can work it out with odd days, but it is also worth remembering.",
+        "hi": "15 अगस्त 1947 को शुक्रवार था। इसे विषम दिनों से निकाला जा सकता है, पर याद रखना भी उपयोगी है।"
+      },
+      "check": "['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][new Date(Date.UTC(1947,7,15)).getUTCDay()]"
+    },
+    {
+      "id": "cc1-11",
+      "q": {
+        "en": "On which day of the week was 26 January 1950?",
+        "hi": "26 जनवरी 1950 को सप्ताह का कौन सा दिन था?"
+      },
+      "options": {
+        "en": [
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Sunday"
+        ],
+        "hi": [
+          "बुधवार",
+          "गुरुवार",
+          "शुक्रवार",
+          "रविवार"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "26 January 1950, the day the Constitution came into force, was a Thursday.",
+        "hi": "26 जनवरी 1950, जिस दिन संविधान लागू हुआ, गुरुवार था।"
+      },
+      "check": "['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][new Date(Date.UTC(1950,0,26)).getUTCDay()]"
+    },
+    {
+      "id": "cc1-12",
+      "q": {
+        "en": "How many odd days are there in a leap year?",
+        "hi": "एक लीप वर्ष में कितने विषम दिन होते हैं?"
+      },
+      "options": {
+        "en": [
+          "1",
+          "0",
+          "3",
+          "2"
+        ],
+        "hi": [
+          "1",
+          "0",
+          "3",
+          "2"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "366 days = 52 weeks + 2 days. So 2 odd days.",
+        "hi": "366 दिन = 52 सप्ताह + 2 दिन। अतः 2 विषम दिन।"
+      },
+      "check": "366%7"
+    },
+    {
+      "id": "cc1-13",
+      "q": {
+        "en": "Which of these is a leap year?",
+        "hi": "इनमें से कौन सा लीप वर्ष है?"
+      },
+      "options": {
+        "en": [
+          "1900",
+          "2100",
+          "2023",
+          "2000"
+        ],
+        "hi": [
+          "1900",
+          "2100",
+          "2023",
+          "2000"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "A century year is a leap year only if it divides by 400. 2000 does; 1900 and 2100 do not. 2023 does not divide by 4.",
+        "hi": "शताब्दी वर्ष तभी लीप वर्ष होता है जब वह 400 से विभाज्य हो। 2000 है; 1900 और 2100 नहीं। 2023, 4 से विभाज्य नहीं है।"
+      },
+      "check": "[2000,1900,2100,2023].find(y=>y%4===0&&(y%100!==0||y%400===0))"
+    },
+    {
+      "id": "cc1-14",
+      "q": {
+        "en": "5 March 2024 was a Tuesday. What day was 5 March 2025?",
+        "hi": "5 मार्च 2024 को मंगलवार था। 5 मार्च 2025 को कौन सा दिन था?"
+      },
+      "options": {
+        "en": [
+          "Thursday",
+          "Wednesday",
+          "Tuesday",
+          "Monday"
+        ],
+        "hi": [
+          "गुरुवार",
+          "बुधवार",
+          "मंगलवार",
+          "सोमवार"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "From 5 March 2024 to 5 March 2025 is 365 days (29 February 2024 had already passed).\n365 = 52 weeks + 1 day, so Tuesday + 1 = Wednesday.",
+        "hi": "5 मार्च 2024 से 5 मार्च 2025 तक 365 दिन हैं (29 फ़रवरी 2024 पहले ही बीत चुकी थी)।\n365 = 52 सप्ताह + 1 दिन, तो मंगलवार + 1 = बुधवार।"
+      },
+      "check": "['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][new Date(Date.UTC(2025,2,5)).getUTCDay()]"
+    },
+    {
+      "id": "cc1-15",
+      "q": {
+        "en": "If the 1st of a month is a Sunday, what day is the 29th of that month?",
+        "hi": "यदि किसी महीने की 1 तारीख को रविवार है, तो उसी महीने की 29 तारीख को कौन सा दिन होगा?"
+      },
+      "options": {
+        "en": [
+          "Sunday",
+          "Monday",
+          "Saturday",
+          "Tuesday"
+        ],
+        "hi": [
+          "रविवार",
+          "सोमवार",
+          "शनिवार",
+          "मंगलवार"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The 29th is 28 days after the 1st. 28 days = exactly 4 weeks, so it is also Sunday.",
+        "hi": "29 तारीख, 1 तारीख से 28 दिन बाद है। 28 दिन = ठीक 4 सप्ताह, तो वह भी रविवार है।"
+      },
+      "check": "['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][(0+28)%7]"
+    }
+  ]
+}

@@ -1,0 +1,441 @@
+{
+  "slug": "direction-sense-set-1",
+  "subject": "reasoning",
+  "topic": "direction-sense",
+  "level": "medium",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Direction sense practice set 1",
+    "hi": "दिशा ज्ञान अभ्यास सेट 1"
+  },
+  "topicName": {
+    "en": "direction sense",
+    "hi": "दिशा ज्ञान"
+  },
+  "intro": {
+    "en": [
+      "Draw every direction question. Put North at the top, South at the bottom, East on the right and West on the left. Mark the start with a dot and draw each walk as a line.",
+      "A right turn while facing North makes you face East; a left turn makes you face West. For the straight-line distance from the start, use the Pythagoras rule: distance = √(east-west gap² + north-south gap²)."
+    ],
+    "hi": [
+      "हर दिशा वाले प्रश्न का चित्र बनाएँ। उत्तर ऊपर, दक्षिण नीचे, पूर्व दाईं ओर और पश्चिम बाईं ओर रखें। शुरुआत को बिंदु से दिखाएँ और हर चाल को रेखा से बनाएँ।",
+      "उत्तर की ओर मुँह करके दाएँ मुड़ने पर आप पूर्व की ओर होते हैं; बाएँ मुड़ने पर पश्चिम की ओर। शुरुआत से सीधी दूरी के लिए पाइथागोरस नियम लगाएँ: दूरी = √(पूर्व-पश्चिम अंतर² + उत्तर-दक्षिण अंतर²)।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "ds1-01",
+      "q": {
+        "en": "Ravi walks 5 km North, then turns right and walks 3 km. In which direction is he from the start?",
+        "hi": "रवि 5 किमी उत्तर चलता है, फिर दाएँ मुड़कर 3 किमी चलता है। वह शुरुआत से किस दिशा में है?"
+      },
+      "options": {
+        "en": [
+          "North-West",
+          "North-East",
+          "South-East",
+          "East"
+        ],
+        "hi": [
+          "उत्तर-पश्चिम",
+          "उत्तर-पूर्व",
+          "दक्षिण-पूर्व",
+          "पूर्व"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Facing North, a right turn means East. He is North and East of the start: North-East.",
+        "hi": "उत्तर की ओर मुँह करके दाएँ मुड़ना यानी पूर्व। वह शुरुआत से उत्तर और पूर्व में है: उत्तर-पूर्व।"
+      },
+      "check": "((x,y)=>(y>0?'North':y<0?'South':'')+(x&&y?'-':'')+(x>0?'East':x<0?'West':''))(3,5)"
+    },
+    {
+      "id": "ds1-02",
+      "q": {
+        "en": "Asha walks 6 km East, then 8 km North. How far is she from the start in a straight line?",
+        "hi": "आशा 6 किमी पूर्व, फिर 8 किमी उत्तर चलती है। वह शुरुआत से सीधी रेखा में कितनी दूर है?"
+      },
+      "options": {
+        "en": [
+          "14 km",
+          "12 km",
+          "7 km",
+          "10 km"
+        ],
+        "hi": [
+          "14 किमी",
+          "12 किमी",
+          "7 किमी",
+          "10 किमी"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "√(6² + 8²) = √(36 + 64) = √100 = 10 km.",
+        "hi": "√(6² + 8²) = √(36 + 64) = √100 = 10 किमी।"
+      },
+      "check": "Math.hypot(6,8)"
+    },
+    {
+      "id": "ds1-03",
+      "q": {
+        "en": "A man faces South. He turns right, then right again. Which direction is he facing now?",
+        "hi": "एक व्यक्ति दक्षिण की ओर मुँह करके खड़ा है। वह दाएँ मुड़ता है, फिर दोबारा दाएँ। अब उसका मुँह किस दिशा में है?"
+      },
+      "options": {
+        "en": [
+          "North",
+          "South",
+          "East",
+          "West"
+        ],
+        "hi": [
+          "उत्तर",
+          "दक्षिण",
+          "पूर्व",
+          "पश्चिम"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Facing South, a right turn makes him face West. Another right turn makes him face North.",
+        "hi": "दक्षिण की ओर मुँह करके दाएँ मुड़ने पर पश्चिम। फिर दाएँ मुड़ने पर उत्तर।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Two right turns make a half turn, so South becomes North."
+    },
+    {
+      "id": "ds1-04",
+      "q": {
+        "en": "Mohan walks 20 m South, turns left and walks 15 m, then turns left and walks 20 m. How far is he from the start?",
+        "hi": "मोहन 20 मीटर दक्षिण चलता है, बाएँ मुड़कर 15 मीटर चलता है, फिर बाएँ मुड़कर 20 मीटर चलता है। वह शुरुआत से कितनी दूर है?"
+      },
+      "options": {
+        "en": [
+          "20 m",
+          "35 m",
+          "15 m",
+          "25 m"
+        ],
+        "hi": [
+          "20 मीटर",
+          "35 मीटर",
+          "15 मीटर",
+          "25 मीटर"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Facing South, left is East: he goes 15 m East. Facing East, left is North: he goes 20 m North, back to the start's level.\nHe is 15 m East of the start.",
+        "hi": "दक्षिण की ओर मुँह करके बायाँ = पूर्व: वह 15 मीटर पूर्व जाता है। पूर्व की ओर मुँह करके बायाँ = उत्तर: वह 20 मीटर उत्तर जाकर शुरुआत की सीध में आ जाता है।\nवह शुरुआत से 15 मीटर पूर्व में है।"
+      },
+      "check": "Math.hypot(15,-20+20)"
+    },
+    {
+      "id": "ds1-05",
+      "q": {
+        "en": "Sita walks 4 km West, then 4 km South. In which direction is she from the start?",
+        "hi": "सीता 4 किमी पश्चिम, फिर 4 किमी दक्षिण चलती है। वह शुरुआत से किस दिशा में है?"
+      },
+      "options": {
+        "en": [
+          "North-West",
+          "South-East",
+          "South-West",
+          "West"
+        ],
+        "hi": [
+          "उत्तर-पश्चिम",
+          "दक्षिण-पूर्व",
+          "दक्षिण-पश्चिम",
+          "पश्चिम"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "She is to the West and to the South of the start: South-West.",
+        "hi": "वह शुरुआत से पश्चिम और दक्षिण में है: दक्षिण-पश्चिम।"
+      },
+      "check": "((x,y)=>(y>0?'North':y<0?'South':'')+(x&&y?'-':'')+(x>0?'East':x<0?'West':''))(-4,-4)"
+    },
+    {
+      "id": "ds1-06",
+      "q": {
+        "en": "A car goes 12 km North, then 5 km West. How far is it from the start in a straight line?",
+        "hi": "एक कार 12 किमी उत्तर, फिर 5 किमी पश्चिम जाती है। वह शुरुआत से सीधी रेखा में कितनी दूर है?"
+      },
+      "options": {
+        "en": [
+          "13 km",
+          "17 km",
+          "15 km",
+          "7 km"
+        ],
+        "hi": [
+          "13 किमी",
+          "17 किमी",
+          "15 किमी",
+          "7 किमी"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "√(12² + 5²) = √(144 + 25) = √169 = 13 km.",
+        "hi": "√(12² + 5²) = √(144 + 25) = √169 = 13 किमी।"
+      },
+      "check": "Math.hypot(12,5)"
+    },
+    {
+      "id": "ds1-07",
+      "q": {
+        "en": "In the morning, Rahul stands facing the Sun. Which direction is behind him?",
+        "hi": "सुबह राहुल सूर्य की ओर मुँह करके खड़ा है। उसके पीछे कौन सी दिशा है?"
+      },
+      "options": {
+        "en": [
+          "East",
+          "North",
+          "South",
+          "West"
+        ],
+        "hi": [
+          "पूर्व",
+          "उत्तर",
+          "दक्षिण",
+          "पश्चिम"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The Sun rises in the East, so in the morning he faces East. Behind him is West.",
+        "hi": "सूर्य पूर्व में उगता है, इसलिए सुबह उसका मुँह पूर्व की ओर है। उसके पीछे पश्चिम है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Sun rises in the east (NCERT Class 6 Geography); the opposite of East is West."
+    },
+    {
+      "id": "ds1-08",
+      "q": {
+        "en": "Geeta walks 3 km East, 4 km North, then 3 km West. How far is she from the start?",
+        "hi": "गीता 3 किमी पूर्व, 4 किमी उत्तर, फिर 3 किमी पश्चिम चलती है। वह शुरुआत से कितनी दूर है?"
+      },
+      "options": {
+        "en": [
+          "10 km",
+          "4 km",
+          "7 km",
+          "5 km"
+        ],
+        "hi": [
+          "10 किमी",
+          "4 किमी",
+          "7 किमी",
+          "5 किमी"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "East 3 and West 3 cancel. She is 4 km North of the start.",
+        "hi": "पूर्व 3 और पश्चिम 3 कट जाते हैं। वह शुरुआत से 4 किमी उत्तर में है।"
+      },
+      "check": "Math.hypot(3-3,4)"
+    },
+    {
+      "id": "ds1-09",
+      "q": {
+        "en": "A boy faces North-East. He turns 90° clockwise. Which direction does he face now?",
+        "hi": "एक लड़का उत्तर-पूर्व की ओर मुँह करके खड़ा है। वह 90° दक्षिणावर्त (घड़ी की दिशा में) घूमता है। अब उसका मुँह किस ओर है?"
+      },
+      "options": {
+        "en": [
+          "South-East",
+          "North-West",
+          "South-West",
+          "East"
+        ],
+        "hi": [
+          "दक्षिण-पूर्व",
+          "उत्तर-पश्चिम",
+          "दक्षिण-पश्चिम",
+          "पूर्व"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Clockwise from North-East: 45° brings East, another 45° brings South-East.",
+        "hi": "उत्तर-पूर्व से घड़ी की दिशा में: 45° पर पूर्व, अगले 45° पर दक्षिण-पूर्व।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Compass order clockwise is N, NE, E, SE, S, SW, W, NW; two steps of 45° from NE give SE."
+    },
+    {
+      "id": "ds1-10",
+      "q": {
+        "en": "Amit walks 10 m North, turns right and walks 10 m, turns right and walks 15 m. How far is he from the start, to the nearest metre?",
+        "hi": "अमित 10 मीटर उत्तर चलता है, दाएँ मुड़कर 10 मीटर, फिर दाएँ मुड़कर 15 मीटर चलता है। वह शुरुआत से लगभग कितने मीटर दूर है (पूर्ण मीटर में)?"
+      },
+      "options": {
+        "en": [
+          "15 m",
+          "35 m",
+          "11 m",
+          "5 m"
+        ],
+        "hi": [
+          "15 मीटर",
+          "35 मीटर",
+          "11 मीटर",
+          "5 मीटर"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "North 10, then East 10, then South 15. He ends 10 m East and 5 m South.\n√(10² + 5²) = √125 ≈ 11.18, about 11 m.",
+        "hi": "10 उत्तर, फिर 10 पूर्व, फिर 15 दक्षिण। वह 10 मीटर पूर्व और 5 मीटर दक्षिण में है।\n√(10² + 5²) = √125 ≈ 11.18, लगभग 11 मीटर।"
+      },
+      "check": "Math.round(Math.hypot(10,10-15))"
+    },
+    {
+      "id": "ds1-11",
+      "q": {
+        "en": "Point P is 6 m East of Q. Point R is 6 m North of P. In which direction is Q from R?",
+        "hi": "बिंदु P, Q से 6 मीटर पूर्व में है। बिंदु R, P से 6 मीटर उत्तर में है। R से Q किस दिशा में है?"
+      },
+      "options": {
+        "en": [
+          "North-East",
+          "South-West",
+          "South-East",
+          "North-West"
+        ],
+        "hi": [
+          "उत्तर-पूर्व",
+          "दक्षिण-पश्चिम",
+          "दक्षिण-पूर्व",
+          "उत्तर-पश्चिम"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Put Q at the start. P is 6 East, R is 6 East and 6 North. From R, Q is 6 West and 6 South: South-West.",
+        "hi": "Q को शुरुआत मानें। P 6 पूर्व में, R 6 पूर्व और 6 उत्तर में। R से Q 6 पश्चिम और 6 दक्षिण में है: दक्षिण-पश्चिम।"
+      },
+      "check": "((x,y)=>(y>0?'North':y<0?'South':'')+(x&&y?'-':'')+(x>0?'East':x<0?'West':''))(0-6,0-6)"
+    },
+    {
+      "id": "ds1-12",
+      "q": {
+        "en": "A girl faces West. She turns left, walks, then turns left again. Which direction is she facing now?",
+        "hi": "एक लड़की पश्चिम की ओर मुँह करके खड़ी है। वह बाएँ मुड़ती है, चलती है, फिर दोबारा बाएँ मुड़ती है। अब उसका मुँह किस ओर है?"
+      },
+      "options": {
+        "en": [
+          "West",
+          "North",
+          "South",
+          "East"
+        ],
+        "hi": [
+          "पश्चिम",
+          "उत्तर",
+          "दक्षिण",
+          "पूर्व"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Facing West, left is South. Facing South, left is East.",
+        "hi": "पश्चिम की ओर मुँह करके बायाँ = दक्षिण। दक्षिण की ओर मुँह करके बायाँ = पूर्व।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Two left turns make a half turn, so West becomes East."
+    },
+    {
+      "id": "ds1-13",
+      "q": {
+        "en": "A cyclist rides 8 km South, 6 km East, then 8 km North. How far is the cyclist from the start?",
+        "hi": "एक साइकिल सवार 8 किमी दक्षिण, 6 किमी पूर्व, फिर 8 किमी उत्तर जाता है। वह शुरुआत से कितनी दूर है?"
+      },
+      "options": {
+        "en": [
+          "10 km",
+          "22 km",
+          "14 km",
+          "6 km"
+        ],
+        "hi": [
+          "10 किमी",
+          "22 किमी",
+          "14 किमी",
+          "6 किमी"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "South 8 and North 8 cancel. The cyclist is 6 km East of the start.",
+        "hi": "दक्षिण 8 और उत्तर 8 कट जाते हैं। वह शुरुआत से 6 किमी पूर्व में है।"
+      },
+      "check": "Math.hypot(6,-8+8)"
+    },
+    {
+      "id": "ds1-14",
+      "q": {
+        "en": "Kiran walks 2 km North, 5 km East, then 6 km South. In which direction is she from the start?",
+        "hi": "किरण 2 किमी उत्तर, 5 किमी पूर्व, फिर 6 किमी दक्षिण चलती है। वह शुरुआत से किस दिशा में है?"
+      },
+      "options": {
+        "en": [
+          "North-East",
+          "South-East",
+          "South-West",
+          "South"
+        ],
+        "hi": [
+          "उत्तर-पूर्व",
+          "दक्षिण-पूर्व",
+          "दक्षिण-पश्चिम",
+          "दक्षिण"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "North 2 and South 6 leave her 4 km South. With 5 km East, she is South-East of the start.",
+        "hi": "उत्तर 2 और दक्षिण 6 के बाद वह 4 किमी दक्षिण में है। 5 किमी पूर्व के साथ वह शुरुआत से दक्षिण-पूर्व में है।"
+      },
+      "check": "((x,y)=>(y>0?'North':y<0?'South':'')+(x&&y?'-':'')+(x>0?'East':x<0?'West':''))(5,2-6)"
+    },
+    {
+      "id": "ds1-15",
+      "q": {
+        "en": "Two people start from the same point. One walks 9 km East, the other 12 km North. How far apart are they?",
+        "hi": "दो लोग एक ही स्थान से चलते हैं। एक 9 किमी पूर्व और दूसरा 12 किमी उत्तर जाता है। वे एक-दूसरे से कितनी दूर हैं?"
+      },
+      "options": {
+        "en": [
+          "15 km",
+          "21 km",
+          "3 km",
+          "18 km"
+        ],
+        "hi": [
+          "15 किमी",
+          "21 किमी",
+          "3 किमी",
+          "18 किमी"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "√(9² + 12²) = √(81 + 144) = √225 = 15 km.",
+        "hi": "√(9² + 12²) = √(81 + 144) = √225 = 15 किमी।"
+      },
+      "check": "Math.hypot(9,12)"
+    }
+  ]
+}

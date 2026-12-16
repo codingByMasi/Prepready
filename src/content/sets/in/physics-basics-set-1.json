@@ -1,0 +1,449 @@
+{
+  "slug": "physics-basics-set-1",
+  "subject": "science",
+  "topic": "physics",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "General science: physics set 1",
+    "hi": "सामान्य विज्ञान: भौतिकी सेट 1"
+  },
+  "topicName": {
+    "en": "physics",
+    "hi": "भौतिकी"
+  },
+  "intro": {
+    "en": [
+      "These questions follow the NCERT Class 10 Science book: light, the human eye and electricity. Each answer was checked against the NCERT chapter, and unit questions also against the SI tables published by NIST.",
+      "Learn the units and the one-line formulas (V = IR, P = 1/f, 1 kW h = 3.6 × 10⁶ J). Most railway and SSC science questions test exactly these."
+    ],
+    "hi": [
+      "ये प्रश्न NCERT कक्षा 10 विज्ञान की पुस्तक पर आधारित हैं: प्रकाश, मानव नेत्र और विद्युत। हर उत्तर NCERT अध्याय से जाँचा गया है, और इकाई वाले प्रश्न NIST की SI तालिकाओं से भी।",
+      "इकाइयाँ और एक-पंक्ति के सूत्र याद करें (V = IR, P = 1/f, 1 kW h = 3.6 × 10⁶ J)। रेलवे और SSC के ज़्यादातर विज्ञान प्रश्न इन्हीं को जाँचते हैं।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "phy1-01",
+      "q": {
+        "en": "What is the SI unit of force?",
+        "hi": "बल का SI मात्रक क्या है?"
+      },
+      "options": {
+        "en": [
+          "Joule",
+          "Newton",
+          "Watt",
+          "Pascal"
+        ],
+        "hi": [
+          "जूल",
+          "न्यूटन",
+          "वाट",
+          "पास्कल"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Force is measured in newtons (N). Joule is for work and energy, watt for power, pascal for pressure.",
+        "hi": "बल न्यूटन (N) में मापा जाता है। जूल कार्य और ऊर्जा का, वाट शक्ति का, पास्कल दाब का मात्रक है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NIST SP 330 table of SI derived units (read 16 Dec 2026): newton = force, joule = energy/work, watt = power, pascal = pressure."
+    },
+    {
+      "id": "phy1-02",
+      "q": {
+        "en": "What is the speed of light in vacuum?",
+        "hi": "निर्वात में प्रकाश की चाल कितनी है?"
+      },
+      "options": {
+        "en": [
+          "3 × 10⁶ m/s",
+          "3 × 10⁵ m/s",
+          "340 m/s",
+          "3 × 10⁸ m/s"
+        ],
+        "hi": [
+          "3 × 10⁶ m/s",
+          "3 × 10⁵ m/s",
+          "340 m/s",
+          "3 × 10⁸ m/s"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Light travels in vacuum at about 3 × 10⁸ metres per second. 340 m/s is roughly the speed of sound in air.",
+        "hi": "प्रकाश निर्वात में लगभग 3 × 10⁸ मीटर प्रति सेकंड की चाल से चलता है। 340 m/s लगभग वायु में ध्वनि की चाल है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 9 Light – Reflection and Refraction (ncert.nic.in/textbook/pdf/jesc109.pdf, read 16 Dec 2026): 'Light travels in vacuum with an enormous speed of 3×10^8 m s-1.'"
+    },
+    {
+      "id": "phy1-03",
+      "q": {
+        "en": "Which mirror is used in vehicle headlights to get a strong parallel beam?",
+        "hi": "गाड़ियों की हेडलाइट में तेज़ समानांतर किरण-पुंज पाने के लिए कौन सा दर्पण लगाया जाता है?"
+      },
+      "options": {
+        "en": [
+          "Concave mirror",
+          "Convex mirror",
+          "Plane mirror",
+          "Cylindrical mirror"
+        ],
+        "hi": [
+          "अवतल दर्पण",
+          "उत्तल दर्पण",
+          "समतल दर्पण",
+          "बेलनाकार दर्पण"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Concave mirrors are used in torches, searchlights and headlights to give powerful parallel beams.",
+        "hi": "अवतल दर्पण टॉर्च, सर्चलाइट और हेडलाइट में तेज़ समानांतर किरण-पुंज देने के लिए लगाए जाते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 9 Light – Reflection and Refraction (ncert.nic.in/textbook/pdf/jesc109.pdf, read 16 Dec 2026): 'Concave mirrors are commonly used in torches, search-lights and vehicles headlights to get powerful parallel beams of light.'"
+    },
+    {
+      "id": "phy1-04",
+      "q": {
+        "en": "Which mirror is used as the rear-view mirror in vehicles?",
+        "hi": "गाड़ियों में पीछे देखने वाले दर्पण (रियर-व्यू) के रूप में कौन सा दर्पण लगाया जाता है?"
+      },
+      "options": {
+        "en": [
+          "Concave mirror",
+          "Plane mirror",
+          "Convex mirror",
+          "None of these"
+        ],
+        "hi": [
+          "अवतल दर्पण",
+          "समतल दर्पण",
+          "उत्तल दर्पण",
+          "इनमें से कोई नहीं"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Convex mirrors give an upright, smaller image and show a wider area, so they are used as rear-view mirrors.",
+        "hi": "उत्तल दर्पण सीधा, छोटा प्रतिबिंब देता है और बड़ा क्षेत्र दिखाता है, इसलिए यह रियर-व्यू दर्पण के रूप में लगाया जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 9 Light – Reflection and Refraction (ncert.nic.in/textbook/pdf/jesc109.pdf, read 16 Dec 2026): 'Convex mirrors are commonly used as rear-view (wing) mirrors in vehicles.'"
+    },
+    {
+      "id": "phy1-05",
+      "q": {
+        "en": "What is the SI unit of the power of a lens?",
+        "hi": "लेंस की क्षमता का SI मात्रक क्या है?"
+      },
+      "options": {
+        "en": [
+          "Watt",
+          "Metre",
+          "Dioptre",
+          "Lux"
+        ],
+        "hi": [
+          "वाट",
+          "मीटर",
+          "डायॉप्टर",
+          "लक्स"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Power of a lens P = 1/f (f in metres). Its unit is the dioptre (D).",
+        "hi": "लेंस की क्षमता P = 1/f (f मीटर में)। इसका मात्रक डायॉप्टर (D) है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 9 Light – Reflection and Refraction (ncert.nic.in/textbook/pdf/jesc109.pdf, read 16 Dec 2026): 'The SI unit of power of a lens is dioptre. It is denoted by the letter D.'"
+    },
+    {
+      "id": "phy1-06",
+      "q": {
+        "en": "A lens has a focal length of 0.5 m. What is its power?",
+        "hi": "एक लेंस की फोकस दूरी 0.5 मीटर है। इसकी क्षमता क्या है?"
+      },
+      "options": {
+        "en": [
+          "2 D",
+          "0.5 D",
+          "5 D",
+          "20 D"
+        ],
+        "hi": [
+          "2 D",
+          "0.5 D",
+          "5 D",
+          "20 D"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "P = 1/f = 1 ÷ 0.5 = 2 dioptres.",
+        "hi": "P = 1/f = 1 ÷ 0.5 = 2 डायॉप्टर।"
+      },
+      "check": "1/0.5"
+    },
+    {
+      "id": "phy1-07",
+      "q": {
+        "en": "Which lens is used to correct myopia (short-sightedness)?",
+        "hi": "निकट-दृष्टि दोष (मायोपिया) को ठीक करने के लिए कौन सा लेंस प्रयोग होता है?"
+      },
+      "options": {
+        "en": [
+          "Convex lens",
+          "Cylindrical lens",
+          "Bifocal lens only",
+          "Concave lens"
+        ],
+        "hi": [
+          "उत्तल लेंस",
+          "बेलनाकार लेंस",
+          "केवल द्विफोकसी लेंस",
+          "अवतल लेंस"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "In myopia the image forms in front of the retina. A concave lens of suitable power corrects it.",
+        "hi": "निकट-दृष्टि में प्रतिबिंब रेटिना के आगे बनता है। उचित क्षमता का अवतल लेंस इसे ठीक करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 10 The Human Eye and the Colourful World (ncert.nic.in/textbook/pdf/jesc110.pdf, read 16 Dec 2026): 'This defect can be corrected by using a concave lens of suitable power.'"
+    },
+    {
+      "id": "phy1-08",
+      "q": {
+        "en": "For a young adult with normal vision, the near point (least distance of distinct vision) is about:",
+        "hi": "सामान्य दृष्टि वाले युवा व्यक्ति के लिए निकट बिंदु (स्पष्ट दृष्टि की न्यूनतम दूरी) लगभग कितना है?"
+      },
+      "options": {
+        "en": [
+          "10 cm",
+          "25 cm",
+          "50 cm",
+          "1 m"
+        ],
+        "hi": [
+          "10 सेमी",
+          "25 सेमी",
+          "50 सेमी",
+          "1 मीटर"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The near point of a normal eye is about 25 cm.",
+        "hi": "सामान्य आँख का निकट बिंदु लगभग 25 सेमी होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 10 The Human Eye and the Colourful World (ncert.nic.in/textbook/pdf/jesc110.pdf, read 16 Dec 2026): 'For a young adult with normal vision, the near point is about 25 cm.'"
+    },
+    {
+      "id": "phy1-09",
+      "q": {
+        "en": "Why does the sky look blue on a clear day?",
+        "hi": "साफ़ दिन में आकाश नीला क्यों दिखता है?"
+      },
+      "options": {
+        "en": [
+          "Air particles scatter blue light more than red",
+          "The sea reflects blue light",
+          "Blue light is absorbed by air",
+          "Sunlight is only blue"
+        ],
+        "hi": [
+          "हवा के कण नीले प्रकाश को लाल से अधिक बिखेरते हैं",
+          "समुद्र नीला प्रकाश परावर्तित करता है",
+          "हवा नीला प्रकाश सोख लेती है",
+          "सूर्य का प्रकाश केवल नीला होता है"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Fine particles in the air scatter shorter wavelengths (blue) much more strongly than red, so blue light reaches our eyes from all over the sky.",
+        "hi": "हवा के बारीक कण छोटी तरंगदैर्घ्य (नीला) को लाल की तुलना में बहुत अधिक बिखेरते हैं, इसलिए आकाश के हर ओर से नीला प्रकाश हमारी आँखों तक आता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 10 The Human Eye and the Colourful World (ncert.nic.in/textbook/pdf/jesc110.pdf, read 16 Dec 2026): 'the fine particles in air scatter the blue colour (shorter wavelengths) more strongly than red.'"
+    },
+    {
+      "id": "phy1-10",
+      "q": {
+        "en": "When white light passes through a glass prism, which colour bends the least?",
+        "hi": "जब सफ़ेद प्रकाश काँच के प्रिज़्म से गुज़रता है, तो कौन सा रंग सबसे कम मुड़ता है?"
+      },
+      "options": {
+        "en": [
+          "Violet",
+          "Green",
+          "Red",
+          "Blue"
+        ],
+        "hi": [
+          "बैंगनी",
+          "हरा",
+          "लाल",
+          "नीला"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Red bends the least and violet bends the most. This splitting is called dispersion.",
+        "hi": "लाल सबसे कम और बैंगनी सबसे अधिक मुड़ता है। इस बँटने को विक्षेपण (डिस्पर्शन) कहते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 10 The Human Eye and the Colourful World (ncert.nic.in/textbook/pdf/jesc110.pdf, read 16 Dec 2026): 'The red light bends the least while the violet the most.'"
+    },
+    {
+      "id": "phy1-11",
+      "q": {
+        "en": "A 12 V battery drives a current of 2 A through a resistor. What is the resistance?",
+        "hi": "12 V की बैटरी एक प्रतिरोधक में 2 A धारा भेजती है। प्रतिरोध कितना है?"
+      },
+      "options": {
+        "en": [
+          "24 Ω",
+          "6 Ω",
+          "10 Ω",
+          "14 Ω"
+        ],
+        "hi": [
+          "24 Ω",
+          "6 Ω",
+          "10 Ω",
+          "14 Ω"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Ohm's law: R = V ÷ I = 12 ÷ 2 = 6 Ω.",
+        "hi": "ओम का नियम: R = V ÷ I = 12 ÷ 2 = 6 Ω।"
+      },
+      "check": "12/2"
+    },
+    {
+      "id": "phy1-12",
+      "q": {
+        "en": "Three resistors of 2 Ω, 3 Ω and 5 Ω are joined in series. What is the total resistance?",
+        "hi": "2 Ω, 3 Ω और 5 Ω के तीन प्रतिरोधक श्रेणी क्रम में जुड़े हैं। कुल प्रतिरोध कितना है?"
+      },
+      "options": {
+        "en": [
+          "30 Ω",
+          "0.97 Ω",
+          "5 Ω",
+          "10 Ω"
+        ],
+        "hi": [
+          "30 Ω",
+          "0.97 Ω",
+          "5 Ω",
+          "10 Ω"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "In series, resistances add: 2 + 3 + 5 = 10 Ω.",
+        "hi": "श्रेणी क्रम में प्रतिरोध जुड़ते हैं: 2 + 3 + 5 = 10 Ω।"
+      },
+      "check": "2+3+5"
+    },
+    {
+      "id": "phy1-13",
+      "q": {
+        "en": "1 kilowatt hour (kW h) is equal to how many joules?",
+        "hi": "1 किलोवाट घंटा (kW h) कितने जूल के बराबर है?"
+      },
+      "options": {
+        "en": [
+          "3.6 × 10³ J",
+          "1000 J",
+          "3600 J",
+          "3.6 × 10⁶ J"
+        ],
+        "hi": [
+          "3.6 × 10³ J",
+          "1000 J",
+          "3600 J",
+          "3.6 × 10⁶ J"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "1 kW h = 1000 W × 3600 s = 3,600,000 J = 3.6 × 10⁶ J.",
+        "hi": "1 kW h = 1000 W × 3600 s = 3,600,000 J = 3.6 × 10⁶ J।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 11 Electricity (ncert.nic.in/textbook/pdf/jesc111.pdf, read 16 Dec 2026): '1 kW h = 3,600,000 J = 3.6 × 10^6 J.'"
+    },
+    {
+      "id": "phy1-14",
+      "q": {
+        "en": "How is an ammeter connected in a circuit?",
+        "hi": "परिपथ में एमीटर कैसे जोड़ा जाता है?"
+      },
+      "options": {
+        "en": [
+          "In parallel",
+          "In series",
+          "Across the battery only",
+          "It is not connected"
+        ],
+        "hi": [
+          "समानांतर क्रम में",
+          "श्रेणी क्रम में",
+          "केवल बैटरी के आर-पार",
+          "इसे जोड़ा नहीं जाता"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "An ammeter measures current, so it is always connected in series. A voltmeter is connected in parallel.",
+        "hi": "एमीटर धारा मापता है, इसलिए यह हमेशा श्रेणी क्रम में जोड़ा जाता है। वोल्टमीटर समानांतर क्रम में जोड़ा जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 11 Electricity (ncert.nic.in/textbook/pdf/jesc111.pdf, read 16 Dec 2026): ammeter 'is always connected in series'; 'The voltmeter is always connected in parallel'."
+    },
+    {
+      "id": "phy1-15",
+      "q": {
+        "en": "Which metal is used for the filament of electric bulbs?",
+        "hi": "बिजली के बल्ब के तंतु (फ़िलामेंट) में कौन सी धातु प्रयोग होती है?"
+      },
+      "options": {
+        "en": [
+          "Tungsten",
+          "Copper",
+          "Aluminium",
+          "Iron"
+        ],
+        "hi": [
+          "टंगस्टन",
+          "ताँबा",
+          "एल्युमिनियम",
+          "लोहा"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Tungsten has a very high melting point and keeps glowing without melting, so it is used for bulb filaments.",
+        "hi": "टंगस्टन का गलनांक बहुत ऊँचा होता है और यह बिना पिघले चमकता रहता है, इसलिए यह बल्ब के तंतु में प्रयोग होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 11 Electricity (ncert.nic.in/textbook/pdf/jesc111.pdf, read 16 Dec 2026): 'Tungsten is used almost exclusively for filaments of electric bulbs'."
+    }
+  ]
+}

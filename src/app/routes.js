@@ -3,6 +3,9 @@ import { countryById, siteLangs } from '../content/countries.js';
 
 export const infoPages = ['about', 'how-we-check', 'privacy', 'contact'];
 
+// How many full mock tests each exam has.
+export const mockNumbers = [1, 2];
+
 export function pathFor(r) {
   switch (r.kind) {
     case 'world': return '/';
@@ -10,6 +13,10 @@ export function pathFor(r) {
     case 'exam': return `/${r.country}/${r.lang}/${r.exam}/`;
     case 'practiceIndex': return `/${r.country}/${r.lang}/practice/`;
     case 'set': return `/${r.country}/${r.lang}/practice/${r.set}/`;
+    case 'daily': return `/${r.country}/${r.lang}/daily-quiz/`;
+    case 'marks': return `/${r.country}/${r.lang}/marks-calculator/`;
+    case 'typing': return `/${r.country}/${r.lang}/typing-test/`;
+    case 'mock': return `/${r.country}/${r.lang}/${r.exam}/mock-test-${r.mock}/`;
     case 'info': return `/${r.lang}/${r.page}/`;
     default: return '/404';
   }

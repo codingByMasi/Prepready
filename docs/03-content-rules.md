@@ -38,7 +38,7 @@ Wrong answers destroy trust, and copied or thin pages fail AdSense. These rules 
 - If it gives text (letters, a code word, a ratio like `"3:4"`), the correct English option must equal it, ignoring spaces and case.
 - No other option may equal the check value (so there are never two right answers).
 - For letter questions the check may use four helpers: `shift('CAT', 1)` gives `DBU` (wraps Z to A), `rev('ROAD')` gives `DAOR`, `pos('C')` gives 3, `opp('CAR')` gives `XZI` (A↔Z, B↔Y).
-- A question whose answer is a phrase (for example "Loss of 1%") can use `"checkedBy": "hand"` with a `checkNote` saying how it was checked. Keep these rare: there are 2 in the first 90 questions.
+- A question whose answer is a phrase (for example "Loss of 1%") can use `"checkedBy": "hand"` with a `checkNote` saying how it was checked. Use it for maths and reasoning only when a phrase answer cannot be computed. General science and general awareness questions are all hand-checked, and each checkNote names the NCERT chapter or official page used (for example the Constitution text on legislative.gov.in or an Election Commission page).
 - The test also checks that the numbers in the Hindi question and options match the English ones, so a wrong number in one language is caught.
 The test in `src/content/sets.test.js` runs every check on every `npm test`.
 

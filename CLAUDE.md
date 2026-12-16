@@ -19,6 +19,7 @@ Every change must serve two goals: more people reaching the site (search, sharin
 - `/<country>/<lang>/` country home, for example `/in/hi/`.
 - `/<country>/<lang>/<exam>/` exam guide, for example `/in/en/rrb-group-d/`.
 - `/<country>/<lang>/practice/` all practice sets; `/<country>/<lang>/practice/<set>/` one set.
+- `/<country>/<lang>/daily-quiz/`, `/<country>/<lang>/marks-calculator/`, `/<country>/<lang>/typing-test/`, `/<country>/<lang>/<exam>/mock-test-<n>/`.
 - `/<lang>/about/`, `/<lang>/how-we-check/`, `/<lang>/privacy/`, `/<lang>/contact/`.
 - Every page lists its other language versions (hreflang) and has one canonical address.
 

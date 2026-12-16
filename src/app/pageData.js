@@ -1,7 +1,8 @@
 // Build time: lists every page and picks only the data each page needs (plus its title and description).
 import { countries, examById, examsIn, setBySlug, setsForExam, setsIn } from '../content/catalog.js';
 import { makeT, pick } from '../shared/i18n/i18n.js';
-import { infoPages } from './routes.js';
+import { infoPages, mockNumbers } from './routes.js';
+import { dailyData, marksData, mockData, typingData } from './toolData.js';
 import { siteLangs } from '../content/countries.js';
 
 export function allRoutes() {
@@ -10,7 +11,13 @@ export function allRoutes() {
     for (const lang of c.langs) {
       list.push({ kind: 'country', country: c.id, lang });
       list.push({ kind: 'practiceIndex', country: c.id, lang });
-      for (const e of examsIn(c.id)) list.push({ kind: 'exam', country: c.id, lang, exam: e.id });
+      list.push({ kind: 'daily', country: c.id, lang });
+      list.push({ kind: 'marks', country: c.id, lang });
+      list.push({ kind: 'typing', country: c.id, lang });
+      for (const e of examsIn(c.id)) {
+        list.push({ kind: 'exam', country: c.id, lang, exam: e.id });
+        for (const mock of mockNumbers) list.push({ kind: 'mock', country: c.id, lang, exam: e.id, mock });
+      }
       for (const s of setsIn(c.id)) list.push({ kind: 'set', country: c.id, lang, set: s.slug });
     }
   }
@@ -53,7 +60,7 @@ export function dataFor(r) {
     case 'country':
       return {
         seo: { title: t('countrySeoTitle'), description: t('countrySeoDesc') },
-        exams: examsIn(r.country).map((e) => examSummary(e, lang)), sets: setsIn(r.country).map((s) => setSummary(s, lang)),
+        exams: examsIn(r.country).map((e) => examSummary(e, lang)), sets: setsIn(r.country).map((s) => setSummary(s, lang)), mocks: mockNumbers,
       };
     case 'practiceIndex':
       return { seo: { title: t('practiceSeoTitle'), description: t('practiceSeoDesc') }, sets: setsIn(r.country).map((s) => setSummary(s, lang)) };
@@ -61,13 +68,25 @@ export function dataFor(r) {
       const e = examById(r.country, r.exam);
       if (!e) return null;
       const name = pick(e.name, lang);
-      return { seo: { title: t('examSeoTitle', { exam: name }), description: t('examSeoDesc', { exam: name }) }, exam: localExam(e, lang), sets: setsForExam(e).map((s) => setSummary(s, lang)) };
+      return { seo: { title: t('examSeoTitle', { exam: name }), description: t('examSeoDesc', { exam: name }) }, exam: localExam(e, lang), sets: setsForExam(e).map((s) => setSummary(s, lang)), mocks: mockNumbers };
     }
     case 'set': {
       const s = setBySlug(r.country, r.set);
       if (!s) return null;
       const title = pick(s.title, lang);
       return { seo: { title: t('setSeoTitle', { title }), description: t('setSeoDesc', { n: s.questions.length, topic: pick(s.topicName, lang) }) }, set: localSet(s, lang) };
+    }
+    case 'daily':
+      return { seo: { title: t('dailySeoTitle'), description: t('dailySeoDesc') }, ...dailyData(r.country, lang) };
+    case 'marks':
+      return { seo: { title: t('marksSeoTitle'), description: t('marksSeoDesc') }, ...marksData(r.country, lang) };
+    case 'typing':
+      return { seo: { title: t('typingSeoTitle'), description: t('typingSeoDesc') }, ...typingData() };
+    case 'mock': {
+      const m = mockNumbers.includes(r.mock) ? mockData(r.country, r.exam, r.mock, lang) : null;
+      if (!m) return null;
+      const vars = { exam: m.exam.name, n: r.mock };
+      return { seo: { title: t('mockSeoTitle', vars), description: t('mockSeoDesc', { ...vars, q: m.count, min: m.minutes }) }, mock: m, mocks: mockNumbers };
     }
     case 'info': {
       const key = { about: 'about', 'how-we-check': 'how', privacy: 'privacy', contact: 'contact' }[r.page];

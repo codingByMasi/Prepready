@@ -1,0 +1,437 @@
+{
+  "slug": "alphabet-series-set-1",
+  "subject": "reasoning",
+  "topic": "alphabet-series",
+  "level": "medium",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Alphabet series practice set 1",
+    "hi": "वर्णमाला श्रृंखला अभ्यास सेट 1"
+  },
+  "topicName": {
+    "en": "alphabet series",
+    "hi": "वर्णमाला श्रृंखला"
+  },
+  "intro": {
+    "en": [
+      "Turn letters into their place numbers (A = 1, B = 2 … Z = 26) and look at the gaps, just like a number series. After Z the count goes back to A.",
+      "In groups of two or three letters, follow each position on its own: the first letters may move +2 while the second letters move −1."
+    ],
+    "hi": [
+      "अक्षरों को उनकी स्थान संख्या में बदलें (A = 1, B = 2 … Z = 26) और अंतर देखें, बिल्कुल संख्या श्रृंखला की तरह। Z के बाद गिनती फिर A से शुरू होती है।",
+      "दो या तीन अक्षरों के समूहों में हर स्थान को अलग से देखें: पहले अक्षर +2 चल सकते हैं जबकि दूसरे अक्षर −1।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "as1-01",
+      "q": {
+        "en": "Find the next term: A, C, E, G, ?",
+        "hi": "अगला पद ज्ञात करें: A, C, E, G, ?"
+      },
+      "options": {
+        "en": [
+          "H",
+          "I",
+          "J",
+          "K"
+        ],
+        "hi": [
+          "H",
+          "I",
+          "J",
+          "K"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Each letter moves 2 places: A→C→E→G→I.",
+        "hi": "हर अक्षर 2 स्थान आगे: A→C→E→G→I।"
+      },
+      "check": "shift('G',2)"
+    },
+    {
+      "id": "as1-02",
+      "q": {
+        "en": "Find the next term: Z, X, V, T, ?",
+        "hi": "अगला पद ज्ञात करें: Z, X, V, T, ?"
+      },
+      "options": {
+        "en": [
+          "S",
+          "Q",
+          "P",
+          "R"
+        ],
+        "hi": [
+          "S",
+          "Q",
+          "P",
+          "R"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Each letter moves 2 places back: Z→X→V→T→R.",
+        "hi": "हर अक्षर 2 स्थान पीछे: Z→X→V→T→R।"
+      },
+      "check": "shift('T',-2)"
+    },
+    {
+      "id": "as1-03",
+      "q": {
+        "en": "Find the next term: B, E, H, K, ?",
+        "hi": "अगला पद ज्ञात करें: B, E, H, K, ?"
+      },
+      "options": {
+        "en": [
+          "N",
+          "M",
+          "O",
+          "L"
+        ],
+        "hi": [
+          "N",
+          "M",
+          "O",
+          "L"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Gap of 3: B(2), E(5), H(8), K(11), N(14).",
+        "hi": "3 का अंतर: B(2), E(5), H(8), K(11), N(14)।"
+      },
+      "check": "shift('K',3)"
+    },
+    {
+      "id": "as1-04",
+      "q": {
+        "en": "Find the next term: A, B, D, G, K, ?",
+        "hi": "अगला पद ज्ञात करें: A, B, D, G, K, ?"
+      },
+      "options": {
+        "en": [
+          "O",
+          "Q",
+          "P",
+          "N"
+        ],
+        "hi": [
+          "O",
+          "Q",
+          "P",
+          "N"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Gaps grow by 1: +1, +2, +3, +4, +5.\nK(11) + 5 = P(16).",
+        "hi": "अंतर 1-1 बढ़ता है: +1, +2, +3, +4, +5।\nK(11) + 5 = P(16)।"
+      },
+      "check": "shift('K',5)"
+    },
+    {
+      "id": "as1-05",
+      "q": {
+        "en": "Find the next term: AZ, BY, CX, DW, ?",
+        "hi": "अगला पद ज्ञात करें: AZ, BY, CX, DW, ?"
+      },
+      "options": {
+        "en": [
+          "EU",
+          "FV",
+          "EV",
+          "EW"
+        ],
+        "hi": [
+          "EU",
+          "FV",
+          "EV",
+          "EW"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "First letters go forward (A, B, C, D, E); second letters go back (Z, Y, X, W, V).\nNext: EV.",
+        "hi": "पहले अक्षर आगे (A, B, C, D, E); दूसरे अक्षर पीछे (Z, Y, X, W, V)।\nअगला: EV।"
+      },
+      "check": "shift('D',1)+shift('W',-1)"
+    },
+    {
+      "id": "as1-06",
+      "q": {
+        "en": "Find the next term: C, F, I, L, O, ?",
+        "hi": "अगला पद ज्ञात करें: C, F, I, L, O, ?"
+      },
+      "options": {
+        "en": [
+          "R",
+          "Q",
+          "S",
+          "P"
+        ],
+        "hi": [
+          "R",
+          "Q",
+          "S",
+          "P"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Gap of 3: O(15) + 3 = R(18).",
+        "hi": "3 का अंतर: O(15) + 3 = R(18)।"
+      },
+      "check": "shift('O',3)"
+    },
+    {
+      "id": "as1-07",
+      "q": {
+        "en": "Find the next term: ACE, BDF, CEG, ?",
+        "hi": "अगला पद ज्ञात करें: ACE, BDF, CEG, ?"
+      },
+      "options": {
+        "en": [
+          "DEF",
+          "DFG",
+          "EGI",
+          "DFH"
+        ],
+        "hi": [
+          "DEF",
+          "DFG",
+          "EGI",
+          "DFH"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Each letter of the group moves 1 place forward.\nCEG → DFH.",
+        "hi": "समूह का हर अक्षर 1 स्थान आगे।\nCEG → DFH।"
+      },
+      "check": "shift('CEG',1)"
+    },
+    {
+      "id": "as1-08",
+      "q": {
+        "en": "Find the next term: Y, W, T, P, ?",
+        "hi": "अगला पद ज्ञात करें: Y, W, T, P, ?"
+      },
+      "options": {
+        "en": [
+          "L",
+          "K",
+          "J",
+          "M"
+        ],
+        "hi": [
+          "L",
+          "K",
+          "J",
+          "M"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Gaps go back by more each time: −2, −3, −4, −5.\nP(16) − 5 = K(11).",
+        "hi": "अंतर पीछे बढ़ता है: −2, −3, −4, −5।\nP(16) − 5 = K(11)।"
+      },
+      "check": "shift('P',-5)"
+    },
+    {
+      "id": "as1-09",
+      "q": {
+        "en": "Find the next term: AB, DE, GH, JK, ?",
+        "hi": "अगला पद ज्ञात करें: AB, DE, GH, JK, ?"
+      },
+      "options": {
+        "en": [
+          "MN",
+          "LM",
+          "NO",
+          "KL"
+        ],
+        "hi": [
+          "MN",
+          "LM",
+          "NO",
+          "KL"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Each pair starts 3 places after the last one: A, D, G, J, M.\nNext: MN.",
+        "hi": "हर जोड़ा पिछले से 3 स्थान बाद शुरू होता है: A, D, G, J, M।\nअगला: MN।"
+      },
+      "check": "shift('JK',3)"
+    },
+    {
+      "id": "as1-10",
+      "q": {
+        "en": "Find the next term: X, U, R, O, ?",
+        "hi": "अगला पद ज्ञात करें: X, U, R, O, ?"
+      },
+      "options": {
+        "en": [
+          "M",
+          "K",
+          "L",
+          "N"
+        ],
+        "hi": [
+          "M",
+          "K",
+          "L",
+          "N"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Each letter moves 3 places back: O(15) − 3 = L(12).",
+        "hi": "हर अक्षर 3 स्थान पीछे: O(15) − 3 = L(12)।"
+      },
+      "check": "shift('O',-3)"
+    },
+    {
+      "id": "as1-11",
+      "q": {
+        "en": "Find the next term: B, D, H, N, ?",
+        "hi": "अगला पद ज्ञात करें: B, D, H, N, ?"
+      },
+      "options": {
+        "en": [
+          "U",
+          "V",
+          "W",
+          "T"
+        ],
+        "hi": [
+          "U",
+          "V",
+          "W",
+          "T"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Gaps grow by 2: +2, +4, +6, +8.\nN(14) + 8 = V(22).",
+        "hi": "अंतर 2-2 बढ़ता है: +2, +4, +6, +8।\nN(14) + 8 = V(22)।"
+      },
+      "check": "shift('N',8)"
+    },
+    {
+      "id": "as1-12",
+      "q": {
+        "en": "Find the next term: KM, LN, MO, NP, ?",
+        "hi": "अगला पद ज्ञात करें: KM, LN, MO, NP, ?"
+      },
+      "options": {
+        "en": [
+          "OP",
+          "PQ",
+          "NO",
+          "OQ"
+        ],
+        "hi": [
+          "OP",
+          "PQ",
+          "NO",
+          "OQ"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Both letters move 1 place each time.\nNP → OQ.",
+        "hi": "दोनों अक्षर हर बार 1 स्थान आगे।\nNP → OQ।"
+      },
+      "check": "shift('NP',1)"
+    },
+    {
+      "id": "as1-13",
+      "q": {
+        "en": "Find the next term: D, G, J, M, P, ?",
+        "hi": "अगला पद ज्ञात करें: D, G, J, M, P, ?"
+      },
+      "options": {
+        "en": [
+          "R",
+          "T",
+          "Q",
+          "S"
+        ],
+        "hi": [
+          "R",
+          "T",
+          "Q",
+          "S"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Gap of 3: P(16) + 3 = S(19).",
+        "hi": "3 का अंतर: P(16) + 3 = S(19)।"
+      },
+      "check": "shift('P',3)"
+    },
+    {
+      "id": "as1-14",
+      "q": {
+        "en": "Which letter is 7th to the right of the 10th letter from the left in the English alphabet?",
+        "hi": "अंग्रेज़ी वर्णमाला में बाएँ से 10वें अक्षर के दाईं ओर 7वाँ अक्षर कौन सा है?"
+      },
+      "options": {
+        "en": [
+          "P",
+          "Q",
+          "R",
+          "C"
+        ],
+        "hi": [
+          "P",
+          "Q",
+          "R",
+          "C"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "10 + 7 = 17th letter from the left: Q.",
+        "hi": "10 + 7 = बाएँ से 17वाँ अक्षर: Q।"
+      },
+      "check": "shift('A',10+7-1)"
+    },
+    {
+      "id": "as1-15",
+      "q": {
+        "en": "Find the next term: AZY, BYX, CXW, ?",
+        "hi": "अगला पद ज्ञात करें: AZY, BYX, CXW, ?"
+      },
+      "options": {
+        "en": [
+          "DWV",
+          "DVW",
+          "EWV",
+          "DWU"
+        ],
+        "hi": [
+          "DWV",
+          "DVW",
+          "EWV",
+          "DWU"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "First letter goes forward; second and third go back by 1.\nCXW → DWV.",
+        "hi": "पहला अक्षर आगे; दूसरा और तीसरा 1 स्थान पीछे।\nCXW → DWV।"
+      },
+      "check": "shift('C',1)+shift('XW',-1)"
+    }
+  ]
+}

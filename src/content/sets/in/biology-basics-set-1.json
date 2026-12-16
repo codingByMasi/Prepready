@@ -1,0 +1,452 @@
+{
+  "slug": "biology-basics-set-1",
+  "subject": "science",
+  "topic": "biology",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "General science: biology set 1",
+    "hi": "सामान्य विज्ञान: जीव विज्ञान सेट 1"
+  },
+  "topicName": {
+    "en": "biology",
+    "hi": "जीव विज्ञान"
+  },
+  "intro": {
+    "en": [
+      "These questions follow the NCERT Class 10 Science book: life processes, and control and coordination. Each answer was checked against the NCERT chapter.",
+      "Biology questions in railway and SSC exams are mostly one-line facts: which organ does what, which hormone controls what, and the names of plant tissues. Read the NCERT chapters once, then practise here."
+    ],
+    "hi": [
+      "ये प्रश्न NCERT कक्षा 10 विज्ञान की पुस्तक पर आधारित हैं: जैव प्रक्रम, तथा नियंत्रण एवं समन्वय। हर उत्तर NCERT अध्याय से जाँचा गया है।",
+      "रेलवे और SSC परीक्षाओं में जीव विज्ञान के प्रश्न ज़्यादातर एक-पंक्ति के तथ्य होते हैं: कौन सा अंग क्या करता है, कौन सा हॉर्मोन क्या नियंत्रित करता है, और पौधों के ऊतकों के नाम। NCERT अध्याय एक बार पढ़ें, फिर यहाँ अभ्यास करें।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "bio1-01",
+      "q": {
+        "en": "Which gas do plants release during photosynthesis?",
+        "hi": "प्रकाश संश्लेषण के दौरान पौधे कौन सी गैस छोड़ते हैं?"
+      },
+      "options": {
+        "en": [
+          "Carbon dioxide",
+          "Oxygen",
+          "Nitrogen",
+          "Hydrogen"
+        ],
+        "hi": [
+          "कार्बन डाइऑक्साइड",
+          "ऑक्सीजन",
+          "नाइट्रोजन",
+          "हाइड्रोजन"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Plants take in carbon dioxide and release oxygen during photosynthesis.",
+        "hi": "प्रकाश संश्लेषण में पौधे कार्बन डाइऑक्साइड लेते हैं और ऑक्सीजन छोड़ते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 5 Life Processes (ncert.nic.in/textbook/pdf/jesc105.pdf, read 16 Dec 2026): 'Oxygen release is the major event at this time.'"
+    },
+    {
+      "id": "bio1-02",
+      "q": {
+        "en": "What are the tiny pores on the surface of leaves called?",
+        "hi": "पत्तियों की सतह पर मौजूद छोटे छिद्रों को क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Villi",
+          "Nephrons",
+          "Alveoli",
+          "Stomata"
+        ],
+        "hi": [
+          "विलाई",
+          "नेफ़्रॉन",
+          "कूपिकाएँ",
+          "रंध्र (स्टोमेटा)"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Stomata are tiny pores on leaves through which gases go in and out.",
+        "hi": "रंध्र (स्टोमेटा) पत्तियों के छोटे छिद्र हैं जिनसे गैसें अंदर-बाहर जाती हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 5 Life Processes (ncert.nic.in/textbook/pdf/jesc105.pdf, read 16 Dec 2026): stomata 'are tiny pores present on the surface of the leaves.'"
+    },
+    {
+      "id": "bio1-03",
+      "q": {
+        "en": "Which enzyme in saliva breaks down starch?",
+        "hi": "लार में कौन सा एंज़ाइम मंड (स्टार्च) को तोड़ता है?"
+      },
+      "options": {
+        "en": [
+          "Salivary amylase",
+          "Pepsin",
+          "Trypsin",
+          "Lipase"
+        ],
+        "hi": [
+          "लार एमाइलेज",
+          "पेप्सिन",
+          "ट्रिप्सिन",
+          "लाइपेज"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Saliva contains salivary amylase, which breaks starch into sugar.",
+        "hi": "लार में लार एमाइलेज होता है, जो मंड को शर्करा में तोड़ता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 5 Life Processes (ncert.nic.in/textbook/pdf/jesc105.pdf, read 16 Dec 2026): 'The saliva contains an enzyme called salivary amylase that breaks down starch'."
+    },
+    {
+      "id": "bio1-04",
+      "q": {
+        "en": "Which organ makes bile juice?",
+        "hi": "पित्त रस कौन सा अंग बनाता है?"
+      },
+      "options": {
+        "en": [
+          "Pancreas",
+          "Stomach",
+          "Liver",
+          "Kidney"
+        ],
+        "hi": [
+          "अग्न्याशय",
+          "आमाशय",
+          "यकृत (लिवर)",
+          "वृक्क"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Bile comes from the liver and helps digest fats.",
+        "hi": "पित्त यकृत (लिवर) से आता है और वसा के पाचन में मदद करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 5 Life Processes (ncert.nic.in/textbook/pdf/jesc105.pdf, read 16 Dec 2026): 'Bile juice from the liver accomplishes this in addition to acting on fats.'"
+    },
+    {
+      "id": "bio1-05",
+      "q": {
+        "en": "How many chambers does the human heart have?",
+        "hi": "मानव हृदय में कितने कक्ष होते हैं?"
+      },
+      "options": {
+        "en": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "hi": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The human heart has 4 chambers: left and right atria, and left and right ventricles.",
+        "hi": "मानव हृदय में 4 कक्ष होते हैं: बायाँ और दायाँ अलिंद, तथा बायाँ और दायाँ निलय।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 5 Life Processes (ncert.nic.in/textbook/pdf/jesc105.pdf, read 16 Dec 2026): names the left atrium, left ventricle, right atrium and right ventricle (Fig. 5.10), four chambers."
+    },
+    {
+      "id": "bio1-06",
+      "q": {
+        "en": "Which pigment in red blood cells carries oxygen?",
+        "hi": "लाल रक्त कोशिकाओं में कौन सा वर्णक ऑक्सीजन ले जाता है?"
+      },
+      "options": {
+        "en": [
+          "Haemoglobin",
+          "Chlorophyll",
+          "Melanin",
+          "Insulin"
+        ],
+        "hi": [
+          "हीमोग्लोबिन",
+          "क्लोरोफ़िल",
+          "मेलानिन",
+          "इंसुलिन"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Haemoglobin has a very high affinity for oxygen and carries it in the blood.",
+        "hi": "हीमोग्लोबिन ऑक्सीजन से बहुत अधिक जुड़ता है और उसे रक्त में ले जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 5 Life Processes (ncert.nic.in/textbook/pdf/jesc105.pdf, read 16 Dec 2026): 'In human beings, the respiratory pigment is haemoglobin which has a very high affinity for oxygen.'"
+    },
+    {
+      "id": "bio1-07",
+      "q": {
+        "en": "What are the filtering units of the kidney called?",
+        "hi": "वृक्क (किडनी) की छानने वाली इकाइयों को क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Neurons",
+          "Villi",
+          "Stomata",
+          "Nephrons"
+        ],
+        "hi": [
+          "न्यूरॉन",
+          "विलाई",
+          "रंध्र",
+          "नेफ़्रॉन"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Each kidney has a large number of filtering units called nephrons.",
+        "hi": "हर वृक्क में बहुत सारी छानने वाली इकाइयाँ होती हैं जिन्हें नेफ़्रॉन कहते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 5 Life Processes (ncert.nic.in/textbook/pdf/jesc105.pdf, read 16 Dec 2026): 'Each kidney has large numbers of these filtration units called nephrons'."
+    },
+    {
+      "id": "bio1-08",
+      "q": {
+        "en": "Which plant tissue carries water and minerals from the roots?",
+        "hi": "कौन सा पादप ऊतक जड़ों से पानी और खनिज ले जाता है?"
+      },
+      "options": {
+        "en": [
+          "Phloem",
+          "Xylem",
+          "Cambium",
+          "Epidermis"
+        ],
+        "hi": [
+          "फ़्लोएम",
+          "जाइलम",
+          "कैम्बियम",
+          "एपिडर्मिस"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Xylem carries water and minerals. Phloem carries food made in the leaves.",
+        "hi": "जाइलम पानी और खनिज ले जाता है। फ़्लोएम पत्तियों में बना भोजन ले जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 5 Life Processes (ncert.nic.in/textbook/pdf/jesc105.pdf, read 16 Dec 2026): 'the xylem moves water and minerals obtained from the soil'; 'phloem transports products of photosynthesis'."
+    },
+    {
+      "id": "bio1-09",
+      "q": {
+        "en": "During hard exercise, lack of oxygen in muscles produces which substance?",
+        "hi": "कठिन व्यायाम के समय मांसपेशियों में ऑक्सीजन की कमी से कौन सा पदार्थ बनता है?"
+      },
+      "options": {
+        "en": [
+          "Lactic acid",
+          "Ethanol",
+          "Glucose",
+          "Starch"
+        ],
+        "hi": [
+          "लैक्टिक अम्ल",
+          "एथेनॉल",
+          "ग्लूकोज़",
+          "मंड"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Without enough oxygen, muscles turn pyruvate into lactic acid, which causes cramps. Yeast makes ethanol instead.",
+        "hi": "पर्याप्त ऑक्सीजन न होने पर मांसपेशियाँ पाइरूवेट को लैक्टिक अम्ल में बदलती हैं, जिससे ऐंठन होती है। यीस्ट इसकी जगह एथेनॉल बनाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 5 Life Processes (ncert.nic.in/textbook/pdf/jesc105.pdf, read 16 Dec 2026): in muscles 'the pyruvate is converted into lactic acid'; in yeast into 'ethanol and carbon dioxide'."
+    },
+    {
+      "id": "bio1-10",
+      "q": {
+        "en": "Where is food completely digested in the human body?",
+        "hi": "मानव शरीर में भोजन का पूर्ण पाचन कहाँ होता है?"
+      },
+      "options": {
+        "en": [
+          "Stomach",
+          "Large intestine",
+          "Small intestine",
+          "Mouth"
+        ],
+        "hi": [
+          "आमाशय",
+          "बड़ी आँत",
+          "छोटी आँत",
+          "मुँह"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The small intestine completes the digestion of carbohydrates, proteins and fats, and its villi absorb the food.",
+        "hi": "छोटी आँत कार्बोहाइड्रेट, प्रोटीन और वसा का पाचन पूरा करती है, और इसके विलाई भोजन को सोखते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 5 Life Processes (ncert.nic.in/textbook/pdf/jesc105.pdf, read 16 Dec 2026): 'The small intestine is the site of the complete digestion of carbohydrates, proteins and fats.'"
+    },
+    {
+      "id": "bio1-11",
+      "q": {
+        "en": "Which hormone controls the blood sugar level?",
+        "hi": "कौन सा हॉर्मोन रक्त में शर्करा का स्तर नियंत्रित करता है?"
+      },
+      "options": {
+        "en": [
+          "Thyroxin",
+          "Insulin",
+          "Adrenaline",
+          "Auxin"
+        ],
+        "hi": [
+          "थायरॉक्सिन",
+          "इंसुलिन",
+          "एड्रीनलिन",
+          "ऑक्सिन"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Insulin, made by the pancreas, regulates blood sugar.",
+        "hi": "अग्न्याशय द्वारा बना इंसुलिन रक्त शर्करा को नियंत्रित करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 6 Control and Coordination (ncert.nic.in/textbook/pdf/jesc106.pdf, read 16 Dec 2026): insulin 'is produced by the pancreas and helps in regulating blood sugar levels.'"
+    },
+    {
+      "id": "bio1-12",
+      "q": {
+        "en": "Lack of iodine in the diet can cause which disease?",
+        "hi": "भोजन में आयोडीन की कमी से कौन सा रोग हो सकता है?"
+      },
+      "options": {
+        "en": [
+          "Scurvy",
+          "Rickets",
+          "Night blindness",
+          "Goitre"
+        ],
+        "hi": [
+          "स्कर्वी",
+          "रिकेट्स",
+          "रतौंधी",
+          "घेंघा"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The thyroid needs iodine to make thyroxin. Without enough iodine, goitre (a swollen neck) can occur.",
+        "hi": "थायरॉइड को थायरॉक्सिन बनाने के लिए आयोडीन चाहिए। आयोडीन की कमी से घेंघा (गर्दन में सूजन) हो सकता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 6 Control and Coordination (ncert.nic.in/textbook/pdf/jesc106.pdf, read 16 Dec 2026): 'Iodine is necessary for the thyroid gland to make thyroxin hormone'; lack of iodine may cause goitre."
+    },
+    {
+      "id": "bio1-13",
+      "q": {
+        "en": "Which is the main thinking part of the human brain?",
+        "hi": "मानव मस्तिष्क का मुख्य सोचने वाला भाग कौन सा है?"
+      },
+      "options": {
+        "en": [
+          "Mid-brain",
+          "Hind-brain",
+          "Spinal cord",
+          "Fore-brain"
+        ],
+        "hi": [
+          "मध्यमस्तिष्क",
+          "पश्चमस्तिष्क",
+          "मेरुरज्जु",
+          "अग्रमस्तिष्क"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The fore-brain is the main thinking part of the brain.",
+        "hi": "अग्रमस्तिष्क मस्तिष्क का मुख्य सोचने वाला भाग है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 6 Control and Coordination (ncert.nic.in/textbook/pdf/jesc106.pdf, read 16 Dec 2026): 'The fore-brain is the main thinking part of the brain.'"
+    },
+    {
+      "id": "bio1-14",
+      "q": {
+        "en": "Which hormone prepares the body for an emergency ('fight or flight')?",
+        "hi": "कौन सा हॉर्मोन शरीर को आपात स्थिति के लिए तैयार करता है?"
+      },
+      "options": {
+        "en": [
+          "Insulin",
+          "Adrenaline",
+          "Growth hormone",
+          "Thyroxin"
+        ],
+        "hi": [
+          "इंसुलिन",
+          "एड्रीनलिन",
+          "वृद्धि हॉर्मोन",
+          "थायरॉक्सिन"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Adrenaline from the adrenal glands speeds up the heart and prepares the body to act fast.",
+        "hi": "अधिवृक्क ग्रंथियों से निकला एड्रीनलिन हृदय की गति बढ़ाता है और शरीर को तेज़ी से काम के लिए तैयार करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 6 Control and Coordination (ncert.nic.in/textbook/pdf/jesc106.pdf, read 16 Dec 2026): 'a hormone called adrenaline that is secreted from the adrenal glands'."
+    },
+    {
+      "id": "bio1-15",
+      "q": {
+        "en": "Which plant hormone, made at the shoot tip, helps cells grow longer?",
+        "hi": "तने के सिरे पर बनने वाला कौन सा पादप हॉर्मोन कोशिकाओं को लंबा होने में मदद करता है?"
+      },
+      "options": {
+        "en": [
+          "Auxin",
+          "Insulin",
+          "Adrenaline",
+          "Thyroxin"
+        ],
+        "hi": [
+          "ऑक्सिन",
+          "इंसुलिन",
+          "एड्रीनलिन",
+          "थायरॉक्सिन"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Auxin is made at the shoot tip and helps cells grow longer, which bends the shoot towards light.",
+        "hi": "ऑक्सिन तने के सिरे पर बनता है और कोशिकाओं को लंबा होने में मदद करता है, जिससे तना प्रकाश की ओर मुड़ता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 6 Control and Coordination (ncert.nic.in/textbook/pdf/jesc106.pdf, read 16 Dec 2026): 'a hormone called auxin, synthesised at the shoot tip, helps the cells to grow longer.'"
+    }
+  ]
+}
