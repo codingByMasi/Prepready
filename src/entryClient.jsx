@@ -1,0 +1,12 @@
+// Browser: reads this page's data block and wakes up the HTML that was written at build time.
+import { hydrateRoot, createRoot } from 'react-dom/client';
+import { App } from './app/App.jsx';
+import './styles/main.css';
+
+const block = document.getElementById('page-data');
+const root = document.getElementById('root');
+if (block && root) {
+  const { route, data } = JSON.parse(block.textContent);
+  if (root.firstElementChild) hydrateRoot(root, <App route={route} data={data} />);
+  else createRoot(root).render(<App route={route} data={data} />);
+}

@@ -1,0 +1,28 @@
+# 02 Architecture
+
+## In one line
+Question files are turned into finished HTML pages at build time; in the browser, React wakes up those pages so answers can be tapped and progress saved.
+
+## Folders
+- `src/config.js` site name, address, ad switch, contact email.
+- `src/content/` all content. `exams/<country>/*.js` exam packs. `sets/<country>/*.json` practice sets. `catalog.js` loads them (build time only).
+- `src/app/` the page picker (`routes.js` turns an address into a page and back) and `App.jsx`.
+- `src/pages/` one component per page type.
+- `src/features/practice/` the practice set engine (answer tapping, score, saving progress).
+- `src/shared/ui/` header, footer, layout, ad slot. `src/shared/lib/` small helpers. `src/shared/i18n/` all interface words.
+- `src/entryClient.jsx` runs in the browser. `src/entryServer.jsx` renders pages at build time.
+- `scripts/prerender.js` writes one HTML file per address. `scripts/sitemap.js` writes sitemap.xml.
+
+## How a page is made
+1. `routes.js` lists every address from the content (countries, languages, exams, sets).
+2. For each address, `pageData.js` picks only the data that page needs (one set, or a list of set titles).
+3. `entryServer.jsx` renders the page to HTML with that data. The data is also written into the page as `<script type="application/json" id="page-data">`.
+4. In the browser, `entryClient.jsx` reads that block and hydrates the same component. The browser bundle never contains the whole question bank, so it stays small however many sets we add.
+
+Links between pages are normal links (full page loads). Pages are small and static, so this is fast and simple.
+
+## Saving progress
+`src/features/practice/progressStore.js` keeps `{ setSlug: { best, last, total, at } }` in localStorage under one key. If storage is blocked (private mode), practice still works; only saving is skipped.
+
+## Adding a country later
+A new exam is a new file in `src/content/exams/<country>/`. A new country needs its entry in `src/content/countries.js`, its languages and its sets. No engine changes.

@@ -1,0 +1,53 @@
+# 03 Content rules
+
+Wrong answers destroy trust, and copied or thin pages fail AdSense. These rules are not optional.
+
+## Where questions come from
+- Write original questions in the style and level of the exam. Never copy past papers, coaching books, apps or other sites.
+- Past papers: link to the official answer keys and response sheets on the RRB and SSC sites; do not republish them.
+- AI may help draft, but nothing goes live until the checks below pass.
+
+## Set file format (`src/content/sets/<country>/<slug>.json`)
+```
+{
+  "slug": "percentage-set-1",
+  "subject": "maths" | "reasoning" | "science" | "awareness",
+  "topic": "percentage",
+  "exams": ["rrb-group-d", "rrb-ntpc", "ssc-gd"],
+  "level": "easy" | "medium" | "hard",
+  "title":  { "en": "...", "hi": "..." },
+  "topicName": { "en": "percentage", "hi": "प्रतिशत" },   used in the page description
+  "intro":  { "en": ["paragraph", ...], "hi": [...] },   short topic explanation with the key formula
+  "lastChecked": "YYYY-MM-DD",
+  "questions": [
+    {
+      "id": "pct1-01",
+      "q":       { "en": "...", "hi": "..." },
+      "options": { "en": ["a","b","c","d"], "hi": ["a","b","c","d"] },
+      "answer": 0-3,
+      "explain": { "en": "...", "hi": "..." },
+      "check": "JS expression"   or   "checkedBy": "hand", "checkNote": "..."
+    }
+  ]
+}
+```
+
+## The check
+`check` is a small expression that works out the answer from scratch, for example `"1250 * 12 / 100"`.
+- If it gives a number, the number in the correct English option must equal it (units such as ₹, km, % are ignored).
+- If it gives text (letters, a code word, a ratio like `"3:4"`), the correct English option must equal it, ignoring spaces and case.
+- No other option may equal the check value (so there are never two right answers).
+- For letter questions the check may use four helpers: `shift('CAT', 1)` gives `DBU` (wraps Z to A), `rev('ROAD')` gives `DAOR`, `pos('C')` gives 3, `opp('CAR')` gives `XZI` (A↔Z, B↔Y).
+- A question whose answer is a phrase (for example "Loss of 1%") can use `"checkedBy": "hand"` with a `checkNote` saying how it was checked. Keep these rare: there are 2 in the first 90 questions.
+- The test also checks that the numbers in the Hindi question and options match the English ones, so a wrong number in one language is caught.
+The test in `src/content/sets.test.js` runs every check on every `npm test`.
+
+## Writing well
+- 10 to 20 questions per set, easy to hard.
+- Hindi is written, not machine-translated: simple everyday Hindi, standard exam words (प्रतिशत, साधारण ब्याज, औसत).
+- Numbers stay the same in both languages; options in the same order.
+- Each explanation shows the working in short steps, ending with the answer.
+- Options should be believable mistakes (forgetting to divide by 100, adding instead of subtracting), not silly ones.
+
+## Exam patterns
+Each exam pack names its source and `lastChecked` date, and the guide page shows both. Re-check when a new notice comes out.

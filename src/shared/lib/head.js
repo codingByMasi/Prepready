@@ -1,0 +1,27 @@
+// Builds the <head> tags for a page: title, description, canonical, language versions and social preview.
+import { config } from '../../config.js';
+import { hreflang, langsFor, pathFor } from '../../app/routes.js';
+
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+export function headTags(route, seo) {
+  const url = config.siteUrl + pathFor(route);
+  const title = route.kind === 'world' ? `${config.siteName}: ${seo.title}` : `${seo.title} | ${config.siteName}`;
+  const tags = [
+    `<title>${esc(title)}</title>`,
+    `<meta name="description" content="${esc(seo.description)}">`,
+    route.kind === 'notFound' ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${esc(url)}">`,
+    `<meta property="og:title" content="${esc(seo.title)}">`,
+    `<meta property="og:description" content="${esc(seo.description)}">`,
+    `<meta property="og:site_name" content="${esc(config.siteName)}">`,
+    `<meta property="og:type" content="website">`,
+    `<meta property="og:url" content="${esc(url)}">`,
+  ];
+  const langs = langsFor(route);
+  for (const l of langs) tags.push(`<link rel="alternate" hreflang="${hreflang(route, l)}" href="${esc(config.siteUrl + pathFor({ ...route, lang: l }))}">`);
+  if (langs.length) tags.push(`<link rel="alternate" hreflang="x-default" href="${esc(config.siteUrl + pathFor({ ...route, lang: langs.includes('en') ? 'en' : langs[0] }))}">`);
+  return tags.join('\n    ');
+}
+
+// Page data goes in a JSON block that never runs as code. "<" is escaped so text cannot close the tag.
+export const dataBlock = (payload) => `<script type="application/json" id="page-data">${JSON.stringify(payload).replace(/</g, '\\u003c')}</script>`;

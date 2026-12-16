@@ -1,0 +1,438 @@
+{
+  "slug": "coding-decoding-set-1",
+  "subject": "reasoning",
+  "topic": "coding-decoding",
+  "level": "medium",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Coding-decoding practice set 1",
+    "hi": "कोडिंग-डिकोडिंग अभ्यास सेट 1"
+  },
+  "topicName": {
+    "en": "coding-decoding",
+    "hi": "कोडिंग-डिकोडिंग"
+  },
+  "intro": {
+    "en": [
+      "In coding-decoding, a word is changed by a fixed rule and you must find the rule. Common rules: move each letter forward or back by a few places, reverse the word, swap each letter for its opposite (A↔Z, B↔Y), or turn letters into their place numbers (A = 1 … Z = 26).",
+      "Write the alphabet with numbers once on rough paper: it makes every question faster. For opposite letters, the two place numbers always add up to 27."
+    ],
+    "hi": [
+      "कोडिंग-डिकोडिंग में किसी शब्द को एक तय नियम से बदला जाता है और आपको वह नियम ढूँढना होता है। आम नियम: हर अक्षर को कुछ स्थान आगे या पीछे खिसकाना, शब्द को उल्टा लिखना, हर अक्षर को उसके विपरीत अक्षर से बदलना (A↔Z, B↔Y), या अक्षरों को उनकी स्थान संख्या में बदलना (A = 1 … Z = 26)।",
+      "रफ़ कागज़ पर एक बार संख्याओं के साथ वर्णमाला लिख लें: इससे हर प्रश्न जल्दी हल होता है। विपरीत अक्षरों की स्थान संख्याओं का योग हमेशा 27 होता है।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "cd1-01",
+      "q": {
+        "en": "In a certain code, CAT is written as DBU. How is DOG written in that code?",
+        "hi": "किसी कोड में CAT को DBU लिखा जाता है। उसी कोड में DOG को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "FQI",
+          "EPH",
+          "CNF",
+          "EPG"
+        ],
+        "hi": [
+          "FQI",
+          "EPH",
+          "CNF",
+          "EPG"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Each letter moves 1 place forward: C→D, A→B, T→U.\nSo D→E, O→P, G→H: EPH.",
+        "hi": "हर अक्षर 1 स्थान आगे जाता है: C→D, A→B, T→U।\nतो D→E, O→P, G→H: EPH।"
+      },
+      "check": "shift('DOG',1)"
+    },
+    {
+      "id": "cd1-02",
+      "q": {
+        "en": "If ROAD is written as DAOR, how is MILK written?",
+        "hi": "यदि ROAD को DAOR लिखा जाता है, तो MILK को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "LKIM",
+          "MLIK",
+          "KILM",
+          "KLIM"
+        ],
+        "hi": [
+          "LKIM",
+          "MLIK",
+          "KILM",
+          "KLIM"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The word is written backwards: ROAD → DAOR.\nMILK backwards is KLIM.",
+        "hi": "शब्द को उल्टा लिखा गया है: ROAD → DAOR।\nMILK उल्टा KLIM है।"
+      },
+      "check": "rev('MILK')"
+    },
+    {
+      "id": "cd1-03",
+      "q": {
+        "en": "If A = 1, B = 2 and so on, what is the sum of the letter values in BAG?",
+        "hi": "यदि A = 1, B = 2 इसी तरह आगे हो, तो BAG के अक्षरों के मानों का योग क्या है?"
+      },
+      "options": {
+        "en": [
+          "10",
+          "9",
+          "11",
+          "12"
+        ],
+        "hi": [
+          "10",
+          "9",
+          "11",
+          "12"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "B = 2, A = 1, G = 7.\n2 + 1 + 7 = 10.",
+        "hi": "B = 2, A = 1, G = 7।\n2 + 1 + 7 = 10।"
+      },
+      "check": "pos('B')+pos('A')+pos('G')"
+    },
+    {
+      "id": "cd1-04",
+      "q": {
+        "en": "In a code, each letter is replaced by the letter 2 places before it. How is FISH written?",
+        "hi": "किसी कोड में हर अक्षर को उससे 2 स्थान पहले वाले अक्षर से बदला जाता है। FISH को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "HKUJ",
+          "DGRF",
+          "DGQF",
+          "EHRG"
+        ],
+        "hi": [
+          "HKUJ",
+          "DGRF",
+          "DGQF",
+          "EHRG"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Move each letter 2 places back: F→D, I→G, S→Q, H→F.\nAnswer: DGQF. (HKUJ moves forward instead of back.)",
+        "hi": "हर अक्षर को 2 स्थान पीछे ले जाएँ: F→D, I→G, S→Q, H→F।\nउत्तर: DGQF। (HKUJ में अक्षर पीछे की जगह आगे गए हैं।)"
+      },
+      "check": "shift('FISH',-2)"
+    },
+    {
+      "id": "cd1-05",
+      "q": {
+        "en": "If CAR is written as XZI, how is BOX written in the same code?",
+        "hi": "यदि CAR को XZI लिखा जाता है, तो उसी कोड में BOX को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "YMC",
+          "ZLC",
+          "YLC",
+          "YLD"
+        ],
+        "hi": [
+          "YMC",
+          "ZLC",
+          "YLC",
+          "YLD"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Each letter is replaced by its opposite letter (place numbers add up to 27): C(3)→X(24), A(1)→Z(26), R(18)→I(9).\nB(2)→Y(25), O(15)→L(12), X(24)→C(3): YLC.",
+        "hi": "हर अक्षर को उसके विपरीत अक्षर से बदला गया है (स्थान संख्याओं का योग 27): C(3)→X(24), A(1)→Z(26), R(18)→I(9)।\nB(2)→Y(25), O(15)→L(12), X(24)→C(3): YLC।"
+      },
+      "check": "opp('BOX')"
+    },
+    {
+      "id": "cd1-06",
+      "q": {
+        "en": "If PEN = 35, then INK = ?",
+        "hi": "यदि PEN = 35 है, तो INK = ?"
+      },
+      "options": {
+        "en": [
+          "34",
+          "35",
+          "33",
+          "36"
+        ],
+        "hi": [
+          "34",
+          "35",
+          "33",
+          "36"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "PEN is the sum of the place numbers: P(16) + E(5) + N(14) = 35.\nINK = I(9) + N(14) + K(11) = 34.",
+        "hi": "PEN स्थान संख्याओं का योग है: P(16) + E(5) + N(14) = 35।\nINK = I(9) + N(14) + K(11) = 34।"
+      },
+      "check": "pos('I')+pos('N')+pos('K')"
+    },
+    {
+      "id": "cd1-07",
+      "q": {
+        "en": "In a code, GREEN is written as HSFFO. How is BLACK written in that code?",
+        "hi": "किसी कोड में GREEN को HSFFO लिखा जाता है। उसी कोड में BLACK को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "CMBCL",
+          "DNCEM",
+          "AKZBJ",
+          "CMBDL"
+        ],
+        "hi": [
+          "CMBCL",
+          "DNCEM",
+          "AKZBJ",
+          "CMBDL"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Each letter moves 1 place forward: G→H, R→S, E→F, E→F, N→O.\nB→C, L→M, A→B, C→D, K→L: CMBDL.",
+        "hi": "हर अक्षर 1 स्थान आगे जाता है: G→H, R→S, E→F, E→F, N→O।\nB→C, L→M, A→B, C→D, K→L: CMBDL।"
+      },
+      "check": "shift('BLACK',1)"
+    },
+    {
+      "id": "cd1-08",
+      "q": {
+        "en": "If TABLE is written as ELBAT and CHAIR as RIAHC, how is DESK written?",
+        "hi": "यदि TABLE को ELBAT और CHAIR को RIAHC लिखा जाता है, तो DESK को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "KSDE",
+          "KSED",
+          "SKED",
+          "DKSE"
+        ],
+        "hi": [
+          "KSDE",
+          "KSED",
+          "SKED",
+          "DKSE"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Both words are written backwards.\nDESK backwards is KSED.",
+        "hi": "दोनों शब्द उल्टे लिखे गए हैं।\nDESK उल्टा KSED है।"
+      },
+      "check": "rev('DESK')"
+    },
+    {
+      "id": "cd1-09",
+      "q": {
+        "en": "In a code, MONDAY is written as NPOEBZ. How is FRIDAY written in that code?",
+        "hi": "किसी कोड में MONDAY को NPOEBZ लिखा जाता है। उसी कोड में FRIDAY को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "GSJEBZ",
+          "GSJEAZ",
+          "ESHCZX",
+          "GSJFBZ"
+        ],
+        "hi": [
+          "GSJEBZ",
+          "GSJEAZ",
+          "ESHCZX",
+          "GSJFBZ"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Each letter moves 1 place forward: M→N, O→P, N→O, D→E, A→B, Y→Z.\nF→G, R→S, I→J, D→E, A→B, Y→Z: GSJEBZ.",
+        "hi": "हर अक्षर 1 स्थान आगे जाता है: M→N, O→P, N→O, D→E, A→B, Y→Z।\nF→G, R→S, I→J, D→E, A→B, Y→Z: GSJEBZ।"
+      },
+      "check": "shift('FRIDAY',1)"
+    },
+    {
+      "id": "cd1-10",
+      "q": {
+        "en": "If each letter of a word moves 3 places forward, what is the code for WAX?",
+        "hi": "यदि किसी शब्द का हर अक्षर 3 स्थान आगे जाए, तो WAX का कोड क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "ZDB",
+          "YDA",
+          "ZDA",
+          "ZCA"
+        ],
+        "hi": [
+          "ZDB",
+          "YDA",
+          "ZDA",
+          "ZCA"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "W + 3 = Z, A + 3 = D.\nX + 3 goes past Z, so start again from A: X → Y → Z → A.\nCode: ZDA.",
+        "hi": "W + 3 = Z, A + 3 = D।\nX + 3, Z से आगे निकल जाता है, तो फिर से A से गिनें: X → Y → Z → A।\nकोड: ZDA।"
+      },
+      "check": "shift('WAX',3)"
+    },
+    {
+      "id": "cd1-11",
+      "q": {
+        "en": "If DOG = 26 and CAT = 24, then COW = ?",
+        "hi": "यदि DOG = 26 और CAT = 24 है, तो COW = ?"
+      },
+      "options": {
+        "en": [
+          "40",
+          "41",
+          "42",
+          "39"
+        ],
+        "hi": [
+          "40",
+          "41",
+          "42",
+          "39"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Each word is the sum of its letter places: D(4) + O(15) + G(7) = 26, C(3) + A(1) + T(20) = 24.\nCOW = C(3) + O(15) + W(23) = 41.",
+        "hi": "हर शब्द उसके अक्षरों की स्थान संख्याओं का योग है: D(4) + O(15) + G(7) = 26, C(3) + A(1) + T(20) = 24।\nCOW = C(3) + O(15) + W(23) = 41।"
+      },
+      "check": "pos('C')+pos('O')+pos('W')"
+    },
+    {
+      "id": "cd1-12",
+      "q": {
+        "en": "In a code language, 'sky is blue' is written as 'ta pa ri' and 'blue is pen' is written as 'ri ka ta'. What is the code for 'sky'?",
+        "hi": "किसी कोड भाषा में 'sky is blue' को 'ta pa ri' और 'blue is pen' को 'ri ka ta' लिखा जाता है। 'sky' का कोड क्या है?"
+      },
+      "options": {
+        "en": [
+          "ta",
+          "ri",
+          "ka",
+          "pa"
+        ],
+        "hi": [
+          "ta",
+          "ri",
+          "ka",
+          "pa"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The words common to both sentences are 'is' and 'blue'. The codes common to both are 'ta' and 'ri'.\nSo 'sky' is the code left over in the first sentence: 'pa'.\n('ka' is the code for 'pen'.)",
+        "hi": "दोनों वाक्यों में साझा शब्द 'is' और 'blue' हैं। दोनों में साझा कोड 'ta' और 'ri' हैं।\nतो 'sky' पहले वाक्य में बचा हुआ कोड है: 'pa'।\n('ka', 'pen' का कोड है।)"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Common words is/blue map to common codes ta/ri; sky is the leftover code pa in sentence 1. Checked by hand twice."
+    },
+    {
+      "id": "cd1-13",
+      "q": {
+        "en": "If PUNE is written as 4729 and NAGPUR as 215473, how is RANGE written?",
+        "hi": "यदि PUNE को 4729 और NAGPUR को 215473 लिखा जाता है, तो RANGE को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "31529",
+          "32159",
+          "13259",
+          "31259"
+        ],
+        "hi": [
+          "31529",
+          "32159",
+          "13259",
+          "31259"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Match letters to digits: P = 4, U = 7, N = 2, E = 9 (from PUNE), and A = 1, G = 5, R = 3 (from NAGPUR; N, P and U agree).\nRANGE = R(3) A(1) N(2) G(5) E(9) = 31259.",
+        "hi": "अक्षरों को अंकों से मिलाएँ: P = 4, U = 7, N = 2, E = 9 (PUNE से), और A = 1, G = 5, R = 3 (NAGPUR से; N, P और U मेल खाते हैं)।\nRANGE = R(3) A(1) N(2) G(5) E(9) = 31259।"
+      },
+      "check": "(()=>{const m={P:4,U:7,N:2,E:9,A:1,G:5,R:3};return 'RANGE'.split('').map(c=>m[c]).join('')})()"
+    },
+    {
+      "id": "cd1-14",
+      "q": {
+        "en": "In a code, BOOK is written as LPPC. How is DESK written in that code?",
+        "hi": "किसी कोड में BOOK को LPPC लिखा जाता है। उसी कोड में DESK को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "EFTL",
+          "LTFE",
+          "LTEF",
+          "KSED"
+        ],
+        "hi": [
+          "EFTL",
+          "LTFE",
+          "LTEF",
+          "KSED"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Two steps: move each letter 1 place forward (BOOK → CPPL), then write it backwards (CPPL → LPPC).\nDESK → EFTL → LTFE.\n(EFTL stops after the first step.)",
+        "hi": "दो क़दम: हर अक्षर 1 स्थान आगे (BOOK → CPPL), फिर उल्टा लिखें (CPPL → LPPC)।\nDESK → EFTL → LTFE।\n(EFTL में सिर्फ़ पहला क़दम हुआ है।)"
+      },
+      "check": "rev(shift('DESK',1))"
+    },
+    {
+      "id": "cd1-15",
+      "q": {
+        "en": "If A = 26, B = 25, ..., Z = 1, what is the value of ACE (sum of its letters)?",
+        "hi": "यदि A = 26, B = 25, ..., Z = 1 हो, तो ACE का मान (उसके अक्षरों का योग) क्या है?"
+      },
+      "options": {
+        "en": [
+          "72",
+          "9",
+          "70",
+          "75"
+        ],
+        "hi": [
+          "72",
+          "9",
+          "70",
+          "75"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Here each letter's value is 27 minus its usual place: A = 26, C = 24, E = 22.\n26 + 24 + 22 = 72.\n(9 is wrong: it uses the usual A = 1 values.)",
+        "hi": "यहाँ हर अक्षर का मान 27 में से उसकी सामान्य स्थान संख्या घटाकर है: A = 26, C = 24, E = 22।\n26 + 24 + 22 = 72।\n(9 गलत है: उसमें सामान्य A = 1 वाले मान लिए गए हैं।)"
+      },
+      "check": "(27-pos('A'))+(27-pos('C'))+(27-pos('E'))"
+    }
+  ]
+}
