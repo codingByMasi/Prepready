@@ -20,6 +20,7 @@
 - [x] Typing test, English and Hindi (Hindi uses the device's own keyboard)
 - [x] Built-in Hindi Inscript and Remington GAIL key layouts for the typing test
 - [x] English and Hindi language sets, so the SSC GD mock can include its language section
+- [x] Exam dates and notices page (official notices only, Hindi and English)
 - [ ] Search launch: Search Console, Bing, links from pdfshortener.com
 - [ ] Review on real phones, re-check 10% of answers by hand, then AdSense
 

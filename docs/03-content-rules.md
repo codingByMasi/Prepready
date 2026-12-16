@@ -53,3 +53,9 @@ The test in `src/content/sets.test.js` runs every check on every `npm test`.
 
 ## Exam patterns
 Each exam pack names its source and `lastChecked` date, and the guide page shows both. Re-check when a new notice comes out.
+
+## Exam dates
+- Data: `src/content/dates/in.json`, one row per stage, each with its source link and a top-level `lastChecked` date.
+- Sources: only notices and PDFs on ssc.gov.in and the RRB sites (rrbcdg.gov.in and the regional rrb*.gov.in sites). Coaching and news sites are leads only, never a source. The test rejects any other host.
+- Status: `confirmed` only when the official notice was opened and shows the date. `notAnnounced` when the official site says nothing yet. `unconfirmed` when a notice may exist but could not be read; the page then says so and links to the official site.
+- Hindi values must carry the same numbers as English ones (checked by the test).

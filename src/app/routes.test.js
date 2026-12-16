@@ -8,6 +8,7 @@ describe('routes', () => {
     expect(pathFor({ kind: 'country', country: 'in', lang: 'hi' })).toBe('/in/hi/');
     expect(pathFor({ kind: 'set', country: 'in', lang: 'en', set: 'x' })).toBe('/in/en/practice/x/');
     expect(pathFor({ kind: 'info', lang: 'hi', page: 'about' })).toBe('/hi/about/');
+    expect(pathFor({ kind: 'dates', country: 'in', lang: 'en' })).toBe('/in/en/exam-dates/');
   });
   it('switches language only where the page exists', () => {
     expect(inLang({ kind: 'exam', country: 'in', lang: 'en', exam: 'ssc-gd' }, 'hi').lang).toBe('hi');

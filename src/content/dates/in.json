@@ -1,0 +1,94 @@
+{
+  "lastChecked": "2026-12-17",
+  "exams": [
+    {
+      "exam": "rrb-group-d",
+      "site": { "name": "RRB Chandigarh", "url": "https://www.rrbcdg.gov.in/" },
+      "cycles": [
+        {
+          "id": "cen-09-2025",
+          "name": { "en": "CEN 09/2025 (Level 1 posts)", "hi": "CEN 09/2025 (लेवल 1 पद)" },
+          "current": true,
+          "rows": [
+            { "stage": "notice", "status": "confirmed", "value": { "en": "Published on 31.01.2026", "hi": "31.01.2026 को जारी" }, "source": "https://www.rrbcdg.gov.in/2025-09-level1.php" },
+            { "stage": "apply", "status": "unconfirmed", "value": { "en": "Opened on 31.01.2026. RRB changed the dates on 02.03.2026 (Corrigendum 4), and we could not read the new closing date.", "hi": "31.01.2026 को शुरू हुआ। RRB ने 02.03.2026 को तारीख़ें बदलीं (शुद्धिपत्र 4), और हम नई आख़िरी तारीख़ नहीं पढ़ सके।" }, "source": "https://www.rrbcdg.gov.in/2025-09-level1.php" },
+            { "stage": "exam", "status": "unconfirmed", "source": "https://www.rrbcdg.gov.in/2025-09-level1.php" },
+            { "stage": "admit", "status": "unconfirmed", "source": "https://www.rrbcdg.gov.in/2025-09-level1.php" },
+            { "stage": "answerKey", "status": "unconfirmed", "source": "https://www.rrbcdg.gov.in/2025-09-level1.php" },
+            { "stage": "result", "status": "unconfirmed", "source": "https://www.rrbcdg.gov.in/2025-09-level1.php" }
+          ]
+        },
+        {
+          "id": "cen-08-2024",
+          "name": { "en": "CEN 08/2024 (Level 1 posts)", "hi": "CEN 08/2024 (लेवल 1 पद)" },
+          "current": false,
+          "rows": [
+            { "stage": "notice", "status": "confirmed", "value": { "en": "Published on 22.01.2025", "hi": "22.01.2025 को जारी" }, "source": "https://www.rrbcdg.gov.in/2024-08-level1.php" },
+            { "stage": "exam", "status": "confirmed", "value": { "en": "Held from 27.11.2025 to 10.02.2026", "hi": "27.11.2025 से 10.02.2026 तक हुई" }, "source": "https://www.rrbchennai.gov.in/downloads/Notice-on-Answer-Key-and-Raising-of-Objection-CEN-No-08-2024-combined.pdf" },
+            { "stage": "answerKey", "status": "confirmed", "value": { "en": "Open from 17.02.2026 to 23.02.2026 (closed)", "hi": "17.02.2026 से 23.02.2026 तक खुली (बंद)" }, "source": "https://www.rrbchennai.gov.in/downloads/Notice-on-Answer-Key-and-Raising-of-Objection-CEN-No-08-2024-combined.pdf" },
+            { "stage": "result", "status": "unconfirmed", "value": { "en": "The result with the list for the physical test (PET) is out. We could not confirm its date.", "hi": "शारीरिक परीक्षा (PET) की सूची के साथ परिणाम आ चुका है। हम इसकी तारीख़ पक्की नहीं कर सके।" }, "source": "https://rrbahmedabad.gov.in/results/" }
+          ]
+        }
+      ]
+    },
+    {
+      "exam": "rrb-ntpc",
+      "site": { "name": "RRB Chandigarh", "url": "https://www.rrbcdg.gov.in/" },
+      "cycles": [
+        {
+          "id": "cen-06-2025",
+          "name": { "en": "CEN 06/2025 (Graduate posts)", "hi": "CEN 06/2025 (स्नातक पद)" },
+          "current": true,
+          "rows": [
+            { "stage": "notice", "status": "confirmed", "value": { "en": "Published on 21.10.2025", "hi": "21.10.2025 को जारी" }, "source": "https://www.rrbcdg.gov.in/2025-06-ntpcg.php" },
+            { "stage": "apply", "status": "unconfirmed", "value": { "en": "Opened on 21.10.2025 with a last date of 20.11.2025. RRB extended it on 19.11.2025 (Corrigendum 1), and we could not read the new date.", "hi": "21.10.2025 को शुरू हुआ, आख़िरी तारीख़ 20.11.2025 थी। RRB ने 19.11.2025 को इसे बढ़ाया (शुद्धिपत्र 1), और हम नई तारीख़ नहीं पढ़ सके।" }, "source": "https://www.rrbcdg.gov.in/2025-06-ntpcg.php" },
+            { "stage": "exam", "status": "unconfirmed", "source": "https://rrbbhopal.gov.in/hcen0625.htm" },
+            { "stage": "admit", "status": "unconfirmed", "source": "https://rrbbhopal.gov.in/hcen0625.htm" },
+            { "stage": "answerKey", "status": "unconfirmed", "source": "https://rrbbhopal.gov.in/hcen0625.htm" },
+            { "stage": "result", "status": "unconfirmed", "value": { "en": "The first exam (CBT 1) result with the list for CBT 2 is out. We could not confirm its date or what came after.", "hi": "पहली परीक्षा (CBT 1) का परिणाम CBT 2 की सूची के साथ आ चुका है। हम इसकी तारीख़ और आगे की जानकारी पक्की नहीं कर सके।" }, "source": "https://rrbahmedabad.gov.in/results/" }
+          ]
+        },
+        {
+          "id": "cen-07-2025",
+          "name": { "en": "CEN 07/2025 (Undergraduate posts)", "hi": "CEN 07/2025 (स्नातक से नीचे के पद)" },
+          "current": true,
+          "rows": [
+            { "stage": "notice", "status": "confirmed", "value": { "en": "Published on 27.10.2025", "hi": "27.10.2025 को जारी" }, "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/" },
+            { "stage": "apply", "status": "unconfirmed", "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/" },
+            { "stage": "exam", "status": "unconfirmed", "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/" },
+            { "stage": "admit", "status": "unconfirmed", "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/" },
+            { "stage": "answerKey", "status": "unconfirmed", "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/" },
+            { "stage": "result", "status": "unconfirmed", "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/" }
+          ]
+        }
+      ]
+    },
+    {
+      "exam": "ssc-gd",
+      "site": { "name": "Staff Selection Commission", "url": "https://ssc.gov.in/" },
+      "cycles": [
+        {
+          "id": "ctgd-2027",
+          "name": { "en": "Constable (GD) Examination, 2027", "hi": "कांस्टेबल (GD) परीक्षा, 2027" },
+          "current": true,
+          "rows": [
+            { "stage": "notice", "status": "unconfirmed", "value": { "en": "SSC's tentative calendar planned the notice for September 2026 and the exam for January to March 2027. We did not find the 2027 notice on ssc.gov.in.", "hi": "SSC के अस्थायी कैलेंडर में नोटिस सितंबर 2026 और परीक्षा जनवरी से मार्च 2027 के लिए रखी गई थी। हमें ssc.gov.in पर 2027 का नोटिस नहीं मिला।" }, "source": "https://ssc.gov.in/api/attachment/uploads/masterData/ExamCalendar/Tentative_Calendar2026_27_08012026.pdf" }
+          ]
+        },
+        {
+          "id": "ctgd-2026",
+          "name": { "en": "Constable (GD) Examination, 2026", "hi": "कांस्टेबल (GD) परीक्षा, 2026" },
+          "current": false,
+          "rows": [
+            { "stage": "notice", "status": "confirmed", "value": { "en": "Published on 01.12.2025 (F. No. HQ-C-3007/10/2025-C-3)", "hi": "01.12.2025 को जारी (F. No. HQ-C-3007/10/2025-C-3)" }, "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf" },
+            { "stage": "apply", "status": "confirmed", "value": { "en": "01.12.2025 to 31.12.2025 (closed)", "hi": "01.12.2025 से 31.12.2025 तक (बंद)" }, "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf" },
+            { "stage": "exam", "status": "confirmed", "value": { "en": "Held from 27.04.2026 to 30.05.2026", "hi": "27.04.2026 से 30.05.2026 तक हुई" }, "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_12102026.pdf" },
+            { "stage": "result", "status": "confirmed", "value": { "en": "Written exam result and list for the physical test (PET/PST) out on 12.10.2026", "hi": "लिखित परीक्षा का परिणाम और शारीरिक परीक्षा (PET/PST) की सूची 12.10.2026 को आई" }, "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_12102026.pdf" },
+            { "stage": "answerKey", "status": "confirmed", "value": { "en": "Final answer keys and marks open from 03.11.2026 to 17.11.2026 (closed)", "hi": "अंतिम उत्तर कुंजी और अंक 03.11.2026 से 17.11.2026 तक खुले (बंद)" }, "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_03112026.pdf" },
+            { "stage": "physical", "status": "confirmed", "value": { "en": "Held by the CRPF. SSC's notices do not give these dates; admit cards come on the CRPF website.", "hi": "CRPF करवाती है। SSC के नोटिस में ये तारीख़ें नहीं हैं; प्रवेश पत्र CRPF की वेबसाइट पर आते हैं।" }, "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf" }
+          ]
+        }
+      ]
+    }
+  ]
+}
