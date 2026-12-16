@@ -1,0 +1,300 @@
+{
+  "slug": "clock-and-calendar-set-2",
+  "subject": "reasoning",
+  "topic": "clock-calendar",
+  "level": "hard",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Clock and calendar practice set 2",
+    "hi": "घड़ी और कैलेंडर अभ्यास सेट 2"
+  },
+  "topicName": {
+    "en": "clock and calendar",
+    "hi": "घड़ी और कैलेंडर"
+  },
+  "intro": {
+    "en": [
+      "Clock: angle = |30H − 5.5M|; if it is more than 180°, take 360° minus it. Calendar: count the days between the two dates, divide by 7 and move the weekday by the remainder. A span that includes 29 February has 366 days."
+    ],
+    "hi": [
+      "घड़ी: कोण = |30H − 5.5M|; यदि यह 180° से अधिक हो, तो 360° में से घटाएँ। कैलेंडर: दोनों तारीखों के बीच के दिन गिनें, 7 से भाग दें और शेषफल जितना वार आगे बढ़ाएँ। जिस अवधि में 29 फ़रवरी आती है, उसमें 366 दिन होते हैं।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "cc2-01",
+      "q": {
+        "en": "What is the angle between the hands of a clock at 6:00?",
+        "hi": "6:00 बजे घड़ी की सुइयों के बीच कितना कोण होता है?"
+      },
+      "options": {
+        "en": [
+          "90°",
+          "180°",
+          "150°",
+          "120°"
+        ],
+        "hi": [
+          "90°",
+          "180°",
+          "150°",
+          "120°"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "|30 × 6 − 5.5 × 0| = 180°. The hands point in opposite directions.",
+        "hi": "|30 × 6 − 5.5 × 0| = 180°। सुइयाँ ठीक उलटी दिशा में होती हैं।"
+      },
+      "check": "((h,mm)=>{const a=Math.abs(30*h-5.5*mm);return a>180?360-a:a})(6,0)"
+    },
+    {
+      "id": "cc2-02",
+      "q": {
+        "en": "What is the smaller angle between the hands at 2:30?",
+        "hi": "2:30 बजे सुइयों के बीच छोटा कोण कितना होता है?"
+      },
+      "options": {
+        "en": [
+          "95°",
+          "115°",
+          "120°",
+          "105°"
+        ],
+        "hi": [
+          "95°",
+          "115°",
+          "120°",
+          "105°"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "|30 × 2 − 5.5 × 30| = |60 − 165| = 105°.",
+        "hi": "|30 × 2 − 5.5 × 30| = |60 − 165| = 105°।"
+      },
+      "check": "((h,mm)=>{const a=Math.abs(30*h-5.5*mm);return a>180?360-a:a})(2,30)"
+    },
+    {
+      "id": "cc2-03",
+      "q": {
+        "en": "What is the smaller angle between the hands at 8:20?",
+        "hi": "8:20 बजे सुइयों के बीच छोटा कोण कितना होता है?"
+      },
+      "options": {
+        "en": [
+          "130°",
+          "120°",
+          "140°",
+          "110°"
+        ],
+        "hi": [
+          "130°",
+          "120°",
+          "140°",
+          "110°"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "|30 × 8 − 5.5 × 20| = |240 − 110| = 130°.",
+        "hi": "|30 × 8 − 5.5 × 20| = |240 − 110| = 130°।"
+      },
+      "check": "((h,mm)=>{const a=Math.abs(30*h-5.5*mm);return a>180?360-a:a})(8,20)"
+    },
+    {
+      "id": "cc2-04",
+      "q": {
+        "en": "What is the smaller angle between the hands at 5:40?",
+        "hi": "5:40 बजे सुइयों के बीच छोटा कोण कितना होता है?"
+      },
+      "options": {
+        "en": [
+          "60°",
+          "80°",
+          "70°",
+          "50°"
+        ],
+        "hi": [
+          "60°",
+          "80°",
+          "70°",
+          "50°"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "|30 × 5 − 5.5 × 40| = |150 − 220| = 70°.",
+        "hi": "|30 × 5 − 5.5 × 40| = |150 − 220| = 70°।"
+      },
+      "check": "((h,mm)=>{const a=Math.abs(30*h-5.5*mm);return a>180?360-a:a})(5,40)"
+    },
+    {
+      "id": "cc2-05",
+      "q": {
+        "en": "How many degrees does the minute hand turn in 25 minutes?",
+        "hi": "मिनट की सुई 25 मिनट में कितने अंश घूमती है?"
+      },
+      "options": {
+        "en": [
+          "125°",
+          "175°",
+          "150°",
+          "120°"
+        ],
+        "hi": [
+          "125°",
+          "175°",
+          "150°",
+          "120°"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The minute hand turns 6° a minute: 25 × 6 = 150°.",
+        "hi": "मिनट की सुई 1 मिनट में 6° घूमती है: 25 × 6 = 150°।"
+      },
+      "check": "25*6"
+    },
+    {
+      "id": "cc2-06",
+      "q": {
+        "en": "How many times do the hour and minute hands overlap in 24 hours?",
+        "hi": "24 घंटों में घंटे और मिनट की सुइयाँ कितनी बार एक-दूसरे के ऊपर आती हैं?"
+      },
+      "options": {
+        "en": [
+          "22",
+          "24",
+          "20",
+          "44"
+        ],
+        "hi": [
+          "22",
+          "24",
+          "20",
+          "44"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The hands overlap 11 times every 12 hours (not 12, because between 11 and 1 they meet only once, at 12).\nIn 24 hours: 11 × 2 = 22.",
+        "hi": "सुइयाँ हर 12 घंटे में 11 बार मिलती हैं (12 बार नहीं, क्योंकि 11 और 1 के बीच वे केवल एक बार, 12 बजे मिलती हैं)।\n24 घंटों में: 11 × 2 = 22।"
+      },
+      "check": "24*11/12"
+    },
+    {
+      "id": "cc2-07",
+      "q": {
+        "en": "If 15 August 2025 was a Friday, what day was 15 August 2026?",
+        "hi": "यदि 15 अगस्त 2025 को शुक्रवार था, तो 15 अगस्त 2026 को कौन सा दिन था?"
+      },
+      "options": {
+        "en": [
+          "Sunday",
+          "Friday",
+          "Thursday",
+          "Saturday"
+        ],
+        "hi": [
+          "रविवार",
+          "शुक्रवार",
+          "गुरुवार",
+          "शनिवार"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "There is no 29 February between the two dates, so the gap is 365 days = 52 weeks + 1 day.\nFriday + 1 = Saturday.",
+        "hi": "दोनों तारीखों के बीच 29 फ़रवरी नहीं है, इसलिए अंतर 365 दिन = 52 सप्ताह + 1 दिन है।\nशुक्रवार + 1 = शनिवार।"
+      },
+      "check": "['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][new Date(Date.UTC(2026,7,15)).getUTCDay()]"
+    },
+    {
+      "id": "cc2-08",
+      "q": {
+        "en": "If 1 March 2024 was a Friday, what day was 1 March 2023?",
+        "hi": "यदि 1 मार्च 2024 को शुक्रवार था, तो 1 मार्च 2023 को कौन सा दिन था?"
+      },
+      "options": {
+        "en": [
+          "Thursday",
+          "Wednesday",
+          "Tuesday",
+          "Saturday"
+        ],
+        "hi": [
+          "गुरुवार",
+          "बुधवार",
+          "मंगलवार",
+          "शनिवार"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Between these dates is 29 February 2024, so the gap is 366 days = 52 weeks + 2 days.\nGoing back 2 days from Friday gives Wednesday.",
+        "hi": "इन तारीखों के बीच 29 फ़रवरी 2024 है, इसलिए अंतर 366 दिन = 52 सप्ताह + 2 दिन है।\nशुक्रवार से 2 दिन पीछे जाने पर बुधवार आता है।"
+      },
+      "check": "['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][new Date(Date.UTC(2023,2,1)).getUTCDay()]"
+    },
+    {
+      "id": "cc2-09",
+      "q": {
+        "en": "How many odd days are there in a leap year?",
+        "hi": "एक लीप वर्ष में कितने विषम दिन होते हैं?"
+      },
+      "options": {
+        "en": [
+          "2",
+          "1",
+          "0",
+          "3"
+        ],
+        "hi": [
+          "2",
+          "1",
+          "0",
+          "3"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "A leap year has 366 days = 52 weeks + 2 days, so 2 odd days.",
+        "hi": "लीप वर्ष में 366 दिन = 52 सप्ताह + 2 दिन होते हैं, इसलिए 2 विषम दिन।"
+      },
+      "check": "366%7"
+    },
+    {
+      "id": "cc2-10",
+      "q": {
+        "en": "What day of the week was 26 January 1950, the day India's Constitution came into force?",
+        "hi": "26 जनवरी 1950 को, जिस दिन भारत का संविधान लागू हुआ, सप्ताह का कौन सा दिन था?"
+      },
+      "options": {
+        "en": [
+          "Monday",
+          "Sunday",
+          "Thursday",
+          "Friday"
+        ],
+        "hi": [
+          "सोमवार",
+          "रविवार",
+          "गुरुवार",
+          "शुक्रवार"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Counting odd days up to that date gives Thursday. You can also check it on any calendar for 1950.",
+        "hi": "उस तारीख तक के विषम दिन गिनने पर गुरुवार आता है। आप 1950 के किसी भी कैलेंडर में भी देख सकते हैं।"
+      },
+      "check": "['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][new Date(Date.UTC(1950,0,26)).getUTCDay()]"
+    }
+  ]
+}

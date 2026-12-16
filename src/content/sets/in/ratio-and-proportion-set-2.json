@@ -1,0 +1,300 @@
+{
+  "slug": "ratio-and-proportion-set-2",
+  "subject": "maths",
+  "topic": "ratio-and-proportion",
+  "level": "medium",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Ratio and proportion practice set 2",
+    "hi": "अनुपात और समानुपात अभ्यास सेट 2"
+  },
+  "topicName": {
+    "en": "ratio and proportion",
+    "hi": "अनुपात और समानुपात"
+  },
+  "intro": {
+    "en": [
+      "Write a ratio a : b as parts: a parts and b parts, with one part worth x. Most questions then give one equation in x. In a : b = c : d, the product of the outer terms equals the product of the inner terms (a × d = b × c)."
+    ],
+    "hi": [
+      "अनुपात a : b को भागों में लिखें: a भाग और b भाग, और एक भाग का मान x। तब ज़्यादातर प्रश्नों में x का एक समीकरण बनता है। a : b = c : d में बाहरी पदों का गुणनफल भीतरी पदों के गुणनफल के बराबर होता है (a × d = b × c)।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "rp2-01",
+      "q": {
+        "en": "Divide ₹ 1,800 in the ratio 4 : 5. What is the larger share?",
+        "hi": "₹ 1,800 को 4 : 5 के अनुपात में बाँटें। बड़ा हिस्सा कितना है?"
+      },
+      "options": {
+        "en": [
+          "₹ 800",
+          "₹ 1,000",
+          "₹ 900",
+          "₹ 1,080"
+        ],
+        "hi": [
+          "₹ 800",
+          "₹ 1,000",
+          "₹ 900",
+          "₹ 1,080"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "9 parts = 1,800, so 1 part = 200.\nLarger share = 5 × 200 = 1,000.",
+        "hi": "9 भाग = 1,800, तो 1 भाग = 200।\nबड़ा हिस्सा = 5 × 200 = 1,000।"
+      },
+      "check": "1800*5/9"
+    },
+    {
+      "id": "rp2-02",
+      "q": {
+        "en": "If A : B = 2 : 3 and B : C = 4 : 5, what is A : C?",
+        "hi": "यदि A : B = 2 : 3 और B : C = 4 : 5, तो A : C क्या है?"
+      },
+      "options": {
+        "en": [
+          "2 : 5",
+          "10 : 12",
+          "6 : 15",
+          "8 : 15"
+        ],
+        "hi": [
+          "2 : 5",
+          "10 : 12",
+          "6 : 15",
+          "8 : 15"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Make B the same: A : B = 8 : 12 and B : C = 12 : 15.\nA : C = 8 : 15.",
+        "hi": "B को बराबर करें: A : B = 8 : 12 और B : C = 12 : 15।\nA : C = 8 : 15।"
+      },
+      "check": "(2*4)+':'+(3*5)"
+    },
+    {
+      "id": "rp2-03",
+      "q": {
+        "en": "What is the fourth proportional to 4, 9 and 12?",
+        "hi": "4, 9 और 12 का चतुर्थानुपाती क्या है?"
+      },
+      "options": {
+        "en": [
+          "27",
+          "24",
+          "30",
+          "36"
+        ],
+        "hi": [
+          "27",
+          "24",
+          "30",
+          "36"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "4 : 9 = 12 : x.\nx = 9 × 12 ÷ 4 = 27.",
+        "hi": "4 : 9 = 12 : x।\nx = 9 × 12 ÷ 4 = 27।"
+      },
+      "check": "9*12/4"
+    },
+    {
+      "id": "rp2-04",
+      "q": {
+        "en": "What is the mean proportional between 9 and 25?",
+        "hi": "9 और 25 का मध्यानुपाती क्या है?"
+      },
+      "options": {
+        "en": [
+          "17",
+          "16",
+          "15",
+          "12"
+        ],
+        "hi": [
+          "17",
+          "16",
+          "15",
+          "12"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Mean proportional = √(9 × 25) = √225 = 15.",
+        "hi": "मध्यानुपाती = √(9 × 25) = √225 = 15।"
+      },
+      "check": "Math.sqrt(9*25)"
+    },
+    {
+      "id": "rp2-05",
+      "q": {
+        "en": "In a class, boys and girls are in the ratio 7 : 5. There are 84 boys. How many girls are there?",
+        "hi": "एक कक्षा में लड़कों और लड़कियों का अनुपात 7 : 5 है। लड़के 84 हैं। लड़कियाँ कितनी हैं?"
+      },
+      "options": {
+        "en": [
+          "56",
+          "64",
+          "60",
+          "70"
+        ],
+        "hi": [
+          "56",
+          "64",
+          "60",
+          "70"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "7 parts = 84, so 1 part = 12.\nGirls = 5 × 12 = 60.",
+        "hi": "7 भाग = 84, तो 1 भाग = 12।\nलड़कियाँ = 5 × 12 = 60।"
+      },
+      "check": "84/7*5"
+    },
+    {
+      "id": "rp2-06",
+      "q": {
+        "en": "Two numbers are in the ratio 3 : 5. If 9 is added to each, the ratio becomes 3 : 4. What is the smaller number?",
+        "hi": "दो संख्याओं का अनुपात 3 : 5 है। दोनों में 9 जोड़ने पर अनुपात 3 : 4 हो जाता है। छोटी संख्या क्या है?"
+      },
+      "options": {
+        "en": [
+          "9",
+          "12",
+          "15",
+          "6"
+        ],
+        "hi": [
+          "9",
+          "12",
+          "15",
+          "6"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "(3x + 9) : (5x + 9) = 3 : 4, so 12x + 36 = 15x + 27 and x = 3.\nSmaller number = 3 × 3 = 9.",
+        "hi": "(3x + 9) : (5x + 9) = 3 : 4, तो 12x + 36 = 15x + 27 और x = 3।\nछोटी संख्या = 3 × 3 = 9।"
+      },
+      "check": "3*((36-27)/(15-12))"
+    },
+    {
+      "id": "rp2-07",
+      "q": {
+        "en": "The incomes of A and B are in the ratio 5 : 4 and their spending in the ratio 3 : 2. Each saves ₹ 1,600. What is A's income?",
+        "hi": "A और B की आय का अनुपात 5 : 4 और खर्च का अनुपात 3 : 2 है। दोनों ₹ 1,600 बचाते हैं। A की आय कितनी है?"
+      },
+      "options": {
+        "en": [
+          "₹ 3,200",
+          "₹ 4,800",
+          "₹ 5,000",
+          "₹ 4,000"
+        ],
+        "hi": [
+          "₹ 3,200",
+          "₹ 4,800",
+          "₹ 5,000",
+          "₹ 4,000"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "5x − 3y = 1,600 and 4x − 2y = 1,600.\nFrom these, x = 800, so A = 5 × 800 = 4,000.",
+        "hi": "5x − 3y = 1,600 और 4x − 2y = 1,600।\nइनसे x = 800, तो A = 5 × 800 = 4,000।"
+      },
+      "check": "5*((1600*3-1600*2)/(4*3-5*2))"
+    },
+    {
+      "id": "rp2-08",
+      "q": {
+        "en": "A bag has ₹ 1, 50 paise and 25 paise coins in the ratio 1 : 2 : 3. The total is ₹ 55. How many 25 paise coins are there?",
+        "hi": "एक थैले में ₹ 1, 50 पैसे और 25 पैसे के सिक्के 1 : 2 : 3 के अनुपात में हैं। कुल राशि ₹ 55 है। 25 पैसे के कितने सिक्के हैं?"
+      },
+      "options": {
+        "en": [
+          "40",
+          "60",
+          "20",
+          "75"
+        ],
+        "hi": [
+          "40",
+          "60",
+          "20",
+          "75"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Value of x, 2x and 3x coins = x + x + 0.75x = 2.75x rupees.\n2.75x = 55, so x = 20 and 25 paise coins = 60.",
+        "hi": "x, 2x और 3x सिक्कों का मूल्य = x + x + 0.75x = 2.75x रुपये।\n2.75x = 55, तो x = 20 और 25 पैसे के सिक्के = 60।"
+      },
+      "check": "3*55/(1+2*0.5+3*0.25)"
+    },
+    {
+      "id": "rp2-09",
+      "q": {
+        "en": "What is the third proportional to 6 and 18?",
+        "hi": "6 और 18 का तृतीयानुपाती क्या है?"
+      },
+      "options": {
+        "en": [
+          "54",
+          "36",
+          "48",
+          "108"
+        ],
+        "hi": [
+          "54",
+          "36",
+          "48",
+          "108"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "6 : 18 = 18 : x.\nx = 18 × 18 ÷ 6 = 54.",
+        "hi": "6 : 18 = 18 : x।\nx = 18 × 18 ÷ 6 = 54।"
+      },
+      "check": "18*18/6"
+    },
+    {
+      "id": "rp2-10",
+      "q": {
+        "en": "36 litres of a mix has milk and water in the ratio 5 : 1. How much water must be added to make the ratio 5 : 2?",
+        "hi": "36 लीटर मिश्रण में दूध और पानी का अनुपात 5 : 1 है। अनुपात 5 : 2 करने के लिए कितना पानी मिलाना होगा?"
+      },
+      "options": {
+        "en": [
+          "4 litres",
+          "8 litres",
+          "6 litres",
+          "12 litres"
+        ],
+        "hi": [
+          "4 लीटर",
+          "8 लीटर",
+          "6 लीटर",
+          "12 लीटर"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Milk = 30 litres, water = 6 litres.\nFor 5 : 2, water must be 12 litres, so add 6 litres.",
+        "hi": "दूध = 30 लीटर, पानी = 6 लीटर।\n5 : 2 के लिए पानी 12 लीटर चाहिए, तो 6 लीटर मिलाएँ।"
+      },
+      "check": "36*5/6*2/5-36/6"
+    }
+  ]
+}

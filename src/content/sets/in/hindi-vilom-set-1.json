@@ -1,0 +1,450 @@
+{
+  "slug": "hindi-vilom-set-1",
+  "subject": "hindi",
+  "topic": "vilom",
+  "level": "easy",
+  "exams": [
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Hindi language: antonyms (विलोम) set 1",
+    "hi": "हिंदी भाषा: विलोम शब्द सेट 1"
+  },
+  "topicName": {
+    "en": "Hindi antonyms",
+    "hi": "विलोम शब्द"
+  },
+  "intro": {
+    "en": [
+      "Antonym questions give a word and ask for the word with the opposite meaning. Watch out: the wrong options are often synonyms of the given word.",
+      "Every pair here comes from the Hindi course material of the government's Rajbhasha teaching scheme."
+    ],
+    "hi": [
+      "विलोम प्रश्न में एक शब्द देकर उल्टे अर्थ वाला शब्द पूछा जाता है। ध्यान दें: गलत विकल्प अक्सर दिए गए शब्द के ही पर्यायवाची होते हैं।",
+      "यहाँ हर जोड़ा सरकार की राजभाषा हिंदी शिक्षण योजना की पाठ्य सामग्री से लिया गया है।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "hin2-01",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"प्राचीन\".",
+        "hi": "\"प्राचीन\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "पुराना",
+          "नवीन",
+          "ऐतिहासिक",
+          "बड़ा"
+        ],
+        "hi": [
+          "पुराना",
+          "नवीन",
+          "ऐतिहासिक",
+          "बड़ा"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"नवीन\" is the opposite of \"प्राचीन\".",
+        "hi": "\"प्राचीन\" का उल्टा अर्थ \"नवीन\" है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list gives प्राचीन × नवीन; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin2-02",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"विजय\".",
+        "hi": "\"विजय\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "जीत",
+          "सफलता",
+          "पराजय",
+          "युद्ध"
+        ],
+        "hi": [
+          "जीत",
+          "सफलता",
+          "पराजय",
+          "युद्ध"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"पराजय\" is the opposite of \"विजय\".",
+        "hi": "\"विजय\" का उल्टा अर्थ \"पराजय\" है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list gives विजय × पराजय; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin2-03",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"युद्ध\".",
+        "hi": "\"युद्ध\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "लड़ाई",
+          "शांति",
+          "सेना",
+          "हथियार"
+        ],
+        "hi": [
+          "लड़ाई",
+          "शांति",
+          "सेना",
+          "हथियार"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"शांति\" is the opposite of \"युद्ध\".",
+        "hi": "\"युद्ध\" का उल्टा अर्थ \"शांति\" है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list gives युद्ध × शांति; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin2-04",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"सामान्य\".",
+        "hi": "\"सामान्य\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "साधारण",
+          "विशेष",
+          "आम",
+          "सरल"
+        ],
+        "hi": [
+          "साधारण",
+          "विशेष",
+          "आम",
+          "सरल"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"विशेष\" is the opposite of \"सामान्य\".",
+        "hi": "\"सामान्य\" का उल्टा अर्थ \"विशेष\" है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list gives सामान्य × विशेष; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin2-05",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"क्रय\".",
+        "hi": "\"क्रय\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "खरीद",
+          "मूल्य",
+          "विक्रय",
+          "व्यापार"
+        ],
+        "hi": [
+          "खरीद",
+          "मूल्य",
+          "विक्रय",
+          "व्यापार"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"विक्रय\" is the opposite of \"क्रय\".",
+        "hi": "\"क्रय\" का उल्टा अर्थ \"विक्रय\" है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list gives क्रय × विक्रय; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin2-06",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"स्वतंत्र\".",
+        "hi": "\"स्वतंत्र\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "आज़ाद",
+          "परतंत्र",
+          "स्वाधीन",
+          "मुक्त"
+        ],
+        "hi": [
+          "आज़ाद",
+          "परतंत्र",
+          "स्वाधीन",
+          "मुक्त"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"परतंत्र\" is the opposite of \"स्वतंत्र\".",
+        "hi": "\"स्वतंत्र\" का उल्टा अर्थ \"परतंत्र\" है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list gives स्वतंत्र × परतंत्र; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin2-07",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"नियमित\".",
+        "hi": "\"नियमित\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "रोज़ाना",
+          "अनियमित",
+          "लगातार",
+          "नियम"
+        ],
+        "hi": [
+          "रोज़ाना",
+          "अनियमित",
+          "लगातार",
+          "नियम"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"अनियमित\" is the opposite of \"नियमित\".",
+        "hi": "\"नियमित\" का उल्टा अर्थ \"अनियमित\" है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list gives नियमित × अनियमित; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin2-08",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"आदान\".",
+        "hi": "\"आदान\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "लेना",
+          "प्रदान",
+          "ग्रहण",
+          "दान-पुण्य"
+        ],
+        "hi": [
+          "लेना",
+          "प्रदान",
+          "ग्रहण",
+          "दान-पुण्य"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"प्रदान\" is the opposite of \"आदान\".",
+        "hi": "\"आदान\" का उल्टा अर्थ \"प्रदान\" है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list gives आदान × प्रदान; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin2-09",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"हानि\".",
+        "hi": "\"हानि\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "नुकसान",
+          "लाभ",
+          "घाटा",
+          "क्षति"
+        ],
+        "hi": [
+          "नुकसान",
+          "लाभ",
+          "घाटा",
+          "क्षति"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"लाभ\" is the opposite of \"हानि\".",
+        "hi": "\"हानि\" का उल्टा अर्थ \"लाभ\" है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list gives हानि × लाभ; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin2-10",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"धनी\".",
+        "hi": "\"धनी\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "अमीर",
+          "निर्धन",
+          "संपन्न",
+          "दानी"
+        ],
+        "hi": [
+          "अमीर",
+          "निर्धन",
+          "संपन्न",
+          "दानी"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"निर्धन\" is the opposite of \"धनी\".",
+        "hi": "\"धनी\" का उल्टा अर्थ \"निर्धन\" है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list gives धनी × निर्धन; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin2-11",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"प्रेम\".",
+        "hi": "\"प्रेम\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "स्नेह",
+          "घृणा",
+          "प्यार",
+          "दया"
+        ],
+        "hi": [
+          "स्नेह",
+          "घृणा",
+          "प्यार",
+          "दया"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"घृणा\" is the opposite of \"प्रेम\".",
+        "hi": "\"प्रेम\" का उल्टा अर्थ \"घृणा\" है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list gives प्रेम × घृणा; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin2-12",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"न्याय\".",
+        "hi": "\"न्याय\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "अन्याय",
+          "कानून",
+          "अदालत",
+          "फ़ैसला"
+        ],
+        "hi": [
+          "अन्याय",
+          "कानून",
+          "अदालत",
+          "फ़ैसला"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"अन्याय\" is the opposite of \"न्याय\".",
+        "hi": "\"न्याय\" का उल्टा अर्थ \"अन्याय\" है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list gives न्याय × अन्याय; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin2-13",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"निजी\".",
+        "hi": "\"निजी\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "व्यक्तिगत",
+          "अपना",
+          "सार्वजनिक",
+          "गुप्त"
+        ],
+        "hi": [
+          "व्यक्तिगत",
+          "अपना",
+          "सार्वजनिक",
+          "गुप्त"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"सार्वजनिक\" is the opposite of \"निजी\".",
+        "hi": "\"निजी\" का उल्टा अर्थ \"सार्वजनिक\" है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list gives निजी × सार्वजनिक; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin2-14",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"सुंदर\".",
+        "hi": "\"सुंदर\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "मनोहर",
+          "कुरूप",
+          "प्यारा",
+          "सजीला"
+        ],
+        "hi": [
+          "मनोहर",
+          "कुरूप",
+          "प्यारा",
+          "सजीला"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"कुरूप\" is the opposite of \"सुंदर\".",
+        "hi": "\"सुंदर\" का उल्टा अर्थ \"कुरूप\" है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list gives सुंदर × कुरूप; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin2-15",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"अपना\".",
+        "hi": "\"अपना\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "पराया",
+          "मेरा",
+          "खुद का",
+          "निजी"
+        ],
+        "hi": [
+          "पराया",
+          "मेरा",
+          "खुद का",
+          "निजी"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"पराया\" is the opposite of \"अपना\".",
+        "hi": "\"अपना\" का उल्टा अर्थ \"पराया\" है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Prabodh course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133365581-Prabodh%20Help%20Literature.pdf): विलोम list gives अपना × पराया; the other options are not its opposites (read 17 Dec 2026)"
+    }
+  ]
+}

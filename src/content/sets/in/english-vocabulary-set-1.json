@@ -1,0 +1,478 @@
+{
+  "slug": "english-vocabulary-set-1",
+  "subject": "english",
+  "topic": "vocabulary",
+  "level": "easy",
+  "exams": [
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "English language: vocabulary set 1",
+    "hi": "अंग्रेज़ी भाषा: शब्दावली सेट 1"
+  },
+  "topicName": {
+    "en": "English vocabulary",
+    "hi": "अंग्रेज़ी शब्दावली"
+  },
+  "intro": {
+    "en": [
+      "Vocabulary questions in SSC GD ask for a synonym (same meaning), an antonym (opposite meaning), one word for a phrase, or the correct spelling. Learn words in pairs, for example permanent and temporary.",
+      "Every synonym and antonym here was checked on the Merriam-Webster thesaurus, and the wrong options were checked so that only one answer fits."
+    ],
+    "hi": [
+      "SSC GD में शब्दावली के प्रश्न समानार्थी (synonym), विलोम (antonym), वाक्यांश के लिए एक शब्द या सही spelling पूछते हैं। शब्द जोड़ों में याद करें, जैसे permanent और temporary।",
+      "यहाँ हर समानार्थी और विलोम Merriam-Webster thesaurus पर जाँचा गया है, और गलत विकल्प भी जाँचे गए हैं ताकि सिर्फ़ एक उत्तर सही हो।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "eng3-01",
+      "q": {
+        "en": "Choose the word closest in meaning to \"abundant\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"abundant\""
+      },
+      "options": {
+        "en": [
+          "scarce",
+          "plentiful",
+          "tiny",
+          "costly"
+        ],
+        "hi": [
+          "scarce",
+          "plentiful",
+          "tiny",
+          "costly"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"abundant\" means \"plentiful\".",
+        "hi": "\"abundant\" का अर्थ है \"plentiful\" (भरपूर)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/abundant: plentiful listed as a synonym; scarce, tiny, costly not listed as synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng3-02",
+      "q": {
+        "en": "Choose the word closest in meaning to \"brave\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"brave\""
+      },
+      "options": {
+        "en": [
+          "fearful",
+          "weak",
+          "courageous",
+          "lazy"
+        ],
+        "hi": [
+          "fearful",
+          "weak",
+          "courageous",
+          "lazy"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"brave\" means \"courageous\".",
+        "hi": "\"brave\" का अर्थ है \"courageous\" (साहसी)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/brave: courageous listed as a synonym; fearful and weak are listed as antonyms; lazy not listed (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng3-03",
+      "q": {
+        "en": "Choose the word closest in meaning to \"rapid\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"rapid\""
+      },
+      "options": {
+        "en": [
+          "slow",
+          "swift",
+          "heavy",
+          "weak"
+        ],
+        "hi": [
+          "slow",
+          "swift",
+          "heavy",
+          "weak"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"rapid\" means \"swift\".",
+        "hi": "\"rapid\" का अर्थ है \"swift\" (तेज़)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/rapid: swift listed as a synonym; slow is an antonym; heavy and weak not listed (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng3-04",
+      "q": {
+        "en": "Choose the word closest in meaning to \"begin\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"begin\""
+      },
+      "options": {
+        "en": [
+          "finish",
+          "delay",
+          "commence",
+          "refuse"
+        ],
+        "hi": [
+          "finish",
+          "delay",
+          "commence",
+          "refuse"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"begin\" means \"commence\".",
+        "hi": "\"begin\" का अर्थ है \"commence\" (शुरू करना)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/begin: commence listed as a synonym; finish is an antonym; delay and refuse not listed (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng3-05",
+      "q": {
+        "en": "Choose the word closest in meaning to \"honest\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"honest\""
+      },
+      "options": {
+        "en": [
+          "truthful",
+          "clever",
+          "proud",
+          "lazy"
+        ],
+        "hi": [
+          "truthful",
+          "clever",
+          "proud",
+          "lazy"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"honest\" means \"truthful\".",
+        "hi": "\"honest\" का अर्थ है \"truthful\" (सच्चा)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/honest: truthful listed as a synonym; clever, proud, lazy not listed (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng3-06",
+      "q": {
+        "en": "Choose the word closest in meaning to \"assist\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"assist\""
+      },
+      "options": {
+        "en": [
+          "hinder",
+          "help",
+          "ignore",
+          "order"
+        ],
+        "hi": [
+          "hinder",
+          "help",
+          "ignore",
+          "order"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"assist\" means \"help\".",
+        "hi": "\"assist\" का अर्थ है \"help\" (मदद करना)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/assist: help listed as a synonym; hinder is an antonym; ignore and order not listed (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng3-07",
+      "q": {
+        "en": "Choose the word closest in meaning to \"vacant\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"vacant\""
+      },
+      "options": {
+        "en": [
+          "crowded",
+          "noisy",
+          "empty",
+          "bright"
+        ],
+        "hi": [
+          "crowded",
+          "noisy",
+          "empty",
+          "bright"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"vacant\" means \"empty\".",
+        "hi": "\"vacant\" का अर्थ है \"empty\" (खाली)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/vacant: empty listed as a synonym; crowded and noisy not listed; bright only as an antonym (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng3-08",
+      "q": {
+        "en": "Choose the word opposite in meaning to \"ancient\".",
+        "hi": "इस शब्द का विलोम (antonym) चुनें: \"ancient\""
+      },
+      "options": {
+        "en": [
+          "old",
+          "modern",
+          "historic",
+          "antique"
+        ],
+        "hi": [
+          "old",
+          "modern",
+          "historic",
+          "antique"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The opposite of \"ancient\" is \"modern\".",
+        "hi": "\"ancient\" का उल्टा \"modern\" है (प्राचीन × आधुनिक)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/ancient: modern listed as an antonym; old and antique are synonyms; historic not listed (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng3-09",
+      "q": {
+        "en": "Choose the word opposite in meaning to \"expand\".",
+        "hi": "इस शब्द का विलोम (antonym) चुनें: \"expand\""
+      },
+      "options": {
+        "en": [
+          "grow",
+          "swell",
+          "spread",
+          "contract"
+        ],
+        "hi": [
+          "grow",
+          "swell",
+          "spread",
+          "contract"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The opposite of \"expand\" is \"contract\".",
+        "hi": "\"expand\" का उल्टा \"contract\" है (फैलाना × सिकोड़ना)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/expand: contract listed as an antonym; swell and spread listed as synonyms; grow not listed as an antonym (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng3-10",
+      "q": {
+        "en": "Choose the word opposite in meaning to \"victory\".",
+        "hi": "इस शब्द का विलोम (antonym) चुनें: \"victory\""
+      },
+      "options": {
+        "en": [
+          "success",
+          "defeat",
+          "triumph",
+          "win"
+        ],
+        "hi": [
+          "success",
+          "defeat",
+          "triumph",
+          "win"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The opposite of \"victory\" is \"defeat\".",
+        "hi": "\"victory\" का उल्टा \"defeat\" है (जीत × हार)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/victory: defeat listed as an antonym; success, triumph, win are synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng3-11",
+      "q": {
+        "en": "Choose the word opposite in meaning to \"generous\".",
+        "hi": "इस शब्द का विलोम (antonym) चुनें: \"generous\""
+      },
+      "options": {
+        "en": [
+          "kind",
+          "liberal",
+          "stingy",
+          "giving"
+        ],
+        "hi": [
+          "kind",
+          "liberal",
+          "stingy",
+          "giving"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The opposite of \"generous\" is \"stingy\".",
+        "hi": "\"generous\" का उल्टा \"stingy\" है (उदार × कंजूस)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/generous: stingy listed as an antonym; kind and liberal are synonyms; giving not listed as an antonym (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng3-12",
+      "q": {
+        "en": "Choose the word opposite in meaning to \"permanent\".",
+        "hi": "इस शब्द का विलोम (antonym) चुनें: \"permanent\""
+      },
+      "options": {
+        "en": [
+          "temporary",
+          "lasting",
+          "stable",
+          "fixed"
+        ],
+        "hi": [
+          "temporary",
+          "lasting",
+          "stable",
+          "fixed"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The opposite of \"permanent\" is \"temporary\".",
+        "hi": "\"permanent\" का उल्टा \"temporary\" है (स्थायी × अस्थायी)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/permanent: temporary listed as an antonym; lasting and stable are synonyms; fixed not listed (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng3-13",
+      "q": {
+        "en": "Choose the word opposite in meaning to \"accept\".",
+        "hi": "इस शब्द का विलोम (antonym) चुनें: \"accept\""
+      },
+      "options": {
+        "en": [
+          "receive",
+          "take",
+          "admit",
+          "reject"
+        ],
+        "hi": [
+          "receive",
+          "take",
+          "admit",
+          "reject"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The opposite of \"accept\" is \"reject\".",
+        "hi": "\"accept\" का उल्टा \"reject\" है (स्वीकार करना × अस्वीकार करना)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/accept: reject listed as an antonym; take is a synonym; receive and admit not listed (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng3-14",
+      "q": {
+        "en": "Choose one word for: a person who cannot read or write.",
+        "hi": "एक शब्द चुनें: वह व्यक्ति जो पढ़-लिख नहीं सकता।"
+      },
+      "options": {
+        "en": [
+          "ignorant",
+          "illiterate",
+          "innocent",
+          "invalid"
+        ],
+        "hi": [
+          "ignorant",
+          "illiterate",
+          "innocent",
+          "invalid"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Illiterate\" means unable to read or write.",
+        "hi": "\"illiterate\" का अर्थ है जो पढ़-लिख नहीं सकता (अनपढ़)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/illiterate: \"having little or no education\", especially \"unable to read or write\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng3-15",
+      "q": {
+        "en": "Choose one word for: a place where birds are kept.",
+        "hi": "एक शब्द चुनें: वह जगह जहाँ पक्षी रखे जाते हैं।"
+      },
+      "options": {
+        "en": [
+          "apiary",
+          "aquarium",
+          "aviary",
+          "kennel"
+        ],
+        "hi": [
+          "apiary",
+          "aquarium",
+          "aviary",
+          "kennel"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "An \"aviary\" is a place for keeping birds. An apiary is for bees, an aquarium for fish and a kennel for dogs.",
+        "hi": "\"aviary\" पक्षियों को रखने की जगह है। apiary मधुमक्खियों, aquarium मछलियों और kennel कुत्तों के लिए है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/aviary: \"a place for keeping birds confined\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng3-16",
+      "q": {
+        "en": "Choose the correctly spelt word.",
+        "hi": "सही वर्तनी (spelling) वाला शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "accomodation",
+          "acommodation",
+          "accommodation",
+          "accommodasion"
+        ],
+        "hi": [
+          "accomodation",
+          "acommodation",
+          "accommodation",
+          "accommodasion"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The correct spelling has double c and double m: accommodation.",
+        "hi": "सही spelling में दो c और दो m हैं: accommodation."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/accommodation: headword spelt \"accommodation\" (read 17 Dec 2026)"
+    }
+  ]
+}

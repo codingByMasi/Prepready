@@ -11,16 +11,31 @@ describe('mock tests', () => {
         const m = mockData('in', e.id, n, 'en');
         const ids = m.sections.flatMap((s) => s.questions.map((q) => q.id));
         expect(new Set(ids).size).toBe(ids.length);
-        const wanted = e.sections.filter((s) => s.subject !== 'language').reduce((k, s) => k + s.questions, 0);
+        const wanted = e.sections.reduce((k, s) => k + s.questions, 0);
         expect(m.count).toBe(wanted);
+        for (const s of m.sections.filter((x) => x.choices)) {
+          for (const c of s.choices) {
+            expect(c.questions).toHaveLength(s.questions.length);
+            expect(new Set(c.questions.map((q) => q.id)).size).toBe(c.questions.length);
+          }
+        }
         expect(m.minutes).toBeGreaterThan(0);
       });
     }
   }
-  it('leaves out the SSC GD language section and cuts its time to 45 minutes', () => {
+  it('gives SSC GD a full 60 minute mock with an English or Hindi choice', () => {
     const m = mockData('in', 'ssc-gd', 1, 'hi');
-    expect(m.skipped).toHaveLength(1);
-    expect(m.minutes).toBe(45);
+    expect(m.skipped).toHaveLength(0);
+    expect(m.minutes).toBe(60);
+    const lang = m.sections.find((s) => s.choices);
+    expect(lang.choices.map((c) => c.key)).toEqual(['english', 'hindi']);
+    const hin = lang.choices[1].questions.map((q) => q.id);
+    expect(hin.every((id) => id.startsWith('hin'))).toBe(true);
+  });
+  it('gives the two SSC GD mocks different language questions', () => {
+    const ids = (n) => mockData('in', 'ssc-gd', n, 'en').sections.find((s) => s.choices).choices[0].questions.map((q) => q.id);
+    const a = new Set(ids(1));
+    expect(ids(2).filter((id) => a.has(id)).length).toBeLessThan(10);
   });
   it('gives the two mocks mostly different questions', () => {
     const ids = (n) => new Set(mockData('in', 'rrb-ntpc', n, 'en').sections.flatMap((s) => s.questions.map((q) => q.id)));

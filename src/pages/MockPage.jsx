@@ -22,7 +22,7 @@ export function MockPage({ route, data, t }) {
       </div>
       {mock.skipped.map((s) => <p key={s.name} className="notice">{t('mockSkipped', { name: s.name, q: s.questions })}</p>)}
       <ul className="facts">{t('mockRules').split('\n').map((p) => <li key={p}>{p}</li>)}</ul>
-      <MockTest mock={mock} country={country} t={t} />
+      <MockTest mock={mock} country={country} lang={lang} t={t} />
       <p className="small">{t('mockOther')}{mocks.filter((n) => n !== mock.n).map((n) => (
         <a key={n} href={`/${country}/${lang}/${exam}/mock-test-${n}/`}>{t('mockName', { n })}</a>
       ))}. <a href={`/${country}/${lang}/marks-calculator/#${exam}`}>{t('marksTitle')}</a></p>

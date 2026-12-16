@@ -1,0 +1,478 @@
+{
+  "slug": "english-error-spotting-set-1",
+  "subject": "english",
+  "topic": "error-spotting",
+  "level": "easy",
+  "exams": [
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "English language: error spotting set 1",
+    "hi": "अंग्रेज़ी भाषा: त्रुटि पहचान सेट 1"
+  },
+  "topicName": {
+    "en": "English error spotting",
+    "hi": "अंग्रेज़ी त्रुटि पहचान"
+  },
+  "intro": {
+    "en": [
+      "In error spotting, a sentence is split into three parts and you pick the part with the mistake, or \"No error\". Read the whole sentence first, then check the verb, the article and the noun in each part.",
+      "Each answer names the rule it uses and was checked against the British Council LearnEnglish grammar reference or the Merriam-Webster dictionary."
+    ],
+    "hi": [
+      "त्रुटि पहचान में वाक्य तीन भागों में बँटा होता है और आपको गलती वाला भाग चुनना होता है, या \"कोई गलती नहीं\"। पहले पूरा वाक्य पढ़ें, फिर हर भाग में क्रिया, article और संज्ञा जाँचें।",
+      "हर उत्तर में उसका नियम दिया है और वह British Council LearnEnglish के व्याकरण पेज या Merriam-Webster शब्दकोश से जाँचा गया है।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "eng2-01",
+      "q": {
+        "en": "Find the part of the sentence that has an error: He do not like / cold drinks / in winter.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: He do not like / cold drinks / in winter."
+      },
+      "options": {
+        "en": [
+          "He do not like",
+          "cold drinks",
+          "in winter.",
+          "No error"
+        ],
+        "hi": [
+          "He do not like",
+          "cold drinks",
+          "in winter.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "With \"he\" the present simple negative is \"does not\": He does not like cold drinks.",
+        "hi": "\"he\" के साथ \"does not\" आता है: He does not like cold drinks."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-tense: \"He, she and it are third person singular. It uses the verb with s\" (LearnEnglish team answer) (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng2-02",
+      "q": {
+        "en": "Find the part of the sentence that has an error: She has went / to the market / to buy vegetables.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: She has went / to the market / to buy vegetables."
+      },
+      "options": {
+        "en": [
+          "She has went",
+          "to the market",
+          "to buy vegetables.",
+          "No error"
+        ],
+        "hi": [
+          "She has went",
+          "to the market",
+          "to buy vegetables.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "After \"has\" we need the past participle \"gone\", not \"went\": She has gone to the market.",
+        "hi": "\"has\" के बाद past participle \"gone\" आता है, \"went\" नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/irregular-verbs: go, went, gone (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng2-03",
+      "q": {
+        "en": "Find the part of the sentence that has an error: I am not understanding / what you / are saying.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: I am not understanding / what you / are saying."
+      },
+      "options": {
+        "en": [
+          "I am not understanding",
+          "what you",
+          "are saying.",
+          "No error"
+        ],
+        "hi": [
+          "I am not understanding",
+          "what you",
+          "are saying.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"Understand\" is a state verb and is not normally used in the continuous form: I do not understand what you are saying.",
+        "hi": "\"understand\" अवस्था बताने वाली क्रिया है, इसका continuous रूप सामान्यतः नहीं बनता: I do not understand."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/continuous-aspect: \"We do not normally use the continuous aspect with stative verbs\", example \"I don't understand you\" (not \"am not understanding\") (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng2-04",
+      "q": {
+        "en": "Find the part of the sentence that has an error: If I will get / the job, / I will buy a bike.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: If I will get / the job, / I will buy a bike."
+      },
+      "options": {
+        "en": [
+          "If I will get",
+          "the job,",
+          "I will buy a bike.",
+          "No error"
+        ],
+        "hi": [
+          "If I will get",
+          "the job,",
+          "I will buy a bike.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "After \"if\" we use the present tense for the future: If I get the job, I will buy a bike.",
+        "hi": "\"if\" के बाद भविष्य के लिए present tense आता है: If I get the job."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/verbs-time-clauses-if-clauses: \"We do not normally use will in time clauses and conditional clauses\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng2-05",
+      "q": {
+        "en": "Find the part of the sentence that has an error: The news / are very good / today.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: The news / are very good / today."
+      },
+      "options": {
+        "en": [
+          "The news",
+          "are very good",
+          "today.",
+          "No error"
+        ],
+        "hi": [
+          "The news",
+          "are very good",
+          "today.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"News\" is uncountable and takes a singular verb: The news is very good.",
+        "hi": "\"news\" अगणनीय है और एकवचन क्रिया लेता है: The news is very good."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/uncount-nouns: news in the common uncount nouns table; nouns page team comment: \"we use a singular pronoun and verb form with news\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng2-06",
+      "q": {
+        "en": "Find the part of the sentence that has an error: Mohan is / more taller / than his brother.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: Mohan is / more taller / than his brother."
+      },
+      "options": {
+        "en": [
+          "Mohan is",
+          "more taller",
+          "than his brother.",
+          "No error"
+        ],
+        "hi": [
+          "Mohan is",
+          "more taller",
+          "than his brother.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Taller\" is already the comparative, so \"more\" is not needed: Mohan is taller than his brother.",
+        "hi": "\"taller\" पहले से comparative है, \"more\" नहीं लगेगा: Mohan is taller than his brother."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/comparative-superlative-adjectives: one-syllable adjectives add -er; more is used for longer adjectives (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng2-07",
+      "q": {
+        "en": "Find the part of the sentence that has an error: I have seen / that film / last week.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: I have seen / that film / last week."
+      },
+      "options": {
+        "en": [
+          "I have seen",
+          "that film",
+          "last week.",
+          "No error"
+        ],
+        "hi": [
+          "I have seen",
+          "that film",
+          "last week.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"Last week\" is finished time, so we need the past simple: I saw that film last week.",
+        "hi": "\"last week\" बीता हुआ समय है, इसलिए past simple चाहिए: I saw that film last week."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect: marks \"I have seen that film yesterday\" as wrong; no present perfect with last week (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng2-08",
+      "q": {
+        "en": "Find the part of the sentence that has an error: She gave me / an useful / book.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: She gave me / an useful / book."
+      },
+      "options": {
+        "en": [
+          "She gave me",
+          "an useful",
+          "book.",
+          "No error"
+        ],
+        "hi": [
+          "She gave me",
+          "an useful",
+          "book.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Useful\" starts with a \"yu\" sound (a consonant sound), so it takes \"a\": a useful book.",
+        "hi": "\"useful\" \"यू\" ध्वनि से शुरू होता है (व्यंजन ध्वनि), इसलिए \"a\" आएगा: a useful book."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/indefinite-article: \"the choice of a or an depends on sound, not spelling\", example \"a university\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng2-09",
+      "q": {
+        "en": "Find the part of the sentence that has an error: Each of the students / have / a laptop.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: Each of the students / have / a laptop."
+      },
+      "options": {
+        "en": [
+          "Each of the students",
+          "have",
+          "a laptop.",
+          "No error"
+        ],
+        "hi": [
+          "Each of the students",
+          "have",
+          "a laptop.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Each\" is singular, so the verb is \"has\": Each of the students has a laptop.",
+        "hi": "\"each\" एकवचन है, इसलिए क्रिया \"has\" होगी।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/quantifiers: \"We use the quantifiers every and each with singular nouns\", example \"Each child was given a prize\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng2-10",
+      "q": {
+        "en": "Find the part of the sentence that has an error: We discussed about / the plan / for an hour.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: We discussed about / the plan / for an hour."
+      },
+      "options": {
+        "en": [
+          "We discussed about",
+          "the plan",
+          "for an hour.",
+          "No error"
+        ],
+        "hi": [
+          "We discussed about",
+          "the plan",
+          "for an hour.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"Discuss\" takes an object directly, without \"about\": We discussed the plan.",
+        "hi": "\"discuss\" के बाद सीधे object आता है, \"about\" नहीं: We discussed the plan."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/discuss: transitive verb, \"to talk about\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng2-11",
+      "q": {
+        "en": "Find the part of the sentence that has an error: He bought / some new furnitures / for his flat.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: He bought / some new furnitures / for his flat."
+      },
+      "options": {
+        "en": [
+          "He bought",
+          "some new furnitures",
+          "for his flat.",
+          "No error"
+        ],
+        "hi": [
+          "He bought",
+          "some new furnitures",
+          "for his flat.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Furniture\" is uncountable and has no plural: some new furniture.",
+        "hi": "\"furniture\" अगणनीय है, इसका बहुवचन नहीं होता: some new furniture."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/uncount-nouns: furniture in the common uncount nouns table; \"We do not use uncount nouns in the plural\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng2-12",
+      "q": {
+        "en": "Find the part of the sentence that has an error: My father / is working here / since 2010.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: My father / is working here / since 2010."
+      },
+      "options": {
+        "en": [
+          "My father",
+          "is working here",
+          "since 2010.",
+          "No error"
+        ],
+        "hi": [
+          "My father",
+          "is working here",
+          "since 2010.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "With \"since\" for something still going on, we use the present perfect continuous: has been working here since 2010.",
+        "hi": "\"since\" के साथ, जो काम अब भी चल रहा है, उसके लिए present perfect continuous आता है: has been working."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect: example \"They have been staying with us since last week\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng2-13",
+      "q": {
+        "en": "Find the part of the sentence that has an error: She did not / went / to school yesterday.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: She did not / went / to school yesterday."
+      },
+      "options": {
+        "en": [
+          "She did not",
+          "went",
+          "to school yesterday.",
+          "No error"
+        ],
+        "hi": [
+          "She did not",
+          "went",
+          "to school yesterday.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "After \"did not\" the verb stays in its base form: She did not go to school.",
+        "hi": "\"did not\" के बाद क्रिया का मूल रूप आता है: She did not go."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple: \"We use didn't (did not) to make negatives\", example \"They didn't go to Spain this year\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng2-14",
+      "q": {
+        "en": "Find the part of the sentence that has an error: The furniture / in this room / are new.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: The furniture / in this room / are new."
+      },
+      "options": {
+        "en": [
+          "The furniture",
+          "in this room",
+          "are new.",
+          "No error"
+        ],
+        "hi": [
+          "The furniture",
+          "in this room",
+          "are new.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"Furniture\" is uncountable and takes a singular verb: The furniture in this room is new.",
+        "hi": "\"furniture\" अगणनीय है और एकवचन क्रिया लेता है: is new."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/uncount-nouns: LearnEnglish team note that furniture is uncount \"and therefore it takes a singular verb\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng2-15",
+      "q": {
+        "en": "Find the part of the sentence that has an error: The children / were playing / in the park.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: The children / were playing / in the park."
+      },
+      "options": {
+        "en": [
+          "The children",
+          "were playing",
+          "in the park.",
+          "No error"
+        ],
+        "hi": [
+          "The children",
+          "were playing",
+          "in the park.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The sentence is correct: plural \"children\" with \"were playing\".",
+        "hi": "वाक्य सही है: बहुवचन \"children\" के साथ \"were playing\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-continuous pattern was/were + -ing; children is plural, so were (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng2-16",
+      "q": {
+        "en": "Find the part of the sentence that has an error: They made us / wait / for an hour.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: They made us / wait / for an hour."
+      },
+      "options": {
+        "en": [
+          "They made us",
+          "wait",
+          "for an hour.",
+          "No error"
+        ],
+        "hi": [
+          "They made us",
+          "wait",
+          "for an hour.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The sentence is correct: \"make\" + person + verb without \"to\".",
+        "hi": "वाक्य सही है: \"make\" + व्यक्ति + बिना \"to\" का verb।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/verbs-followed-infinitive: example \"The doctor made me wait for almost an hour\" (read 17 Dec 2026)"
+    }
+  ]
+}

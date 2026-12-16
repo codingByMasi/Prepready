@@ -68,8 +68,8 @@ describe('tool pages in a browser', () => {
     act(() => document.querySelector('.mock-bar button').click());
     act(() => document.querySelector('.confirm .button-primary').click());
     expect(document.querySelector('#result')).not.toBeNull();
-    const saved = JSON.parse(localStorage.getItem('readyprep.mocks.v1'))['in/ssc-gd/1'];
-    expect(saved.max).toBe(120);
+    const saved = JSON.parse(localStorage.getItem('readyprep.mocks.v1'))['in/ssc-gd/1/hindi'];
+    expect(saved.max).toBe(160);
     expect(saved.last).toBeGreaterThanOrEqual(2 - 0.25);
     act(() => root.unmount());
   });
@@ -83,6 +83,23 @@ describe('tool pages in a browser', () => {
     act(() => typeInto(document.getElementById('ty-box'), words.join(' ')));
     act(() => document.querySelector('.mock-bar button').click());
     expect(document.querySelector('#result').textContent).toContain('Mistakes 1');
+    act(() => root.unmount());
+  });
+  it('typing test types Hindi with the Remington GAIL layout', () => {
+    const { errors, root } = mount({ kind: 'typing', country: 'in', lang: 'hi' });
+    expect(errors).not.toHaveBeenCalled();
+    const select = document.getElementById('ty-layout');
+    act(() => { select.value = 'remington'; select.dispatchEvent(new Event('change', { bubbles: true })); });
+    act(() => document.querySelector('form.calc .button-primary').click());
+    const box = document.getElementById('ty-box');
+    const press = (code, shiftKey = false) => act(() => {
+      box.dispatchEvent(new KeyboardEvent('keydown', { code, shiftKey, bubbles: true, cancelable: true }));
+    });
+    ['KeyD', 'KeyF', 'KeyR', 'KeyK', 'KeyC'].forEach((code) => press(code));
+    expect(box.value).toBe('किताब');
+    press('Slash');
+    press('KeyK');
+    expect(box.value).toBe('किताबध');
     act(() => root.unmount());
   });
 });

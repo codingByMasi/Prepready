@@ -1,0 +1,300 @@
+{
+  "slug": "number-system-set-2",
+  "subject": "maths",
+  "topic": "number-system",
+  "level": "medium",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Number system, HCF and LCM practice set 2",
+    "hi": "संख्या पद्धति, HCF और LCM अभ्यास सेट 2"
+  },
+  "topicName": {
+    "en": "number system, HCF and LCM",
+    "hi": "संख्या पद्धति, HCF और LCM"
+  },
+  "intro": {
+    "en": [
+      "HCF is the largest number that divides all the given numbers; LCM is the smallest number that all of them divide. For two numbers, HCF × LCM = the product of the numbers. \"Same remainder\" questions use LCM plus the remainder, or the HCF of the numbers minus the remainder."
+    ],
+    "hi": [
+      "HCF वह सबसे बड़ी संख्या है जो सभी दी गई संख्याओं को पूरा बाँटे; LCM वह सबसे छोटी संख्या है जिसे सभी संख्याएँ पूरा बाँटें। दो संख्याओं के लिए HCF × LCM = संख्याओं का गुणनफल। \"एक ही शेषफल\" वाले प्रश्नों में LCM में शेषफल जोड़ते हैं, या संख्याओं में से शेषफल घटाकर HCF निकालते हैं।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "ns-hcf2-01",
+      "q": {
+        "en": "What is the HCF of 36 and 84?",
+        "hi": "36 और 84 का HCF क्या है?"
+      },
+      "options": {
+        "en": [
+          "6",
+          "12",
+          "18",
+          "24"
+        ],
+        "hi": [
+          "6",
+          "12",
+          "18",
+          "24"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "36 = 2 × 2 × 3 × 3 and 84 = 2 × 2 × 3 × 7.\nCommon part = 2 × 2 × 3 = 12.",
+        "hi": "36 = 2 × 2 × 3 × 3 और 84 = 2 × 2 × 3 × 7।\nउभयनिष्ठ भाग = 2 × 2 × 3 = 12।"
+      },
+      "check": "((a,b)=>{while(b){[a,b]=[b,a%b]}return a})(36,84)"
+    },
+    {
+      "id": "ns-hcf2-02",
+      "q": {
+        "en": "What is the LCM of 12, 18 and 30?",
+        "hi": "12, 18 और 30 का LCM क्या है?"
+      },
+      "options": {
+        "en": [
+          "90",
+          "360",
+          "120",
+          "180"
+        ],
+        "hi": [
+          "90",
+          "360",
+          "120",
+          "180"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Highest powers: 2 × 2, 3 × 3, 5.\nLCM = 4 × 9 × 5 = 180.",
+        "hi": "सबसे बड़ी घातें: 2 × 2, 3 × 3, 5।\nLCM = 4 × 9 × 5 = 180।"
+      },
+      "check": "(l=>l(l(12,18),30))((a,b)=>a*b/((a,b)=>{while(b){[a,b]=[b,a%b]}return a})(a,b))"
+    },
+    {
+      "id": "ns-hcf2-03",
+      "q": {
+        "en": "What is the smallest number that leaves a remainder of 4 when divided by 6, 8 or 12?",
+        "hi": "वह सबसे छोटी संख्या कौन सी है जिसे 6, 8 या 12 से भाग देने पर शेषफल 4 बचे?"
+      },
+      "options": {
+        "en": [
+          "28",
+          "24",
+          "52",
+          "32"
+        ],
+        "hi": [
+          "28",
+          "24",
+          "52",
+          "32"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "LCM of 6, 8 and 12 = 24.\nNumber = 24 + 4 = 28.",
+        "hi": "6, 8 और 12 का LCM = 24।\nसंख्या = 24 + 4 = 28।"
+      },
+      "check": "(l=>l(l(6,8),12))((a,b)=>a*b/((a,b)=>{while(b){[a,b]=[b,a%b]}return a})(a,b))+4"
+    },
+    {
+      "id": "ns-hcf2-04",
+      "q": {
+        "en": "What is the largest number that divides 245 and 1029 leaving a remainder of 5 in each case?",
+        "hi": "वह सबसे बड़ी संख्या कौन सी है जो 245 और 1029 को भाग देने पर हर बार 5 शेष छोड़े?"
+      },
+      "options": {
+        "en": [
+          "8",
+          "32",
+          "16",
+          "12"
+        ],
+        "hi": [
+          "8",
+          "32",
+          "16",
+          "12"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Take away the remainder: 240 and 1024.\nHCF of 240 and 1024 = 16.",
+        "hi": "शेषफल घटाएँ: 240 और 1024।\n240 और 1024 का HCF = 16।"
+      },
+      "check": "((a,b)=>{while(b){[a,b]=[b,a%b]}return a})(245-5,1029-5)"
+    },
+    {
+      "id": "ns-hcf2-05",
+      "q": {
+        "en": "The product of two numbers is 2,160 and their HCF is 12. What is their LCM?",
+        "hi": "दो संख्याओं का गुणनफल 2,160 और उनका HCF 12 है। उनका LCM क्या है?"
+      },
+      "options": {
+        "en": [
+          "160",
+          "216",
+          "180",
+          "120"
+        ],
+        "hi": [
+          "160",
+          "216",
+          "180",
+          "120"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "LCM = product ÷ HCF = 2,160 ÷ 12 = 180.",
+        "hi": "LCM = गुणनफल ÷ HCF = 2,160 ÷ 12 = 180।"
+      },
+      "check": "2160/12"
+    },
+    {
+      "id": "ns-hcf2-06",
+      "q": {
+        "en": "Which of these numbers is divisible by 9?",
+        "hi": "इनमें से कौन सी संख्या 9 से विभाज्य है?"
+      },
+      "options": {
+        "en": [
+          "45,612",
+          "23,456",
+          "31,724",
+          "62,108"
+        ],
+        "hi": [
+          "45,612",
+          "23,456",
+          "31,724",
+          "62,108"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "A number is divisible by 9 when its digit sum is.\n4 + 5 + 6 + 1 + 2 = 18, which 9 divides.",
+        "hi": "किसी संख्या के अंकों का योग 9 से विभाज्य हो, तो संख्या भी 9 से विभाज्य होती है।\n4 + 5 + 6 + 1 + 2 = 18, जो 9 से विभाज्य है।"
+      },
+      "check": "[23456,45612,31724,62108].find(n=>n%9===0)"
+    },
+    {
+      "id": "ns-hcf2-07",
+      "q": {
+        "en": "What is the unit digit of 7 raised to the power 23?",
+        "hi": "7 की घात 23 का इकाई अंक क्या है?"
+      },
+      "options": {
+        "en": [
+          "7",
+          "9",
+          "1",
+          "3"
+        ],
+        "hi": [
+          "7",
+          "9",
+          "1",
+          "3"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Unit digits of powers of 7 repeat: 7, 9, 3, 1.\n23 ÷ 4 leaves 3, so the unit digit is the third one, 3.",
+        "hi": "7 की घातों के इकाई अंक दोहराते हैं: 7, 9, 3, 1।\n23 ÷ 4 का शेषफल 3 है, तो इकाई अंक तीसरा, यानी 3 है।"
+      },
+      "check": "Number(String(7n**23n).slice(-1))"
+    },
+    {
+      "id": "ns-hcf2-08",
+      "q": {
+        "en": "What is the sum of the first 20 natural numbers?",
+        "hi": "पहली 20 प्राकृत संख्याओं का योग क्या है?"
+      },
+      "options": {
+        "en": [
+          "200",
+          "210",
+          "220",
+          "190"
+        ],
+        "hi": [
+          "200",
+          "210",
+          "220",
+          "190"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Sum = n(n + 1) ÷ 2 = 20 × 21 ÷ 2 = 210.",
+        "hi": "योग = n(n + 1) ÷ 2 = 20 × 21 ÷ 2 = 210।"
+      },
+      "check": "20*21/2"
+    },
+    {
+      "id": "ns-hcf2-09",
+      "q": {
+        "en": "How many factors does 72 have?",
+        "hi": "72 के कितने गुणनखंड हैं?"
+      },
+      "options": {
+        "en": [
+          "12",
+          "10",
+          "8",
+          "14"
+        ],
+        "hi": [
+          "12",
+          "10",
+          "8",
+          "14"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "72 = 2³ × 3².\nNumber of factors = (3 + 1) × (2 + 1) = 12.",
+        "hi": "72 = 2³ × 3²।\nगुणनखंडों की संख्या = (3 + 1) × (2 + 1) = 12।"
+      },
+      "check": "[...Array(72).keys()].filter(i=>72%(i+1)===0).length"
+    },
+    {
+      "id": "ns-hcf2-10",
+      "q": {
+        "en": "What is the remainder when 2 raised to the power 10 is divided by 7?",
+        "hi": "2 की घात 10 को 7 से भाग देने पर शेषफल क्या है?"
+      },
+      "options": {
+        "en": [
+          "1",
+          "3",
+          "2",
+          "4"
+        ],
+        "hi": [
+          "1",
+          "3",
+          "2",
+          "4"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "2 to the power 10 = 1,024.\n1,024 = 7 × 146 + 2, so the remainder is 2.",
+        "hi": "2 की घात 10 = 1,024।\n1,024 = 7 × 146 + 2, तो शेषफल 2 है।"
+      },
+      "check": "2**10%7"
+    }
+  ]
+}

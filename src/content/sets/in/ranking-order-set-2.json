@@ -1,0 +1,302 @@
+{
+  "slug": "ranking-order-set-2",
+  "subject": "reasoning",
+  "topic": "ranking-order",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Ranking and order practice set 2",
+    "hi": "क्रम और रैंकिंग अभ्यास सेट 2"
+  },
+  "topicName": {
+    "en": "ranking and order",
+    "hi": "क्रम और रैंकिंग"
+  },
+  "intro": {
+    "en": [
+      "Total = rank from the left + rank from the right − 1. Rank from one end = total − rank from the other end + 1. People between two ranks = bigger rank − smaller rank − 1 (both counted from the same end)."
+    ],
+    "hi": [
+      "कुल = बाएँ से स्थान + दाएँ से स्थान − 1। एक सिरे से स्थान = कुल − दूसरे सिरे से स्थान + 1। दो स्थानों के बीच लोग = बड़ा स्थान − छोटा स्थान − 1 (दोनों एक ही सिरे से गिने हुए)।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "ro2-01",
+      "q": {
+        "en": "In a row of 30 children, Meena is 11th from the left. What is her place from the right?",
+        "hi": "30 बच्चों की पंक्ति में मीना बाएँ से 11वें स्थान पर है। दाएँ से उसका स्थान क्या है?"
+      },
+      "options": {
+        "en": [
+          "19",
+          "20",
+          "21",
+          "18"
+        ],
+        "hi": [
+          "19",
+          "20",
+          "21",
+          "18"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "From the right = 30 − 11 + 1 = 20.",
+        "hi": "दाएँ से = 30 − 11 + 1 = 20।"
+      },
+      "check": "30-11+1"
+    },
+    {
+      "id": "ro2-02",
+      "q": {
+        "en": "Arjun is 9th from the top and 16th from the bottom in his class. How many students are in the class?",
+        "hi": "अर्जुन अपनी कक्षा में ऊपर से 9वें और नीचे से 16वें स्थान पर है। कक्षा में कितने छात्र हैं?"
+      },
+      "options": {
+        "en": [
+          "25",
+          "23",
+          "26",
+          "24"
+        ],
+        "hi": [
+          "25",
+          "23",
+          "26",
+          "24"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Total = 9 + 16 − 1 = 24.",
+        "hi": "कुल = 9 + 16 − 1 = 24।"
+      },
+      "check": "9+16-1"
+    },
+    {
+      "id": "ro2-03",
+      "q": {
+        "en": "In a row of 40 people, A is 12th from the left and B is 15th from the right. How many people are between A and B?",
+        "hi": "40 लोगों की पंक्ति में A बाएँ से 12वें और B दाएँ से 15वें स्थान पर है। A और B के बीच कितने लोग हैं?"
+      },
+      "options": {
+        "en": [
+          "13",
+          "14",
+          "12",
+          "15"
+        ],
+        "hi": [
+          "13",
+          "14",
+          "12",
+          "15"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "B from the left = 40 − 15 + 1 = 26.\nBetween = 26 − 12 − 1 = 13.",
+        "hi": "B बाएँ से = 40 − 15 + 1 = 26।\nबीच में = 26 − 12 − 1 = 13।"
+      },
+      "check": "(40-15+1)-12-1"
+    },
+    {
+      "id": "ro2-04",
+      "q": {
+        "en": "P is taller than Q. R is shorter than Q but taller than S. T is the tallest of all. Who is the shortest?",
+        "hi": "P, Q से लंबा है। R, Q से छोटा है पर S से लंबा है। T सबसे लंबा है। सबसे छोटा कौन है?"
+      },
+      "options": {
+        "en": [
+          "R",
+          "Q",
+          "S",
+          "Cannot be found"
+        ],
+        "hi": [
+          "R",
+          "Q",
+          "S",
+          "पता नहीं चल सकता"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Order from tallest: T, P, Q, R, S.\nS is the shortest.",
+        "hi": "सबसे लंबे से क्रम: T, P, Q, R, S।\nS सबसे छोटा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Chain: T is tallest; P > Q; Q > R > S, so T > P > Q > R > S and S is shortest."
+    },
+    {
+      "id": "ro2-05",
+      "q": {
+        "en": "In a class of 45 students, Neha's rank is 8th from the top. What is her rank from the bottom?",
+        "hi": "45 छात्रों की कक्षा में नेहा का स्थान ऊपर से 8वाँ है। नीचे से उसका स्थान क्या है?"
+      },
+      "options": {
+        "en": [
+          "37",
+          "39",
+          "38",
+          "36"
+        ],
+        "hi": [
+          "37",
+          "39",
+          "38",
+          "36"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "From the bottom = 45 − 8 + 1 = 38.",
+        "hi": "नीचे से = 45 − 8 + 1 = 38।"
+      },
+      "check": "45-8+1"
+    },
+    {
+      "id": "ro2-06",
+      "q": {
+        "en": "In a queue, Sohan is 10th from the front. Mohan is 5 places behind Sohan. What is Mohan's place from the front?",
+        "hi": "एक कतार में सोहन आगे से 10वें स्थान पर है। मोहन, सोहन से 5 स्थान पीछे है। आगे से मोहन का स्थान क्या है?"
+      },
+      "options": {
+        "en": [
+          "15",
+          "14",
+          "16",
+          "5"
+        ],
+        "hi": [
+          "15",
+          "14",
+          "16",
+          "5"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Mohan = 10 + 5 = 15th from the front.",
+        "hi": "मोहन = 10 + 5 = आगे से 15वाँ।"
+      },
+      "check": "10+5"
+    },
+    {
+      "id": "ro2-07",
+      "q": {
+        "en": "In a row, there are 7 people to the left of Gita and 12 people to her right. How many people are in the row?",
+        "hi": "एक पंक्ति में गीता के बाईं ओर 7 और दाईं ओर 12 लोग हैं। पंक्ति में कितने लोग हैं?"
+      },
+      "options": {
+        "en": [
+          "19",
+          "21",
+          "18",
+          "20"
+        ],
+        "hi": [
+          "19",
+          "21",
+          "18",
+          "20"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Count Gita too: 7 + 12 + 1 = 20.",
+        "hi": "गीता को भी गिनें: 7 + 12 + 1 = 20।"
+      },
+      "check": "7+12+1"
+    },
+    {
+      "id": "ro2-08",
+      "q": {
+        "en": "In a row, Ali is 10th from the left and Raj is 8th from the right. When they swap places, Ali becomes 15th from the left. How many people are in the row?",
+        "hi": "एक पंक्ति में अली बाएँ से 10वें और राज दाएँ से 8वें स्थान पर है। स्थान बदलने पर अली बाएँ से 15वें स्थान पर आ जाता है। पंक्ति में कितने लोग हैं?"
+      },
+      "options": {
+        "en": [
+          "21",
+          "22",
+          "23",
+          "25"
+        ],
+        "hi": [
+          "21",
+          "22",
+          "23",
+          "25"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "After the swap, Ali is in Raj's place: 15th from the left and 8th from the right.\nTotal = 15 + 8 − 1 = 22.",
+        "hi": "स्थान बदलने के बाद अली राज के स्थान पर है: बाएँ से 15वाँ और दाएँ से 8वाँ।\nकुल = 15 + 8 − 1 = 22।"
+      },
+      "check": "15+8-1"
+    },
+    {
+      "id": "ro2-09",
+      "q": {
+        "en": "Asha scored more than Bina but less than Charu. Deepa scored the most. Esha scored less than Bina but more than Farah. Who is 3rd from the top?",
+        "hi": "आशा के अंक बीना से अधिक पर चारु से कम हैं। दीपा के अंक सबसे अधिक हैं। ईशा के अंक बीना से कम पर फ़राह से अधिक हैं। ऊपर से स्थान 3 पर कौन है?"
+      },
+      "options": {
+        "en": [
+          "Asha",
+          "Charu",
+          "Bina",
+          "Deepa"
+        ],
+        "hi": [
+          "आशा",
+          "चारु",
+          "बीना",
+          "दीपा"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Order from the top: Deepa, Charu, Asha, Bina, Esha, Farah.\nAsha is 3rd.",
+        "hi": "ऊपर से क्रम: दीपा, चारु, आशा, बीना, ईशा, फ़राह।\nआशा तीसरे स्थान पर है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Deepa is top; Charu > Asha > Bina > Esha > Farah, so the order is Deepa, Charu, Asha, Bina, Esha, Farah and Asha is 3rd."
+    },
+    {
+      "id": "ro2-10",
+      "q": {
+        "en": "In a row of 50 children, Vikas is 20th from the right end. What is his place from the left end?",
+        "hi": "50 बच्चों की पंक्ति में विकास दाएँ सिरे से 20वें स्थान पर है। बाएँ सिरे से उसका स्थान क्या है?"
+      },
+      "options": {
+        "en": [
+          "30",
+          "29",
+          "31",
+          "32"
+        ],
+        "hi": [
+          "30",
+          "29",
+          "31",
+          "32"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "From the left = 50 − 20 + 1 = 31.",
+        "hi": "बाएँ से = 50 − 20 + 1 = 31।"
+      },
+      "check": "50-20+1"
+    }
+  ]
+}

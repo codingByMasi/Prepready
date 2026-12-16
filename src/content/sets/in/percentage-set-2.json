@@ -1,0 +1,300 @@
+{
+  "slug": "percentage-set-2",
+  "subject": "maths",
+  "topic": "percentage",
+  "level": "medium",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Percentage practice set 2",
+    "hi": "प्रतिशत अभ्यास सेट 2"
+  },
+  "topicName": {
+    "en": "percentage",
+    "hi": "प्रतिशत"
+  },
+  "intro": {
+    "en": [
+      "This set mixes direct questions with exam favourites: a price rise, results of an exam, votes and successive discounts. Write the base value first, then apply each change to the new value."
+    ],
+    "hi": [
+      "इस सेट में सीधे प्रश्नों के साथ परीक्षा में बार-बार आने वाले प्रश्न हैं: दाम बढ़ना, परीक्षा के परिणाम, वोट और लगातार छूट। पहले आधार मान लिखें, फिर हर बदलाव नए मान पर लगाएँ।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "pct2-01",
+      "q": {
+        "en": "What is 15% of 640?",
+        "hi": "640 का 15% कितना है?"
+      },
+      "options": {
+        "en": [
+          "86",
+          "96",
+          "106",
+          "112"
+        ],
+        "hi": [
+          "86",
+          "96",
+          "106",
+          "112"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "10% of 640 = 64 and 5% = 32.\n64 + 32 = 96.",
+        "hi": "640 का 10% = 64 और 5% = 32।\n64 + 32 = 96।"
+      },
+      "check": "640*15/100"
+    },
+    {
+      "id": "pct2-02",
+      "q": {
+        "en": "A number increased by 20% becomes 540. What is the number?",
+        "hi": "कोई संख्या 20% बढ़ाने पर 540 हो जाती है। संख्या कितनी है?"
+      },
+      "options": {
+        "en": [
+          "432",
+          "420",
+          "480",
+          "450"
+        ],
+        "hi": [
+          "432",
+          "420",
+          "480",
+          "450"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Number × 120/100 = 540.\nNumber = 540 × 100 ÷ 120 = 450.",
+        "hi": "संख्या × 120/100 = 540।\nसंख्या = 540 × 100 ÷ 120 = 450।"
+      },
+      "check": "540*100/120"
+    },
+    {
+      "id": "pct2-03",
+      "q": {
+        "en": "A salary of ₹ 25,000 is cut by 12%. What is the new salary?",
+        "hi": "₹ 25,000 के वेतन में 12% की कटौती होती है। नया वेतन कितना है?"
+      },
+      "options": {
+        "en": [
+          "₹ 22,000",
+          "₹ 21,000",
+          "₹ 22,500",
+          "₹ 23,000"
+        ],
+        "hi": [
+          "₹ 22,000",
+          "₹ 21,000",
+          "₹ 22,500",
+          "₹ 23,000"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "New salary = 25,000 × 88/100 = 22,000.",
+        "hi": "नया वेतन = 25,000 × 88/100 = 22,000।"
+      },
+      "check": "25000*88/100"
+    },
+    {
+      "id": "pct2-04",
+      "q": {
+        "en": "72 is what percent of 480?",
+        "hi": "72, 480 का कितना प्रतिशत है?"
+      },
+      "options": {
+        "en": [
+          "12%",
+          "18%",
+          "15%",
+          "20%"
+        ],
+        "hi": [
+          "12%",
+          "18%",
+          "15%",
+          "20%"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "72 ÷ 480 × 100 = 15%.",
+        "hi": "72 ÷ 480 × 100 = 15%।"
+      },
+      "check": "72*100/480"
+    },
+    {
+      "id": "pct2-05",
+      "q": {
+        "en": "The price of sugar goes up by 25%. By what percent must a family cut its use so that its spending stays the same?",
+        "hi": "चीनी का दाम 25% बढ़ जाता है। खर्च वही रखने के लिए परिवार को उपयोग कितने प्रतिशत घटाना होगा?"
+      },
+      "options": {
+        "en": [
+          "25%",
+          "15%",
+          "20%",
+          "22.5%"
+        ],
+        "hi": [
+          "25%",
+          "15%",
+          "20%",
+          "22.5%"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Cut = rise ÷ (100 + rise) × 100.\n25 ÷ 125 × 100 = 20%.",
+        "hi": "कमी = बढ़ोतरी ÷ (100 + बढ़ोतरी) × 100।\n25 ÷ 125 × 100 = 20%।"
+      },
+      "check": "25*100/125"
+    },
+    {
+      "id": "pct2-06",
+      "q": {
+        "en": "A town has 20,000 people and grows by 10% every year. How many people will it have after 2 years?",
+        "hi": "एक कस्बे की जनसंख्या 20,000 है और हर साल 10% बढ़ती है। 2 साल बाद जनसंख्या कितनी होगी?"
+      },
+      "options": {
+        "en": [
+          "24,200",
+          "24,000",
+          "24,400",
+          "22,000"
+        ],
+        "hi": [
+          "24,200",
+          "24,000",
+          "24,400",
+          "22,000"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "After 1 year: 20,000 × 1.1 = 22,000.\nAfter 2 years: 22,000 × 1.1 = 24,200.",
+        "hi": "1 साल बाद: 20,000 × 1.1 = 22,000।\n2 साल बाद: 22,000 × 1.1 = 24,200।"
+      },
+      "check": "20000*110/100*110/100"
+    },
+    {
+      "id": "pct2-07",
+      "q": {
+        "en": "In an exam, 40% failed in maths, 30% failed in English and 15% failed in both. What percent passed in both?",
+        "hi": "एक परीक्षा में 40% गणित में, 30% अंग्रेज़ी में और 15% दोनों में फ़ेल हुए। कितने प्रतिशत दोनों में पास हुए?"
+      },
+      "options": {
+        "en": [
+          "55%",
+          "35%",
+          "30%",
+          "45%"
+        ],
+        "hi": [
+          "55%",
+          "35%",
+          "30%",
+          "45%"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Failed in at least one = 40 + 30 − 15 = 55%.\nPassed in both = 100 − 55 = 45%.",
+        "hi": "कम से कम एक में फ़ेल = 40 + 30 − 15 = 55%।\nदोनों में पास = 100 − 55 = 45%।"
+      },
+      "check": "100-(40+30-15)"
+    },
+    {
+      "id": "pct2-08",
+      "q": {
+        "en": "A's income is 20% less than B's. By what percent is B's income more than A's?",
+        "hi": "A की आय B से 20% कम है। B की आय A से कितने प्रतिशत अधिक है?"
+      },
+      "options": {
+        "en": [
+          "20%",
+          "25%",
+          "30%",
+          "15%"
+        ],
+        "hi": [
+          "20%",
+          "25%",
+          "30%",
+          "15%"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Take B = 100, so A = 80.\nB is 20 more than 80: 20 ÷ 80 × 100 = 25%.",
+        "hi": "B = 100 मानें, तो A = 80।\nB, 80 से 20 अधिक है: 20 ÷ 80 × 100 = 25%।"
+      },
+      "check": "20*100/80"
+    },
+    {
+      "id": "pct2-09",
+      "q": {
+        "en": "In an election between two candidates, one got 55% of 1,200 votes. By how many votes did the winner win?",
+        "hi": "दो उम्मीदवारों के चुनाव में एक को 1,200 वोटों में से 55% मिले। जीतने वाला कितने वोटों से जीता?"
+      },
+      "options": {
+        "en": [
+          "120",
+          "60",
+          "660",
+          "240"
+        ],
+        "hi": [
+          "120",
+          "60",
+          "660",
+          "240"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The loser got 45%. The gap is 55% − 45% = 10%.\n10% of 1,200 = 120.",
+        "hi": "हारने वाले को 45% मिले। अंतर 55% − 45% = 10% है।\n1,200 का 10% = 120।"
+      },
+      "check": "1200*(55-45)/100"
+    },
+    {
+      "id": "pct2-10",
+      "q": {
+        "en": "Two discounts of 10% and 20%, one after the other, are equal to a single discount of:",
+        "hi": "10% और 20% की दो लगातार छूट किस एक छूट के बराबर हैं?"
+      },
+      "options": {
+        "en": [
+          "30%",
+          "25%",
+          "28%",
+          "32%"
+        ],
+        "hi": [
+          "30%",
+          "25%",
+          "28%",
+          "32%"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Price 100 → after 10%: 90 → after 20%: 72.\nSingle discount = 100 − 72 = 28%.",
+        "hi": "दाम 100 → 10% के बाद: 90 → 20% के बाद: 72।\nएक छूट = 100 − 72 = 28%।"
+      },
+      "check": "100-100*90/100*80/100"
+    }
+  ]
+}

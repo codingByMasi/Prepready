@@ -1,0 +1,310 @@
+{
+  "slug": "physics-basics-set-2",
+  "subject": "science",
+  "topic": "physics",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "General science: physics set 2",
+    "hi": "सामान्य विज्ञान: भौतिकी सेट 2"
+  },
+  "topicName": {
+    "en": "physics",
+    "hi": "भौतिकी"
+  },
+  "intro": {
+    "en": [
+      "These questions follow the NCERT Class 10 Science chapter on magnetic effects of electric current, including wiring in our homes. Each answer was checked against the NCERT chapter."
+    ],
+    "hi": [
+      "ये प्रश्न NCERT कक्षा 10 विज्ञान के अध्याय विद्युत धारा के चुंबकीय प्रभाव पर आधारित हैं, जिसमें घरों की वायरिंग भी है। हर उत्तर NCERT अध्याय से जाँचा गया है।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "phy2-01",
+      "q": {
+        "en": "What is the frequency of the AC power supplied to homes in India?",
+        "hi": "भारत में घरों को मिलने वाली AC बिजली की आवृत्ति कितनी है?"
+      },
+      "options": {
+        "en": [
+          "60 Hz",
+          "50 Hz",
+          "220 Hz",
+          "100 Hz"
+        ],
+        "hi": [
+          "60 Hz",
+          "50 Hz",
+          "220 Hz",
+          "100 Hz"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Homes in India get AC power of 220 V at a frequency of 50 Hz.",
+        "hi": "भारत में घरों को 220 V और 50 Hz आवृत्ति की AC बिजली मिलती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 12 Magnetic Effects of Electric Current (ncert.nic.in/textbook/pdf/jesc112.pdf, read 17 Dec 2026): 'In our houses we receive AC electric power of 220 V with a frequency of 50 Hz.'"
+    },
+    {
+      "id": "phy2-02",
+      "q": {
+        "en": "What is the voltage of the AC power supplied to homes in India?",
+        "hi": "भारत में घरों को मिलने वाली AC बिजली का वोल्टेज कितना है?"
+      },
+      "options": {
+        "en": [
+          "110 V",
+          "50 V",
+          "440 V",
+          "220 V"
+        ],
+        "hi": [
+          "110 V",
+          "50 V",
+          "440 V",
+          "220 V"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The home supply in India is 220 V, 50 Hz.",
+        "hi": "भारत में घरेलू आपूर्ति 220 V, 50 Hz है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 12 Magnetic Effects of Electric Current (ncert.nic.in/textbook/pdf/jesc112.pdf, read 17 Dec 2026): 'In our houses we receive AC electric power of 220 V with a frequency of 50 Hz.'"
+    },
+    {
+      "id": "phy2-03",
+      "q": {
+        "en": "In house wiring, the earth wire usually has insulation of which colour?",
+        "hi": "घर की वायरिंग में अर्थ (भू-संपर्क) तार पर प्रायः किस रंग का आवरण होता है?"
+      },
+      "options": {
+        "en": [
+          "Green",
+          "Red",
+          "Black",
+          "Blue"
+        ],
+        "hi": [
+          "हरा",
+          "लाल",
+          "काला",
+          "नीला"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Earth wire: green. Live wire: red. Neutral wire: black.",
+        "hi": "अर्थ तार: हरा। विद्युन्मय (लाइव) तार: लाल। उदासीन (न्यूट्रल) तार: काला।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 12 Magnetic Effects of Electric Current (ncert.nic.in/textbook/pdf/jesc112.pdf, read 17 Dec 2026): 'The earth wire, which has insulation of green colour'"
+    },
+    {
+      "id": "phy2-04",
+      "q": {
+        "en": "In house wiring, which wire usually has red insulation?",
+        "hi": "घर की वायरिंग में प्रायः किस तार पर लाल आवरण होता है?"
+      },
+      "options": {
+        "en": [
+          "Neutral wire",
+          "Earth wire",
+          "Live wire",
+          "Fuse wire"
+        ],
+        "hi": [
+          "उदासीन (न्यूट्रल) तार",
+          "अर्थ तार",
+          "विद्युन्मय (लाइव) तार",
+          "फ़्यूज़ तार"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The live wire has red insulation, the neutral wire black and the earth wire green.",
+        "hi": "विद्युन्मय (लाइव) तार पर लाल, उदासीन तार पर काला और अर्थ तार पर हरा आवरण होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 12 Magnetic Effects of Electric Current (ncert.nic.in/textbook/pdf/jesc112.pdf, read 17 Dec 2026): 'usually with red insulation cover, is called live wire'"
+    },
+    {
+      "id": "phy2-05",
+      "q": {
+        "en": "Who found in 1820 that a compass needle moves when an electric current flows in a nearby wire?",
+        "hi": "किसने 1820 में पाया कि पास के तार में विद्युत धारा बहने पर दिक्सूचक की सुई हिलती है?"
+      },
+      "options": {
+        "en": [
+          "Isaac Newton",
+          "Michael Faraday",
+          "Hans Christian Oersted",
+          "Georg Ohm"
+        ],
+        "hi": [
+          "आइज़क न्यूटन",
+          "माइकल फ़ैराडे",
+          "हैंस क्रिश्चियन ओर्स्टेड",
+          "जॉर्ज ओम"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Oersted discovered this by accident in 1820. It showed that electricity and magnetism are linked.",
+        "hi": "ओर्स्टेड ने 1820 में यह संयोग से खोजा। इससे पता चला कि बिजली और चुंबकत्व आपस में जुड़े हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 12 Magnetic Effects of Electric Current (ncert.nic.in/textbook/pdf/jesc112.pdf, read 17 Dec 2026): Box on Hans Christian Oersted: 'In 1820 he accidentally discovered that a compass needle got deflected' when current passed through a nearby wire."
+    },
+    {
+      "id": "phy2-06",
+      "q": {
+        "en": "Outside a bar magnet, magnetic field lines go:",
+        "hi": "छड़ चुंबक के बाहर चुंबकीय क्षेत्र रेखाएँ किस ओर जाती हैं?"
+      },
+      "options": {
+        "en": [
+          "From the north pole to the south pole",
+          "From the south pole to the north pole",
+          "Only around the middle",
+          "In straight lines away from both poles"
+        ],
+        "hi": [
+          "उत्तरी ध्रुव से दक्षिणी ध्रुव की ओर",
+          "दक्षिणी ध्रुव से उत्तरी ध्रुव की ओर",
+          "केवल बीच के चारों ओर",
+          "दोनों ध्रुवों से दूर सीधी रेखाओं में"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "By convention, field lines come out of the north pole and go into the south pole. No two field lines cross.",
+        "hi": "परंपरा के अनुसार क्षेत्र रेखाएँ उत्तरी ध्रुव से निकलती हैं और दक्षिणी ध्रुव में जाती हैं। कोई दो क्षेत्र रेखाएँ एक-दूसरे को नहीं काटतीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 12 Magnetic Effects of Electric Current (ncert.nic.in/textbook/pdf/jesc112.pdf, read 17 Dec 2026): 'the field lines emerge from north pole and merge at the south pole.'"
+    },
+    {
+      "id": "phy2-07",
+      "q": {
+        "en": "A coil of many turns of insulated copper wire wound closely in the shape of a cylinder is called a:",
+        "hi": "बेलन के आकार में पास-पास लपेटे गए विद्युतरोधी ताँबे के तार के अनेक फेरों वाली कुंडली को क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Fuse",
+          "Resistor",
+          "Prism",
+          "Solenoid"
+        ],
+        "hi": [
+          "फ़्यूज़",
+          "प्रतिरोधक",
+          "प्रिज़्म",
+          "परिनालिका (सोलेनॉइड)"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Such a coil is a solenoid. With a soft iron core inside, it becomes an electromagnet.",
+        "hi": "ऐसी कुंडली परिनालिका (सोलेनॉइड) है। अंदर नरम लोहे की छड़ रखने पर यह विद्युत चुंबक बन जाती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 12 Magnetic Effects of Electric Current (ncert.nic.in/textbook/pdf/jesc112.pdf, read 17 Dec 2026): 'A coil of many circular turns of insulated copper wire wrapped closely in the shape of a cylinder is called a solenoid.'"
+    },
+    {
+      "id": "phy2-08",
+      "q": {
+        "en": "Which rule gives the direction of the force on a current-carrying wire in a magnetic field?",
+        "hi": "चुंबकीय क्षेत्र में धारावाही तार पर लगने वाले बल की दिशा कौन सा नियम बताता है?"
+      },
+      "options": {
+        "en": [
+          "Right-hand thumb rule",
+          "Fleming's left-hand rule",
+          "Ohm's law",
+          "Law of reflection"
+        ],
+        "hi": [
+          "दक्षिण-हस्त अंगुष्ठ नियम",
+          "फ़्लेमिंग का वामहस्त नियम",
+          "ओम का नियम",
+          "परावर्तन का नियम"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Fleming's left-hand rule gives the direction of the force on the wire.",
+        "hi": "फ़्लेमिंग का वामहस्त नियम तार पर लगने वाले बल की दिशा बताता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 12 Magnetic Effects of Electric Current (ncert.nic.in/textbook/pdf/jesc112.pdf, read 17 Dec 2026): the direction of the force on the conductor is given by a rule 'called Fleming's left-hand rule.'"
+    },
+    {
+      "id": "phy2-09",
+      "q": {
+        "en": "Which device does NCERT call the most important safety device in a home circuit?",
+        "hi": "NCERT के अनुसार घरेलू परिपथ में सबसे महत्वपूर्ण सुरक्षा युक्ति कौन सी है?"
+      },
+      "options": {
+        "en": [
+          "Fuse",
+          "Switch",
+          "Bulb",
+          "Ammeter"
+        ],
+        "hi": [
+          "फ़्यूज़",
+          "स्विच",
+          "बल्ब",
+          "ऐमीटर"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "A fuse melts and breaks the circuit when too much current flows, protecting the wiring and appliances.",
+        "hi": "बहुत अधिक धारा बहने पर फ़्यूज़ पिघलकर परिपथ तोड़ देता है और वायरिंग व उपकरणों को बचाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 12 Magnetic Effects of Electric Current (ncert.nic.in/textbook/pdf/jesc112.pdf, read 17 Dec 2026): 'Fuse is the most important safety device'"
+    },
+    {
+      "id": "phy2-10",
+      "q": {
+        "en": "What is it called when the live wire and the neutral wire touch each other directly?",
+        "hi": "जब विद्युन्मय (लाइव) तार और उदासीन (न्यूट्रल) तार सीधे एक-दूसरे को छू लेते हैं, तो इसे क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Earthing",
+          "Magnetic induction",
+          "Short-circuiting",
+          "Refraction"
+        ],
+        "hi": [
+          "भू-संपर्कण (अर्थिंग)",
+          "चुंबकीय प्रेरण",
+          "लघुपथन (शॉर्ट सर्किट)",
+          "अपवर्तन"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Direct contact of live and neutral wires is a short-circuit. The current jumps very high.",
+        "hi": "लाइव और न्यूट्रल तार का सीधा संपर्क लघुपथन (शॉर्ट सर्किट) है। धारा बहुत बढ़ जाती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 12 Magnetic Effects of Electric Current (ncert.nic.in/textbook/pdf/jesc112.pdf, read 17 Dec 2026): 'Overloading can occur when the live wire and the neutral wire come into direct contact.' ... 'This is called short-circuiting.'"
+    }
+  ]
+}

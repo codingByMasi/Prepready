@@ -1,0 +1,310 @@
+{
+  "slug": "indian-polity-set-2",
+  "subject": "awareness",
+  "topic": "polity",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "General awareness: Indian polity set 2",
+    "hi": "सामान्य जागरूकता: भारतीय राजव्यवस्था सेट 2"
+  },
+  "topicName": {
+    "en": "Indian polity",
+    "hi": "भारतीय राजव्यवस्था"
+  },
+  "intro": {
+    "en": [
+      "These questions cover the President, Parliament and the Supreme Court. Each answer was checked against the NCERT Class 11 book Indian Constitution at Work."
+    ],
+    "hi": [
+      "ये प्रश्न राष्ट्रपति, संसद और सर्वोच्च न्यायालय पर हैं। हर उत्तर NCERT कक्षा 11 की पुस्तक भारत का संविधान: सिद्धांत और व्यवहार से जाँचा गया है।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "pol2-01",
+      "q": {
+        "en": "Who elects the President of India?",
+        "hi": "भारत के राष्ट्रपति का चुनाव कौन करता है?"
+      },
+      "options": {
+        "en": [
+          "All voters directly",
+          "Elected MPs and MLAs",
+          "Members of the Lok Sabha only",
+          "The Supreme Court"
+        ],
+        "hi": [
+          "सभी मतदाता सीधे",
+          "निर्वाचित सांसद और विधायक",
+          "केवल लोकसभा के सदस्य",
+          "सर्वोच्च न्यायालय"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The President is elected indirectly, by the elected members of Parliament and of the state Legislative Assemblies.",
+        "hi": "राष्ट्रपति का चुनाव अप्रत्यक्ष होता है, संसद और राज्य विधानसभाओं के निर्वाचित सदस्य करते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Political Science, Indian Constitution at Work, ch. 4 Executive (ncert.nic.in/textbook/pdf/keps204.pdf, read 17 Dec 2026): 'the president is elected not by the ordinary citizens but by the elected MLAs and MPs.'"
+    },
+    {
+      "id": "pol2-02",
+      "q": {
+        "en": "What is the only ground on which the President can be impeached?",
+        "hi": "राष्ट्रपति पर महाभियोग किस एकमात्र आधार पर लगाया जा सकता है?"
+      },
+      "options": {
+        "en": [
+          "Losing a by-election",
+          "Old age",
+          "Leaving a political party",
+          "Violation of the Constitution"
+        ],
+        "hi": [
+          "उपचुनाव हारना",
+          "अधिक आयु",
+          "राजनीतिक दल छोड़ना",
+          "संविधान का उल्लंघन"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Parliament can remove the President through impeachment, and the only ground is violation of the Constitution.",
+        "hi": "संसद महाभियोग द्वारा राष्ट्रपति को हटा सकती है, और इसका एकमात्र आधार संविधान का उल्लंघन है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Political Science, Indian Constitution at Work, ch. 4 Executive (ncert.nic.in/textbook/pdf/keps204.pdf, read 17 Dec 2026): 'The only ground for impeachment is violation of the Constitution.'"
+    },
+    {
+      "id": "pol2-03",
+      "q": {
+        "en": "The Council of Ministers cannot be larger than what share of the members of the Lok Sabha?",
+        "hi": "मंत्रिपरिषद का आकार लोकसभा के सदस्यों के कितने भाग से अधिक नहीं हो सकता?"
+      },
+      "options": {
+        "en": [
+          "15 per cent",
+          "10 per cent",
+          "20 per cent",
+          "33 per cent"
+        ],
+        "hi": [
+          "15 प्रतिशत",
+          "10 प्रतिशत",
+          "20 प्रतिशत",
+          "33 प्रतिशत"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "After the 91st amendment, the Council of Ministers may not exceed 15 per cent of the total members of the Lok Sabha.",
+        "hi": "91वें संशोधन के बाद मंत्रिपरिषद लोकसभा के कुल सदस्यों के 15 प्रतिशत से अधिक नहीं हो सकती।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Political Science, Indian Constitution at Work, ch. 4 Executive (ncert.nic.in/textbook/pdf/keps204.pdf, read 17 Dec 2026): 91st Amendment: 'the Council of Ministers shall not exceed 15 percent of total number of members of the House of the People'"
+    },
+    {
+      "id": "pol2-04",
+      "q": {
+        "en": "For how many years is a member of the Rajya Sabha elected?",
+        "hi": "राज्यसभा का सदस्य कितने वर्षों के लिए चुना जाता है?"
+      },
+      "options": {
+        "en": [
+          "5 years",
+          "4 years",
+          "6 years",
+          "2 years"
+        ],
+        "hi": [
+          "5 वर्ष",
+          "4 वर्ष",
+          "6 वर्ष",
+          "2 वर्ष"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Rajya Sabha members are elected for 6 years. Lok Sabha members are elected for 5 years.",
+        "hi": "राज्यसभा के सदस्य 6 वर्ष के लिए चुने जाते हैं। लोकसभा के सदस्य 5 वर्ष के लिए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Political Science, Indian Constitution at Work, ch. 5 Legislature (ncert.nic.in/textbook/pdf/keps205.pdf, read 17 Dec 2026): 'Members of the Rajya Sabha are elected for a term of six years.'"
+    },
+    {
+      "id": "pol2-05",
+      "q": {
+        "en": "How many members of the Rajya Sabha are nominated by the President?",
+        "hi": "राज्यसभा के कितने सदस्य राष्ट्रपति द्वारा मनोनीत किए जाते हैं?"
+      },
+      "options": {
+        "en": [
+          "2",
+          "10",
+          "12",
+          "14"
+        ],
+        "hi": [
+          "2",
+          "10",
+          "12",
+          "14"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Apart from the elected members, the President nominates 12 members to the Rajya Sabha.",
+        "hi": "निर्वाचित सदस्यों के अलावा राष्ट्रपति राज्यसभा में 12 सदस्य मनोनीत करते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Political Science, Indian Constitution at Work, ch. 5 Legislature (ncert.nic.in/textbook/pdf/keps205.pdf, read 17 Dec 2026): 'Apart from the elected members, Rajya Sabha also has twelve nominated members.' 'The President nominates these members.'"
+    },
+    {
+      "id": "pol2-06",
+      "q": {
+        "en": "Every two years, what part of the Rajya Sabha members finish their term?",
+        "hi": "हर दो वर्ष में राज्यसभा के कितने सदस्यों का कार्यकाल पूरा होता है?"
+      },
+      "options": {
+        "en": [
+          "One-third",
+          "One-half",
+          "All of them",
+          "One-fourth"
+        ],
+        "hi": [
+          "एक-तिहाई",
+          "आधे",
+          "सभी",
+          "एक-चौथाई"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "One-third of the members retire every two years, so the Rajya Sabha is never fully dissolved. It is called the permanent House.",
+        "hi": "हर दो वर्ष में एक-तिहाई सदस्य सेवानिवृत्त होते हैं, इसलिए राज्यसभा कभी पूरी भंग नहीं होती। इसे स्थायी सदन कहते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Political Science, Indian Constitution at Work, ch. 5 Legislature (ncert.nic.in/textbook/pdf/keps205.pdf, read 17 Dec 2026): 'Every two years, one third members of the Rajya Sabha complete their term' and 'it is called the permanent House of the Parliament.'"
+    },
+    {
+      "id": "pol2-07",
+      "q": {
+        "en": "How many Lok Sabha constituencies are there at present?",
+        "hi": "वर्तमान में लोकसभा के कितने निर्वाचन क्षेत्र हैं?"
+      },
+      "options": {
+        "en": [
+          "545",
+          "552",
+          "250",
+          "543"
+        ],
+        "hi": [
+          "545",
+          "552",
+          "250",
+          "543"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "India is divided into 543 Lok Sabha constituencies, each electing one member.",
+        "hi": "भारत 543 लोकसभा निर्वाचन क्षेत्रों में बँटा है, हर क्षेत्र से एक सदस्य चुना जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Political Science, Indian Constitution at Work, ch. 5 Legislature (ncert.nic.in/textbook/pdf/keps205.pdf, read 17 Dec 2026): 'At present there are 543 constituencies.'"
+    },
+    {
+      "id": "pol2-08",
+      "q": {
+        "en": "If the Rajya Sabha takes no action on a Money Bill, after how many days is it taken as passed?",
+        "hi": "यदि राज्यसभा धन विधेयक पर कोई कार्रवाई न करे, तो कितने दिन बाद उसे पारित माना जाता है?"
+      },
+      "options": {
+        "en": [
+          "7 days",
+          "14 days",
+          "30 days",
+          "6 months"
+        ],
+        "hi": [
+          "7 दिन",
+          "14 दिन",
+          "30 दिन",
+          "6 महीने"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "A Money Bill starts only in the Lok Sabha. If the Rajya Sabha does nothing within 14 days, the bill is treated as passed.",
+        "hi": "धन विधेयक केवल लोकसभा में शुरू होता है। यदि राज्यसभा 14 दिन में कुछ न करे, तो विधेयक पारित माना जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Political Science, Indian Constitution at Work, ch. 5 Legislature (ncert.nic.in/textbook/pdf/keps205.pdf, read 17 Dec 2026): 'A money bill can be introduced only in Lok Sabha.' 'If it takes no action within 14 days the bill is deemed to have been passed.'"
+    },
+    {
+      "id": "pol2-09",
+      "q": {
+        "en": "Which constitutional amendment of 1985 brought in the anti-defection law?",
+        "hi": "1985 के किस संविधान संशोधन से दल-बदल विरोधी कानून आया?"
+      },
+      "options": {
+        "en": [
+          "52nd amendment",
+          "42nd amendment",
+          "44th amendment",
+          "73rd amendment"
+        ],
+        "hi": [
+          "52वाँ संशोधन",
+          "42वाँ संशोधन",
+          "44वाँ संशोधन",
+          "73वाँ संशोधन"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The 52nd amendment (1985) is known as the anti-defection amendment.",
+        "hi": "52वाँ संशोधन (1985) दल-बदल विरोधी संशोधन कहलाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Political Science, Indian Constitution at Work, ch. 5 Legislature (ncert.nic.in/textbook/pdf/keps205.pdf, read 17 Dec 2026): 'An amendment to the Constitution was made (52nd amendment act) in 1985.' 'This is known as anti-defection amendment.'"
+    },
+    {
+      "id": "pol2-10",
+      "q": {
+        "en": "Under which Article can the Supreme Court issue writs to restore Fundamental Rights?",
+        "hi": "किस अनुच्छेद के तहत सर्वोच्च न्यायालय मौलिक अधिकार बहाल करने के लिए रिट जारी कर सकता है?"
+      },
+      "options": {
+        "en": [
+          "Article 226",
+          "Article 51A",
+          "Article 32",
+          "Article 74"
+        ],
+        "hi": [
+          "अनुच्छेद 226",
+          "अनुच्छेद 51A",
+          "अनुच्छेद 32",
+          "अनुच्छेद 74"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Article 32 lets the Supreme Court issue writs such as habeas corpus and mandamus. High Courts have the same power under Article 226.",
+        "hi": "अनुच्छेद 32 के तहत सर्वोच्च न्यायालय बंदी प्रत्यक्षीकरण और परमादेश जैसी रिट जारी कर सकता है। उच्च न्यायालयों को यही शक्ति अनुच्छेद 226 के तहत है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Political Science, Indian Constitution at Work, ch. 6 Judiciary (ncert.nic.in/textbook/pdf/keps206.pdf, read 17 Dec 2026): 'it can restore fundamental rights by issuing writs of Habeas Corpus; mandamus etc. (article 32).' 'The High Courts also have the power to issue such writs (article 226).'"
+    }
+  ]
+}

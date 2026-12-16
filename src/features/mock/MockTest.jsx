@@ -4,14 +4,19 @@ import { MockRunner } from './MockRunner.jsx';
 import { MockResult } from './MockResult.jsx';
 import { scoreMock } from './mockScore.js';
 import { readMocks, saveMock } from './mockStore.js';
+import { applyChoice, choiceKeys } from './applyChoice.js';
+import { MockChoice } from './MockChoice.jsx';
 
-export function MockTest({ mock, country, t }) {
+export function MockTest({ mock: full, country, lang, t }) {
+  const keys = choiceKeys(full);
+  const [choice, setChoice] = useState(lang === 'hi' && keys.includes('hindi') ? 'hindi' : keys[0]);
+  const mock = useMemo(() => (keys.length ? applyChoice(full, choice) : full), [full, choice]); // eslint-disable-line react-hooks/exhaustive-deps
   const [phase, setPhase] = useState('intro');
   const [endAt, setEndAt] = useState(null);
   const [answers, setAnswers] = useState({});
   const [saved, setSaved] = useState(null);
   const [before, setBefore] = useState(null);
-  const id = `${country}/${mock.exam.id}/${mock.n}`;
+  const id = `${country}/${mock.exam.id}/${mock.n}${keys.length ? `/${choice}` : ''}`;
   const flat = useMemo(() => mock.sections.flatMap((s, si) => s.questions.map((q) => ({ ...q, si }))), [mock]);
   const score = useMemo(() => scoreMock(mock.sections, answers, mock.exam.marksPerQuestion, mock.exam.negValue), [mock, answers]);
 
@@ -44,6 +49,7 @@ export function MockTest({ mock, country, t }) {
   }
   return (
     <div className="mock-start">
+      {keys.length > 0 && <MockChoice section={full.sections.find((s) => s.choices)} value={choice} onChange={setChoice} t={t} />}
       {before && <p className="notice">{t('mockBefore', { best: before.best, max: before.max, n: before.attempts })}</p>}
       <button type="button" className="button button-primary" onClick={start}>{t('mockStart', { min: mock.minutes })}</button>
       <noscript><p>{t('mockNeedsJs')}</p></noscript>

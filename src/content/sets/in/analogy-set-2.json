@@ -1,0 +1,303 @@
+{
+  "slug": "analogy-set-2",
+  "subject": "reasoning",
+  "topic": "analogy",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Analogy practice set 2",
+    "hi": "सादृश्यता अभ्यास सेट 2"
+  },
+  "topicName": {
+    "en": "analogy",
+    "hi": "सादृश्यता"
+  },
+  "intro": {
+    "en": [
+      "This set mixes number pairs (squares, cubes, n × (n + 1)), letter pairs and word pairs about use, place and home. Say the link of the first pair in one short sentence, then use that same sentence on the second pair."
+    ],
+    "hi": [
+      "इस सेट में संख्या जोड़े (वर्ग, घन, n × (n + 1)), अक्षर जोड़े और उपयोग, स्थान और घर से जुड़े शब्द जोड़े हैं। पहले जोड़े का संबंध एक छोटे वाक्य में कहें, फिर वही वाक्य दूसरे जोड़े पर लगाएँ।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "an2-01",
+      "q": {
+        "en": "4 : 64 :: 6 : ?",
+        "hi": "4 : 64 :: 6 : ?"
+      },
+      "options": {
+        "en": [
+          "36",
+          "216",
+          "144",
+          "196"
+        ],
+        "hi": [
+          "36",
+          "216",
+          "144",
+          "196"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The second number is the cube of the first: 4 × 4 × 4 = 64.\nSo 6 × 6 × 6 = 216.",
+        "hi": "दूसरी संख्या पहली का घन है: 4 × 4 × 4 = 64।\nतो 6 × 6 × 6 = 216।"
+      },
+      "check": "6**3"
+    },
+    {
+      "id": "an2-02",
+      "q": {
+        "en": "Pen : Write :: Knife : ?",
+        "hi": "कलम : लिखना :: चाकू : ?"
+      },
+      "options": {
+        "en": [
+          "Sharp",
+          "Kitchen",
+          "Steel",
+          "Cut"
+        ],
+        "hi": [
+          "तेज़",
+          "रसोई",
+          "स्टील",
+          "काटना"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "A pen is used to write, and a knife is used to cut.",
+        "hi": "कलम से लिखा जाता है, और चाकू से काटा जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Tool and its use: pen is for writing, knife is for cutting. The other options describe a knife, not its use."
+    },
+    {
+      "id": "an2-03",
+      "q": {
+        "en": "BD : FH :: JL : ?",
+        "hi": "BD : FH :: JL : ?"
+      },
+      "options": {
+        "en": [
+          "NP",
+          "MO",
+          "NO",
+          "OQ"
+        ],
+        "hi": [
+          "NP",
+          "MO",
+          "NO",
+          "OQ"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Each letter moves 4 places: B→F and D→H.\nSo J→N and L→P.",
+        "hi": "हर अक्षर 4 स्थान आगे जाता है: B→F और D→H।\nतो J→N और L→P।"
+      },
+      "check": "shift('JL',4)"
+    },
+    {
+      "id": "an2-04",
+      "q": {
+        "en": "5 : 26 :: 9 : ?",
+        "hi": "5 : 26 :: 9 : ?"
+      },
+      "options": {
+        "en": [
+          "81",
+          "80",
+          "82",
+          "90"
+        ],
+        "hi": [
+          "81",
+          "80",
+          "82",
+          "90"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The second number is the square of the first plus 1: 5 × 5 + 1 = 26.\nSo 9 × 9 + 1 = 82.",
+        "hi": "दूसरी संख्या पहली के वर्ग में 1 जोड़ने पर बनती है: 5 × 5 + 1 = 26।\nतो 9 × 9 + 1 = 82।"
+      },
+      "check": "9*9+1"
+    },
+    {
+      "id": "an2-05",
+      "q": {
+        "en": "Eye : See :: Ear : ?",
+        "hi": "आँख : देखना :: कान : ?"
+      },
+      "options": {
+        "en": [
+          "Sound",
+          "Music",
+          "Hear",
+          "Nose"
+        ],
+        "hi": [
+          "ध्वनि",
+          "संगीत",
+          "सुनना",
+          "नाक"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "We see with the eye, and we hear with the ear.",
+        "hi": "हम आँख से देखते हैं, और कान से सुनते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Sense organ and its work: eye sees, ear hears. Sound and music are what is heard, not the work of the ear."
+    },
+    {
+      "id": "an2-06",
+      "q": {
+        "en": "CAT : DBU :: PEN : ?",
+        "hi": "CAT : DBU :: PEN : ?"
+      },
+      "options": {
+        "en": [
+          "QFO",
+          "QFN",
+          "OFO",
+          "QEO"
+        ],
+        "hi": [
+          "QFO",
+          "QFN",
+          "OFO",
+          "QEO"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Each letter moves 1 place forward: C→D, A→B, T→U.\nSo P→Q, E→F, N→O.",
+        "hi": "हर अक्षर 1 स्थान आगे जाता है: C→D, A→B, T→U।\nतो P→Q, E→F, N→O।"
+      },
+      "check": "shift('PEN',1)"
+    },
+    {
+      "id": "an2-07",
+      "q": {
+        "en": "7 : 56 :: 9 : ?",
+        "hi": "7 : 56 :: 9 : ?"
+      },
+      "options": {
+        "en": [
+          "81",
+          "72",
+          "99",
+          "90"
+        ],
+        "hi": [
+          "81",
+          "72",
+          "99",
+          "90"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The second number is the first times the next number: 7 × 8 = 56.\nSo 9 × 10 = 90.",
+        "hi": "दूसरी संख्या पहली और उसकी अगली संख्या का गुणनफल है: 7 × 8 = 56।\nतो 9 × 10 = 90।"
+      },
+      "check": "9*10"
+    },
+    {
+      "id": "an2-08",
+      "q": {
+        "en": "Bird : Nest :: Bee : ?",
+        "hi": "पक्षी : घोंसला :: मधुमक्खी : ?"
+      },
+      "options": {
+        "en": [
+          "Honey",
+          "Hive",
+          "Flower",
+          "Cave"
+        ],
+        "hi": [
+          "शहद",
+          "छत्ता",
+          "फूल",
+          "गुफा"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "A bird lives in a nest, and a bee lives in a hive.",
+        "hi": "पक्षी घोंसले में रहता है, और मधुमक्खी छत्ते में रहती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Animal and its home: bird lives in a nest, bee lives in a hive. Honey is what bees make, not their home."
+    },
+    {
+      "id": "an2-09",
+      "q": {
+        "en": "AZ : BY :: CX : ?",
+        "hi": "AZ : BY :: CX : ?"
+      },
+      "options": {
+        "en": [
+          "DW",
+          "DV",
+          "EW",
+          "DX"
+        ],
+        "hi": [
+          "DW",
+          "DV",
+          "EW",
+          "DX"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The first letter moves 1 forward (A→B) and the second 1 back (Z→Y).\nSo C→D and X→W.",
+        "hi": "पहला अक्षर 1 आगे (A→B) और दूसरा 1 पीछे (Z→Y) जाता है।\nतो C→D और X→W।"
+      },
+      "check": "shift('C',1)+shift('X',-1)"
+    },
+    {
+      "id": "an2-10",
+      "q": {
+        "en": "11 : 121 :: 15 : ?",
+        "hi": "11 : 121 :: 15 : ?"
+      },
+      "options": {
+        "en": [
+          "215",
+          "235",
+          "225",
+          "196"
+        ],
+        "hi": [
+          "215",
+          "235",
+          "225",
+          "196"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The second number is the square of the first: 11 × 11 = 121.\nSo 15 × 15 = 225.",
+        "hi": "दूसरी संख्या पहली का वर्ग है: 11 × 11 = 121।\nतो 15 × 15 = 225।"
+      },
+      "check": "15*15"
+    }
+  ]
+}

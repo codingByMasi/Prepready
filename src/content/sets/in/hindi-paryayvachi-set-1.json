@@ -1,0 +1,450 @@
+{
+  "slug": "hindi-paryayvachi-set-1",
+  "subject": "hindi",
+  "topic": "paryayvachi",
+  "level": "easy",
+  "exams": [
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Hindi language: synonyms (पर्यायवाची) set 1",
+    "hi": "हिंदी भाषा: पर्यायवाची शब्द सेट 1"
+  },
+  "topicName": {
+    "en": "Hindi synonyms",
+    "hi": "पर्यायवाची शब्द"
+  },
+  "intro": {
+    "en": [
+      "SSC GD part D can be taken in Hindi. Synonym questions give a word and ask for another word with the same meaning.",
+      "Every pair here comes from the Hindi course material of the government's Rajbhasha (official language) teaching scheme, and the wrong options were chosen so that only one fits."
+    ],
+    "hi": [
+      "SSC GD का भाग D हिंदी में दिया जा सकता है। पर्यायवाची प्रश्न में एक शब्द देकर उसी अर्थ वाला दूसरा शब्द पूछा जाता है।",
+      "यहाँ हर जोड़ा सरकार की राजभाषा हिंदी शिक्षण योजना की पाठ्य सामग्री से लिया गया है, और गलत विकल्प ऐसे रखे गए हैं कि सिर्फ़ एक सही बैठे।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "hin1-01",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"समीप\".",
+        "hi": "\"समीप\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "दूर",
+          "नज़दीक",
+          "ऊपर",
+          "बाहर"
+        ],
+        "hi": [
+          "दूर",
+          "नज़दीक",
+          "ऊपर",
+          "बाहर"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"समीप\" and \"नज़दीक\" have the same meaning.",
+        "hi": "\"समीप\" और \"नज़दीक\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list gives समीप = नज़दीक; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin1-02",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"आभूषण\".",
+        "hi": "\"आभूषण\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "कपड़े",
+          "बर्तन",
+          "गहने",
+          "खिलौने"
+        ],
+        "hi": [
+          "कपड़े",
+          "बर्तन",
+          "गहने",
+          "खिलौने"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"आभूषण\" and \"गहने\" have the same meaning.",
+        "hi": "\"आभूषण\" और \"गहने\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list gives आभूषण = गहने; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin1-03",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"जिद\".",
+        "hi": "\"जिद\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "हठ",
+          "डर",
+          "दया",
+          "थकान"
+        ],
+        "hi": [
+          "हठ",
+          "डर",
+          "दया",
+          "थकान"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"जिद\" and \"हठ\" have the same meaning.",
+        "hi": "\"जिद\" और \"हठ\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list gives जिद = हठ; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin1-04",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"घोषणा\".",
+        "hi": "\"घोषणा\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "शिकायत",
+          "एलान",
+          "चुप्पी",
+          "सवाल"
+        ],
+        "hi": [
+          "शिकायत",
+          "एलान",
+          "चुप्पी",
+          "सवाल"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"घोषणा\" and \"एलान\" have the same meaning.",
+        "hi": "\"घोषणा\" और \"एलान\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list gives घोषणा = एलान; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin1-05",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"कार्यालय\".",
+        "hi": "\"कार्यालय\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "बाज़ार",
+          "विद्यालय",
+          "दफ़्तर",
+          "अस्पताल"
+        ],
+        "hi": [
+          "बाज़ार",
+          "विद्यालय",
+          "दफ़्तर",
+          "अस्पताल"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"कार्यालय\" and \"दफ़्तर\" have the same meaning.",
+        "hi": "\"कार्यालय\" और \"दफ़्तर\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list gives कार्यालय = दफ़्तर; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin1-06",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"प्रसिद्ध\".",
+        "hi": "\"प्रसिद्ध\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "विख्यात",
+          "अज्ञात",
+          "साधारण",
+          "नया"
+        ],
+        "hi": [
+          "विख्यात",
+          "अज्ञात",
+          "साधारण",
+          "नया"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"प्रसिद्ध\" and \"विख्यात\" have the same meaning.",
+        "hi": "\"प्रसिद्ध\" और \"विख्यात\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list gives प्रसिद्ध = विख्यात; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin1-07",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"चिंता\".",
+        "hi": "\"चिंता\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "खुशी",
+          "आराम",
+          "फ़िक्र",
+          "हिम्मत"
+        ],
+        "hi": [
+          "खुशी",
+          "आराम",
+          "फ़िक्र",
+          "हिम्मत"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"चिंता\" and \"फ़िक्र\" have the same meaning.",
+        "hi": "\"चिंता\" और \"फ़िक्र\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list gives चिंता = फ़िक्र; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin1-08",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"ज्वर\".",
+        "hi": "\"ज्वर\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "खाँसी",
+          "बुखार",
+          "दर्द",
+          "थकान"
+        ],
+        "hi": [
+          "खाँसी",
+          "बुखार",
+          "दर्द",
+          "थकान"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"ज्वर\" and \"बुखार\" have the same meaning.",
+        "hi": "\"ज्वर\" और \"बुखार\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list gives ज्वर = बुखार; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin1-09",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"पृथ्वी\".",
+        "hi": "\"पृथ्वी\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "आकाश",
+          "सागर",
+          "धरती",
+          "पर्वत"
+        ],
+        "hi": [
+          "आकाश",
+          "सागर",
+          "धरती",
+          "पर्वत"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"पृथ्वी\" and \"धरती\" have the same meaning.",
+        "hi": "\"पृथ्वी\" और \"धरती\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list gives पृथ्वी = धरती; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin1-10",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"भयंकर\".",
+        "hi": "\"भयंकर\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "भयानक",
+          "सुंदर",
+          "शांत",
+          "छोटा"
+        ],
+        "hi": [
+          "भयानक",
+          "सुंदर",
+          "शांत",
+          "छोटा"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"भयंकर\" and \"भयानक\" have the same meaning.",
+        "hi": "\"भयंकर\" और \"भयानक\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list gives भयंकर = भयानक; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin1-11",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"प्रसन्नता\".",
+        "hi": "\"प्रसन्नता\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "दुख",
+          "खुशी",
+          "गुस्सा",
+          "डर"
+        ],
+        "hi": [
+          "दुख",
+          "खुशी",
+          "गुस्सा",
+          "डर"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"प्रसन्नता\" and \"खुशी\" have the same meaning.",
+        "hi": "\"प्रसन्नता\" और \"खुशी\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list gives प्रसन्नता = खुशी; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin1-12",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"इलाज\".",
+        "hi": "\"इलाज\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "बीमारी",
+          "उपचार",
+          "दवाखाना",
+          "जाँच"
+        ],
+        "hi": [
+          "बीमारी",
+          "उपचार",
+          "दवाखाना",
+          "जाँच"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"इलाज\" and \"उपचार\" have the same meaning.",
+        "hi": "\"इलाज\" और \"उपचार\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list gives इलाज = उपचार; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin1-13",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"हल\".",
+        "hi": "\"हल\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "समस्या",
+          "प्रश्न",
+          "समाधान",
+          "कठिनाई"
+        ],
+        "hi": [
+          "समस्या",
+          "प्रश्न",
+          "समाधान",
+          "कठिनाई"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"हल\" and \"समाधान\" have the same meaning.",
+        "hi": "\"हल\" और \"समाधान\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list gives हल = समाधान; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin1-14",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"इजाज़त\".",
+        "hi": "\"इजाज़त\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "अनुमति",
+          "मनाही",
+          "सज़ा",
+          "शिकायत"
+        ],
+        "hi": [
+          "अनुमति",
+          "मनाही",
+          "सज़ा",
+          "शिकायत"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"इजाज़त\" and \"अनुमति\" have the same meaning.",
+        "hi": "\"इजाज़त\" और \"अनुमति\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Prabodh course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133365581-Prabodh%20Help%20Literature.pdf): पर्यायवाची list gives इजाज़त = अनुमति; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin1-15",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"चित्र\".",
+        "hi": "\"चित्र\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "किताब",
+          "तस्वीर",
+          "अक्षर",
+          "दीवार"
+        ],
+        "hi": [
+          "किताब",
+          "तस्वीर",
+          "अक्षर",
+          "दीवार"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"चित्र\" and \"तस्वीर\" have the same meaning.",
+        "hi": "\"चित्र\" और \"तस्वीर\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Prabodh course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133365581-Prabodh%20Help%20Literature.pdf): पर्यायवाची list gives चित्र = तस्वीर; the other options are not its synonyms (read 17 Dec 2026)"
+    }
+  ]
+}
