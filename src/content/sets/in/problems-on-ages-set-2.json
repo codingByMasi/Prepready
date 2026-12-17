@@ -164,29 +164,29 @@
     {
       "id": "age2-06",
       "q": {
-        "en": "A man is 4 times as old as his son. After 16 years he will be twice as old as his son. How old is the son now?",
-        "hi": "एक व्यक्ति की आयु उसके बेटे की आयु की 4 गुनी है। 16 वर्ष बाद वह बेटे से दोगुना बड़ा होगा। बेटे की वर्तमान आयु कितनी है?"
+        "en": "A mother is 3 times as old as her daughter. After 12 years she will be twice as old as her daughter. How old is the daughter now?",
+        "hi": "एक माँ की आयु उसकी बेटी की आयु की 3 गुनी है। 12 वर्ष बाद वह बेटी से दोगुनी बड़ी होगी। बेटी की वर्तमान आयु कितनी है?"
       },
       "options": {
         "en": [
-          "8 years",
-          "6 years",
+          "12 years",
           "10 years",
-          "12 years"
+          "14 years",
+          "8 years"
         ],
         "hi": [
-          "8 वर्ष",
-          "6 वर्ष",
+          "12 वर्ष",
           "10 वर्ष",
-          "12 वर्ष"
+          "14 वर्ष",
+          "8 वर्ष"
         ]
       },
       "answer": 0,
       "explain": {
-        "en": "4x + 16 = 2(x + 16), so 2x = 16 and x = 8 years.",
-        "hi": "4x + 16 = 2(x + 16), तो 2x = 16 और x = 8 वर्ष।"
+        "en": "3x + 12 = 2(x + 12), so x = 12 years.",
+        "hi": "3x + 12 = 2(x + 12), तो x = 12 वर्ष।"
       },
-      "check": "(2*16-16)/(4-2)"
+      "check": "(2*12-12)/(3-2)"
     },
     {
       "id": "age2-07",

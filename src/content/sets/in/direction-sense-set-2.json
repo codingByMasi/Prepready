@@ -30,29 +30,29 @@
     {
       "id": "ds2-01",
       "q": {
-        "en": "Amit walks 6 km east, then turns left and walks 8 km. How far is he from where he started?",
-        "hi": "अमित 6 किमी पूर्व चलता है, फिर बाएँ मुड़कर 8 किमी चलता है। वह शुरुआत से कितनी दूर है?"
+        "en": "Amit walks 7 km east, then turns left and walks 24 km. How far is he from where he started?",
+        "hi": "अमित 7 किमी पूर्व चलता है, फिर बाएँ मुड़कर 24 किमी चलता है। वह शुरुआत से कितनी दूर है?"
       },
       "options": {
         "en": [
-          "14 km",
-          "10 km",
-          "12 km",
-          "2 km"
+          "31 km",
+          "25 km",
+          "17 km",
+          "26 km"
         ],
         "hi": [
-          "14 किमी",
-          "10 किमी",
-          "12 किमी",
-          "2 किमी"
+          "31 किमी",
+          "25 किमी",
+          "17 किमी",
+          "26 किमी"
         ]
       },
       "answer": 1,
       "explain": {
-        "en": "Facing east, a left turn means north. He is 6 km east and 8 km north.\n√(6² + 8²) = √100 = 10 km.",
-        "hi": "पूर्व की ओर मुँह करके बाएँ मुड़ना यानी उत्तर। वह 6 किमी पूर्व और 8 किमी उत्तर में है।\n√(6² + 8²) = √100 = 10 किमी।"
+        "en": "Facing east, a left turn means north. He is 7 km east and 24 km north.\n√(7² + 24²) = √625 = 25 km.",
+        "hi": "पूर्व की ओर मुँह करके बाएँ मुड़ना यानी उत्तर। वह 7 किमी पूर्व और 24 किमी उत्तर में है।\n√(7² + 24²) = √625 = 25 किमी।"
       },
-      "check": "Math.hypot(6,8)"
+      "check": "Math.hypot(7,24)"
     },
     {
       "id": "ds2-02",
@@ -219,29 +219,29 @@
     {
       "id": "ds2-08",
       "q": {
-        "en": "Mohan walks 12 km south and then 5 km east. How far is he from the start?",
-        "hi": "मोहन 12 किमी दक्षिण और फिर 5 किमी पूर्व चलता है। वह शुरुआत से कितनी दूर है?"
+        "en": "Mohan walks 8 km south and then 15 km east. How far is he from the start?",
+        "hi": "मोहन 8 किमी दक्षिण और फिर 15 किमी पूर्व चलता है। वह शुरुआत से कितनी दूर है?"
       },
       "options": {
         "en": [
+          "23 km",
           "17 km",
-          "13 km",
           "7 km",
-          "15 km"
+          "19 km"
         ],
         "hi": [
+          "23 किमी",
           "17 किमी",
-          "13 किमी",
           "7 किमी",
-          "15 किमी"
+          "19 किमी"
         ]
       },
       "answer": 1,
       "explain": {
-        "en": "√(12² + 5²) = √169 = 13 km.",
-        "hi": "√(12² + 5²) = √169 = 13 किमी।"
+        "en": "√(8² + 15²) = √289 = 17 km.",
+        "hi": "√(8² + 15²) = √289 = 17 किमी।"
       },
-      "check": "Math.hypot(12,5)"
+      "check": "Math.hypot(8,15)"
     },
     {
       "id": "ds2-09",

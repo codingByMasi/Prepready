@@ -57,29 +57,29 @@
     {
       "id": "avg2-02",
       "q": {
-        "en": "What is the average of the first 10 natural numbers?",
-        "hi": "पहली 10 प्राकृत संख्याओं का औसत क्या है?"
+        "en": "What is the average of the first 10 even numbers?",
+        "hi": "पहली 10 सम संख्याओं का औसत क्या है?"
       },
       "options": {
         "en": [
-          "5",
-          "6",
           "10",
-          "5.5"
+          "11",
+          "12",
+          "10.5"
         ],
         "hi": [
-          "5",
-          "6",
           "10",
-          "5.5"
+          "11",
+          "12",
+          "10.5"
         ]
       },
-      "answer": 3,
+      "answer": 1,
       "explain": {
-        "en": "Sum of 1 to 10 = 55.\n55 ÷ 10 = 5.5.",
-        "hi": "1 से 10 का योग = 55।\n55 ÷ 10 = 5.5।"
+        "en": "Sum of 2, 4, … 20 = 110.\n110 ÷ 10 = 11.",
+        "hi": "2, 4, … 20 का योग = 110।\n110 ÷ 10 = 11।"
       },
-      "check": "55/10"
+      "check": "110/10"
     },
     {
       "id": "avg2-03",
@@ -111,29 +111,29 @@
     {
       "id": "avg2-04",
       "q": {
-        "en": "The average age of 30 students is 14 years. When the teacher's age is added, the average becomes 15 years. How old is the teacher?",
-        "hi": "30 छात्रों की औसत आयु 14 वर्ष है। शिक्षक की आयु जोड़ने पर औसत 15 वर्ष हो जाता है। शिक्षक की आयु कितनी है?"
+        "en": "The average weight of 24 students is 40 kg. When the teacher's weight is added, the average rises by 1 kg. What is the teacher's weight?",
+        "hi": "24 छात्रों का औसत भार 40 किग्रा है। शिक्षक का भार जोड़ने पर औसत 1 किग्रा बढ़ जाता है। शिक्षक का भार कितना है?"
       },
       "options": {
         "en": [
-          "44 years",
-          "46 years",
-          "45 years",
-          "40 years"
+          "65 kg",
+          "64 kg",
+          "41 kg",
+          "66 kg"
         ],
         "hi": [
-          "44 वर्ष",
-          "46 वर्ष",
-          "45 वर्ष",
-          "40 वर्ष"
+          "65 किग्रा",
+          "64 किग्रा",
+          "41 किग्रा",
+          "66 किग्रा"
         ]
       },
-      "answer": 2,
+      "answer": 0,
       "explain": {
-        "en": "Total with teacher = 31 × 15 = 465. Total of students = 30 × 14 = 420.\nTeacher = 465 − 420 = 45 years.",
-        "hi": "शिक्षक सहित योग = 31 × 15 = 465। छात्रों का योग = 30 × 14 = 420।\nशिक्षक = 465 − 420 = 45 वर्ष।"
+        "en": "Total with teacher = 25 × 41 = 1,025 kg. Total of students = 24 × 40 = 960 kg.\nTeacher = 1,025 − 960 = 65 kg.",
+        "hi": "शिक्षक सहित योग = 25 × 41 = 1,025 किग्रा। छात्रों का योग = 24 × 40 = 960 किग्रा।\nशिक्षक = 1,025 − 960 = 65 किग्रा।"
       },
-      "check": "31*15-30*14"
+      "check": "25*41-24*40"
     },
     {
       "id": "avg2-05",
@@ -219,29 +219,29 @@
     {
       "id": "avg2-08",
       "q": {
-        "en": "A car goes to a town at 60 km/h and comes back on the same road at 40 km/h. What is its average speed for the whole trip?",
-        "hi": "एक कार किसी कस्बे तक 60 किमी/घंटा से जाती है और उसी रास्ते से 40 किमी/घंटा से लौटती है। पूरी यात्रा की औसत चाल क्या है?"
+        "en": "A bus goes from one city to another at 30 km/h and comes back on the same road at 45 km/h. What is its average speed for the whole trip?",
+        "hi": "एक बस एक शहर से दूसरे शहर 30 किमी/घंटा से जाती है और उसी रास्ते से 45 किमी/घंटा से लौटती है। पूरी यात्रा की औसत चाल क्या है?"
       },
       "options": {
         "en": [
-          "50 km/h",
-          "48 km/h",
-          "45 km/h",
-          "52 km/h"
+          "37.5 km/h",
+          "36 km/h",
+          "38 km/h",
+          "40 km/h"
         ],
         "hi": [
-          "50 किमी/घंटा",
-          "48 किमी/घंटा",
-          "45 किमी/घंटा",
-          "52 किमी/घंटा"
+          "37.5 किमी/घंटा",
+          "36 किमी/घंटा",
+          "38 किमी/घंटा",
+          "40 किमी/घंटा"
         ]
       },
       "answer": 1,
       "explain": {
-        "en": "For equal distances, average speed = 2 × 60 × 40 ÷ (60 + 40) = 48 km/h.",
-        "hi": "बराबर दूरी के लिए औसत चाल = 2 × 60 × 40 ÷ (60 + 40) = 48 किमी/घंटा।"
+        "en": "For equal distances, average speed = 2 × 30 × 45 ÷ (30 + 45) = 36 km/h.",
+        "hi": "बराबर दूरी के लिए औसत चाल = 2 × 30 × 45 ÷ (30 + 45) = 36 किमी/घंटा।"
       },
-      "check": "2*60*40/(60+40)"
+      "check": "2*30*45/(30+45)"
     },
     {
       "id": "avg2-09",

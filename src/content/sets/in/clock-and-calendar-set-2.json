@@ -245,56 +245,56 @@
     {
       "id": "cc2-09",
       "q": {
-        "en": "How many odd days are there in a leap year?",
-        "hi": "एक लीप वर्ष में कितने विषम दिन होते हैं?"
+        "en": "How many odd days are there in 300 years?",
+        "hi": "300 वर्षों में कितने विषम दिन होते हैं?"
       },
       "options": {
         "en": [
-          "2",
           "1",
-          "0",
-          "3"
+          "2",
+          "3",
+          "5"
         ],
         "hi": [
-          "2",
           "1",
-          "0",
-          "3"
+          "2",
+          "3",
+          "5"
         ]
       },
       "answer": 0,
       "explain": {
-        "en": "A leap year has 366 days = 52 weeks + 2 days, so 2 odd days.",
-        "hi": "लीप वर्ष में 366 दिन = 52 सप्ताह + 2 दिन होते हैं, इसलिए 2 विषम दिन।"
+        "en": "300 years have 72 leap years and 228 ordinary years.\n228 × 1 + 72 × 2 = 372 odd days, and 372 ÷ 7 leaves 1.",
+        "hi": "300 वर्षों में 72 लीप वर्ष और 228 साधारण वर्ष होते हैं।\n228 × 1 + 72 × 2 = 372 विषम दिन, और 372 ÷ 7 का शेष 1 है।"
       },
-      "check": "366%7"
+      "check": "(300*365+72)%7"
     },
     {
       "id": "cc2-10",
       "q": {
-        "en": "What day of the week was 26 January 1950, the day India's Constitution came into force?",
-        "hi": "26 जनवरी 1950 को, जिस दिन भारत का संविधान लागू हुआ, सप्ताह का कौन सा दिन था?"
+        "en": "What day of the week was 2 October 1869, the day Mahatma Gandhi was born?",
+        "hi": "2 अक्टूबर 1869 को, जिस दिन महात्मा गांधी का जन्म हुआ, सप्ताह का कौन सा दिन था?"
       },
       "options": {
         "en": [
-          "Monday",
+          "Friday",
           "Sunday",
-          "Thursday",
-          "Friday"
+          "Saturday",
+          "Monday"
         ],
         "hi": [
-          "सोमवार",
+          "शुक्रवार",
           "रविवार",
-          "गुरुवार",
-          "शुक्रवार"
+          "शनिवार",
+          "सोमवार"
         ]
       },
       "answer": 2,
       "explain": {
-        "en": "Counting odd days up to that date gives Thursday. You can also check it on any calendar for 1950.",
-        "hi": "उस तारीख तक के विषम दिन गिनने पर गुरुवार आता है। आप 1950 के किसी भी कैलेंडर में भी देख सकते हैं।"
+        "en": "Counting odd days up to that date gives Saturday. You can also check it on any calendar for 1869.",
+        "hi": "उस तारीख तक के विषम दिन गिनने पर शनिवार आता है। आप 1869 के किसी भी कैलेंडर में भी देख सकते हैं।"
       },
-      "check": "['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][new Date(Date.UTC(1950,0,26)).getUTCDay()]"
+      "check": "['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][new Date(Date.UTC(1869,9,2)).getUTCDay()]"
     }
   ]
 }
