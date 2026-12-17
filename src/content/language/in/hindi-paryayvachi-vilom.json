@@ -1,0 +1,499 @@
+{
+  "slug": "hindi-paryayvachi-vilom",
+  "order": 3,
+  "area": "hindi",
+  "syllabusItem": {
+    "en": "Hindi language: पर्यायवाची and विलोम (synonyms and antonyms)",
+    "hi": "हिंदी भाषा: पर्यायवाची और विलोम शब्द"
+  },
+  "exams": [
+    "ssc-gd"
+  ],
+  "related": [
+    "hindi-paryayvachi-set-1",
+    "hindi-paryayvachi-set-2",
+    "hindi-vilom-set-1",
+    "hindi-vilom-set-2"
+  ],
+  "name": {
+    "en": "Hindi synonyms and antonyms (पर्यायवाची और विलोम)",
+    "hi": "पर्यायवाची और विलोम शब्द"
+  },
+  "summary": {
+    "en": "How to spot the traps in synonym and antonym questions, with new word pairs and 15 practice questions.",
+    "hi": "पर्यायवाची और विलोम प्रश्नों के जाल कैसे पहचानें, नए शब्द-जोड़ों और 15 अभ्यास प्रश्नों के साथ।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    {
+      "name": "Rekhta dictionary",
+      "url": "https://www.rekhta.org/urdudictionary"
+    },
+    {
+      "name": "Rajbhasha Hindi Praveen course help literature (Southern Railway)",
+      "url": "https://sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf"
+    }
+  ],
+  "notes": {
+    "en": [
+      "A synonym (पर्यायवाची) is a word with the same meaning, and an antonym (विलोम) is a word with the opposite meaning. Both topics are about knowing many words for one idea. Many Hindi words come in two forms: an everyday word, often from Hindustani, and a more formal word from Sanskrit (तत्सम). Exams love to ask the formal one.",
+      "Pairs to learn for synonyms: सूर्य = दिनकर, जल = नीर, फूल = कुसुम, कमल = पंकज, घर = गृह, माता = जननी, बादल = मेघ, शुरुआत = आरंभ. Notice that the second word in each pair is the formal, Sanskrit-based word. When you learn a common word, also learn its formal partner. Some formal words hide a picture: पंकज literally means born in mud, because the lotus grows in muddy water, so an option like कीचड़ is a clever trap.",
+      "Watch the traps in synonym questions. The wrong options are often words from the same field. For सूर्य the options may include चंद्रमा, तारा and आकाश: all are in the sky, but only दिनकर means the sun. For जल, the trap may be another element such as अग्नि or पवन.",
+      "Antonyms by adding a prefix. Some antonyms are made by adding निर्, अ, अन् or दुर् to the word. आशा becomes निराशा. Learn these patterns, but be careful: not every word takes a prefix, and the right prefix must be learned with the word.",
+      "Antonyms that are different words. Many antonyms share no letters at all: उदय and अस्त, स्वर्ग and नरक, जीवन and मृत्यु, प्रकाश and अंधकार, सरल and कठिन, मूर्ख and बुद्धिमान. These must simply be learned as pairs.",
+      "Watch the traps in antonym questions. The wrong options are often synonyms of the given word. For प्रकाश, the options उजाला, रोशनी and चमक all mean light; only अंधकार is the opposite. For जीवन, the options ज़िंदगी, आयु and प्राण are all linked to life.",
+      "How to solve: first say the meaning of the given word in your own words. For a synonym, pick the option with the same meaning, not just the same field. For an antonym, first cross out every option that means the same thing; the one left with the opposite meaning is the answer.",
+      "Make a two-column list: in one column the everyday word, in the other its formal synonym and its antonym. Revise it a little every day, and say each pair aloud so that the sound of the words also stays in your memory."
+    ],
+    "hi": [
+      "पर्यायवाची वह शब्द है जिसका अर्थ समान हो, और विलोम वह शब्द है जिसका अर्थ उल्टा हो। दोनों विषय एक ही विचार के लिए कई शब्द जानने के बारे में हैं। हिंदी के बहुत से शब्द दो रूपों में मिलते हैं: बोलचाल का शब्द, जो अक्सर हिंदुस्तानी से आता है, और संस्कृत से आया औपचारिक शब्द (तत्सम)। परीक्षा में अक्सर औपचारिक शब्द पूछा जाता है।",
+      "पर्यायवाची के लिए याद करने वाले जोड़े: सूर्य = दिनकर, जल = नीर, फूल = कुसुम, कमल = पंकज, घर = गृह, माता = जननी, बादल = मेघ, शुरुआत = आरंभ। ध्यान दें कि हर जोड़े का दूसरा शब्द औपचारिक, संस्कृत-आधारित शब्द है। कोई आम शब्द सीखें तो उसका औपचारिक साथी भी सीखें। कुछ औपचारिक शब्दों में एक तस्वीर छिपी होती है: पंकज का शाब्दिक अर्थ है कीचड़ में जन्मा, क्योंकि कमल कीचड़ वाले पानी में उगता है, इसलिए कीचड़ जैसा विकल्प चालाक जाल होता है।",
+      "पर्यायवाची प्रश्नों के जाल पहचानें। गलत विकल्प अक्सर उसी क्षेत्र के शब्द होते हैं। सूर्य के विकल्पों में चंद्रमा, तारा और आकाश हो सकते हैं: सब आसमान में हैं, पर सूर्य का अर्थ केवल दिनकर देता है। जल के लिए जाल अग्नि या पवन जैसा कोई दूसरा तत्व हो सकता है।",
+      "उपसर्ग जोड़कर विलोम। कुछ विलोम शब्द में निर्, अ, अन् या दुर् जोड़कर बनते हैं। आशा से निराशा बनता है। ये पैटर्न सीखें, पर सावधान रहें: हर शब्द में उपसर्ग नहीं लगता, और सही उपसर्ग शब्द के साथ ही सीखना पड़ता है।",
+      "अलग शब्द वाले विलोम। बहुत से विलोम जोड़ों में कोई अक्षर एक जैसा नहीं होता: उदय और अस्त, स्वर्ग और नरक, जीवन और मृत्यु, प्रकाश और अंधकार, सरल और कठिन, मूर्ख और बुद्धिमान। इन्हें जोड़ों के रूप में ही याद करना पड़ता है।",
+      "विलोम प्रश्नों के जाल पहचानें। गलत विकल्प अक्सर दिए गए शब्द के ही पर्यायवाची होते हैं। प्रकाश के विकल्प उजाला, रोशनी और चमक सबका अर्थ रोशनी है; केवल अंधकार उल्टा है। जीवन के विकल्प ज़िंदगी, आयु और प्राण सब जीवन से जुड़े हैं।",
+      "हल करने का तरीका: पहले दिए गए शब्द का अर्थ अपने शब्दों में बोलें। पर्यायवाची में वह विकल्प चुनें जिसका अर्थ समान हो, केवल क्षेत्र नहीं। विलोम में पहले हर समान अर्थ वाला विकल्प काटें; जो उल्टे अर्थ वाला बचे, वही उत्तर है।",
+      "दो कॉलम की सूची बनाएँ: एक कॉलम में बोलचाल का शब्द, दूसरे में उसका औपचारिक पर्यायवाची और उसका विलोम। इसे रोज़ थोड़ा-थोड़ा दोहराएँ, और हर जोड़ा ज़ोर से बोलें ताकि शब्दों की आवाज़ भी याद में बनी रहे।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "पर्यायवाची = same meaning; विलोम = opposite meaning.",
+      "Exams often ask the formal (तत्सम) synonym: सूर्य = दिनकर, जल = नीर.",
+      "Synonym traps come from the same field (चंद्रमा, तारा for सूर्य).",
+      "Antonym traps are synonyms of the given word (उजाला for प्रकाश).",
+      "Some antonyms add a prefix: आशा × निराशा.",
+      "Others are different words: उदय × अस्त, जीवन × मृत्यु."
+    ],
+    "hi": [
+      "पर्यायवाची = समान अर्थ; विलोम = उल्टा अर्थ।",
+      "परीक्षा में अक्सर औपचारिक (तत्सम) पर्यायवाची पूछा जाता है: सूर्य = दिनकर, जल = नीर।",
+      "पर्यायवाची के जाल उसी क्षेत्र से आते हैं (सूर्य के लिए चंद्रमा, तारा)।",
+      "विलोम के जाल दिए गए शब्द के पर्यायवाची होते हैं (प्रकाश के लिए उजाला)।",
+      "कुछ विलोम उपसर्ग जोड़कर बनते हैं: आशा × निराशा।",
+      "कुछ विलोम बिल्कुल अलग शब्द होते हैं: उदय × अस्त, जीवन × मृत्यु।"
+    ]
+  },
+  "questions": [
+    {
+      "id": "hi-pvl-01",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"सूर्य\".",
+        "hi": "\"सूर्य\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "चंद्रमा",
+          "दिनकर",
+          "तारा",
+          "आकाश"
+        ],
+        "hi": [
+          "चंद्रमा",
+          "दिनकर",
+          "तारा",
+          "आकाश"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"सूर्य\" and \"दिनकर\" have the same meaning.",
+        "hi": "\"सूर्य\" और \"दिनकर\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=दिनकर): दिनकर = सूर्य, the sun; the other options are not the sun; the other options do not have this meaning (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-pvl-02",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"जल\".",
+        "hi": "\"जल\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "अग्नि",
+          "पवन",
+          "नीर",
+          "धूल"
+        ],
+        "hi": [
+          "अग्नि",
+          "पवन",
+          "नीर",
+          "धूल"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"जल\" and \"नीर\" have the same meaning.",
+        "hi": "\"जल\" और \"नीर\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=नीर): नीर = पानी, water; the other options do not have this meaning (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-pvl-03",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"फूल\".",
+        "hi": "\"फूल\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "पत्ता",
+          "फल",
+          "काँटा",
+          "कुसुम"
+        ],
+        "hi": [
+          "पत्ता",
+          "फल",
+          "काँटा",
+          "कुसुम"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"फूल\" and \"कुसुम\" have the same meaning.",
+        "hi": "\"फूल\" और \"कुसुम\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=कुसुम): कुसुम = फूल, flower; the other options do not have this meaning (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-pvl-04",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"कमल\".",
+        "hi": "\"कमल\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "पंकज",
+          "गुलाब",
+          "सरोवर",
+          "कीचड़"
+        ],
+        "hi": [
+          "पंकज",
+          "गुलाब",
+          "सरोवर",
+          "कीचड़"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"कमल\" and \"पंकज\" have the same meaning.",
+        "hi": "\"कमल\" और \"पंकज\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=पंकज): पंकज = \"species of the lotus\"; कीचड़ is mud and सरोवर is a lake; the other options do not have this meaning (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-pvl-05",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"उदय\".",
+        "hi": "\"उदय\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "आरंभ",
+          "अस्त",
+          "उत्थान",
+          "उजाला"
+        ],
+        "hi": [
+          "आरंभ",
+          "अस्त",
+          "उत्थान",
+          "उजाला"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"अस्त\" is the opposite of \"उदय\". The other options are close to \"उदय\" in meaning or are unrelated.",
+        "hi": "\"उदय\" का उल्टा अर्थ \"अस्त\" है। बाकी विकल्प \"उदय\" के समान अर्थ वाले हैं या उससे जुड़े नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list gives उदय × अस्त; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-pvl-06",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"आशा\".",
+        "hi": "\"आशा\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "उम्मीद",
+          "विश्वास",
+          "निराशा",
+          "इच्छा"
+        ],
+        "hi": [
+          "उम्मीद",
+          "विश्वास",
+          "निराशा",
+          "इच्छा"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"निराशा\" is the opposite of \"आशा\". The other options are close to \"आशा\" in meaning or are unrelated.",
+        "hi": "\"आशा\" का उल्टा अर्थ \"निराशा\" है। बाकी विकल्प \"आशा\" के समान अर्थ वाले हैं या उससे जुड़े नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list gives आशा × निराशा; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-pvl-07",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"घर\".",
+        "hi": "\"घर\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "वन",
+          "पथ",
+          "नगर",
+          "गृह"
+        ],
+        "hi": [
+          "वन",
+          "पथ",
+          "नगर",
+          "गृह"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"घर\" and \"गृह\" have the same meaning.",
+        "hi": "\"घर\" और \"गृह\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=गृह): गृह = घर, house; the other options do not have this meaning (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-pvl-08",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"स्वर्ग\".",
+        "hi": "\"स्वर्ग\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "नरक",
+          "देवलोक",
+          "सुरलोक",
+          "बैकुंठ"
+        ],
+        "hi": [
+          "नरक",
+          "देवलोक",
+          "सुरलोक",
+          "बैकुंठ"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"नरक\" is the opposite of \"स्वर्ग\". The other options are close to \"स्वर्ग\" in meaning or are unrelated.",
+        "hi": "\"स्वर्ग\" का उल्टा अर्थ \"नरक\" है। बाकी विकल्प \"स्वर्ग\" के समान अर्थ वाले हैं या उससे जुड़े नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=नरक): नरक = hell, the opposite of स्वर्ग (heaven); देवलोक, सुरलोक and बैकुंठ are heavens; the other options do not have this meaning (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-pvl-09",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"माता\".",
+        "hi": "\"माता\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "बहन",
+          "जननी",
+          "पुत्री",
+          "सखी"
+        ],
+        "hi": [
+          "बहन",
+          "जननी",
+          "पुत्री",
+          "सखी"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"माता\" and \"जननी\" have the same meaning.",
+        "hi": "\"माता\" और \"जननी\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=जननी): जननी = माँ, mother; the other options do not have this meaning (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-pvl-10",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"मूर्ख\".",
+        "hi": "\"मूर्ख\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "नासमझ",
+          "अज्ञानी",
+          "बुद्धिमान",
+          "भोला"
+        ],
+        "hi": [
+          "नासमझ",
+          "अज्ञानी",
+          "बुद्धिमान",
+          "भोला"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"बुद्धिमान\" is the opposite of \"मूर्ख\". The other options are close to \"मूर्ख\" in meaning or are unrelated.",
+        "hi": "\"मूर्ख\" का उल्टा अर्थ \"बुद्धिमान\" है। बाकी विकल्प \"मूर्ख\" के समान अर्थ वाले हैं या उससे जुड़े नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=बुद्धिमान): बुद्धिमान = wise, intelligent; नासमझ and अज्ञानी are close to मूर्ख; the other options do not have this meaning (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-pvl-11",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"बादल\".",
+        "hi": "\"बादल\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "वर्षा",
+          "बिजली",
+          "हवा",
+          "मेघ"
+        ],
+        "hi": [
+          "वर्षा",
+          "बिजली",
+          "हवा",
+          "मेघ"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"बादल\" and \"मेघ\" have the same meaning.",
+        "hi": "\"बादल\" और \"मेघ\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=मेघ): मेघ = बादल, cloud; the other options do not have this meaning (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-pvl-12",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"जीवन\".",
+        "hi": "\"जीवन\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "मृत्यु",
+          "ज़िंदगी",
+          "आयु",
+          "प्राण"
+        ],
+        "hi": [
+          "मृत्यु",
+          "ज़िंदगी",
+          "आयु",
+          "प्राण"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"मृत्यु\" is the opposite of \"जीवन\". The other options are close to \"जीवन\" in meaning or are unrelated.",
+        "hi": "\"जीवन\" का उल्टा अर्थ \"मृत्यु\" है। बाकी विकल्प \"जीवन\" के समान अर्थ वाले हैं या उससे जुड़े नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=मृत्यु): मृत्यु = death; ज़िंदगी means life; the other options do not have this meaning (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-pvl-13",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"शुरुआत\".",
+        "hi": "\"शुरुआत\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "अंत",
+          "आरंभ",
+          "बीच",
+          "देरी"
+        ],
+        "hi": [
+          "अंत",
+          "आरंभ",
+          "बीच",
+          "देरी"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"शुरुआत\" and \"आरंभ\" have the same meaning.",
+        "hi": "\"शुरुआत\" और \"आरंभ\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=आरंभ): आरंभ = शुरुआत, beginning; the other options do not have this meaning (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-pvl-14",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"प्रकाश\".",
+        "hi": "\"प्रकाश\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "उजाला",
+          "रोशनी",
+          "अंधकार",
+          "चमक"
+        ],
+        "hi": [
+          "उजाला",
+          "रोशनी",
+          "अंधकार",
+          "चमक"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"अंधकार\" is the opposite of \"प्रकाश\". The other options are close to \"प्रकाश\" in meaning or are unrelated.",
+        "hi": "\"प्रकाश\" का उल्टा अर्थ \"अंधकार\" है। बाकी विकल्प \"प्रकाश\" के समान अर्थ वाले हैं या उससे जुड़े नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=अंधकार): अंधकार = darkness; उजाला and रोशनी mean light; the other options do not have this meaning (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-pvl-15",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"सरल\".",
+        "hi": "\"सरल\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "आसान",
+          "सहज",
+          "सीधा",
+          "कठिन"
+        ],
+        "hi": [
+          "आसान",
+          "सहज",
+          "सीधा",
+          "कठिन"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"कठिन\" is the opposite of \"सरल\". The other options are close to \"सरल\" in meaning or are unrelated.",
+        "hi": "\"सरल\" का उल्टा अर्थ \"कठिन\" है। बाकी विकल्प \"सरल\" के समान अर्थ वाले हैं या उससे जुड़े नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=कठिन): कठिन = difficult; आसान and सहज mean easy; the other options do not have this meaning (read 17 Dec 2026)"
+    }
+  ]
+}

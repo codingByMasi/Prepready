@@ -15,6 +15,7 @@ Question files are turned into finished HTML pages at build time; in the browser
 - `src/shared/ui/` header, footer, layout, ad slot. `src/shared/lib/` small helpers. `src/shared/i18n/` all interface words.
 - `src/entryClient.jsx` runs in the browser. `src/entryServer.jsx` renders pages at build time.
 - `scripts/prerender.js` writes one HTML file per address. `scripts/sitemap.js` writes sitemap.xml.
+- `scripts/checkDeploy.js` (`npm run check:deploy`) checks the built dist folder is ready for Cloudflare Pages; its helpers are in `scripts/deployChecks.js`.
 
 ## How a page is made
 1. `routes.js` lists every address from the content (countries, languages, exams, sets).

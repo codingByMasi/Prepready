@@ -1,0 +1,490 @@
+{
+  "slug": "english-one-word-substitution",
+  "order": 4,
+  "area": "english",
+  "syllabusItem": {
+    "en": "English language: one-word substitution",
+    "hi": "अंग्रेज़ी भाषा: अनेक शब्दों के लिए एक शब्द"
+  },
+  "exams": [
+    "ssc-gd"
+  ],
+  "related": [],
+  "name": {
+    "en": "English one-word substitution",
+    "hi": "अंग्रेज़ी में अनेक शब्दों के लिए एक शब्द (one-word substitution)"
+  },
+  "summary": {
+    "en": "Learn one-word substitutes in groups by their roots and endings, with 15 practice questions.",
+    "hi": "मूल और अंत के हिसाब से समूहों में one-word substitution सीखें, साथ में 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    {
+      "name": "Merriam-Webster dictionary",
+      "url": "https://www.merriam-webster.com/"
+    }
+  ],
+  "notes": {
+    "en": [
+      "One-word substitution questions give a phrase and ask for the single word that means the same thing. For example, \"a person who walks on foot\" is a pedestrian. These questions reward a wide vocabulary, but many of the words follow patterns, so you can learn them in groups instead of one by one.",
+      "People by what they do or believe. A philatelist collects stamps and a numismatist collects coins. A polyglot knows many languages. An atheist does not believe in God; a theist does. A novice is new to something; a veteran has long experience. A pedestrian goes on foot. An optimist expects the best and a pessimist expects the worst.",
+      "Endings that help. The ending -cracy means rule or government: democracy (rule by the people, through elected representatives), autocracy (rule by one person with total power), bureaucracy (rule by officials). The ending -phobia means fear: acrophobia (heights), hydrophobia (water), claustrophobia (closed spaces). The ending -vore means eater: herbivore (plants), carnivore (meat), omnivore (both). The ending -cide means killing: insecticide, pesticide.",
+      "The \"not\" words. The prefixes in-, il-, im- and ir- often mean \"not\". Invisible means cannot be seen, inaudible cannot be heard, illegible cannot be read, invincible cannot be defeated, incorrigible cannot be corrected and inevitable cannot be avoided. Read the phrase carefully and match the verb: seen, heard, read, defeated or corrected.",
+      "Doctors and experts. A paediatrician treats children, a dermatologist treats skin, a cardiologist treats the heart and an ophthalmologist treats the eyes. A botanist studies plants and a zoologist studies animals.",
+      "Writing and meetings. An autobiography is written by the person about their own life; a biography is written by someone else. The agenda is the list of points for a meeting; the minutes are the record written afterwards. An extempore speech is given without preparation. A diary is a personal record written day by day, and an anthology is a collection of poems or stories by different writers.",
+      "How to solve: first find the key idea in the phrase, such as fear, rule, eating, or \"cannot be\". Then look for the option with the matching root or ending. Cross out look-alike words: illegible and ineligible, invisible and invincible. If you know the root, you can often solve a question even when the word itself is new to you.",
+      "Keep a notebook with one page for each group: people, -cracy, -phobia, -vore and the \"not\" words. Add three or four new words to each page every week."
+    ],
+    "hi": [
+      "One-word substitution (अनेक शब्दों के लिए एक शब्द) प्रश्नों में एक वाक्यांश देकर उसी अर्थ वाला एक शब्द पूछा जाता है। जैसे, \"a person who walks on foot\" का एक शब्द pedestrian है। इन प्रश्नों में बड़ी शब्दावली काम आती है, पर बहुत से शब्द कुछ पैटर्न पर चलते हैं, इसलिए इन्हें एक-एक करके नहीं, समूहों में सीखें।",
+      "लोग, उनके काम या विश्वास से। philatelist डाक टिकट इकट्ठा करता है और numismatist सिक्के। polyglot कई भाषाएँ जानता है। atheist ईश्वर को नहीं मानता; theist मानता है। novice किसी चीज़ में नया है; veteran के पास लंबा अनुभव है। pedestrian पैदल चलता है। optimist अच्छे की उम्मीद करता है और pessimist बुरे की।",
+      "मदद करने वाले अंत (endings)। -cracy का अर्थ है शासन: democracy (जनता का शासन, चुने हुए प्रतिनिधियों के ज़रिए), autocracy (एक व्यक्ति का पूरा शासन), bureaucracy (अधिकारियों का शासन)। -phobia का अर्थ है डर: acrophobia (ऊँचाई), hydrophobia (पानी), claustrophobia (बंद जगह)। -vore का अर्थ है खाने वाला: herbivore (पौधे), carnivore (मांस), omnivore (दोनों)। -cide का अर्थ है मारना: insecticide, pesticide।",
+      "\"नहीं\" वाले शब्द। in-, il-, im- और ir- उपसर्ग का अर्थ अक्सर \"नहीं\" होता है। invisible यानी जो दिखे नहीं, inaudible जो सुनाई न दे, illegible जो पढ़ा न जा सके, invincible जिसे हराया न जा सके, incorrigible जिसे सुधारा न जा सके और inevitable जिसे टाला न जा सके। वाक्यांश ध्यान से पढ़ें और क्रिया मिलाएँ: seen, heard, read, defeated या corrected।",
+      "डॉक्टर और विशेषज्ञ। paediatrician बच्चों का, dermatologist त्वचा का, cardiologist दिल का और ophthalmologist आँखों का इलाज करता है। botanist पौधों का और zoologist जानवरों का अध्ययन करता है।",
+      "लेखन और बैठक। autobiography व्यक्ति अपने जीवन के बारे में खुद लिखता है; biography कोई दूसरा लिखता है। agenda बैठक के विषयों की सूची है; minutes बाद में लिखा गया विवरण है। extempore भाषण बिना तैयारी के दिया जाता है। diary रोज़-रोज़ लिखा गया निजी विवरण है, और anthology अलग-अलग लेखकों की कविताओं या कहानियों का संग्रह है।",
+      "हल करने का तरीका: पहले वाक्यांश में मुख्य बात ढूँढें, जैसे डर, शासन, खाना या \"cannot be\"। फिर वह विकल्प देखें जिसका मूल या अंत उससे मेल खाता हो। मिलते-जुलते शब्दों से बचें: illegible और ineligible, invisible और invincible। अगर मूल पता हो, तो शब्द नया होने पर भी अक्सर प्रश्न हल हो जाता है।",
+      "हर समूह के लिए एक पेज वाली कॉपी रखें: लोग, -cracy, -phobia, -vore और \"नहीं\" वाले शब्द। हर हफ़्ते हर पेज पर तीन-चार नए शब्द जोड़ें।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "-cracy = rule (democracy, autocracy); -phobia = fear (acrophobia).",
+      "-vore = eater: herbivore (plants), carnivore (meat), omnivore (both).",
+      "in-, il-, im-, ir- often mean \"not\": invisible, illegible, incorrigible.",
+      "philatelist = stamps; numismatist = coins; polyglot = many languages.",
+      "autobiography = by the person; biography = by someone else.",
+      "agenda = points before a meeting; minutes = record after it."
+    ],
+    "hi": [
+      "-cracy = शासन (democracy, autocracy); -phobia = डर (acrophobia)।",
+      "-vore = खाने वाला: herbivore (पौधे), carnivore (मांस), omnivore (दोनों)।",
+      "in-, il-, im-, ir- का अर्थ अक्सर \"नहीं\": invisible, illegible, incorrigible।",
+      "philatelist = डाक टिकट; numismatist = सिक्के; polyglot = कई भाषाएँ।",
+      "autobiography = खुद की लिखी; biography = किसी दूसरे की लिखी।",
+      "agenda = बैठक से पहले के विषय; minutes = बैठक के बाद का विवरण।"
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-ows-01",
+      "q": {
+        "en": "Choose one word for: a person who can speak or write several languages.",
+        "hi": "एक शब्द चुनें: वह व्यक्ति जो कई भाषाएँ बोल या लिख सकता है।"
+      },
+      "options": {
+        "en": [
+          "philatelist",
+          "polyglot",
+          "pedestrian",
+          "novice"
+        ],
+        "hi": [
+          "philatelist",
+          "polyglot",
+          "pedestrian",
+          "novice"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "A \"polyglot\" speaks or writes several languages.",
+        "hi": "\"polyglot\" वह है जो कई भाषाएँ बोल या लिख सकता है (बहुभाषी)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/polyglot: adjective sense 1a \"speaking or writing several languages\"; noun \"one who is polyglot\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-ows-02",
+      "q": {
+        "en": "Choose one word for: a person going on foot.",
+        "hi": "एक शब्द चुनें: वह व्यक्ति जो पैदल चल रहा है।"
+      },
+      "options": {
+        "en": [
+          "passenger",
+          "pilgrim",
+          "pedestrian",
+          "porter"
+        ],
+        "hi": [
+          "passenger",
+          "pilgrim",
+          "pedestrian",
+          "porter"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "A \"pedestrian\" is a person going on foot.",
+        "hi": "\"pedestrian\" पैदल चलने वाला व्यक्ति है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/pedestrian: noun \"a person going on foot : walker\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-ows-03",
+      "q": {
+        "en": "Choose one word for: a person who collects or studies stamps.",
+        "hi": "एक शब्द चुनें: वह व्यक्ति जो डाक टिकट इकट्ठा करता है या उनका अध्ययन करता है।"
+      },
+      "options": {
+        "en": [
+          "numismatist",
+          "botanist",
+          "archivist",
+          "philatelist"
+        ],
+        "hi": [
+          "numismatist",
+          "botanist",
+          "archivist",
+          "philatelist"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "A \"philatelist\" collects or studies stamps. A numismatist collects coins.",
+        "hi": "\"philatelist\" डाक टिकट इकट्ठा करने वाला है। सिक्के इकट्ठा करने वाला numismatist कहलाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/philatelist: \"a specialist in philately : one who collects or studies stamps\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-ows-04",
+      "q": {
+        "en": "Choose one word for: a person who does not believe in the existence of God.",
+        "hi": "एक शब्द चुनें: वह व्यक्ति जो ईश्वर के अस्तित्व में विश्वास नहीं करता।"
+      },
+      "options": {
+        "en": [
+          "atheist",
+          "theist",
+          "optimist",
+          "pilgrim"
+        ],
+        "hi": [
+          "atheist",
+          "theist",
+          "optimist",
+          "pilgrim"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "An \"atheist\" does not believe that God exists. A theist does.",
+        "hi": "\"atheist\" (नास्तिक) ईश्वर के अस्तित्व को नहीं मानता। theist (आस्तिक) मानता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/atheist: \"a person who does not believe in the existence of God or any gods\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-ows-05",
+      "q": {
+        "en": "Choose one word for: a form of government in which the people elect their representatives.",
+        "hi": "एक शब्द चुनें: शासन का वह रूप जिसमें जनता अपने प्रतिनिधि चुनती है।"
+      },
+      "options": {
+        "en": [
+          "monarchy",
+          "democracy",
+          "autocracy",
+          "dictatorship"
+        ],
+        "hi": [
+          "monarchy",
+          "democracy",
+          "autocracy",
+          "dictatorship"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "In a \"democracy\" the people elect representatives to make decisions and laws.",
+        "hi": "\"democracy\" (लोकतंत्र) में जनता फ़ैसले और कानून बनाने के लिए प्रतिनिधि चुनती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/democracy: sense 1a \"a form of government in which the people elect representatives to make decisions, policies, laws\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-ows-06",
+      "q": {
+        "en": "Choose one word for: spoken or done without any preparation.",
+        "hi": "एक शब्द चुनें: बिना किसी तैयारी के बोला या किया गया।"
+      },
+      "options": {
+        "en": [
+          "eloquent",
+          "verbose",
+          "extempore",
+          "rehearsed"
+        ],
+        "hi": [
+          "eloquent",
+          "verbose",
+          "extempore",
+          "rehearsed"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"Extempore\" means without preparation, on the spur of the moment.",
+        "hi": "\"extempore\" का अर्थ है बिना तैयारी के, उसी समय (तात्कालिक)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/extempore: \"in an extemporaneous manner\"; extemporaneous: \"composed, performed, or uttered on the spur of the moment : impromptu\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-ows-07",
+      "q": {
+        "en": "Choose one word for: a person who is new to a job or activity.",
+        "hi": "एक शब्द चुनें: वह व्यक्ति जो किसी काम या गतिविधि में नया है।"
+      },
+      "options": {
+        "en": [
+          "veteran",
+          "expert",
+          "master",
+          "novice"
+        ],
+        "hi": [
+          "veteran",
+          "expert",
+          "master",
+          "novice"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "A \"novice\" is a beginner. A veteran is the opposite: someone with long experience.",
+        "hi": "\"novice\" नौसिखिया है। veteran इसका उल्टा है: लंबे अनुभव वाला।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/novice: sense 2 \"beginner, tyro\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-ows-08",
+      "q": {
+        "en": "Choose one word for: an animal that eats only plants.",
+        "hi": "एक शब्द चुनें: वह जानवर जो केवल पौधे खाता है।"
+      },
+      "options": {
+        "en": [
+          "herbivore",
+          "carnivore",
+          "omnivore",
+          "insectivore"
+        ],
+        "hi": [
+          "herbivore",
+          "carnivore",
+          "omnivore",
+          "insectivore"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "A \"herbivore\" is a plant-eating animal. A carnivore eats meat and an omnivore eats both.",
+        "hi": "\"herbivore\" (शाकाहारी जीव) पौधे खाने वाला जानवर है। carnivore मांस खाता है और omnivore दोनों।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/herbivore: \"a herbivorous animal\"; kids definition \"a plant-eating animal\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-ows-09",
+      "q": {
+        "en": "Choose one word for: the story of a person's life written by that person.",
+        "hi": "एक शब्द चुनें: किसी व्यक्ति के जीवन की कहानी जो उसने खुद लिखी हो।"
+      },
+      "options": {
+        "en": [
+          "biography",
+          "autobiography",
+          "diary",
+          "novel"
+        ],
+        "hi": [
+          "biography",
+          "autobiography",
+          "diary",
+          "novel"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "An \"autobiography\" is a life story told by the person themselves. A biography is written by someone else.",
+        "hi": "\"autobiography\" (आत्मकथा) व्यक्ति की अपनी लिखी जीवन-कहानी है। biography (जीवनी) कोई दूसरा लिखता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/autobiography: \"the biography of a person narrated by that person\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-ows-10",
+      "q": {
+        "en": "Choose one word for: that which cannot be seen.",
+        "hi": "एक शब्द चुनें: जो दिखाई न दे।"
+      },
+      "options": {
+        "en": [
+          "inaudible",
+          "illegible",
+          "invisible",
+          "invincible"
+        ],
+        "hi": [
+          "inaudible",
+          "illegible",
+          "invisible",
+          "invincible"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"Invisible\" means not able to be seen. Inaudible means not able to be heard.",
+        "hi": "\"invisible\" (अदृश्य) का अर्थ है जो दिखाई न दे। inaudible का अर्थ है जो सुनाई न दे।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/invisible: sense 1a \"incapable by nature of being seen : not perceptible by vision\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-ows-11",
+      "q": {
+        "en": "Choose one word for: handwriting that cannot be read.",
+        "hi": "एक शब्द चुनें: ऐसी लिखावट जो पढ़ी न जा सके।"
+      },
+      "options": {
+        "en": [
+          "eligible",
+          "ineligible",
+          "indelible",
+          "illegible"
+        ],
+        "hi": [
+          "eligible",
+          "ineligible",
+          "indelible",
+          "illegible"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"Illegible\" means not legible: it cannot be read. Do not confuse it with \"ineligible\" (not qualified).",
+        "hi": "\"illegible\" का अर्थ है जो पढ़ा न जा सके। इसे \"ineligible\" (अयोग्य) से न मिलाएँ।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/illegible: \"not legible : indecipherable\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-ows-12",
+      "q": {
+        "en": "Choose one word for: a list of items to be discussed at a meeting.",
+        "hi": "एक शब्द चुनें: बैठक में चर्चा किए जाने वाले विषयों की सूची।"
+      },
+      "options": {
+        "en": [
+          "agenda",
+          "minutes",
+          "memo",
+          "notice"
+        ],
+        "hi": [
+          "agenda",
+          "minutes",
+          "memo",
+          "notice"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The \"agenda\" is the list of things to discuss. The minutes are the written record made after the meeting.",
+        "hi": "\"agenda\" (कार्यसूची) चर्चा के विषयों की सूची है। minutes बैठक के बाद लिखा गया विवरण है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/agenda: kids definition \"a list of items of business to be considered (as at a meeting)\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-ows-13",
+      "q": {
+        "en": "Choose one word for: a doctor who treats children.",
+        "hi": "एक शब्द चुनें: बच्चों का इलाज करने वाला डॉक्टर।"
+      },
+      "options": {
+        "en": [
+          "dermatologist",
+          "paediatrician",
+          "cardiologist",
+          "dentist"
+        ],
+        "hi": [
+          "dermatologist",
+          "paediatrician",
+          "cardiologist",
+          "dentist"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "A \"paediatrician\" (American spelling: pediatrician) is a doctor who specializes in children's health.",
+        "hi": "\"paediatrician\" (अमेरिकी वर्तनी pediatrician) बच्चों का विशेषज्ञ डॉक्टर है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/pediatrician: \"a doctor who specializes in pediatrics\"; variant \"chiefly British paediatrician\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-ows-14",
+      "q": {
+        "en": "Choose one word for: an abnormal fear of heights.",
+        "hi": "एक शब्द चुनें: ऊँचाई से असामान्य डर।"
+      },
+      "options": {
+        "en": [
+          "hydrophobia",
+          "claustrophobia",
+          "acrophobia",
+          "xenophobia"
+        ],
+        "hi": [
+          "hydrophobia",
+          "claustrophobia",
+          "acrophobia",
+          "xenophobia"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"Acrophobia\" is the fear of heights. Claustrophobia is the fear of closed spaces.",
+        "hi": "\"acrophobia\" ऊँचाई का डर है। claustrophobia बंद जगहों का डर है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/acrophobia: \"abnormal dread of being in a high place : fear of heights\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-ows-15",
+      "q": {
+        "en": "Choose one word for: a person whose bad habits cannot be corrected.",
+        "hi": "एक शब्द चुनें: वह व्यक्ति जिसकी बुरी आदतें सुधारी न जा सकें।"
+      },
+      "options": {
+        "en": [
+          "invincible",
+          "incredible",
+          "inevitable",
+          "incorrigible"
+        ],
+        "hi": [
+          "invincible",
+          "incredible",
+          "inevitable",
+          "incorrigible"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"Incorrigible\" means incapable of being corrected or reformed.",
+        "hi": "\"incorrigible\" का अर्थ है जिसे सुधारा न जा सके।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/incorrigible: sense 1 \"incapable of being corrected or amended\" (read 17 Dec 2026)"
+    }
+  ]
+}

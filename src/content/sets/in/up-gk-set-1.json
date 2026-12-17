@@ -1,0 +1,309 @@
+{
+  "slug": "up-gk-set-1",
+  "subject": "awareness",
+  "topic": "up-gk",
+  "level": "easy",
+  "region": "up",
+  "exams": [
+    "up-police-constable"
+  ],
+  "title": {
+    "en": "UP GK set 1: Uttar Pradesh basics and geography",
+    "hi": "UP GK सेट 1: उत्तर प्रदेश की मूल बातें और भूगोल"
+  },
+  "topicName": {
+    "en": "Uttar Pradesh general knowledge",
+    "hi": "उत्तर प्रदेश सामान्य ज्ञान"
+  },
+  "intro": {
+    "en": [
+      "Questions on Uttar Pradesh itself, for the General Knowledge part of the UP Police Constable exam: the capital, districts and divisions, seats in Parliament, rivers, a national park and the state bird. Each answer was checked against the page named in its note: the UP government site (up.gov.in) or Wikipedia."
+    ],
+    "hi": [
+      "UP पुलिस कांस्टेबल परीक्षा के सामान्य ज्ञान भाग के लिए उत्तर प्रदेश पर प्रश्न: राजधानी, ज़िले और मंडल, संसद की सीटें, नदियाँ, एक राष्ट्रीय उद्यान और राज्य पक्षी। हर उत्तर उसके नोट में लिखे पेज से जाँचा गया है: उत्तर प्रदेश सरकार की वेबसाइट (up.gov.in) या विकिपीडिया।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "upgk1-01",
+      "q": {
+        "en": "What is the capital of Uttar Pradesh?",
+        "hi": "उत्तर प्रदेश की राजधानी क्या है?"
+      },
+      "options": {
+        "en": [
+          "Prayagraj",
+          "Kanpur",
+          "Lucknow",
+          "Varanasi"
+        ],
+        "hi": [
+          "प्रयागराज",
+          "कानपुर",
+          "लखनऊ",
+          "वाराणसी"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Lucknow is the capital of Uttar Pradesh and also its largest city. Prayagraj is called the judicial capital because the High Court sits there.",
+        "hi": "लखनऊ उत्तर प्रदेश की राजधानी है और सबसे बड़ा शहर भी। प्रयागराज को न्यायिक राजधानी कहते हैं, क्योंकि उच्च न्यायालय वहीं है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Uttar Pradesh (en.wikipedia.org/wiki/Uttar_Pradesh, read 17 Dec 2026), infobox: 'Capital and largest city: Lucknow'; intro: 'Lucknow serves as the state capital, with Prayagraj being the judicial capital.'"
+    },
+    {
+      "id": "upgk1-02",
+      "q": {
+        "en": "How many districts does Uttar Pradesh have?",
+        "hi": "उत्तर प्रदेश में कितने ज़िले हैं?"
+      },
+      "options": {
+        "en": [
+          "70",
+          "72",
+          "75",
+          "80"
+        ],
+        "hi": [
+          "70",
+          "72",
+          "75",
+          "80"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Uttar Pradesh has 75 districts, grouped into 18 divisions.",
+        "hi": "उत्तर प्रदेश में 75 ज़िले हैं, जो 18 मंडलों में बँटे हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "UP government portal up.gov.in/en (read 17 Dec 2026) shows '75 Districts'; Wikipedia, Uttar Pradesh (en.wikipedia.org/wiki/Uttar_Pradesh, read 17 Dec 2026), infobox: 'Districts: 75 (18 divisions)'."
+    },
+    {
+      "id": "upgk1-03",
+      "q": {
+        "en": "Into how many divisions (mandal) is Uttar Pradesh divided?",
+        "hi": "उत्तर प्रदेश कितने मंडलों में बँटा है?"
+      },
+      "options": {
+        "en": [
+          "15",
+          "17",
+          "18",
+          "20"
+        ],
+        "hi": [
+          "15",
+          "17",
+          "18",
+          "20"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "For administration, Uttar Pradesh is divided into 18 divisions, and these hold the 75 districts.",
+        "hi": "प्रशासन के लिए उत्तर प्रदेश 18 मंडलों में बँटा है, और इन्हीं में 75 ज़िले आते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Uttar Pradesh (en.wikipedia.org/wiki/Uttar_Pradesh, read 17 Dec 2026), Governance and administration: 'the state is divided into 18 divisions and 75 districts.'"
+    },
+    {
+      "id": "upgk1-04",
+      "q": {
+        "en": "How many Lok Sabha seats does Uttar Pradesh have?",
+        "hi": "उत्तर प्रदेश में लोकसभा की कितनी सीटें हैं?"
+      },
+      "options": {
+        "en": [
+          "48",
+          "75",
+          "80",
+          "85"
+        ],
+        "hi": [
+          "48",
+          "75",
+          "80",
+          "85"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Uttar Pradesh sends 80 members to the Lok Sabha, more than any other state. 75 is the number of districts, a common mix-up.",
+        "hi": "उत्तर प्रदेश लोकसभा में 80 सदस्य भेजता है, किसी भी दूसरे राज्य से ज़्यादा। 75 ज़िलों की संख्या है, इसलिए दोनों में भ्रम हो जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Uttar Pradesh (en.wikipedia.org/wiki/Uttar_Pradesh, read 17 Dec 2026), infobox: 'Lok Sabha: 80 seats'; Governance: 'The state contributes 80 seats to Lok Sabha'."
+    },
+    {
+      "id": "upgk1-05",
+      "q": {
+        "en": "The Triveni Sangam, where the Ganga and the Yamuna meet, is in which city?",
+        "hi": "त्रिवेणी संगम, जहाँ गंगा और यमुना मिलती हैं, किस शहर में है?"
+      },
+      "options": {
+        "en": [
+          "Varanasi",
+          "Prayagraj",
+          "Ayodhya",
+          "Mathura"
+        ],
+        "hi": [
+          "वाराणसी",
+          "प्रयागराज",
+          "अयोध्या",
+          "मथुरा"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Ganga and the Yamuna meet at the Triveni Sangam in Prayagraj, a Hindu pilgrimage site.",
+        "hi": "गंगा और यमुना प्रयागराज के त्रिवेणी संगम पर मिलती हैं, जो एक हिंदू तीर्थ स्थल है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Uttar Pradesh (en.wikipedia.org/wiki/Uttar_Pradesh, read 17 Dec 2026), intro: 'meet at the Triveni Sangam in Prayagraj, a Hindu pilgrimage site.'"
+    },
+    {
+      "id": "upgk1-06",
+      "q": {
+        "en": "Lucknow stands on the bank of which river?",
+        "hi": "लखनऊ किस नदी के किनारे बसा है?"
+      },
+      "options": {
+        "en": [
+          "Gomti",
+          "Ghaghara",
+          "Betwa",
+          "Rapti"
+        ],
+        "hi": [
+          "गोमती",
+          "घाघरा",
+          "बेतवा",
+          "राप्ती"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Lucknow sits on the northwestern bank of the Gomti river.",
+        "hi": "लखनऊ गोमती नदी के उत्तर-पश्चिमी किनारे पर बसा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Lucknow (en.wikipedia.org/wiki/Lucknow, read 17 Dec 2026): 'Lucknow sits on the northwestern shore of the Gomti River'."
+    },
+    {
+      "id": "upgk1-07",
+      "q": {
+        "en": "The Taj Mahal in Agra stands on the bank of which river?",
+        "hi": "आगरा का ताजमहल किस नदी के किनारे है?"
+      },
+      "options": {
+        "en": [
+          "Ganga",
+          "Chambal",
+          "Yamuna",
+          "Gomti"
+        ],
+        "hi": [
+          "गंगा",
+          "चंबल",
+          "यमुना",
+          "गोमती"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The Taj Mahal is on the right bank of the Yamuna in Agra.",
+        "hi": "ताजमहल आगरा में यमुना नदी के दाहिने किनारे पर है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Taj Mahal (en.wikipedia.org/wiki/Taj_Mahal, read 17 Dec 2026), first sentence: 'on the right bank of the river Yamuna in Agra, Uttar Pradesh, India.'"
+    },
+    {
+      "id": "upgk1-08",
+      "q": {
+        "en": "Dudhwa National Park is in which district of Uttar Pradesh?",
+        "hi": "दुधवा राष्ट्रीय उद्यान उत्तर प्रदेश के किस ज़िले में है?"
+      },
+      "options": {
+        "en": [
+          "Lakhimpur Kheri",
+          "Gorakhpur",
+          "Jhansi",
+          "Sonbhadra"
+        ],
+        "hi": [
+          "लखीमपुर खीरी",
+          "गोरखपुर",
+          "झाँसी",
+          "सोनभद्र"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Dudhwa National Park is in Lakhimpur Kheri district.",
+        "hi": "दुधवा राष्ट्रीय उद्यान लखीमपुर खीरी ज़िले में है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Dudhwa National Park (en.wikipedia.org/wiki/Dudhwa_National_Park, read 17 Dec 2026): 'Dudhwa National Park is located in Lakhimpur Kheri district of Uttar Pradesh.'"
+    },
+    {
+      "id": "upgk1-09",
+      "q": {
+        "en": "Moradabad stands on the bank of which river?",
+        "hi": "मुरादाबाद किस नदी के किनारे बसा है?"
+      },
+      "options": {
+        "en": [
+          "Yamuna",
+          "Ramganga",
+          "Gomti",
+          "Ken"
+        ],
+        "hi": [
+          "यमुना",
+          "रामगंगा",
+          "गोमती",
+          "केन"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Moradabad is on the banks of the Ramganga river.",
+        "hi": "मुरादाबाद रामगंगा नदी के किनारे बसा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Moradabad (en.wikipedia.org/wiki/Moradabad, read 17 Dec 2026): 'It is on the banks of the Ramganga river.'"
+    },
+    {
+      "id": "upgk1-10",
+      "q": {
+        "en": "Which bird is the state bird of Uttar Pradesh?",
+        "hi": "उत्तर प्रदेश का राज्य पक्षी कौन सा है?"
+      },
+      "options": {
+        "en": [
+          "Peacock",
+          "Sarus crane",
+          "Hornbill",
+          "Koel"
+        ],
+        "hi": [
+          "मोर",
+          "सारस",
+          "धनेश",
+          "कोयल"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Sarus crane is the state bird of Uttar Pradesh. The peacock is India's national bird.",
+        "hi": "सारस उत्तर प्रदेश का राज्य पक्षी है। मोर भारत का राष्ट्रीय पक्षी है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Uttar Pradesh (en.wikipedia.org/wiki/Uttar_Pradesh, read 17 Dec 2026), infobox (state symbols): 'Bird: Sarus crane'."
+    }
+  ]
+}

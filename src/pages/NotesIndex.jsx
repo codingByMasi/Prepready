@@ -1,4 +1,4 @@
-// Maths and reasoning notes index: the topic pages grouped by section, with the syllabus source.
+// Notes index: the maths, reasoning and general awareness topic pages grouped by section, with the syllabus source.
 import { notesAreas } from '../content/notesAreas.js';
 
 export function NotesIndex({ route, data, t }) {
@@ -12,7 +12,7 @@ export function NotesIndex({ route, data, t }) {
         const list = data.topics.filter((s) => s.area === area);
         if (!list.length) return null;
         return (
-          <section key={area}>
+          <section key={area} id={`${area}-notes`}>
             <h2>{t(`notesArea_${area}`)}</h2>
             <ul className="card-list">
               {list.map((s) => (

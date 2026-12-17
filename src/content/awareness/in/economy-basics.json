@@ -1,0 +1,204 @@
+{
+  "slug": "economy-basics",
+  "order": 4,
+  "area": "awareness",
+  "syllabusItem": {
+    "en": "Economics (RRB); Economic Scene (SSC GD)",
+    "hi": "अर्थशास्त्र (RRB); आर्थिक परिदृश्य (SSC GD)"
+  },
+  "exams": ["rrb-group-d", "rrb-ntpc", "ssc-gd"],
+  "related": [],
+  "name": { "en": "Indian economy basics", "hi": "भारतीय अर्थव्यवस्था की मूल बातें" },
+  "summary": {
+    "en": "GDP and the three sectors, the RBI and the repo rate, the Budget, GST, planning and NITI Aayog, with 15 practice questions.",
+    "hi": "GDP और तीन क्षेत्र, RBI और रेपो दर, बजट, GST, योजना और नीति आयोग, साथ में 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    { "name": "Reserve Bank of India: About us", "url": "https://www.rbi.org.in/Scripts/AboutusDisplay.aspx" },
+    { "name": "NCERT Class 10 Economics, Understanding Economic Development, ch. 2 Sectors of the Indian Economy", "url": "https://ncert.nic.in/textbook/pdf/jess202.pdf" },
+    { "name": "Arthapedia, Indian Economic Service: Policy rate, GST, NITI Aayog", "url": "https://ies.gov.in/arthapedia/concept/policy-rate" },
+    { "name": "Department of Economic Affairs: Brief description of budget documents", "url": "https://dea.gov.in/brief-description-budget-documents" }
+  ],
+  "notes": {
+    "en": [
+      "Economy questions in railway and SSC exams test simple ideas: how big the economy is, who controls money, how the government collects and spends it, and the bodies that plan for growth.",
+      "Gross Domestic Product (GDP) is the value of all final goods and services produced within a country during a year. It shows how big an economy is. Work is divided into three sectors. The primary sector uses natural resources directly, as in farming, fishing and mining. The secondary sector changes natural products into other forms, as in factories. The tertiary or service sector supports the other two: transport, storage, communication, banking and trade all belong here.",
+      "The Reserve Bank of India (RBI) is the central bank. It was set up under the RBI Act, 1934 and began work on 1 April 1935. It started in Kolkata and moved its central office to Mumbai in 1937. It was nationalised in 1949. The RBI issues currency notes, acts as the banker to the government and to other banks, and manages monetary policy. One exception is worth remembering: the ₹1 note and all coins are issued by the Government of India, and the RBI only puts them into circulation.",
+      "The repo rate is the rate at which banks borrow money from the RBI against good security. When the repo rate goes up, loans usually become costlier and prices tend to cool down. The policy repo rate is set by the Monetary Policy Committee. Inflation means a general rise in prices over time.",
+      "On 19 July 1969, 14 major private banks were nationalised so that bank credit would reach farmers and small businesses. Six more were nationalised in 1980. The Securities and Exchange Board of India (SEBI), set up in 1988 and given legal powers in 1992, protects the interests of investors in securities, that is, the share market.",
+      "The government's yearly Budget is called the Annual Financial Statement under Article 112 of the Constitution. It lists the expected income and spending of the Government of India. India's financial year runs from 1 April to 31 March. The Goods and Services Tax (GST) came into force on 1 July 2017. It joined many central and state taxes into one tax and is collected where goods are used, not where they are made. The 101st Amendment of 2016 made it possible, and the GST Council, chaired by the Union Finance Minister, decides the rates.",
+      "Planning began with the Planning Commission, set up in 1950 with the Prime Minister as its chairperson. It made five year plans. On 1 January 2015 it was replaced by NITI Aayog, which is also chaired by the Prime Minister. The Green Revolution of the 1960s raised food grain output, mainly wheat and rice, with high yielding variety (HYV) seeds.",
+      "Learn the names of bodies with their full forms and the year each began, because exams often ask both."
+    ],
+    "hi": [
+      "रेलवे और SSC परीक्षाओं में अर्थव्यवस्था के प्रश्न सरल बातें जाँचते हैं: अर्थव्यवस्था कितनी बड़ी है, पैसे पर किसका नियंत्रण है, सरकार पैसा कैसे जुटाती और खर्च करती है, और विकास की योजना बनाने वाली संस्थाएँ।",
+      "सकल घरेलू उत्पाद (GDP) किसी देश में एक वर्ष में बनी सभी अंतिम वस्तुओं और सेवाओं का मूल्य है। यह बताता है कि अर्थव्यवस्था कितनी बड़ी है। काम को तीन क्षेत्रों में बाँटा जाता है। प्राथमिक क्षेत्र सीधे प्राकृतिक संसाधनों का उपयोग करता है, जैसे खेती, मछली पकड़ना और खनन। द्वितीयक क्षेत्र प्राकृतिक उत्पादों को दूसरे रूपों में बदलता है, जैसे कारखाने। तृतीयक या सेवा क्षेत्र बाकी दोनों की सहायता करता है: परिवहन, भंडारण, संचार, बैंकिंग और व्यापार इसी में आते हैं।",
+      "भारतीय रिज़र्व बैंक (RBI) देश का केंद्रीय बैंक है। यह RBI अधिनियम, 1934 के तहत बना और 1 अप्रैल 1935 से काम शुरू किया। यह कोलकाता में शुरू हुआ और 1937 में इसका केंद्रीय कार्यालय मुंबई गया। 1949 में इसका राष्ट्रीयकरण हुआ। RBI करेंसी नोट जारी करता है, सरकार और दूसरे बैंकों का बैंकर है, और मौद्रिक नीति संभालता है। एक अपवाद याद रखें: ₹1 का नोट और सभी सिक्के भारत सरकार जारी करती है, RBI केवल उन्हें चलन में लाता है।",
+      "रेपो दर वह दर है जिस पर बैंक अच्छी जमानत के बदले RBI से पैसा उधार लेते हैं। रेपो दर बढ़ने पर आमतौर पर कर्ज़ महँगे होते हैं और कीमतें धीमी पड़ती हैं। नीतिगत रेपो दर मौद्रिक नीति समिति तय करती है। मुद्रास्फीति का अर्थ है समय के साथ कीमतों में सामान्य बढ़ोतरी।",
+      "19 जुलाई 1969 को 14 बड़े निजी बैंकों का राष्ट्रीयकरण हुआ, ताकि बैंक कर्ज़ किसानों और छोटे व्यापारियों तक पहुँचे। 1980 में छह और बैंकों का राष्ट्रीयकरण हुआ। भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI), जो 1988 में बना और 1992 में कानूनी शक्तियाँ मिलीं, प्रतिभूतियों यानी शेयर बाज़ार में निवेशकों के हितों की रक्षा करता है।",
+      "सरकार का वार्षिक बजट संविधान के अनुच्छेद 112 के तहत वार्षिक वित्तीय विवरण कहलाता है। इसमें भारत सरकार की अनुमानित आय और खर्च होते हैं। भारत का वित्तीय वर्ष 1 अप्रैल से 31 मार्च तक चलता है। वस्तु एवं सेवा कर (GST) 1 जुलाई 2017 को लागू हुआ। इसने केंद्र और राज्यों के कई करों को एक कर में मिला दिया और यह वहाँ लिया जाता है जहाँ वस्तु का उपयोग होता है, न कि जहाँ वह बनती है। 2016 के 101वें संशोधन ने इसे संभव बनाया, और केंद्रीय वित्त मंत्री की अध्यक्षता वाली GST परिषद दरें तय करती है।",
+      "योजना की शुरुआत योजना आयोग से हुई, जो 1950 में प्रधानमंत्री की अध्यक्षता में बना। इसने पंचवर्षीय योजनाएँ बनाईं। 1 जनवरी 2015 को इसकी जगह नीति आयोग आया, जिसके अध्यक्ष भी प्रधानमंत्री हैं। 1960 के दशक की हरित क्रांति ने अधिक उपज वाले (HYV) बीजों से अनाज, मुख्यतः गेहूँ और चावल, का उत्पादन बढ़ाया।",
+      "संस्थाओं के नाम उनके पूरे रूप और शुरू होने के वर्ष के साथ याद करें, क्योंकि परीक्षा में अक्सर दोनों पूछे जाते हैं।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "GDP: value of all final goods and services produced in a country in a year",
+      "Sectors: primary (farming, mining), secondary (factories), tertiary (banking, transport, trade)",
+      "RBI: began on 1 April 1935 under the RBI Act, 1934; central office in Mumbai",
+      "₹1 note and coins: issued by the Government of India",
+      "Repo rate: rate at which banks borrow from the RBI; set by the Monetary Policy Committee",
+      "Bank nationalisation: 14 banks on 19 July 1969",
+      "Budget = Annual Financial Statement (Article 112); financial year 1 April to 31 March",
+      "GST from 1 July 2017 (101st Amendment); NITI Aayog from 1 January 2015"
+    ],
+    "hi": [
+      "GDP: एक वर्ष में देश में बनी सभी अंतिम वस्तुओं और सेवाओं का मूल्य",
+      "क्षेत्र: प्राथमिक (खेती, खनन), द्वितीयक (कारखाने), तृतीयक (बैंकिंग, परिवहन, व्यापार)",
+      "RBI: RBI अधिनियम, 1934 के तहत 1 अप्रैल 1935 से शुरू; केंद्रीय कार्यालय मुंबई में",
+      "₹1 का नोट और सिक्के: भारत सरकार जारी करती है",
+      "रेपो दर: जिस दर पर बैंक RBI से उधार लेते हैं; मौद्रिक नीति समिति तय करती है",
+      "बैंक राष्ट्रीयकरण: 19 जुलाई 1969 को 14 बैंक",
+      "बजट = वार्षिक वित्तीय विवरण (अनुच्छेद 112); वित्तीय वर्ष 1 अप्रैल से 31 मार्च",
+      "GST 1 जुलाई 2017 से (101वाँ संशोधन); नीति आयोग 1 जनवरी 2015 से"
+    ]
+  },
+  "questions": [
+    {
+      "id": "ga-eco-01",
+      "q": { "en": "On which date did the Reserve Bank of India start its operations?", "hi": "भारतीय रिज़र्व बैंक ने किस तिथि से काम शुरू किया?" },
+      "options": { "en": ["15 August 1947", "1 April 1935", "26 January 1950", "1 January 1949"], "hi": ["15 अगस्त 1947", "1 अप्रैल 1935", "26 जनवरी 1950", "1 जनवरी 1949"] },
+      "answer": 1,
+      "explain": { "en": "The RBI was set up under the RBI Act, 1934 and began operations on 1 April 1935. It was nationalised in 1949.", "hi": "RBI, RBI अधिनियम 1934 के तहत बना और 1 अप्रैल 1935 से काम शुरू किया। 1949 में इसका राष्ट्रीयकरण हुआ।" },
+      "checkedBy": "hand",
+      "checkNote": "Reserve Bank of India, About us (rbi.org.in/Scripts/AboutusDisplay.aspx, read 17 Dec 2026): commenced operations on April 1, 1935 under the Reserve Bank of India Act, 1934; nationalised in 1949."
+    },
+    {
+      "id": "ga-eco-02",
+      "q": { "en": "Where is the central office of the Reserve Bank of India?", "hi": "भारतीय रिज़र्व बैंक का केंद्रीय कार्यालय कहाँ है?" },
+      "options": { "en": ["New Delhi", "Kolkata", "Mumbai", "Chennai"], "hi": ["नई दिल्ली", "कोलकाता", "मुंबई", "चेन्नई"] },
+      "answer": 2,
+      "explain": { "en": "The RBI's central office is in Mumbai. It was first set up in Kolkata and moved to Mumbai for good in 1937.", "hi": "RBI का केंद्रीय कार्यालय मुंबई में है। यह पहले कोलकाता में बना और 1937 में स्थायी रूप से मुंबई आया।" },
+      "checkedBy": "hand",
+      "checkNote": "Reserve Bank of India, About us (rbi.org.in/Scripts/AboutusDisplay.aspx, read 17 Dec 2026): Central Office in Mumbai; first established in Kolkata and permanently moved to Mumbai in 1937."
+    },
+    {
+      "id": "ga-eco-03",
+      "q": { "en": "Who issues the ₹1 note in India?", "hi": "भारत में ₹1 का नोट कौन जारी करता है?" },
+      "options": { "en": ["The Reserve Bank of India", "The Government of India", "The State Bank of India", "NITI Aayog"], "hi": ["भारतीय रिज़र्व बैंक", "भारत सरकार", "भारतीय स्टेट बैंक", "नीति आयोग"] },
+      "answer": 1,
+      "explain": { "en": "The RBI issues all other banknotes, but the ₹1 note and coins are issued by the Government of India under the Coinage Act, 2011.", "hi": "बाकी सभी नोट RBI जारी करता है, पर ₹1 का नोट और सिक्के भारत सरकार सिक्का निर्माण अधिनियम, 2011 के तहत जारी करती है।" },
+      "checkedBy": "hand",
+      "checkNote": "Reserve Bank of India, Currency FAQs (rbi.org.in/Scripts/BS_CurrencyFAQView.aspx?Id=136, read 17 Dec 2026): the Government of India issues the ₹1 note under the Coinage Act, 2011; RBI has the sole right to issue other banknotes."
+    },
+    {
+      "id": "ga-eco-04",
+      "q": { "en": "The repo rate is the rate at which:", "hi": "रेपो दर वह दर है जिस पर:" },
+      "options": { "en": ["banks lend to farmers", "banks borrow money from the RBI", "the government borrows from citizens", "banks pay interest on savings accounts"], "hi": ["बैंक किसानों को कर्ज़ देते हैं", "बैंक RBI से पैसा उधार लेते हैं", "सरकार नागरिकों से उधार लेती है", "बैंक बचत खातों पर ब्याज देते हैं"] },
+      "answer": 1,
+      "explain": { "en": "Repo rate is the rate at which banks borrow funds from the RBI against eligible security. Reverse repo is the rate at which banks park extra money with the RBI.", "hi": "रेपो दर वह दर है जिस पर बैंक योग्य जमानत के बदले RBI से पैसा उधार लेते हैं। रिवर्स रेपो वह दर है जिस पर बैंक अपना अतिरिक्त पैसा RBI के पास रखते हैं।" },
+      "checkedBy": "hand",
+      "checkNote": "Arthapedia, Indian Economic Service, Policy rate (ies.gov.in/arthapedia/concept/policy-rate, read 17 Dec 2026): repo rate is 'the rate at which banks borrow funds from the Reserve Bank against eligible collaterals'."
+    },
+    {
+      "id": "ga-eco-05",
+      "q": { "en": "Who sets the policy repo rate in India?", "hi": "भारत में नीतिगत रेपो दर कौन तय करता है?" },
+      "options": { "en": ["The Monetary Policy Committee", "The GST Council", "NITI Aayog", "The Finance Commission"], "hi": ["मौद्रिक नीति समिति", "GST परिषद", "नीति आयोग", "वित्त आयोग"] },
+      "answer": 0,
+      "explain": { "en": "The Monetary Policy Committee sets the policy repo rate by majority vote. The RBI Governor has a casting vote in a tie.", "hi": "मौद्रिक नीति समिति बहुमत से नीतिगत रेपो दर तय करती है। बराबरी होने पर RBI गवर्नर का निर्णायक मत होता है।" },
+      "checkedBy": "hand",
+      "checkNote": "Arthapedia, Indian Economic Service, Policy rate (ies.gov.in/arthapedia/concept/policy-rate, read 17 Dec 2026): the policy repo rate is decided by the Monetary Policy Committee by majority, with the Governor's casting vote in a tie."
+    },
+    {
+      "id": "ga-eco-06",
+      "q": { "en": "Gross Domestic Product (GDP) is the value of:", "hi": "सकल घरेलू उत्पाद (GDP) किसका मूल्य है?" },
+      "options": { "en": ["all goods imported in a year", "all final goods and services produced within a country in a year", "all taxes collected by the government", "all money printed by the RBI"], "hi": ["एक वर्ष में आयात हुई सभी वस्तुएँ", "एक वर्ष में देश के भीतर बनी सभी अंतिम वस्तुएँ और सेवाएँ", "सरकार द्वारा जुटाए गए सभी कर", "RBI द्वारा छापा गया सारा पैसा"] },
+      "answer": 1,
+      "explain": { "en": "GDP adds up the value of all final goods and services produced within a country in a particular year. It shows how big the economy is.", "hi": "GDP किसी विशेष वर्ष में देश के भीतर बनी सभी अंतिम वस्तुओं और सेवाओं का मूल्य जोड़ता है। यह बताता है कि अर्थव्यवस्था कितनी बड़ी है।" },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Economics ch. 2 Sectors of the Indian Economy (ncert.nic.in/textbook/pdf/jess202.pdf, read 17 Dec 2026): GDP 'is the value of all final goods and services produced within a country during a particular year'."
+    },
+    {
+      "id": "ga-eco-07",
+      "q": { "en": "Banking belongs to which sector of the economy?", "hi": "बैंकिंग अर्थव्यवस्था के किस क्षेत्र में आती है?" },
+      "options": { "en": ["Primary sector", "Secondary sector", "Tertiary (service) sector", "None of these"], "hi": ["प्राथमिक क्षेत्र", "द्वितीयक क्षेत्र", "तृतीयक (सेवा) क्षेत्र", "इनमें से कोई नहीं"] },
+      "answer": 2,
+      "explain": { "en": "Banking does not make a good; it supports production. So it is in the tertiary or service sector, with transport, storage, communication and trade.", "hi": "बैंकिंग कोई वस्तु नहीं बनाती; यह उत्पादन में सहायता करती है। इसलिए यह परिवहन, भंडारण, संचार और व्यापार के साथ तृतीयक या सेवा क्षेत्र में आती है।" },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Economics ch. 2 (ncert.nic.in/textbook/pdf/jess202.pdf, read 17 Dec 2026): 'Transport, storage, communication, banking, trade are some examples of tertiary activities.'"
+    },
+    {
+      "id": "ga-eco-08",
+      "q": { "en": "From which date did GST come into force in India?", "hi": "भारत में GST किस तिथि से लागू हुआ?" },
+      "options": { "en": ["1 April 2017", "1 July 2017", "8 September 2016", "1 January 2018"], "hi": ["1 अप्रैल 2017", "1 जुलाई 2017", "8 सितंबर 2016", "1 जनवरी 2018"] },
+      "answer": 1,
+      "explain": { "en": "GST came into effect on 1 July 2017, launched at a special midnight session of Parliament. 8 September 2016 is when the 101st Amendment got the President's assent.", "hi": "GST 1 जुलाई 2017 से लागू हुआ, जिसकी शुरुआत संसद के विशेष मध्यरात्रि सत्र में हुई। 8 सितंबर 2016 को 101वें संशोधन को राष्ट्रपति की स्वीकृति मिली थी।" },
+      "checkedBy": "hand",
+      "checkNote": "PIB, Ministry of Finance release of 30 June 2017 (pib.gov.in/PressReleasePage.aspx?PRID=1494580, read 17 Dec 2026): GST 'will come into effect from tomorrow i.e.1st July, 2017'; the 101st Amendment Act got assent on 8 September 2016."
+    },
+    {
+      "id": "ga-eco-09",
+      "q": { "en": "Which Constitution Amendment Act made GST possible?", "hi": "किस संविधान संशोधन अधिनियम ने GST को संभव बनाया?" },
+      "options": { "en": ["42nd", "73rd", "101st", "103rd"], "hi": ["42वाँ", "73वाँ", "101वाँ", "103वाँ"] },
+      "answer": 2,
+      "explain": { "en": "The Constitution (101st Amendment) Act, 2016 brought in GST and set up the GST Council.", "hi": "संविधान (101वाँ संशोधन) अधिनियम, 2016 ने GST लागू किया और GST परिषद बनाई।" },
+      "checkedBy": "hand",
+      "checkNote": "PIB, Ministry of Finance release of 30 June 2017 (pib.gov.in/PressReleasePage.aspx?PRID=1494580, read 17 Dec 2026): the 101st Constitutional Amendment Act, 2016; GST Council constituted on 15 September 2016."
+    },
+    {
+      "id": "ga-eco-10",
+      "q": { "en": "Who chairs the GST Council?", "hi": "GST परिषद की अध्यक्षता कौन करता है?" },
+      "options": { "en": ["The Prime Minister", "The Union Finance Minister", "The RBI Governor", "The President"], "hi": ["प्रधानमंत्री", "केंद्रीय वित्त मंत्री", "RBI गवर्नर", "राष्ट्रपति"] },
+      "answer": 1,
+      "explain": { "en": "The GST Council works under the chairmanship of the Union Finance Minister, with the finance ministers of the states as members.", "hi": "GST परिषद केंद्रीय वित्त मंत्री की अध्यक्षता में काम करती है, और राज्यों के वित्त मंत्री इसके सदस्य होते हैं।" },
+      "checkedBy": "hand",
+      "checkNote": "Arthapedia, Indian Economic Service, Goods and Services Tax (ies.gov.in/arthapedia/concept/goods-and-services-tax, read 17 Dec 2026): the Council 'would function under the Chairmanship of the Union Finance Minister'."
+    },
+    {
+      "id": "ga-eco-11",
+      "q": { "en": "On which date did NITI Aayog replace the Planning Commission?", "hi": "नीति आयोग ने किस तिथि को योजना आयोग की जगह ली?" },
+      "options": { "en": ["15 March 1950", "1 January 2015", "1 April 2015", "26 January 2014"], "hi": ["15 मार्च 1950", "1 जनवरी 2015", "1 अप्रैल 2015", "26 जनवरी 2014"] },
+      "answer": 1,
+      "explain": { "en": "NITI Aayog was formed on 1 January 2015 in place of the Planning Commission. 15 March 1950 is when the Planning Commission was set up.", "hi": "नीति आयोग 1 जनवरी 2015 को योजना आयोग की जगह बना। 15 मार्च 1950 को योजना आयोग बना था।" },
+      "checkedBy": "hand",
+      "checkNote": "Arthapedia, Indian Economic Service, NITI Aayog (ies.gov.in/arthapedia/concept/niti-aayog-national-institution-transforming-india, read 17 Dec 2026): formed on 1 January 2015, replacing the Planning Commission. Arthapedia, Planning Commission: set up on 15 March 1950."
+    },
+    {
+      "id": "ga-eco-12",
+      "q": { "en": "Who was the chairperson of the Planning Commission when it was set up in 1950?", "hi": "1950 में बने योजना आयोग का अध्यक्ष कौन था?" },
+      "options": { "en": ["The President", "The Prime Minister", "The Finance Minister", "The RBI Governor"], "hi": ["राष्ट्रपति", "प्रधानमंत्री", "वित्त मंत्री", "RBI गवर्नर"] },
+      "answer": 1,
+      "explain": { "en": "The Planning Commission was set up in 1950 with the Prime Minister as its chairperson, and the era of five year plans began. NITI Aayog is also chaired by the Prime Minister.", "hi": "योजना आयोग 1950 में प्रधानमंत्री की अध्यक्षता में बना, और पंचवर्षीय योजनाओं का दौर शुरू हुआ। नीति आयोग के अध्यक्ष भी प्रधानमंत्री हैं।" },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Economics, Indian Economic Development ch. 2 (ncert.nic.in/textbook/pdf/keec102.pdf, read 17 Dec 2026): 'In 1950, the Planning Commission was set up with the Prime Minister as its Chairperson.'"
+    },
+    {
+      "id": "ga-eco-13",
+      "q": { "en": "On 19 July 1969, how many major banks were nationalised?", "hi": "19 जुलाई 1969 को कितने बड़े बैंकों का राष्ट्रीयकरण हुआ?" },
+      "options": { "en": ["6", "10", "14", "20"], "hi": ["6", "10", "14", "20"] },
+      "answer": 2,
+      "explain": { "en": "14 major banks, each with deposits of over ₹50 crore, were nationalised on 19 July 1969. Six more followed on 15 April 1980.", "hi": "19 जुलाई 1969 को 14 बड़े बैंकों का, जिनकी जमा राशि ₹50 करोड़ से अधिक थी, राष्ट्रीयकरण हुआ। 15 अप्रैल 1980 को छह और बैंक जुड़े।" },
+      "checkedBy": "hand",
+      "checkNote": "RBI history, Brief chronology 1968 to 1985 (rbi.org.in/history/Brief_Chro1968to1985.html, read 17 Dec 2026): 19 Jul 1969: '14 major Indian Scheduled Commercial Banks with deposits of over Rs 50 crores nationalised'; 15 Apr 1980: six banks."
+    },
+    {
+      "id": "ga-eco-14",
+      "q": { "en": "Under Article 112, the Union Budget is formally called the:", "hi": "अनुच्छेद 112 के तहत केंद्रीय बजट को औपचारिक रूप से क्या कहते हैं?" },
+      "options": { "en": ["Economic Survey", "Finance Bill", "Annual Financial Statement", "Vote on Account"], "hi": ["आर्थिक सर्वेक्षण", "वित्त विधेयक", "वार्षिक वित्तीय विवरण", "लेखानुदान"] },
+      "answer": 2,
+      "explain": { "en": "Article 112 requires a statement of the government's estimated receipts and spending to be laid before Parliament each year. This is the Annual Financial Statement.", "hi": "अनुच्छेद 112 के अनुसार हर वर्ष सरकार की अनुमानित प्राप्तियों और खर्च का विवरण संसद में रखना होता है। यही वार्षिक वित्तीय विवरण है।" },
+      "checkedBy": "hand",
+      "checkNote": "Department of Economic Affairs, Brief description of budget documents (dea.gov.in/brief-description-budget-documents, read 17 Dec 2026): under Article 112, 'a statement of estimated receipts and expenditure of the Government of India has to be laid before Parliament' (the Annual Financial Statement)."
+    },
+    {
+      "id": "ga-eco-15",
+      "q": { "en": "The main purpose of SEBI is to protect the interests of investors in:", "hi": "SEBI का मुख्य उद्देश्य किसमें निवेश करने वालों के हितों की रक्षा करना है?" },
+      "options": { "en": ["insurance policies", "securities (the share market)", "bank fixed deposits", "post office savings"], "hi": ["बीमा पॉलिसियाँ", "प्रतिभूतियाँ (शेयर बाज़ार)", "बैंक सावधि जमा", "डाकघर बचत"] },
+      "answer": 1,
+      "explain": { "en": "SEBI's basic purpose is to protect the interests of investors in securities and to develop and regulate the securities market. It got legal powers under the SEBI Act, 1992.", "hi": "SEBI का मूल उद्देश्य प्रतिभूतियों में निवेशकों के हितों की रक्षा करना और प्रतिभूति बाज़ार का विकास व नियमन करना है। इसे SEBI अधिनियम, 1992 से कानूनी शक्तियाँ मिलीं।" },
+      "checkedBy": "hand",
+      "checkNote": "SEBI, About SEBI (sebi.gov.in/about-sebi.html, read 17 Dec 2026): set up on 12 April 1988, statutory from 30 January 1992; its preamble's basic purpose is 'to protect the interests of investors in securities'."
+    }
+  ]
+}

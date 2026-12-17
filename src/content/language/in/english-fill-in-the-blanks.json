@@ -1,0 +1,503 @@
+{
+  "slug": "english-fill-in-the-blanks",
+  "order": 2,
+  "area": "english",
+  "syllabusItem": {
+    "en": "English language: fill in the blanks",
+    "hi": "अंग्रेज़ी भाषा: रिक्त स्थान भरना"
+  },
+  "exams": [
+    "ssc-gd"
+  ],
+  "related": [
+    "english-grammar-set-1",
+    "english-grammar-set-2"
+  ],
+  "name": {
+    "en": "English fill in the blanks",
+    "hi": "अंग्रेज़ी में रिक्त स्थान भरना (fill in the blanks)"
+  },
+  "summary": {
+    "en": "How to find the clue in the sentence: prepositions, articles, tenses, modals and pronouns, with 15 practice questions.",
+    "hi": "वाक्य में संकेत कैसे ढूँढें: prepositions, articles, tenses, modals और pronouns, साथ में 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    {
+      "name": "British Council LearnEnglish: English grammar reference",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference"
+    },
+    {
+      "name": "British Council LearnEnglish: the definite article",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/definite-article"
+    },
+    {
+      "name": "British Council LearnEnglish: quantifiers",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/quantifiers"
+    },
+    {
+      "name": "Merriam-Webster dictionary",
+      "url": "https://www.merriam-webster.com/"
+    }
+  ],
+  "notes": {
+    "en": [
+      "Fill in the blank questions give one sentence with a gap and four words to choose from. The sentence always holds a clue, such as a time word, a noun that is singular or plural, or a word that needs a fixed partner. Find the clue first and the answer usually follows.",
+      "Prepositions. Some words always take the same preposition: afraid of, good at, interested in, depend on, prefer one thing to another. For places, we arrive in a city or country and arrive at a building or station. For time, use at for a clock time (at 7 o'clock), on for a day or date (on Monday, on 26 January) and in for a month, year or season (in July, in 2024).",
+      "Articles. Use \"a\" before a consonant sound and \"an\" before a vowel sound: a book, an apple, an hour. Use \"the\" for something already known or the only one of its kind, and with the names of rivers, seas and mountain ranges: the Ganga, the Indian Ocean, the Himalayas.",
+      "Tenses. Time words choose the tense. Yesterday, ago and last year take the past simple. Since and for with a situation that is still true take the present perfect: \"I have known him since 2019\". When one past event came before another, the earlier one takes the past perfect: \"The film had started when we arrived\".",
+      "Modal verbs. \"Could\" talks about ability in the past: \"I could ride a bicycle at six\". \"Mustn't\" means something is not allowed. \"Don't have to\" means it is not necessary: \"You don't have to bring lunch; it will be served\".",
+      "Pronouns and determiners. Use \"whose\" for belonging: \"the girl whose bag is red\". A reflexive pronoun (myself, herself, themselves) is used when the object is the same person as the subject. \"Hers\", \"ours\" and \"theirs\" stand alone without a noun. \"This\" and \"these\" are for near things, \"that\" and \"those\" for far things. \"A little\" and \"much\" go with uncount nouns such as water and sugar; \"a few\" and \"many\" go with plural nouns such as books.",
+      "How to solve: read the full sentence, not just the words around the gap. Underline the clue. Then try each option in the gap and read the sentence aloud in your head. Cross out options that break a rule you know; the one left is usually the answer. If two options still seem right, look at the clue again; only one of them fits it exactly."
+    ],
+    "hi": [
+      "Fill in the blank प्रश्नों में एक वाक्य में खाली जगह होती है और चार शब्दों में से एक चुनना होता है। वाक्य में हमेशा कोई संकेत होता है, जैसे समय वाला शब्द, एकवचन या बहुवचन संज्ञा, या ऐसा शब्द जिसके साथ तय शब्द आता है। पहले संकेत ढूँढें, उत्तर अक्सर अपने आप मिल जाता है।",
+      "Prepositions। कुछ शब्दों के साथ हमेशा वही preposition आता है: afraid of, good at, interested in, depend on, prefer one thing to another। जगह के लिए, शहर या देश में arrive in और इमारत या स्टेशन पर arrive at। समय के लिए, घड़ी के समय के साथ at (at 7 o'clock), दिन या तारीख़ के साथ on (on Monday, on 26 January) और महीने, साल या मौसम के साथ in (in July, in 2024)।",
+      "Articles। व्यंजन ध्वनि से पहले \"a\" और स्वर ध्वनि से पहले \"an\": a book, an apple, an hour। पहले से ज्ञात या अपनी तरह की अकेली चीज़ के लिए \"the\" आता है, और नदियों, समुद्रों और पर्वत श्रृंखलाओं के नाम के साथ भी: the Ganga, the Indian Ocean, the Himalayas।",
+      "Tenses। समय वाले शब्द काल तय करते हैं। yesterday, ago और last year के साथ past simple आता है। जो स्थिति अब भी सच है, उसमें since और for के साथ present perfect आता है: \"I have known him since 2019\"। जब भूतकाल की एक घटना दूसरी से पहले हुई हो, तो पहले वाली में past perfect आता है: \"The film had started when we arrived\"।",
+      "Modal verbs। \"could\" भूतकाल की क्षमता बताता है: \"I could ride a bicycle at six\"। \"mustn't\" का अर्थ है मना है। \"don't have to\" का अर्थ है ज़रूरी नहीं: \"You don't have to bring lunch; it will be served\"।",
+      "Pronouns और determiners। किसी चीज़ के मालिक के लिए \"whose\": \"the girl whose bag is red\"। जब कर्म वही व्यक्ति हो जो कर्ता है, तो reflexive pronoun (myself, herself, themselves) आता है। \"hers\", \"ours\" और \"theirs\" बिना संज्ञा के अकेले आते हैं। \"this\" और \"these\" पास की चीज़ों के लिए, \"that\" और \"those\" दूर की चीज़ों के लिए। \"a little\" और \"much\" water, sugar जैसी अगणनीय संज्ञाओं के साथ; \"a few\" और \"many\" books जैसी बहुवचन संज्ञाओं के साथ।",
+      "हल करने का तरीका: सिर्फ़ खाली जगह के आसपास नहीं, पूरा वाक्य पढ़ें। संकेत पर निशान लगाएँ। फिर हर विकल्प को खाली जगह में रखकर मन में पढ़ें। जो विकल्प किसी नियम को तोड़ता है उसे काट दें; बचा हुआ विकल्प अक्सर सही उत्तर होता है। अगर फिर भी दो विकल्प सही लगें, तो संकेत को दोबारा देखें; उनमें से सिर्फ़ एक ही उस पर पूरी तरह ठीक बैठता है।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "at + clock time; on + day or date; in + month, year or season.",
+      "arrive in a city or country; arrive at a station or building.",
+      "the + names of rivers, seas and mountain ranges.",
+      "could = ability in the past; mustn't = not allowed; don't have to = not necessary.",
+      "whose = belonging; reflexive pronoun when object = subject.",
+      "a little / much + uncount nouns; a few / many + plural nouns."
+    ],
+    "hi": [
+      "at + घड़ी का समय; on + दिन या तारीख़; in + महीना, साल या मौसम।",
+      "शहर या देश के लिए arrive in; स्टेशन या इमारत के लिए arrive at।",
+      "नदियों, समुद्रों और पर्वत श्रृंखलाओं के नाम से पहले the।",
+      "could = भूतकाल की क्षमता; mustn't = मना है; don't have to = ज़रूरी नहीं।",
+      "whose = किसकी चीज़; कर्म और कर्ता एक हों तो reflexive pronoun।",
+      "a little / much + अगणनीय संज्ञा; a few / many + बहुवचन संज्ञा।"
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-fib-01",
+      "q": {
+        "en": "Fill in the blank: The train arrived ___ Mumbai at noon.",
+        "hi": "रिक्त स्थान भरें: The train arrived ___ Mumbai at noon."
+      },
+      "options": {
+        "en": [
+          "in",
+          "of",
+          "on",
+          "into"
+        ],
+        "hi": [
+          "in",
+          "of",
+          "on",
+          "into"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "We arrive \"in\" a city or country and \"at\" a smaller place such as a station.",
+        "hi": "शहर या देश के लिए \"arrive in\" और स्टेशन जैसी छोटी जगह के लिए \"arrive at\" आता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/arrive: examples \"arrive in Boston\" (a city) and \"arriving at the station\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-fib-02",
+      "q": {
+        "en": "Fill in the blank: She was afraid ___ the dark.",
+        "hi": "रिक्त स्थान भरें: She was afraid ___ the dark."
+      },
+      "options": {
+        "en": [
+          "from",
+          "of",
+          "with",
+          "by"
+        ],
+        "hi": [
+          "from",
+          "of",
+          "with",
+          "by"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The adjective \"afraid\" is followed by \"of\": afraid of the dark.",
+        "hi": "\"afraid\" के बाद \"of\" आता है: afraid of the dark."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/afraid: example \"Melissa is afraid of flying\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-fib-03",
+      "q": {
+        "en": "Fill in the blank: ___ you swim when you were five?",
+        "hi": "रिक्त स्थान भरें: ___ you swim when you were five?"
+      },
+      "options": {
+        "en": [
+          "Can",
+          "May",
+          "Could",
+          "Must"
+        ],
+        "hi": [
+          "Can",
+          "May",
+          "Could",
+          "Must"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"When you were five\" is the past, and \"could\" talks about ability in the past.",
+        "hi": "\"when you were five\" भूतकाल है, और भूतकाल की क्षमता के लिए \"could\" आता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/can-could: \"We use could and couldn't to talk about the past\", example \"She could speak several languages\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-fib-04",
+      "q": {
+        "en": "Fill in the blank: I saw ___ elephant at the zoo.",
+        "hi": "रिक्त स्थान भरें: I saw ___ elephant at the zoo."
+      },
+      "options": {
+        "en": [
+          "a",
+          "an",
+          "some",
+          "many"
+        ],
+        "hi": [
+          "a",
+          "an",
+          "some",
+          "many"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Elephant\" starts with a vowel sound, so it takes \"an\". \"Some\" and \"many\" need a plural noun.",
+        "hi": "\"elephant\" स्वर ध्वनि से शुरू होता है, इसलिए \"an\" आएगा। \"some\" और \"many\" के साथ बहुवचन संज्ञा चाहिए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/indefinite-article: \"an before a vowel sound\", examples \"an orange\", \"an hour\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-fib-05",
+      "q": {
+        "en": "Fill in the blank: ___ Ganga flows through Varanasi.",
+        "hi": "रिक्त स्थान भरें: ___ Ganga flows through Varanasi."
+      },
+      "options": {
+        "en": [
+          "A",
+          "An",
+          "The",
+          "No article"
+        ],
+        "hi": [
+          "A",
+          "An",
+          "The",
+          "No article"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Names of rivers take \"the\": the Ganga, the Yamuna.",
+        "hi": "नदियों के नाम से पहले \"the\" आता है: the Ganga, the Yamuna."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/definite-article: \"the\" is used with names of geographical features such as \"rivers, seas, oceans and canals\", example \"the Amazon\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-fib-06",
+      "q": {
+        "en": "Fill in the blank: We ___ go to school tomorrow; it is a holiday.",
+        "hi": "रिक्त स्थान भरें: We ___ go to school tomorrow; it is a holiday."
+      },
+      "options": {
+        "en": [
+          "mustn't",
+          "don't have to",
+          "shouldn't",
+          "ought to"
+        ],
+        "hi": [
+          "mustn't",
+          "don't have to",
+          "shouldn't",
+          "ought to"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Don't have to\" means it is not necessary. \"Mustn't\" means it is not allowed, which does not fit a holiday.",
+        "hi": "\"don't have to\" का अर्थ है ज़रूरी नहीं। \"mustn't\" का अर्थ है मना है, जो छुट्टी के दिन पर ठीक नहीं बैठता।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/have to: \"not have to\" (\"it is not necessary to\") differs from \"must not\" (\"is not allowed to\") (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-fib-07",
+      "q": {
+        "en": "Fill in the blank: By the time we reached the platform, the train ___.",
+        "hi": "रिक्त स्थान भरें: By the time we reached the platform, the train ___."
+      },
+      "options": {
+        "en": [
+          "has left",
+          "leaves",
+          "had left",
+          "will leave"
+        ],
+        "hi": [
+          "has left",
+          "leaves",
+          "had left",
+          "will leave"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The train left before we reached, and both are in the past, so use the past perfect: had left.",
+        "hi": "ट्रेन हमारे पहुँचने से पहले जा चुकी थी, दोनों भूतकाल में हैं, इसलिए past perfect: had left."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-perfect: used for \"something that happened in the past and is important at a later time in the past\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-fib-08",
+      "q": {
+        "en": "Fill in the blank: The man ___ car was stolen went to the police.",
+        "hi": "रिक्त स्थान भरें: The man ___ car was stolen went to the police."
+      },
+      "options": {
+        "en": [
+          "who",
+          "whom",
+          "which",
+          "whose"
+        ],
+        "hi": [
+          "who",
+          "whom",
+          "which",
+          "whose"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"Whose\" shows that something belongs to someone: the man whose car was stolen.",
+        "hi": "\"whose\" बताता है कि कोई चीज़ किसकी है: the man whose car was stolen."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses: \"We use whose as the possessive form of who\", example \"This is George, whose brother went to school with me\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-fib-09",
+      "q": {
+        "en": "Fill in the blank: Please switch ___ the fan before you leave.",
+        "hi": "रिक्त स्थान भरें: Please switch ___ the fan before you leave."
+      },
+      "options": {
+        "en": [
+          "off",
+          "of",
+          "out",
+          "up"
+        ],
+        "hi": [
+          "off",
+          "of",
+          "out",
+          "up"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"Switch off\" means to turn something off with a switch.",
+        "hi": "\"switch off\" का अर्थ है स्विच से बंद करना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/switch off: \"to turn off (something) by turning or pushing a button or moving a switch\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-fib-10",
+      "q": {
+        "en": "Fill in the blank: There is only ___ sugar left, so please buy some.",
+        "hi": "रिक्त स्थान भरें: There is only ___ sugar left, so please buy some."
+      },
+      "options": {
+        "en": [
+          "a few",
+          "a little",
+          "many",
+          "several"
+        ],
+        "hi": [
+          "a few",
+          "a little",
+          "many",
+          "several"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Sugar\" is an uncount noun, so it takes \"a little\". \"A few\", \"many\" and \"several\" go with plural count nouns.",
+        "hi": "\"sugar\" अगणनीय संज्ञा है, इसलिए \"a little\" आएगा। \"a few\", \"many\" और \"several\" गिनी जा सकने वाली बहुवचन संज्ञाओं के साथ आते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/quantifiers: \"a little\" is used only with uncount nouns (\"Would you like a little wine?\"); \"a few\" only with count nouns (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-fib-11",
+      "q": {
+        "en": "Fill in the blank: She hurt ___ while cooking.",
+        "hi": "रिक्त स्थान भरें: She hurt ___ while cooking."
+      },
+      "options": {
+        "en": [
+          "himself",
+          "itself",
+          "herself",
+          "themselves"
+        ],
+        "hi": [
+          "himself",
+          "itself",
+          "herself",
+          "themselves"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The object is the same person as the subject \"she\", so use the reflexive pronoun \"herself\".",
+        "hi": "कर्म वही व्यक्ति है जो कर्ता \"she\" है, इसलिए reflexive pronoun \"herself\" आएगा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/reflexive-pronouns: \"We use a reflexive pronoun as a direct object when the object is the same as the subject of the verb\"; forms include herself (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-fib-12",
+      "q": {
+        "en": "Fill in the blank: This pen is not mine; it is ___.",
+        "hi": "रिक्त स्थान भरें: This pen is not mine; it is ___."
+      },
+      "options": {
+        "en": [
+          "her",
+          "she",
+          "her's",
+          "hers"
+        ],
+        "hi": [
+          "her",
+          "she",
+          "her's",
+          "hers"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "With no noun after it, we need the possessive pronoun \"hers\". \"Her's\" with an apostrophe is never correct.",
+        "hi": "बाद में कोई संज्ञा नहीं है, इसलिए possessive pronoun \"hers\" आएगा। apostrophe वाला \"her's\" कभी सही नहीं होता।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/possessive-pronouns: the possessive pronouns are \"mine, yours, his, hers, ours and theirs\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-fib-13",
+      "q": {
+        "en": "Fill in the blank: Look at ___ birds on that far tree.",
+        "hi": "रिक्त स्थान भरें: Look at ___ birds on that far tree."
+      },
+      "options": {
+        "en": [
+          "this",
+          "these",
+          "that",
+          "those"
+        ],
+        "hi": [
+          "this",
+          "these",
+          "that",
+          "those"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"Birds\" is plural and they are far away, so use \"those\". \"These\" is for things near us.",
+        "hi": "\"birds\" बहुवचन है और दूर हैं, इसलिए \"those\" आएगा। \"these\" पास की चीज़ों के लिए है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/demonstratives: this and these for things near the speaker, that and those for things not near; \"those\" is the plural of \"that\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-fib-14",
+      "q": {
+        "en": "Fill in the blank: Yesterday she ___ a letter to her uncle.",
+        "hi": "रिक्त स्थान भरें: Yesterday she ___ a letter to her uncle."
+      },
+      "options": {
+        "en": [
+          "wrote",
+          "writes",
+          "has written",
+          "written"
+        ],
+        "hi": [
+          "wrote",
+          "writes",
+          "has written",
+          "written"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"Yesterday\" is a finished past time, so use the past simple \"wrote\". \"Written\" needs a helping verb.",
+        "hi": "\"yesterday\" बीता हुआ समय है, इसलिए past simple \"wrote\" आएगा। \"written\" के साथ सहायक क्रिया चाहिए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/irregular-verbs: table gives \"write | wrote | written\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-fib-15",
+      "q": {
+        "en": "Fill in the blank: It ___ raining since morning.",
+        "hi": "रिक्त स्थान भरें: It ___ raining since morning."
+      },
+      "options": {
+        "en": [
+          "is",
+          "was",
+          "has been",
+          "will be"
+        ],
+        "hi": [
+          "is",
+          "was",
+          "has been",
+          "will be"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"Since morning\" shows when the rain started and that it continues now, so use the present perfect: has been raining.",
+        "hi": "\"since morning\" बताता है कि बारिश कब शुरू हुई और अब भी जारी है, इसलिए present perfect: has been raining."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect: \"After a clause with the present perfect we often use a clause with since to show when something started in the past\" (read 17 Dec 2026)"
+    }
+  ]
+}

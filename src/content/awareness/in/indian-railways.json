@@ -1,0 +1,204 @@
+{
+  "slug": "indian-railways",
+  "order": 5,
+  "area": "awareness",
+  "syllabusItem": {
+    "en": "Any other subject of importance (RRB); General awareness (SSC GD)",
+    "hi": "महत्व का कोई अन्य विषय (RRB); सामान्य जागरूकता (SSC GD)"
+  },
+  "exams": ["rrb-group-d", "rrb-ntpc", "ssc-gd"],
+  "related": [],
+  "name": { "en": "Indian Railways facts", "hi": "भारतीय रेलवे के तथ्य" },
+  "summary": {
+    "en": "The first trains, track gauges, zones and their headquarters, factories, heritage lines and the Vande Bharat, with 15 practice questions.",
+    "hi": "पहली ट्रेनें, पटरी के गेज, ज़ोन और उनके मुख्यालय, कारखाने, धरोहर रेल और वंदे भारत, साथ में 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    { "name": "PIB background note on the history of Indian Railways, April 2026", "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026415847301.pdf" },
+    { "name": "Indian Railways, Railway Board: List of zones and divisions", "url": "https://indianrailways.gov.in/railwayboard/uploads/directorate/eff_res/Re_organization/List%20of%20Zones%20%20Divisions%20updated.pdf" },
+    { "name": "Wikipedia: Mountain railways of India", "url": "https://en.wikipedia.org/wiki/Mountain_railways_of_India" },
+    { "name": "Wikipedia: Integral Coach Factory", "url": "https://en.wikipedia.org/wiki/Integral_Coach_Factory" }
+  ],
+  "notes": {
+    "en": [
+      "For a railway job, questions about the railway itself are a natural part of general awareness. They mostly ask about firsts, places, gauges and famous trains and factories.",
+      "India's first passenger train ran on 16 April 1853 between Bombay (now Mumbai) and Thane, a journey of about 34 kilometres. It was run by the Great Indian Peninsula Railway. The country's first electric train ran in 1925 between Bombay Victoria Terminus and Kurla on the Harbour line.",
+      "The gauge is the distance between the two rails. Broad gauge is 1,676 mm (5 feet 6 inches) and is now the main gauge of Indian Railways. Metre gauge is 1,000 mm; it was officially adopted in 1871 as a second standard gauge to build cheaper lines. Over the years, most metre gauge lines have been converted to broad gauge. Narrow gauge lines, such as the old hill railways, are even narrower.",
+      "After Independence, 42 separate railway systems, including those of former princely states, were joined to form Indian Railways. In 1952 the network was reorganised into six zones. More zones were added over the years. The Railway Board's list of zones includes the Central Railway with headquarters in Mumbai (CSMT), the Northern Railway in New Delhi, the North Eastern Railway in Gorakhpur and the East Central Railway in Hajipur. The total number of zones has changed recently, so learn the headquarters rather than one fixed count.",
+      "Indian Railways makes its own coaches and engines. The Integral Coach Factory (ICF) at Perambur in Chennai began in 1955. It built the first Vande Bharat train, first known as Train 18. Chittaranjan Locomotive Works in West Bengal, started in 1950, is one of the world's largest makers of electric locomotives.",
+      "Some railway sites are UNESCO World Heritage Sites. The Darjeeling Himalayan Railway was listed in 1999, the Nilgiri Mountain Railway in 2005 and the Kalka–Shimla Railway in 2008. Together they are called the Mountain Railways of India. Chhatrapati Shivaji Maharaj Terminus (CSMT) in Mumbai, a Victorian Gothic station building, was listed in 2004.",
+      "The first Vande Bharat Express started on 15 February 2019 between New Delhi and Varanasi. It is India's first semi-high-speed train designed and made in the country. From 2017-18, the separate Rail Budget was merged with the Union Budget. The Railway Protection Force (RPF), which guards railway property and passengers, works under the Ministry of Railways under the RPF Act, 1957.",
+      "Revise the firsts with their years and the places with their states. A small table of zones and headquarters is a useful thing to write out by hand. Each zone is further divided into smaller units called divisions."
+    ],
+    "hi": [
+      "रेलवे की नौकरी के लिए, रेलवे से जुड़े प्रश्न सामान्य जागरूकता का स्वाभाविक हिस्सा हैं। इनमें ज़्यादातर पहली घटनाओं, जगहों, गेज और प्रसिद्ध ट्रेनों व कारखानों के बारे में पूछा जाता है।",
+      "भारत की पहली यात्री ट्रेन 16 अप्रैल 1853 को बॉम्बे (अब मुंबई) और ठाणे के बीच चली, जो लगभग 34 किलोमीटर की यात्रा थी। इसे ग्रेट इंडियन पेनिनसुला रेलवे ने चलाया। देश की पहली बिजली वाली ट्रेन 1925 में हार्बर लाइन पर बॉम्बे विक्टोरिया टर्मिनस और कुर्ला के बीच चली।",
+      "गेज दोनों पटरियों के बीच की दूरी है। ब्रॉड गेज 1,676 mm (5 फुट 6 इंच) है और अब यही भारतीय रेलवे का मुख्य गेज है। मीटर गेज 1,000 mm है; सस्ती लाइनें बनाने के लिए इसे 1871 में दूसरे मानक गेज के रूप में अपनाया गया। समय के साथ ज़्यादातर मीटर गेज लाइनें ब्रॉड गेज में बदल दी गई हैं। नैरो गेज लाइनें, जैसे पुरानी पहाड़ी रेल, इससे भी संकरी होती हैं।",
+      "आज़ादी के बाद, पुरानी रियासतों की रेल सहित 42 अलग रेल प्रणालियों को मिलाकर भारतीय रेलवे बनी। 1952 में नेटवर्क को छह ज़ोनों में बाँटा गया। समय के साथ और ज़ोन जुड़े। रेलवे बोर्ड की ज़ोन सूची में मुंबई (CSMT) मुख्यालय वाला मध्य रेलवे, नई दिल्ली वाला उत्तर रेलवे, गोरखपुर वाला पूर्वोत्तर रेलवे और हाजीपुर वाला पूर्व मध्य रेलवे शामिल हैं। ज़ोनों की कुल संख्या हाल में बदली है, इसलिए एक तय गिनती के बजाय मुख्यालय याद करें।",
+      "भारतीय रेलवे अपने डिब्बे और इंजन खुद बनाती है। चेन्नई के पेरम्बूर में इंटीग्रल कोच फैक्ट्री (ICF) 1955 में शुरू हुई। इसने पहली वंदे भारत ट्रेन बनाई, जिसे पहले ट्रेन 18 कहा गया। पश्चिम बंगाल में चित्तरंजन लोकोमोटिव वर्क्स, जो 1950 में शुरू हुआ, बिजली के इंजन बनाने वाले दुनिया के सबसे बड़े कारखानों में से एक है।",
+      "कुछ रेल स्थल यूनेस्को विश्व धरोहर हैं। दार्जिलिंग हिमालयन रेलवे 1999 में, नीलगिरि पर्वतीय रेल 2005 में और कालका–शिमला रेलवे 2008 में सूची में आई। इन्हें मिलाकर भारत की पर्वतीय रेल कहा जाता है। मुंबई का छत्रपति शिवाजी महाराज टर्मिनस (CSMT), जो विक्टोरियन गोथिक शैली का स्टेशन भवन है, 2004 में सूची में आया।",
+      "पहली वंदे भारत एक्सप्रेस 15 फ़रवरी 2019 को नई दिल्ली और वाराणसी के बीच शुरू हुई। यह देश में डिज़ाइन और निर्मित भारत की पहली सेमी-हाई-स्पीड ट्रेन है। 2017-18 से अलग रेल बजट को केंद्रीय बजट में मिला दिया गया। रेलवे सुरक्षा बल (RPF), जो रेल संपत्ति और यात्रियों की रक्षा करता है, RPF अधिनियम, 1957 के तहत रेल मंत्रालय के अधीन काम करता है।",
+      "पहली घटनाओं को उनके वर्ष के साथ और जगहों को उनके राज्य के साथ दोहराएँ। ज़ोन और मुख्यालय की एक छोटी तालिका हाथ से लिखना उपयोगी है। हर ज़ोन आगे छोटी इकाइयों में बँटा होता है, जिन्हें मंडल कहते हैं।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "First passenger train: 16 April 1853, Bombay to Thane, about 34 km",
+      "First electric train: 1925, Bombay VT to Kurla (Harbour line)",
+      "Broad gauge 1,676 mm; metre gauge 1,000 mm",
+      "Central Railway: Mumbai (CSMT); North Eastern Railway: Gorakhpur; East Central Railway: Hajipur",
+      "ICF, Perambur (Chennai): from 1955; built the first Vande Bharat",
+      "Chittaranjan Locomotive Works (West Bengal): from 1950; electric locomotives",
+      "UNESCO: Darjeeling Himalayan Railway 1999; CSMT 2004",
+      "First Vande Bharat: 15 February 2019, New Delhi to Varanasi"
+    ],
+    "hi": [
+      "पहली यात्री ट्रेन: 16 अप्रैल 1853, बॉम्बे से ठाणे, लगभग 34 km",
+      "पहली बिजली वाली ट्रेन: 1925, बॉम्बे VT से कुर्ला (हार्बर लाइन)",
+      "ब्रॉड गेज 1,676 mm; मीटर गेज 1,000 mm",
+      "मध्य रेलवे: मुंबई (CSMT); पूर्वोत्तर रेलवे: गोरखपुर; पूर्व मध्य रेलवे: हाजीपुर",
+      "ICF, पेरम्बूर (चेन्नई): 1955 से; पहली वंदे भारत बनाई",
+      "चित्तरंजन लोकोमोटिव वर्क्स (पश्चिम बंगाल): 1950 से; बिजली के इंजन",
+      "यूनेस्को: दार्जिलिंग हिमालयन रेलवे 1999; CSMT 2004",
+      "पहली वंदे भारत: 15 फ़रवरी 2019, नई दिल्ली से वाराणसी"
+    ]
+  },
+  "questions": [
+    {
+      "id": "ga-rly-01",
+      "q": { "en": "India's first passenger train ran on 16 April 1853 between which two places?", "hi": "भारत की पहली यात्री ट्रेन 16 अप्रैल 1853 को किन दो जगहों के बीच चली?" },
+      "options": { "en": ["Howrah and Hooghly", "Bombay and Thane", "Madras and Arcot", "Delhi and Agra"], "hi": ["हावड़ा और हुगली", "बॉम्बे और ठाणे", "मद्रास और आर्कोट", "दिल्ली और आगरा"] },
+      "answer": 1,
+      "explain": { "en": "The first passenger train ran from Bombay (now Mumbai) to Thane on 16 April 1853, run by the Great Indian Peninsula Railway.", "hi": "पहली यात्री ट्रेन 16 अप्रैल 1853 को बॉम्बे (अब मुंबई) से ठाणे तक चली, जिसे ग्रेट इंडियन पेनिनसुला रेलवे ने चलाया।" },
+      "checkedBy": "hand",
+      "checkNote": "PIB background note on Indian Railways history, April 2026 (static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026415847301.pdf, read 17 Dec 2026): 'the first passenger train operated between Bombay (now Mumbai) and Thane' on 16 April 1853."
+    },
+    {
+      "id": "ga-rly-02",
+      "q": { "en": "About how long was the journey of India's first passenger train in 1853?", "hi": "1853 में भारत की पहली यात्री ट्रेन की यात्रा लगभग कितनी लंबी थी?" },
+      "options": { "en": ["About 14 km", "About 34 km", "About 54 km", "About 104 km"], "hi": ["लगभग 14 km", "लगभग 34 km", "लगभग 54 km", "लगभग 104 km"] },
+      "answer": 1,
+      "explain": { "en": "The Bombay to Thane run was about 34 kilometres long.", "hi": "बॉम्बे से ठाणे की यात्रा लगभग 34 किलोमीटर लंबी थी।" },
+      "checkedBy": "hand",
+      "checkNote": "PIB background note on Indian Railways history, April 2026 (static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026415847301.pdf, read 17 Dec 2026): 'The train successfully completed its journey of about 34–35 kilometres.'"
+    },
+    {
+      "id": "ga-rly-03",
+      "q": { "en": "India's first electric train ran in 1925 between Bombay VT and:", "hi": "भारत की पहली बिजली वाली ट्रेन 1925 में बॉम्बे VT और किसके बीच चली?" },
+      "options": { "en": ["Thane", "Kurla", "Pune", "Borivali"], "hi": ["ठाणे", "कुर्ला", "पुणे", "बोरीवली"] },
+      "answer": 1,
+      "explain": { "en": "The first electric train ran in 1925 between Bombay Victoria Terminus and Kurla on the Harbour line.", "hi": "पहली बिजली वाली ट्रेन 1925 में हार्बर लाइन पर बॉम्बे विक्टोरिया टर्मिनस और कुर्ला के बीच चली।" },
+      "checkedBy": "hand",
+      "checkNote": "PIB background note on Indian Railways history, April 2026 (static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026415847301.pdf, read 17 Dec 2026): in 1925 'the country's first electric train operated between Bombay Victoria Terminus and Kurla Harbour.'"
+    },
+    {
+      "id": "ga-rly-04",
+      "q": { "en": "What is the width of broad gauge track in India?", "hi": "भारत में ब्रॉड गेज पटरी की चौड़ाई कितनी है?" },
+      "options": { "en": ["762 mm", "1,000 mm", "1,435 mm", "1,676 mm"], "hi": ["762 mm", "1,000 mm", "1,435 mm", "1,676 mm"] },
+      "answer": 3,
+      "explain": { "en": "Indian broad gauge is 1,676 mm, that is 5 feet 6 inches. Metre gauge is 1,000 mm and standard gauge, used by many metro lines, is 1,435 mm.", "hi": "भारतीय ब्रॉड गेज 1,676 mm यानी 5 फुट 6 इंच है। मीटर गेज 1,000 mm है और कई मेट्रो लाइनों में प्रयुक्त स्टैंडर्ड गेज 1,435 mm है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Track gauge in India (en.wikipedia.org/wiki/Track_gauge_in_India, read 17 Dec 2026): broad gauge 1,676 mm (5 ft 6 in), metre gauge 1,000 mm, standard gauge 1,435 mm for metros. PIB April 2026 note also gives 5 ft 6 in broad gauge."
+    },
+    {
+      "id": "ga-rly-05",
+      "q": { "en": "Where is the headquarters of the Central Railway zone?", "hi": "मध्य रेलवे ज़ोन का मुख्यालय कहाँ है?" },
+      "options": { "en": ["Mumbai (CSMT)", "Jabalpur", "Prayagraj", "Nagpur"], "hi": ["मुंबई (CSMT)", "जबलपुर", "प्रयागराज", "नागपुर"] },
+      "answer": 0,
+      "explain": { "en": "The Central Railway has its headquarters at Chhatrapati Shivaji Maharaj Terminus in Mumbai. Jabalpur is the headquarters of West Central Railway and Prayagraj of North Central Railway.", "hi": "मध्य रेलवे का मुख्यालय मुंबई के छत्रपति शिवाजी महाराज टर्मिनस में है। जबलपुर पश्चिम मध्य रेलवे और प्रयागराज उत्तर मध्य रेलवे का मुख्यालय है।" },
+      "checkedBy": "hand",
+      "checkNote": "Railway Board, List of zones and divisions (indianrailways.gov.in/railwayboard/uploads/directorate/eff_res/Re_organization/List%20of%20Zones%20%20Divisions%20updated.pdf, read 17 Dec 2026): Central Railway HQ Mumbai CSMT; WCR Jabalpur; NCR Prayagraj."
+    },
+    {
+      "id": "ga-rly-06",
+      "q": { "en": "Where is the headquarters of the North Eastern Railway?", "hi": "पूर्वोत्तर रेलवे का मुख्यालय कहाँ है?" },
+      "options": { "en": ["Guwahati", "Gorakhpur", "Kolkata", "Hajipur"], "hi": ["गुवाहाटी", "गोरखपुर", "कोलकाता", "हाजीपुर"] },
+      "answer": 1,
+      "explain": { "en": "The North Eastern Railway is headquartered at Gorakhpur in Uttar Pradesh. Do not mix it up with the Northeast Frontier Railway, whose headquarters is at Maligaon in Guwahati.", "hi": "पूर्वोत्तर रेलवे का मुख्यालय उत्तर प्रदेश के गोरखपुर में है। इसे पूर्वोत्तर सीमांत रेलवे से न मिलाएँ, जिसका मुख्यालय गुवाहाटी के मालीगाँव में है।" },
+      "checkedBy": "hand",
+      "checkNote": "Railway Board, List of zones and divisions (indianrailways.gov.in/railwayboard/uploads/directorate/eff_res/Re_organization/List%20of%20Zones%20%20Divisions%20updated.pdf, read 17 Dec 2026): North Eastern Railway HQ Gorakhpur; Northeast Frontier Railway HQ Maligaon."
+    },
+    {
+      "id": "ga-rly-07",
+      "q": { "en": "Hajipur is the headquarters of which railway zone?", "hi": "हाजीपुर किस रेलवे ज़ोन का मुख्यालय है?" },
+      "options": { "en": ["Eastern Railway", "East Central Railway", "East Coast Railway", "North Eastern Railway"], "hi": ["पूर्व रेलवे", "पूर्व मध्य रेलवे", "पूर्व तटीय रेलवे", "पूर्वोत्तर रेलवे"] },
+      "answer": 1,
+      "explain": { "en": "East Central Railway has its headquarters at Hajipur in Bihar. Eastern Railway is based in Kolkata and East Coast Railway in Bhubaneswar.", "hi": "पूर्व मध्य रेलवे का मुख्यालय बिहार के हाजीपुर में है। पूर्व रेलवे कोलकाता में और पूर्व तटीय रेलवे भुवनेश्वर में है।" },
+      "checkedBy": "hand",
+      "checkNote": "Railway Board, List of zones and divisions (indianrailways.gov.in/railwayboard/uploads/directorate/eff_res/Re_organization/List%20of%20Zones%20%20Divisions%20updated.pdf, read 17 Dec 2026): ECR HQ Hajipur; ER Kolkata; ECoR Bhubaneswar."
+    },
+    {
+      "id": "ga-rly-08",
+      "q": { "en": "The Integral Coach Factory (ICF) is located in:", "hi": "इंटीग्रल कोच फैक्ट्री (ICF) कहाँ स्थित है?" },
+      "options": { "en": ["Kapurthala, Punjab", "Perambur, Chennai", "Varanasi, Uttar Pradesh", "Chittaranjan, West Bengal"], "hi": ["कपूरथला, पंजाब", "पेरम्बूर, चेन्नई", "वाराणसी, उत्तर प्रदेश", "चित्तरंजन, पश्चिम बंगाल"] },
+      "answer": 1,
+      "explain": { "en": "ICF is at Perambur in Chennai, Tamil Nadu. It rolled out its first coach in 1955.", "hi": "ICF तमिलनाडु के चेन्नई में पेरम्बूर में है। इसने अपना पहला डिब्बा 1955 में बनाया।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Integral Coach Factory (en.wikipedia.org/wiki/Integral_Coach_Factory, read 17 Dec 2026): 'located in Perambur in Chennai'; first coach rolled out on 2 October 1955."
+    },
+    {
+      "id": "ga-rly-09",
+      "q": { "en": "Chittaranjan Locomotive Works is in which state?", "hi": "चित्तरंजन लोकोमोटिव वर्क्स किस राज्य में है?" },
+      "options": { "en": ["Bihar", "Jharkhand", "West Bengal", "Odisha"], "hi": ["बिहार", "झारखंड", "पश्चिम बंगाल", "ओडिशा"] },
+      "answer": 2,
+      "explain": { "en": "Chittaranjan Locomotive Works is at Chittaranjan in West Bengal. Set up in 1950, it is one of the world's largest makers of electric locomotives.", "hi": "चित्तरंजन लोकोमोटिव वर्क्स पश्चिम बंगाल के चित्तरंजन में है। 1950 में बना यह कारखाना बिजली के इंजन बनाने वाले दुनिया के सबसे बड़े कारखानों में से एक है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Chittaranjan Locomotive Works (en.wikipedia.org/wiki/Chittaranjan_Locomotive_Works, read 17 Dec 2026): at Chittaranjan, West Bengal; founded 1950; 'one of the world's largest electric locomotive manufacturing units'."
+    },
+    {
+      "id": "ga-rly-10",
+      "q": { "en": "In which year did the Darjeeling Himalayan Railway become a UNESCO World Heritage Site?", "hi": "दार्जिलिंग हिमालयन रेलवे किस वर्ष यूनेस्को विश्व धरोहर स्थल बनी?" },
+      "options": { "en": ["1999", "2004", "2005", "2008"], "hi": ["1999", "2004", "2005", "2008"] },
+      "answer": 0,
+      "explain": { "en": "The Darjeeling Himalayan Railway was listed in 1999. The Nilgiri Mountain Railway was added in 2005 and the Kalka–Shimla Railway in 2008.", "hi": "दार्जिलिंग हिमालयन रेलवे 1999 में सूची में आई। नीलगिरि पर्वतीय रेल 2005 में और कालका–शिमला रेलवे 2008 में जुड़ी।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Mountain railways of India (en.wikipedia.org/wiki/Mountain_railways_of_India, read 17 Dec 2026): Darjeeling line 'received the honor first in 1999'; Nilgiri 2005; Kalka–Shimla 2008."
+    },
+    {
+      "id": "ga-rly-11",
+      "q": { "en": "Which railway station building is a UNESCO World Heritage Site?", "hi": "कौन-सा रेलवे स्टेशन भवन यूनेस्को विश्व धरोहर स्थल है?" },
+      "options": { "en": ["Howrah Junction", "New Delhi", "Chhatrapati Shivaji Maharaj Terminus", "Chennai Central"], "hi": ["हावड़ा जंक्शन", "नई दिल्ली", "छत्रपति शिवाजी महाराज टर्मिनस", "चेन्नई सेंट्रल"] },
+      "answer": 2,
+      "explain": { "en": "CSMT in Mumbai was listed as a World Heritage Site in 2004. It is also the headquarters of the Central Railway.", "hi": "मुंबई का CSMT 2004 में विश्व धरोहर स्थल बना। यह मध्य रेलवे का मुख्यालय भी है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Chhatrapati Shivaji Terminus (en.wikipedia.org/wiki/Chhatrapati_Shivaji_Terminus, read 17 Dec 2026): inscribed as a UNESCO World Heritage Site in 2004; 'headquarters of India's Central Railway zone'."
+    },
+    {
+      "id": "ga-rly-12",
+      "q": { "en": "The first Vande Bharat Express ran between New Delhi and:", "hi": "पहली वंदे भारत एक्सप्रेस नई दिल्ली और किसके बीच चली?" },
+      "options": { "en": ["Katra", "Varanasi", "Bhopal", "Amritsar"], "hi": ["कटरा", "वाराणसी", "भोपाल", "अमृतसर"] },
+      "answer": 1,
+      "explain": { "en": "The first Vande Bharat Express was inaugurated on 15 February 2019 on the New Delhi to Varanasi route.", "hi": "पहली वंदे भारत एक्सप्रेस का उद्घाटन 15 फ़रवरी 2019 को नई दिल्ली से वाराणसी मार्ग पर हुआ।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Vande Bharat Express (en.wikipedia.org/wiki/Vande_Bharat_Express, read 17 Dec 2026): first service inaugurated on 15 February 2019, 'plying between New Delhi and Varanasi'."
+    },
+    {
+      "id": "ga-rly-13",
+      "q": { "en": "Which factory built the first Vande Bharat train (Train 18)?", "hi": "पहली वंदे भारत ट्रेन (ट्रेन 18) किस कारखाने ने बनाई?" },
+      "options": { "en": ["Integral Coach Factory, Chennai", "Rail Coach Factory, Kapurthala", "Chittaranjan Locomotive Works", "Modern Coach Factory, Rae Bareli"], "hi": ["इंटीग्रल कोच फैक्ट्री, चेन्नई", "रेल कोच फैक्ट्री, कपूरथला", "चित्तरंजन लोकोमोटिव वर्क्स", "मॉडर्न कोच फैक्ट्री, रायबरेली"] },
+      "answer": 0,
+      "explain": { "en": "ICF Chennai completed the first prototype, code-named Train 18, in 2018. It was later named the Vande Bharat Express.", "hi": "ICF चेन्नई ने पहला प्रोटोटाइप, जिसका कोड नाम ट्रेन 18 था, 2018 में पूरा किया। बाद में इसका नाम वंदे भारत एक्सप्रेस रखा गया।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Integral Coach Factory (en.wikipedia.org/wiki/Integral_Coach_Factory, read 17 Dec 2026): ICF completed the first prototype, code-named 'Train 18', in 2018, later renamed Vande Bharat Express."
+    },
+    {
+      "id": "ga-rly-14",
+      "q": { "en": "From which year's budget was the Rail Budget merged with the Union Budget?", "hi": "किस वर्ष के बजट से रेल बजट को केंद्रीय बजट में मिलाया गया?" },
+      "options": { "en": ["2014-15", "2016-17", "2017-18", "2019-20"], "hi": ["2014-15", "2016-17", "2017-18", "2019-20"] },
+      "answer": 2,
+      "explain": { "en": "From 2017-18 the Railways budget became part of the Union Budget. A separate Rail Budget had been presented since 1924.", "hi": "2017-18 से रेलवे का बजट केंद्रीय बजट का हिस्सा बन गया। 1924 से अलग रेल बजट पेश होता था।" },
+      "checkedBy": "hand",
+      "checkNote": "PRS Legislative Research, Demand for Grants 2017-18 Analysis: Railways (prsindia.org, read 17 Dec 2026): from 2017-18 the Railways budget was merged with the Union Budget, ending the practice of a separate budget followed since 1924."
+    },
+    {
+      "id": "ga-rly-15",
+      "q": { "en": "The Railway Protection Force (RPF) works under which ministry?", "hi": "रेलवे सुरक्षा बल (RPF) किस मंत्रालय के अधीन काम करता है?" },
+      "options": { "en": ["Ministry of Home Affairs", "Ministry of Defence", "Ministry of Railways", "Ministry of Transport"], "hi": ["गृह मंत्रालय", "रक्षा मंत्रालय", "रेल मंत्रालय", "परिवहन मंत्रालय"] },
+      "answer": 2,
+      "explain": { "en": "The RPF works under the Ministry of Railways and is governed by the RPF Act, 1957. It guards railway property and passengers.", "hi": "RPF रेल मंत्रालय के अधीन काम करता है और RPF अधिनियम, 1957 से चलता है। यह रेल संपत्ति और यात्रियों की रक्षा करता है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Railway Protection Force (en.wikipedia.org/wiki/Railway_Protection_Force, read 17 Dec 2026): 'under the Ministry of Railways, Government of India'; governed by the RPF Act, 1957."
+    }
+  ]
+}

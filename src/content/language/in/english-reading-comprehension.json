@@ -1,0 +1,490 @@
+{
+  "slug": "english-reading-comprehension",
+  "order": 6,
+  "area": "english",
+  "syllabusItem": {
+    "en": "English language: reading comprehension",
+    "hi": "अंग्रेज़ी भाषा: reading comprehension (अपठित गद्यांश)"
+  },
+  "exams": [
+    "ssc-gd"
+  ],
+  "related": [],
+  "name": {
+    "en": "English reading comprehension",
+    "hi": "अंग्रेज़ी reading comprehension"
+  },
+  "summary": {
+    "en": "A short original passage with a five-step method for comprehension questions and 15 practice questions.",
+    "hi": "एक छोटा मौलिक गद्यांश, comprehension प्रश्नों के लिए पाँच कदम का तरीका और 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    {
+      "name": "Merriam-Webster dictionary",
+      "url": "https://www.merriam-webster.com/"
+    }
+  ],
+  "notes": {
+    "en": [
+      "A reading comprehension question gives a short passage and asks questions about it. Most questions test whether you found the right line, not whether you know the topic. Read the passage below, then use the method that follows it.",
+      "Passage, paragraph 1: In a small town in Odisha, a retired schoolteacher noticed that many children spent their evenings on the street. Their homes were too crowded to study in, and there was no library nearby. In 2019 she opened a reading room in the front room of her house, with forty books and two lamps. On the first evening only five children came. She did not give lectures. She read stories aloud and let the children choose what they wanted to read next.",
+      "Passage, paragraph 2: Within a year the room was full, and neighbours offered their verandas for the extra readers. A shopkeeper donated a wooden shelf, and a bus conductor brought old newspapers every week. The children made a rule of their own: anyone who borrowed a book had to share one new word from it with the group. The biggest change, the teacher says, was not in marks but in confidence. Children who once looked at the ground now ask questions at the panchayat office. \"A book is a door,\" she says, \"that a child can open without asking anyone for the key.\"",
+      "Step 1: read the questions first. A quick look at the questions tells you what to look for: a year, a number, a person, a reason. Then read the passage once, carefully, from start to finish.",
+      "Step 2: find the line. For a fact question, go back to the passage and find the exact line. \"Who donated a wooden shelf?\" is answered in one sentence. Do not answer from memory or from general knowledge; answer only from the passage.",
+      "Step 3: watch for numbers that are close together. This passage has a year, forty books, two lamps and five children. Exam options often mix these up, so check which number goes with which thing.",
+      "Step 4: word meaning questions. When asked what a word means \"in the passage\", read the full sentence around it. When asked for the opposite word, first be sure of the meaning, then look for the reverse.",
+      "Step 5: title, main idea and NOT TRUE questions. The best title covers the whole passage, not one detail. For a NOT TRUE question, check each option against the passage and pick the one that the passage says is false."
+    ],
+    "hi": [
+      "reading comprehension (अपठित गद्यांश) प्रश्न में एक छोटा गद्यांश देकर उस पर प्रश्न पूछे जाते हैं। ज़्यादातर प्रश्न यह जाँचते हैं कि आपने सही पंक्ति ढूँढी या नहीं, यह नहीं कि आप विषय जानते हैं। नीचे दिया अंग्रेज़ी गद्यांश पढ़ें, फिर उसके बाद लिखा तरीका अपनाएँ।",
+      "Passage, paragraph 1: In a small town in Odisha, a retired schoolteacher noticed that many children spent their evenings on the street. Their homes were too crowded to study in, and there was no library nearby. In 2019 she opened a reading room in the front room of her house, with forty books and two lamps. On the first evening only five children came. She did not give lectures. She read stories aloud and let the children choose what they wanted to read next.",
+      "Passage, paragraph 2: Within a year the room was full, and neighbours offered their verandas for the extra readers. A shopkeeper donated a wooden shelf, and a bus conductor brought old newspapers every week. The children made a rule of their own: anyone who borrowed a book had to share one new word from it with the group. The biggest change, the teacher says, was not in marks but in confidence. Children who once looked at the ground now ask questions at the panchayat office. \"A book is a door,\" she says, \"that a child can open without asking anyone for the key.\"",
+      "कदम 1: पहले प्रश्न पढ़ें। प्रश्नों पर एक नज़र डालने से पता चलता है कि क्या ढूँढना है: कोई साल, संख्या, व्यक्ति या कारण। फिर गद्यांश को शुरू से अंत तक एक बार ध्यान से पढ़ें।",
+      "कदम 2: सही पंक्ति ढूँढें। तथ्य वाले प्रश्न के लिए गद्यांश में वापस जाकर ठीक वही पंक्ति ढूँढें। \"Who donated a wooden shelf?\" का उत्तर एक ही वाक्य में है। याद से या सामान्य ज्ञान से उत्तर न दें; केवल गद्यांश से उत्तर दें।",
+      "कदम 3: पास-पास की संख्याओं पर ध्यान दें। इस गद्यांश में एक साल, forty किताबें, two लैंप और five बच्चे हैं। परीक्षा के विकल्प अक्सर इन्हें आपस में मिला देते हैं, इसलिए जाँचें कि कौन-सी संख्या किस चीज़ की है।",
+      "कदम 4: शब्द के अर्थ वाले प्रश्न। जब पूछा जाए कि कोई शब्द \"in the passage\" किस अर्थ में है, तो उसके आसपास का पूरा वाक्य पढ़ें। विलोम शब्द पूछा जाए तो पहले अर्थ पक्का करें, फिर उल्टा अर्थ ढूँढें।",
+      "कदम 5: शीर्षक, मुख्य विचार और NOT TRUE प्रश्न। सबसे अच्छा शीर्षक पूरे गद्यांश को समेटता है, किसी एक छोटी बात को नहीं। NOT TRUE प्रश्न में हर विकल्प को गद्यांश से मिलाएँ और वह चुनें जिसे गद्यांश गलत बताता है।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "Read the questions first, then the passage once, carefully.",
+      "Answer only from the passage, never from general knowledge.",
+      "Find the exact line for every fact question.",
+      "Check which number goes with which thing; options mix them up.",
+      "The best title covers the whole passage, not one detail.",
+      "For NOT TRUE, pick the option the passage says is false."
+    ],
+    "hi": [
+      "पहले प्रश्न पढ़ें, फिर गद्यांश एक बार ध्यान से।",
+      "केवल गद्यांश से उत्तर दें, सामान्य ज्ञान से नहीं।",
+      "हर तथ्य वाले प्रश्न के लिए ठीक वही पंक्ति ढूँढें।",
+      "जाँचें कि कौन-सी संख्या किस चीज़ की है; विकल्प इन्हें मिला देते हैं।",
+      "सबसे अच्छा शीर्षक पूरे गद्यांश को समेटता है, एक छोटी बात को नहीं।",
+      "NOT TRUE में वह विकल्प चुनें जिसे गद्यांश गलत बताता है।"
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-rcp-01",
+      "q": {
+        "en": "According to the passage: why did many children spend their evenings on the street?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: why did many children spend their evenings on the street?"
+      },
+      "options": {
+        "en": [
+          "They liked to play cricket.",
+          "Their homes were too crowded to study in.",
+          "Their school was closed.",
+          "They were selling newspapers."
+        ],
+        "hi": [
+          "They liked to play cricket.",
+          "Their homes were too crowded to study in.",
+          "Their school was closed.",
+          "They were selling newspapers."
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The passage says their homes were too crowded to study in, and there was no library nearby.",
+        "hi": "गद्यांश में लिखा है कि उनके घरों में पढ़ने के लिए जगह नहीं थी (too crowded) और पास में कोई library नहीं थी।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-rcp-02",
+      "q": {
+        "en": "According to the passage: in which year was the reading room opened?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: in which year was the reading room opened?"
+      },
+      "options": {
+        "en": [
+          "2017",
+          "2018",
+          "2019",
+          "2020"
+        ],
+        "hi": [
+          "2017",
+          "2018",
+          "2019",
+          "2020"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The passage says she opened the reading room in 2019.",
+        "hi": "गद्यांश के अनुसार reading room 2019 में खुला।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-rcp-03",
+      "q": {
+        "en": "According to the passage: how many books did the reading room have at the start?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: how many books did the reading room have at the start?"
+      },
+      "options": {
+        "en": [
+          "five",
+          "twenty",
+          "forty",
+          "a hundred"
+        ],
+        "hi": [
+          "five",
+          "twenty",
+          "forty",
+          "a hundred"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "It started with forty books and two lamps. \"Five\" is the number of children on the first evening.",
+        "hi": "शुरुआत में forty (चालीस) किताबें और two (दो) लैंप थे। five (पाँच) पहली शाम आए बच्चों की संख्या है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-rcp-04",
+      "q": {
+        "en": "According to the passage: how many children came on the first evening?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: how many children came on the first evening?"
+      },
+      "options": {
+        "en": [
+          "two",
+          "five",
+          "ten",
+          "forty"
+        ],
+        "hi": [
+          "two",
+          "five",
+          "ten",
+          "forty"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "On the first evening only five children came.",
+        "hi": "पहली शाम केवल five (पाँच) बच्चे आए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-rcp-05",
+      "q": {
+        "en": "According to the passage: how did the teacher encourage the children to read?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: how did the teacher encourage the children to read?"
+      },
+      "options": {
+        "en": [
+          "She gave them long lectures.",
+          "She gave them prizes.",
+          "She read stories aloud and let them choose books.",
+          "She set a test every week."
+        ],
+        "hi": [
+          "She gave them long lectures.",
+          "She gave them prizes.",
+          "She read stories aloud and let them choose books.",
+          "She set a test every week."
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "She did not give lectures; she read stories aloud and let the children choose what to read next.",
+        "hi": "उन्होंने भाषण नहीं दिए; वे कहानियाँ ज़ोर से पढ़ती थीं और बच्चों को खुद किताब चुनने देती थीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-rcp-06",
+      "q": {
+        "en": "According to the passage: who donated a wooden shelf?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: who donated a wooden shelf?"
+      },
+      "options": {
+        "en": [
+          "a bus conductor",
+          "a neighbour",
+          "the panchayat",
+          "a shopkeeper"
+        ],
+        "hi": [
+          "a bus conductor",
+          "a neighbour",
+          "the panchayat",
+          "a shopkeeper"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "A shopkeeper donated a wooden shelf.",
+        "hi": "लकड़ी की shelf एक shopkeeper (दुकानदार) ने दी।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-rcp-07",
+      "q": {
+        "en": "According to the passage: what did the bus conductor bring?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: what did the bus conductor bring?"
+      },
+      "options": {
+        "en": [
+          "old newspapers",
+          "new books",
+          "lamps",
+          "chairs"
+        ],
+        "hi": [
+          "old newspapers",
+          "new books",
+          "lamps",
+          "chairs"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "A bus conductor brought old newspapers every week.",
+        "hi": "bus conductor हर हफ़्ते पुराने अख़बार लाता था।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-rcp-08",
+      "q": {
+        "en": "According to the passage: what rule did the children make?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: what rule did the children make?"
+      },
+      "options": {
+        "en": [
+          "No talking in the room.",
+          "Each borrower shares one new word from the book.",
+          "Books must be returned in a day.",
+          "Only older children may borrow books."
+        ],
+        "hi": [
+          "No talking in the room.",
+          "Each borrower shares one new word from the book.",
+          "Books must be returned in a day.",
+          "Only older children may borrow books."
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Anyone who borrowed a book had to share one new word from it with the group.",
+        "hi": "जो भी किताब ले जाए, उसे उसमें से एक नया शब्द समूह को बताना होता था।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-rcp-09",
+      "q": {
+        "en": "According to the passage: what was the biggest change, in the teacher's view?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: what was the biggest change, in the teacher's view?"
+      },
+      "options": {
+        "en": [
+          "higher marks",
+          "more books",
+          "more confidence",
+          "a bigger room"
+        ],
+        "hi": [
+          "higher marks",
+          "more books",
+          "more confidence",
+          "a bigger room"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The teacher says the biggest change was not in marks but in confidence.",
+        "hi": "शिक्षिका के अनुसार सबसे बड़ा बदलाव अंकों में नहीं, आत्मविश्वास (confidence) में था।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-rcp-10",
+      "q": {
+        "en": "According to the passage: what does the word \"donated\" mean in the passage?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: what does the word \"donated\" mean in the passage?"
+      },
+      "options": {
+        "en": [
+          "sold",
+          "borrowed",
+          "gave as a gift",
+          "repaired"
+        ],
+        "hi": [
+          "sold",
+          "borrowed",
+          "gave as a gift",
+          "repaired"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"Donated\" means gave something as a gift, without asking for money.",
+        "hi": "\"donated\" का अर्थ है दान में दिया, यानी बिना पैसे लिए दिया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/donate: \"to make a gift of\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-rcp-11",
+      "q": {
+        "en": "According to the passage: which word is opposite in meaning to \"crowded\" as used in the passage?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: which word is opposite in meaning to \"crowded\" as used in the passage?"
+      },
+      "options": {
+        "en": [
+          "packed",
+          "spacious",
+          "noisy",
+          "busy"
+        ],
+        "hi": [
+          "packed",
+          "spacious",
+          "noisy",
+          "busy"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Crowded\" means filled with too many people; \"spacious\" means having plenty of room.",
+        "hi": "\"crowded\" का अर्थ है बहुत भरा हुआ; \"spacious\" का अर्थ है खुला, जिसमें काफ़ी जगह हो। packed और busy लगभग समानार्थी हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/spacious: \"vast or ample in extent : roomy\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-rcp-12",
+      "q": {
+        "en": "According to the passage: what does the teacher mean by \"A book is a door that a child can open without asking anyone for the key\"?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: what does the teacher mean by \"A book is a door that a child can open without asking anyone for the key\"?"
+      },
+      "options": {
+        "en": [
+          "Books are made of wood.",
+          "Children should lock their rooms.",
+          "Reading lets a child discover new things on their own.",
+          "Libraries need more doors."
+        ],
+        "hi": [
+          "Books are made of wood.",
+          "Children should lock their rooms.",
+          "Reading lets a child discover new things on their own.",
+          "Libraries need more doors."
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The door is a picture for new chances and knowledge; a child can reach them by reading, without needing anyone's permission.",
+        "hi": "दरवाज़ा नए अवसरों और ज्ञान का प्रतीक है; बच्चा पढ़कर, बिना किसी की अनुमति के, उन तक पहुँच सकता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-rcp-13",
+      "q": {
+        "en": "According to the passage: which is the best title for the passage?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: which is the best title for the passage?"
+      },
+      "options": {
+        "en": [
+          "A Room Full of Readers",
+          "The Life of a Bus Conductor",
+          "How to Build a Shelf",
+          "Crowded Streets of Odisha"
+        ],
+        "hi": [
+          "A Room Full of Readers",
+          "The Life of a Bus Conductor",
+          "How to Build a Shelf",
+          "Crowded Streets of Odisha"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The passage is about the reading room and how it grew; the other titles cover only small details.",
+        "hi": "गद्यांश reading room और उसके बढ़ने के बारे में है; बाकी शीर्षक केवल छोटी बातों पर हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-rcp-14",
+      "q": {
+        "en": "According to the passage: where is the town in the passage?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: where is the town in the passage?"
+      },
+      "options": {
+        "en": [
+          "Bihar",
+          "Odisha",
+          "Kerala",
+          "Assam"
+        ],
+        "hi": [
+          "Bihar",
+          "Odisha",
+          "Kerala",
+          "Assam"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The passage says the town is in Odisha.",
+        "hi": "गद्यांश के अनुसार यह कस्बा ओडिशा में है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-rcp-15",
+      "q": {
+        "en": "According to the passage: which statement is NOT true?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: which statement is NOT true?"
+      },
+      "options": {
+        "en": [
+          "Neighbours offered their verandas.",
+          "The teacher gave long lectures.",
+          "The children now ask questions at the panchayat office.",
+          "The reading room started in her house."
+        ],
+        "hi": [
+          "Neighbours offered their verandas.",
+          "The teacher gave long lectures.",
+          "The children now ask questions at the panchayat office.",
+          "The reading room started in her house."
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The passage says she did not give lectures, so this statement is not true. The other three are stated in the passage.",
+        "hi": "गद्यांश में लिखा है कि उन्होंने भाषण नहीं दिए, इसलिए यह कथन सही नहीं है। बाकी तीनों बातें गद्यांश में हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    }
+  ]
+}

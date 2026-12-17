@@ -1,0 +1,495 @@
+{
+  "slug": "english-synonyms-antonyms",
+  "order": 3,
+  "area": "english",
+  "syllabusItem": {
+    "en": "English language: vocabulary (synonyms and antonyms)",
+    "hi": "अंग्रेज़ी भाषा: शब्दावली (समानार्थी और विलोम)"
+  },
+  "exams": [
+    "ssc-gd"
+  ],
+  "related": [
+    "english-vocabulary-set-1",
+    "english-vocabulary-set-2"
+  ],
+  "name": {
+    "en": "English synonyms and antonyms",
+    "hi": "अंग्रेज़ी समानार्थी और विलोम शब्द (synonyms and antonyms)"
+  },
+  "summary": {
+    "en": "Four habits that help you pick the right synonym or antonym, with 15 practice questions on new words.",
+    "hi": "चार आदतें जो सही समानार्थी या विलोम चुनने में मदद करती हैं, नए शब्दों पर 15 अभ्यास प्रश्नों के साथ।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    {
+      "name": "Merriam-Webster thesaurus",
+      "url": "https://www.merriam-webster.com/thesaurus"
+    },
+    {
+      "name": "Merriam-Webster dictionary",
+      "url": "https://www.merriam-webster.com/"
+    }
+  ],
+  "notes": {
+    "en": [
+      "Synonym questions give a word and ask for the option closest in meaning. Antonym questions ask for the option opposite in meaning. Both test vocabulary, so the best preparation is steady reading and a small word list that you revise every day. A few smart habits also help you pick the right option when you are not fully sure.",
+      "First, read the question twice. Many students lose marks because the question asks for the opposite and they choose a word with the same meaning. In antonym questions the wrong options are often synonyms of the given word, placed there as a trap. For example, if the word is \"ancient\", options such as \"old\" and \"historic\" are traps; the antonym is \"modern\".",
+      "Second, check the part of speech. A synonym must be the same kind of word. \"Brief\" is an adjective, so its synonym is an adjective such as \"short\", not a noun such as \"summary\". If the given word is a verb, such as \"purchase\", the answer will be a verb, such as \"buy\".",
+      "Third, use prefixes and roots. Words beginning with un-, in-, im-, dis- or non- usually mean \"not\": \"natural\" and \"unnatural\", \"polite\" and \"impolite\", \"honest\" and \"dishonest\". The root \"bene\" means good (benefit, benevolent), \"mal\" means bad (malnutrition), \"aqua\" means water (aquarium) and \"chron\" means time (chronology). These help you guess the meaning of a new word.",
+      "Fourth, try the words in a short sentence. If the given word is \"fragile\", say \"The glass is fragile.\" Now put each option in its place: \"The glass is delicate\" keeps the meaning, while \"The glass is heavy\" does not. The sentence test works for both synonyms and antonyms.",
+      "Build your list in pairs and small groups, not single words. Write \"diligent: hardworking; opposite: lazy\" in one line. Learn words that come up often in exam English: abundant, scarce, generous, humble, arrogant, conceal, reveal, permanent, temporary, ancient, modern. Ten words a day for a month gives you 300 words. Say each new word aloud and use it once that day in a sentence of your own; a word you have used is much easier to remember than a word you have only read.",
+      "Finally, use a good dictionary or thesaurus to check meanings. A thesaurus lists synonyms and antonyms together, which is exactly the skill these questions test. When two options look close, choose the one that fits the most common meaning of the given word."
+    ],
+    "hi": [
+      "Synonym (समानार्थी) प्रश्नों में एक शब्द देकर उसके सबसे करीब अर्थ वाला विकल्प पूछा जाता है। Antonym (विलोम) प्रश्नों में उल्टे अर्थ वाला विकल्प पूछा जाता है। दोनों शब्दावली जाँचते हैं, इसलिए सबसे अच्छी तैयारी है लगातार पढ़ना और एक छोटी शब्द सूची जिसे रोज़ दोहराएँ। कुछ समझदार आदतें भी तब मदद करती हैं जब आप पूरी तरह पक्के न हों।",
+      "पहला, प्रश्न दो बार पढ़ें। कई छात्र इसलिए अंक खो देते हैं कि प्रश्न विलोम पूछता है और वे समान अर्थ वाला शब्द चुन लेते हैं। विलोम प्रश्नों में गलत विकल्प अक्सर दिए गए शब्द के ही पर्यायवाची होते हैं, जो जाल की तरह रखे जाते हैं। जैसे, शब्द \"ancient\" हो तो \"old\" और \"historic\" जाल हैं; विलोम \"modern\" है।",
+      "दूसरा, शब्द का प्रकार (part of speech) देखें। समानार्थी उसी प्रकार का शब्द होना चाहिए। \"brief\" विशेषण है, इसलिए उसका समानार्थी \"short\" जैसा विशेषण होगा, \"summary\" जैसी संज्ञा नहीं। अगर दिया गया शब्द \"purchase\" जैसी क्रिया है, तो उत्तर भी \"buy\" जैसी क्रिया होगा।",
+      "तीसरा, उपसर्ग (prefix) और मूल (root) का उपयोग करें। un-, in-, im-, dis- या non- से शुरू होने वाले शब्दों का अर्थ अक्सर \"नहीं\" होता है: \"natural\" और \"unnatural\", \"polite\" और \"impolite\", \"honest\" और \"dishonest\"। मूल \"bene\" का अर्थ अच्छा (benefit, benevolent), \"mal\" का अर्थ बुरा (malnutrition), \"aqua\" का अर्थ पानी (aquarium) और \"chron\" का अर्थ समय (chronology) है। इनसे नए शब्द का अर्थ अनुमान लगाने में मदद मिलती है।",
+      "चौथा, शब्दों को एक छोटे वाक्य में रखकर देखें। अगर शब्द \"fragile\" है, तो कहें \"The glass is fragile.\"। अब हर विकल्प उसकी जगह रखें: \"The glass is delicate\" अर्थ बनाए रखता है, जबकि \"The glass is heavy\" नहीं। वाक्य वाली यह जाँच समानार्थी और विलोम दोनों के लिए काम करती है।",
+      "अपनी सूची अकेले शब्दों की नहीं, जोड़ों और छोटे समूहों की बनाएँ। एक पंक्ति में लिखें \"diligent: hardworking; opposite: lazy\"। परीक्षा की अंग्रेज़ी में अक्सर आने वाले शब्द सीखें: abundant, scarce, generous, humble, arrogant, conceal, reveal, permanent, temporary, ancient, modern। रोज़ दस शब्द एक महीने तक सीखें तो 300 शब्द हो जाते हैं। हर नया शब्द ज़ोर से बोलें और उसी दिन अपने एक वाक्य में एक बार इस्तेमाल करें; जिस शब्द को आपने इस्तेमाल किया हो, वह सिर्फ़ पढ़े हुए शब्द से कहीं आसानी से याद रहता है।",
+      "आख़िर में, अर्थ जाँचने के लिए अच्छा शब्दकोश या thesaurus इस्तेमाल करें। thesaurus में समानार्थी और विलोम साथ-साथ दिए होते हैं, जो ठीक यही कौशल है जो ये प्रश्न जाँचते हैं। जब दो विकल्प करीब लगें, तो वह चुनें जो दिए गए शब्द के सबसे आम अर्थ से मेल खाता हो।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "Synonym = same or nearly the same meaning; antonym = opposite meaning.",
+      "In antonym questions, wrong options are often synonyms: read the question twice.",
+      "A synonym is the same part of speech as the given word.",
+      "un-, in-, im-, dis-, non- usually mean \"not\" (honest, dishonest).",
+      "Test each option in a short sentence in place of the given word.",
+      "Learn words in pairs: humble / arrogant, conceal / reveal, natural / artificial."
+    ],
+    "hi": [
+      "Synonym = समान या लगभग समान अर्थ; antonym = उल्टा अर्थ।",
+      "विलोम प्रश्नों में गलत विकल्प अक्सर पर्यायवाची होते हैं: प्रश्न दो बार पढ़ें।",
+      "समानार्थी शब्द उसी प्रकार (part of speech) का होता है जैसा दिया गया शब्द।",
+      "un-, in-, im-, dis-, non- का अर्थ अक्सर \"नहीं\" होता है (honest, dishonest)।",
+      "हर विकल्प को दिए गए शब्द की जगह एक छोटे वाक्य में रखकर देखें।",
+      "शब्द जोड़ों में सीखें: humble / arrogant, conceal / reveal, natural / artificial।"
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-syn-01",
+      "q": {
+        "en": "Choose the word closest in meaning to \"diligent\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"diligent\""
+      },
+      "options": {
+        "en": [
+          "lazy",
+          "hardworking",
+          "careless",
+          "rude"
+        ],
+        "hi": [
+          "lazy",
+          "hardworking",
+          "careless",
+          "rude"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"diligent\" means \"hardworking\".",
+        "hi": "\"diligent\" का अर्थ है \"hardworking\" (मेहनती)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/diligent: hardworking listed as a synonym; lazy, careless and rude not listed as synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-syn-02",
+      "q": {
+        "en": "Choose the word closest in meaning to \"fragile\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"fragile\""
+      },
+      "options": {
+        "en": [
+          "strong",
+          "delicate",
+          "heavy",
+          "rigid"
+        ],
+        "hi": [
+          "strong",
+          "delicate",
+          "heavy",
+          "rigid"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"fragile\" means \"delicate\".",
+        "hi": "\"fragile\" का अर्थ है \"delicate\" (नाज़ुक)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/fragile: delicate listed as a synonym; strong and rigid listed as antonyms; heavy not listed (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-syn-03",
+      "q": {
+        "en": "Choose the word closest in meaning to \"obey\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"obey\""
+      },
+      "options": {
+        "en": [
+          "defy",
+          "argue",
+          "comply",
+          "resist"
+        ],
+        "hi": [
+          "defy",
+          "argue",
+          "comply",
+          "resist"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"obey\" means \"comply\".",
+        "hi": "\"obey\" का अर्थ है \"comply\" (आज्ञा मानना)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/obey: comply (with) listed as a synonym; defy and resist listed as antonyms; argue not listed (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-syn-04",
+      "q": {
+        "en": "Choose the word closest in meaning to \"conceal\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"conceal\""
+      },
+      "options": {
+        "en": [
+          "reveal",
+          "hide",
+          "display",
+          "open"
+        ],
+        "hi": [
+          "reveal",
+          "hide",
+          "display",
+          "open"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"conceal\" means \"hide\".",
+        "hi": "\"conceal\" का अर्थ है \"hide\" (छिपाना)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/conceal: hide listed as a synonym; reveal and display listed as antonyms; open not listed (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-syn-05",
+      "q": {
+        "en": "Choose the word closest in meaning to \"gloomy\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"gloomy\""
+      },
+      "options": {
+        "en": [
+          "cheerful",
+          "bright",
+          "lively",
+          "dismal"
+        ],
+        "hi": [
+          "cheerful",
+          "bright",
+          "lively",
+          "dismal"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"gloomy\" means \"dismal\".",
+        "hi": "\"gloomy\" का अर्थ है \"dismal\" (उदास, निराशा भरा)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/gloomy: dismal listed as a synonym; cheerful, bright and lively listed as antonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-syn-06",
+      "q": {
+        "en": "Choose the word closest in meaning to \"brief\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"brief\""
+      },
+      "options": {
+        "en": [
+          "long",
+          "short",
+          "slow",
+          "late"
+        ],
+        "hi": [
+          "long",
+          "short",
+          "slow",
+          "late"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"brief\" means \"short\".",
+        "hi": "\"brief\" का अर्थ है \"short\" (छोटा, संक्षिप्त)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/brief: short listed as a synonym; long listed as an antonym; slow and late not listed (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-syn-07",
+      "q": {
+        "en": "Choose the word closest in meaning to \"anger\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"anger\""
+      },
+      "options": {
+        "en": [
+          "rage",
+          "joy",
+          "calm",
+          "peace"
+        ],
+        "hi": [
+          "rage",
+          "joy",
+          "calm",
+          "peace"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"anger\" means \"rage\".",
+        "hi": "\"anger\" का अर्थ है \"rage\" (क्रोध)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/anger: rage is the first noun synonym; joy, calm and peace not listed as noun synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-syn-08",
+      "q": {
+        "en": "Choose the word closest in meaning to \"purchase\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"purchase\""
+      },
+      "options": {
+        "en": [
+          "sell",
+          "lend",
+          "buy",
+          "borrow"
+        ],
+        "hi": [
+          "sell",
+          "lend",
+          "buy",
+          "borrow"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"purchase\" means \"buy\".",
+        "hi": "\"purchase\" का अर्थ है \"buy\" (खरीदना)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/purchase: buy is the first verb synonym; sell listed as an antonym; lend and borrow not listed (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-syn-09",
+      "q": {
+        "en": "Choose the word opposite in meaning to \"humble\".",
+        "hi": "इस शब्द का विलोम (antonym) चुनें: \"humble\""
+      },
+      "options": {
+        "en": [
+          "modest",
+          "meek",
+          "arrogant",
+          "simple"
+        ],
+        "hi": [
+          "modest",
+          "meek",
+          "arrogant",
+          "simple"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The opposite of \"humble\" is \"arrogant\".",
+        "hi": "\"humble\" का उल्टा \"arrogant\" है (विनम्र × घमंडी)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/humble: arrogant is the first antonym for the sense \"meek\"; modest, meek and simple listed as synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-syn-10",
+      "q": {
+        "en": "Choose the word opposite in meaning to \"artificial\".",
+        "hi": "इस शब्द का विलोम (antonym) चुनें: \"artificial\""
+      },
+      "options": {
+        "en": [
+          "fake",
+          "natural",
+          "false",
+          "synthetic"
+        ],
+        "hi": [
+          "fake",
+          "natural",
+          "false",
+          "synthetic"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The opposite of \"artificial\" is \"natural\".",
+        "hi": "\"artificial\" का उल्टा \"natural\" है (कृत्रिम × प्राकृतिक)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/artificial: natural listed as an antonym; fake, false and synthetic listed only as synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-syn-11",
+      "q": {
+        "en": "Choose the word opposite in meaning to \"shallow\".",
+        "hi": "इस शब्द का विलोम (antonym) चुनें: \"shallow\""
+      },
+      "options": {
+        "en": [
+          "deep",
+          "narrow",
+          "thin",
+          "low"
+        ],
+        "hi": [
+          "deep",
+          "narrow",
+          "thin",
+          "low"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The opposite of \"shallow\" is \"deep\".",
+        "hi": "\"shallow\" का उल्टा \"deep\" है (उथला × गहरा)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/shallow: deep listed under antonyms for both adjective senses (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-syn-12",
+      "q": {
+        "en": "Choose the word opposite in meaning to \"rough\".",
+        "hi": "इस शब्द का विलोम (antonym) चुनें: \"rough\""
+      },
+      "options": {
+        "en": [
+          "coarse",
+          "harsh",
+          "uneven",
+          "smooth"
+        ],
+        "hi": [
+          "coarse",
+          "harsh",
+          "uneven",
+          "smooth"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The opposite of \"rough\" is \"smooth\".",
+        "hi": "\"rough\" का उल्टा \"smooth\" है (खुरदरा × चिकना)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/rough: smooth listed as an antonym for the sense \"uneven\"; coarse, harsh and uneven listed as synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-syn-13",
+      "q": {
+        "en": "Choose the word opposite in meaning to \"guilty\".",
+        "hi": "इस शब्द का विलोम (antonym) चुनें: \"guilty\""
+      },
+      "options": {
+        "en": [
+          "culpable",
+          "innocent",
+          "wrong",
+          "blamed"
+        ],
+        "hi": [
+          "culpable",
+          "innocent",
+          "wrong",
+          "blamed"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The opposite of \"guilty\" is \"innocent\".",
+        "hi": "\"guilty\" का उल्टा \"innocent\" है (दोषी × निर्दोष)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/guilty: innocent listed as an antonym; culpable listed as a synonym; wrong and blamed not listed (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-syn-14",
+      "q": {
+        "en": "Choose the word opposite in meaning to \"punish\".",
+        "hi": "इस शब्द का विलोम (antonym) चुनें: \"punish\""
+      },
+      "options": {
+        "en": [
+          "penalize",
+          "fine",
+          "pardon",
+          "discipline"
+        ],
+        "hi": [
+          "penalize",
+          "fine",
+          "pardon",
+          "discipline"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The opposite of \"punish\" is \"pardon\".",
+        "hi": "\"punish\" का उल्टा \"pardon\" है (सज़ा देना × माफ़ करना)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/punish: pardon listed as an antonym; penalize, fine and discipline listed as synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-syn-15",
+      "q": {
+        "en": "Choose the word opposite in meaning to \"optimist\".",
+        "hi": "इस शब्द का विलोम (antonym) चुनें: \"optimist\""
+      },
+      "options": {
+        "en": [
+          "pessimist",
+          "dreamer",
+          "idealist",
+          "believer"
+        ],
+        "hi": [
+          "pessimist",
+          "dreamer",
+          "idealist",
+          "believer"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The opposite of \"optimist\" is \"pessimist\".",
+        "hi": "\"optimist\" का उल्टा \"pessimist\" है (आशावादी × निराशावादी)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/optimist: pessimist listed as an antonym; dreamer and idealist listed as related words; believer not on the page (read 17 Dec 2026)"
+    }
+  ]
+}

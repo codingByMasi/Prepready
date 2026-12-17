@@ -1,8 +1,10 @@
-// A maths or reasoning topic page: notes, a formula box, 3 worked examples, its practice sets and sources. No ads.
+// A notes topic page. Maths and reasoning: notes, a formula box, 3 worked examples, its practice sets. GA pages go to AwarenessPage. No ads.
 import { SetList } from '../shared/ui/SetList.jsx';
+import { AwarenessPage } from './AwarenessPage.jsx';
 import { showDate } from '../shared/lib/dates.js';
 
 export function NotesPage({ route, data, t }) {
+  if (data.quiz) return <AwarenessPage route={route} data={data} t={t} />;
   const { topic, related, nextTopic, syllabus } = data;
   const { country, lang } = route;
   const base = `/${country}/${lang}`;

@@ -34,7 +34,7 @@ export function CountryHome({ route, data, t }) {
 
       <h2>{t('countryMocks')}</h2>
       <ul className="set-list">
-        {data.exams.flatMap((e) => data.mocks.map((n) => (
+        {data.exams.filter((e) => e.mock).flatMap((e) => data.mocks.map((n) => (
           <li key={`${e.id}-${n}`}>
             <a className="set-link" href={`/${country}/${lang}/${e.id}/mock-test-${n}/`}>
               <span className="set-link-title">{e.name}: {t('mockName', { n })}</span>
@@ -53,6 +53,8 @@ export function CountryHome({ route, data, t }) {
           <SetList sets={g.sets} country={country} lang={lang} t={t} />
           {g.subject === 'science' && data.science && <p><a href={`/${country}/${lang}/science/`}>{t('sciNotesLink')}</a></p>}
           {g.subject === 'maths' && data.notes && <p><a href={`/${country}/${lang}/notes/`}>{t('notesLink')}</a></p>}
+          {g.subject === 'awareness' && data.gaNotes && <p><a href={`/${country}/${lang}/notes/#awareness-notes`}>{t('gaNotesLink')}</a></p>}
+          {(g.subject === 'english' || g.subject === 'hindi') && data.langNotes && <p><a href={`/${country}/${lang}/notes/#${g.subject}-notes`}>{t(`langNotesLink_${g.subject}`)}</a></p>}
         </section>
       ))}
       <p><a href={`/${country}/${lang}/practice/`}>{t('allSets')}</a></p>
