@@ -18,7 +18,7 @@ export function EligibilityResult({ rule, result, t }) {
       ) : (
         <>
           {result.reasons.map((r) => <p key={r}>{t(`eligReason_${r}`, { min: rule.minAge, date: showDate(rule.ageDate) })}</p>)}
-          {result.state === 'check' && <p>{t('eligCheckText')}</p>}
+          {result.state === 'check' && <p>{t(result.unknownRelax ? 'eligCheckRelaxText' : 'eligCheckText')}</p>}
           {result.esmShort && <p>{t('eligEsmShort', { months: rule.esm.minServiceMonths })}</p>}
           <ul className="elig-facts">
             {ageLine && <li>{ageLine}</li>}
@@ -28,7 +28,7 @@ export function EligibilityResult({ rule, result, t }) {
           <p className="small">{t('eligFrom')}{rule.refs.age}; {rule.refs.relax}</p>
         </>
       )}
-      <p className="small"><a href={rule.notice.url} rel="noopener">{t('eligOpenNotice', { no: rule.notice.no })}</a></p>
+      <p className="small">{t('eligNoticeYear', { year: rule.notice.year })} <a href={rule.notice.url} rel="noopener">{t('eligOpenNotice', { no: rule.notice.no })}</a></p>
     </div>
   );
 }

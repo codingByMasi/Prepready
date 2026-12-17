@@ -63,6 +63,8 @@ export function ExamPage({ route, data, t }) {
         ))}
       </ul>}
       {data.tools.marks && <p><a href={`/${country}/${lang}/marks-calculator/#${exam.id}`}>{t('examMarksLink', { exam: exam.name })}</a></p>}
+      {data.tools.cutoff && <p><a href={`/${country}/${lang}/${exam.id}/cut-off/`}>{t('examCutoffLink', { exam: exam.name })}</a></p>}
+      {data.tools.standards && <p><a href={`/${country}/${lang}/physical-standards/#${exam.id}`}>{t('examStdLink', { exam: exam.name })}</a></p>}
 
       <h2>{t('examPrepTitle')}</h2>
       <ul>{exam.prepTips.map((p) => <li key={p}>{p}</li>)}</ul>

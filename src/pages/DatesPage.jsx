@@ -1,5 +1,8 @@
 // Exam dates and notices: each exam's current and last cycle, stage by stage, with the official notice behind each line.
 import { showDate } from '../shared/lib/dates.js';
+import { AddToCalendar } from '../features/dates/AddToCalendar.jsx';
+import { config } from '../config.js';
+import { Crumbs } from '../shared/ui/Crumbs.jsx';
 
 const statusKey = { confirmed: null, notAnnounced: 'datesNotAnnounced', unconfirmed: 'datesUnconfirmed' };
 
@@ -8,10 +11,11 @@ export function DatesPage({ route, data, t }) {
   const checked = showDate(data.lastChecked, lang);
   return (
     <>
-      <nav className="crumbs" aria-label="Breadcrumb"><a href={`/${country}/${lang}/`}>{t('home')}</a></nav>
+      <Crumbs items={[{ href: `/${country}/${lang}/`, name: t('home') }]} />
       <h1>{t('datesTitle')}</h1>
       <p className="lead">{t('datesIntro')}</p>
       <p className="notice-box">{t('datesWarning', { date: checked })}</p>
+      <p className="small">{t('datesCalNote')}</p>
       <nav aria-label={t('datesJump')}>
         <ul className="chip-list">{data.exams.map((e) => <li key={e.id}><a className="chip" href={`#${e.id}`}>{e.name}</a></li>)}</ul>
       </nav>
@@ -30,6 +34,9 @@ export function DatesPage({ route, data, t }) {
                       {r.value && <span>{r.value}</span>}
                       {statusKey[r.status] && <span className="dates-flag">{t(statusKey[r.status])}</span>}
                       <a className="small" href={r.source} rel="noopener">{t(r.status === 'confirmed' ? 'datesSource' : 'datesCheckHere')}</a>
+                      {r.events.map((ev) => (
+                        <AddToCalendar key={ev.uid} label={ev.title} t={t} ev={{ ...ev, uid: `${ev.uid}@${new URL(config.siteUrl).hostname}`, stamp: data.lastChecked, description: `${ev.title}. ${r.value}. ${t('datesIcsCheck')}`, url: r.source }} />
+                      ))}
                     </dd>
                   </div>
                 ))}
@@ -40,8 +47,21 @@ export function DatesPage({ route, data, t }) {
         </section>
       ))}
 
+      {data.others.length > 0 && (
+        <section className="dates-exam">
+          <h2>{t('datesOthersTitle')}</h2>
+          <p>{t('datesOthersText')}</p>
+          <ul className="dates-others">
+            {data.others.map((e) => (
+              <li key={e.id}><a href={`/${country}/${lang}/${e.id}/`}>{e.name}</a>: {t('datesNoneYet')} <a href={e.site.url} rel="noopener">{e.site.name}</a></li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <p><a href={`/${country}/${lang}/eligibility/`}>{t('datesEligLink')}</a></p>
       <p><a href={`/${country}/${lang}/ssc-gd-physical/`}>{t('examPhysLink')}</a></p>
+      <p><a href={`/${country}/${lang}/physical-standards/`}>{t('physAllLink')}</a></p>
       <p><a href={`/${country}/${lang}/marks-calculator/`}>{t('datesMarksLink')}</a></p>
 
       <h2>{t('datesHowTitle')}</h2>

@@ -1,0 +1,900 @@
+{
+  "lastChecked": "2026-12-18",
+  "entries": [
+    {
+      "id": "up-police-constable-2026",
+      "exams": [
+        "up-police-constable"
+      ],
+      "name": {
+        "en": "UP Police Constable 2026",
+        "hi": "UP पुलिस कांस्टेबल 2026"
+      },
+      "source": {
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+        "ref": {
+          "en": "2026 notice, paras 3.2 and 3.3",
+          "hi": "2026 की अधिसूचना, पैरा 3.2 और 3.3"
+        }
+      },
+      "groups": [
+        {
+          "id": "other",
+          "name": {
+            "en": "General, OBC, SC and all others except ST",
+            "hi": "सामान्य, OBC, SC और ST के अलावा सभी"
+          },
+          "male": {
+            "height": 168,
+            "chestU": 79,
+            "chestE": 84,
+            "expansion": 5
+          },
+          "female": {
+            "height": 152,
+            "weight": 40
+          }
+        },
+        {
+          "id": "st",
+          "name": {
+            "en": "Scheduled Tribe (ST)",
+            "hi": "अनुसूचित जनजाति (ST)"
+          },
+          "male": {
+            "height": 160,
+            "chestU": 77,
+            "chestE": 82,
+            "expansion": 5
+          },
+          "female": {
+            "height": 147,
+            "weight": 40
+          }
+        }
+      ],
+      "tests": {
+        "male": {
+          "en": "Race (qualifying only): 4.8 km in 25 minutes.",
+          "hi": "दौड़ (केवल पास करनी है): 4.8 किमी 25 मिनट में।"
+        },
+        "female": {
+          "en": "Race (qualifying only): 2.4 km in 14 minutes.",
+          "hi": "दौड़ (केवल पास करनी है): 2.4 किमी 14 मिनट में।"
+        }
+      },
+      "notes": []
+    },
+    {
+      "id": "up-police-si-2026",
+      "exams": [
+        "up-police-si"
+      ],
+      "name": {
+        "en": "UP Police Sub-Inspector 2026",
+        "hi": "UP पुलिस सब-इंस्पेक्टर 2026"
+      },
+      "source": {
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
+        "ref": {
+          "en": "2026 notice, paras 3.2 and 3.3",
+          "hi": "2026 की अधिसूचना, पैरा 3.2 और 3.3"
+        }
+      },
+      "groups": [
+        {
+          "id": "other",
+          "name": {
+            "en": "General, OBC, SC and all others except ST",
+            "hi": "सामान्य, OBC, SC और ST के अलावा सभी"
+          },
+          "male": {
+            "height": 168,
+            "chestU": 79,
+            "chestE": 84,
+            "expansion": 5
+          },
+          "female": {
+            "height": 152,
+            "weight": 40
+          }
+        },
+        {
+          "id": "st",
+          "name": {
+            "en": "Scheduled Tribe (ST)",
+            "hi": "अनुसूचित जनजाति (ST)"
+          },
+          "male": {
+            "height": 160,
+            "chestU": 77,
+            "chestE": 82,
+            "expansion": 5
+          },
+          "female": {
+            "height": 147,
+            "weight": 40
+          }
+        }
+      ],
+      "tests": {
+        "male": {
+          "en": "Race (qualifying only): 4.8 km in 28 minutes.",
+          "hi": "दौड़ (केवल पास करनी है): 4.8 किमी 28 मिनट में।"
+        },
+        "female": {
+          "en": "Race (qualifying only): 2.4 km in 16 minutes.",
+          "hi": "दौड़ (केवल पास करनी है): 2.4 किमी 16 मिनट में।"
+        }
+      },
+      "notes": []
+    },
+    {
+      "id": "bihar-sb-constable-2026",
+      "exams": [
+        "bihar-police-special-branch-constable"
+      ],
+      "name": {
+        "en": "Bihar Special Branch Constable 2026",
+        "hi": "बिहार विशेष शाखा कांस्टेबल 2026"
+      },
+      "source": {
+        "url": "https://csbc.bihar.gov.in/Advt/Advt-01-2026-Special%20Branch%20Constable.pdf",
+        "ref": {
+          "en": "Advt. 01/2026, page 2",
+          "hi": "विज्ञापन 01/2026, पेज 2"
+        }
+      },
+      "groups": [
+        {
+          "id": "ur-bc",
+          "name": {
+            "en": "Unreserved and BC",
+            "hi": "अनारक्षित और BC"
+          },
+          "male": {
+            "height": 165,
+            "chestU": 81,
+            "chestE": 86,
+            "expansion": 5
+          },
+          "female": {
+            "height": 155,
+            "weight": 48
+          }
+        },
+        {
+          "id": "ebc",
+          "name": {
+            "en": "EBC",
+            "hi": "EBC"
+          },
+          "male": {
+            "height": 160,
+            "chestU": 81,
+            "chestE": 86,
+            "expansion": 5
+          },
+          "female": {
+            "height": 155,
+            "weight": 48
+          }
+        },
+        {
+          "id": "sc-st",
+          "name": {
+            "en": "SC and ST",
+            "hi": "SC और ST"
+          },
+          "male": {
+            "height": 160,
+            "chestU": 79,
+            "chestE": 84,
+            "expansion": 5
+          },
+          "female": {
+            "height": 155,
+            "weight": 48
+          }
+        }
+      ],
+      "tests": {
+        "male": {
+          "en": "The advertisement page we read lists no race for this post.",
+          "hi": "जो विज्ञापन पेज हमने पढ़ा उसमें इस पद के लिए कोई दौड़ नहीं है।"
+        },
+        "female": {
+          "en": "The advertisement page we read lists no race for this post.",
+          "hi": "जो विज्ञापन पेज हमने पढ़ा उसमें इस पद के लिए कोई दौड़ नहीं है।"
+        }
+      },
+      "notes": []
+    },
+    {
+      "id": "bihar-constable-2025",
+      "exams": [
+        "bihar-police-constable"
+      ],
+      "name": {
+        "en": "Bihar Police Constable 2025",
+        "hi": "बिहार पुलिस कांस्टेबल 2025"
+      },
+      "source": {
+        "url": "https://csbc.bihar.gov.in/Advt/Advt-01-2025-Constables.pdf",
+        "ref": {
+          "en": "Advt. 01/2025, physical standards and clause 5(b)",
+          "hi": "विज्ञापन 01/2025, शारीरिक मानक और क्लॉज़ 5(b)"
+        }
+      },
+      "groups": [
+        {
+          "id": "ur",
+          "name": {
+            "en": "Unreserved",
+            "hi": "अनारक्षित"
+          },
+          "male": {
+            "height": 165,
+            "chestU": 81,
+            "chestE": 86
+          },
+          "female": {
+            "height": 155,
+            "weight": 48
+          }
+        },
+        {
+          "id": "ebc",
+          "name": {
+            "en": "EBC",
+            "hi": "EBC"
+          },
+          "male": {
+            "height": 160,
+            "chestU": 81,
+            "chestE": 86
+          },
+          "female": {
+            "height": 155,
+            "weight": 48
+          }
+        },
+        {
+          "id": "sc-st",
+          "name": {
+            "en": "SC and ST",
+            "hi": "SC और ST"
+          },
+          "male": {
+            "height": 160,
+            "chestU": 79,
+            "chestE": 84
+          },
+          "female": {
+            "height": 155,
+            "weight": 48
+          }
+        }
+      ],
+      "tests": {
+        "male": {
+          "en": "Physical test of 100 marks (race 50, high jump 25, shot put 25). Race: 1.6 km; more than 6 minutes fails.",
+          "hi": "100 अंक की शारीरिक परीक्षा (दौड़ 50, ऊँची कूद 25, गोला फेंक 25)। दौड़: 1.6 किमी; 6 मिनट से ज़्यादा लगे तो फ़ेल।"
+        },
+        "female": {
+          "en": "Physical test of 100 marks (race 50, high jump 25, shot put 25). Race: 1 km; more than 5 minutes fails.",
+          "hi": "100 अंक की शारीरिक परीक्षा (दौड़ 50, ऊँची कूद 25, गोला फेंक 25)। दौड़: 1 किमी; 5 मिनट से ज़्यादा लगे तो फ़ेल।"
+        }
+      },
+      "notes": [
+        {
+          "en": "Our reading of this notice does not give the height for BC candidates, so BC is not listed here. Check the notice.",
+          "hi": "इस नोटिस में हमें BC उम्मीदवारों की लंबाई नहीं मिली, इसलिए BC यहाँ नहीं है। नोटिस देखें।"
+        }
+      ]
+    },
+    {
+      "id": "rpf-constable-2024",
+      "exams": [
+        "rpf-constable"
+      ],
+      "name": {
+        "en": "RPF Constable (CEN RPF 02/2024)",
+        "hi": "RPF कांस्टेबल (CEN RPF 02/2024)"
+      },
+      "source": {
+        "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2024/04/Final-notice-Constable-RPF-02-2024_Hindi.pdf",
+        "ref": {
+          "en": "CEN RPF 02/2024, para 12.2",
+          "hi": "CEN RPF 02/2024, पैरा 12.2"
+        }
+      },
+      "groups": [
+        {
+          "id": "ur-ews-obc",
+          "name": {
+            "en": "UR, EWS and OBC",
+            "hi": "UR, EWS और OBC"
+          },
+          "male": {
+            "height": 165,
+            "chestU": 80,
+            "chestE": 85
+          },
+          "female": {
+            "height": 157
+          }
+        },
+        {
+          "id": "sc-st",
+          "name": {
+            "en": "SC and ST",
+            "hi": "SC और ST"
+          },
+          "male": {
+            "height": 160,
+            "chestU": 76.2,
+            "chestE": 81.2
+          },
+          "female": {
+            "height": 152
+          }
+        }
+      ],
+      "tests": {
+        "male": {
+          "en": "PET (qualifying only): 1600 m run in 5 min 45 sec, long jump 14 ft, high jump 4 ft.",
+          "hi": "PET (केवल पास करनी है): 1600 मीटर दौड़ 5 मिनट 45 सेकंड में, लंबी कूद 14 फ़ीट, ऊँची कूद 4 फ़ीट।"
+        },
+        "female": {
+          "en": "PET (qualifying only): 800 m run in 3 min 40 sec, long jump 9 ft, high jump 3 ft.",
+          "hi": "PET (केवल पास करनी है): 800 मीटर दौड़ 3 मिनट 40 सेकंड में, लंबी कूद 9 फ़ीट, ऊँची कूद 3 फ़ीट।"
+        }
+      },
+      "notes": []
+    },
+    {
+      "id": "rpf-si-2024",
+      "exams": [
+        "rpf-si"
+      ],
+      "name": {
+        "en": "RPF Sub-Inspector (CEN RPF 01/2024)",
+        "hi": "RPF सब-इंस्पेक्टर (CEN RPF 01/2024)"
+      },
+      "source": {
+        "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2024/04/Final-notice-Sub-Inspector-RPF-01-2024_Hindi.pdf",
+        "ref": {
+          "en": "CEN RPF 01/2024, para 12.2",
+          "hi": "CEN RPF 01/2024, पैरा 12.2"
+        }
+      },
+      "groups": [
+        {
+          "id": "ur",
+          "name": {
+            "en": "UR",
+            "hi": "UR"
+          },
+          "male": {
+            "height": 165,
+            "chestU": 80,
+            "chestE": 85
+          },
+          "female": {
+            "height": 157
+          }
+        }
+      ],
+      "tests": {
+        "male": {
+          "en": "PET (qualifying only): 1600 m run in 6 min 30 sec, long jump 12 ft, high jump 3 ft 9 in.",
+          "hi": "PET (केवल पास करनी है): 1600 मीटर दौड़ 6 मिनट 30 सेकंड में, लंबी कूद 12 फ़ीट, ऊँची कूद 3 फ़ीट 9 इंच।"
+        },
+        "female": {
+          "en": "PET (qualifying only): 800 m run in 4 min, long jump 9 ft, high jump 3 ft.",
+          "hi": "PET (केवल पास करनी है): 800 मीटर दौड़ 4 मिनट में, लंबी कूद 9 फ़ीट, ऊँची कूद 3 फ़ीट।"
+        }
+      },
+      "notes": [
+        {
+          "en": "Limits for categories other than UR are in the notice; this site has not added them yet.",
+          "hi": "UR के अलावा दूसरे वर्गों की सीमाएँ नोटिस में हैं; यह साइट उन्हें अभी नहीं जोड़ पाई है।"
+        }
+      ]
+    },
+    {
+      "id": "delhi-police-constable-2025",
+      "exams": [
+        "delhi-police-constable"
+      ],
+      "name": {
+        "en": "Delhi Police Constable (Executive) 2025",
+        "hi": "दिल्ली पुलिस कांस्टेबल (कार्यकारी) 2025"
+      },
+      "source": {
+        "url": "https://delhipolice.gov.in/RecruitmentFile/63193_NoticeConstable2025.pdf",
+        "ref": {
+          "en": "2025 notice, paras 12.13, 12.15, 12.16 and 12.19",
+          "hi": "2025 की अधिसूचना, पैरा 12.13, 12.15, 12.16 और 12.19"
+        }
+      },
+      "groups": [
+        {
+          "id": "general",
+          "name": {
+            "en": "None of the groups below",
+            "hi": "नीचे के किसी समूह में नहीं"
+          },
+          "male": {
+            "height": 170,
+            "chestU": 81,
+            "expansion": 4
+          },
+          "female": {
+            "height": 157
+          }
+        },
+        {
+          "id": "hill",
+          "name": {
+            "en": "Hill area residents (such as Garhwalis, Kumaonis, Gorkhas, Dogras and Marathas)",
+            "hi": "पहाड़ी क्षेत्र के निवासी (जैसे गढ़वाली, कुमाऊँनी, गोरखा, डोगरा और मराठा)"
+          },
+          "male": {
+            "height": 165,
+            "chestU": 81,
+            "expansion": 4
+          },
+          "female": {
+            "height": 155
+          }
+        },
+        {
+          "id": "st",
+          "name": {
+            "en": "Scheduled Tribe (ST)",
+            "hi": "अनुसूचित जनजाति (ST)"
+          },
+          "male": {
+            "height": 165,
+            "chestU": 81,
+            "expansion": 4
+          },
+          "female": {
+            "height": 155
+          }
+        },
+        {
+          "id": "sc",
+          "name": {
+            "en": "Scheduled Caste (SC)",
+            "hi": "अनुसूचित जाति (SC)"
+          },
+          "male": {
+            "height": 170,
+            "chestU": 81,
+            "expansion": 4
+          },
+          "female": {
+            "height": 155
+          }
+        },
+        {
+          "id": "dp",
+          "name": {
+            "en": "Son or daughter of Delhi Police personnel",
+            "hi": "दिल्ली पुलिस कर्मचारी के बेटे या बेटी"
+          },
+          "male": {
+            "height": 165,
+            "chestU": 81,
+            "expansion": 4
+          },
+          "female": {
+            "height": 152
+          }
+        }
+      ],
+      "tests": {
+        "male": {
+          "en": "PE&MT, 1600 m race, long jump, high jump. Up to 30 years: 6 minutes, 14 feet, 3 feet 9 inches. Above 30 to 40: 7 minutes, 13 feet, 3 feet 6 inches. Above 40: 8 minutes, 12 feet, 3 feet 3 inches.",
+          "hi": "PE&MT, 1600 मीटर दौड़, लंबी कूद, ऊँची कूद। 30 वर्ष तक: 6 मिनट, 14 फ़ीट, 3 फ़ीट 9 इंच। 30 से ऊपर 40 तक: 7 मिनट, 13 फ़ीट, 3 फ़ीट 6 इंच। 40 से ऊपर: 8 मिनट, 12 फ़ीट, 3 फ़ीट 3 इंच।"
+        },
+        "female": {
+          "en": "PE&MT, 1600 m race, long jump, high jump. Up to 30 years: 8 minutes, 10 feet, 3 feet. Above 30 to 40: 9 minutes, 9 feet, 2 feet 9 inches. Above 40: 10 minutes, 8 feet, 2 feet 6 inches.",
+          "hi": "PE&MT, 1600 मीटर दौड़, लंबी कूद, ऊँची कूद। 30 वर्ष तक: 8 मिनट, 10 फ़ीट, 3 फ़ीट। 30 से ऊपर 40 तक: 9 मिनट, 9 फ़ीट, 2 फ़ीट 9 इंच। 40 से ऊपर: 10 मिनट, 8 फ़ीट, 2 फ़ीट 6 इंच।"
+        }
+      },
+      "notes": [
+        {
+          "en": "Height is 5 cm less for men and 2 cm less for women in the hill area and ST groups; SC women get 2 cm less; daughters of Delhi Police personnel 5 cm less. We show the men's chest rule (81 cm with at least 4 cm expansion) for every group, as we read it in para 12.15; check the notice for your group.",
+          "hi": "पहाड़ी क्षेत्र और ST समूह में पुरुषों की लंबाई 5 सेमी और महिलाओं की 2 सेमी कम है; SC महिलाओं को 2 सेमी कम; दिल्ली पुलिस कर्मचारियों की बेटियों को 5 सेमी कम। पुरुषों के सीने का नियम (81 सेमी, कम से कम 4 सेमी फुलाव) हमने पैरा 12.15 में जैसा पढ़ा वैसा हर समूह के लिए दिखाया है; अपने समूह के लिए नोटिस देखें।"
+        }
+      ]
+    },
+    {
+      "id": "haryana-police-constable-2026",
+      "exams": [
+        "haryana-police-constable"
+      ],
+      "name": {
+        "en": "Haryana Police Constable 2026 (HSSC Advt. 01/2026)",
+        "hi": "हरियाणा पुलिस कांस्टेबल 2026 (HSSC विज्ञापन 01/2026)"
+      },
+      "source": {
+        "url": "https://www.hssc.gov.in/file/ac1f23cd-99c4-13a6-819b-75db7d59001d/advertisements",
+        "ref": {
+          "en": "HSSC Advt. 01/2026, Chapter 5",
+          "hi": "HSSC विज्ञापन 01/2026, अध्याय 5"
+        }
+      },
+      "groups": [
+        {
+          "id": "general",
+          "name": {
+            "en": "General",
+            "hi": "सामान्य"
+          },
+          "male": {
+            "height": 170,
+            "chestU": 83,
+            "expansion": 4
+          },
+          "female": {
+            "height": 158
+          }
+        },
+        {
+          "id": "reserved",
+          "name": {
+            "en": "Eligible reserved categories (Haryana residents)",
+            "hi": "योग्य आरक्षित वर्ग (हरियाणा निवासी)"
+          },
+          "male": {
+            "height": 168,
+            "chestU": 81,
+            "expansion": 4
+          },
+          "female": {
+            "height": 156
+          }
+        }
+      ],
+      "tests": {
+        "male": {
+          "en": "Physical Screening Test (qualifying only): 2.5 km in 12 minutes. Ex-servicemen: 1 km in 5 minutes.",
+          "hi": "शारीरिक जाँच परीक्षा (केवल पास करनी है): 2.5 किमी 12 मिनट में। पूर्व सैनिक: 1 किमी 5 मिनट में।"
+        },
+        "female": {
+          "en": "Physical Screening Test (qualifying only): 1 km in 6 minutes.",
+          "hi": "शारीरिक जाँच परीक्षा (केवल पास करनी है): 1 किमी 6 मिनट में।"
+        }
+      },
+      "notes": []
+    },
+    {
+      "id": "wb-police-constable-2024",
+      "exams": [
+        "wb-police-constable"
+      ],
+      "name": {
+        "en": "West Bengal Police Constable 2024",
+        "hi": "पश्चिम बंगाल पुलिस कांस्टेबल 2024"
+      },
+      "source": {
+        "url": "https://prb.wb.gov.in/uploads/recruitment/170973908876971.pdf",
+        "ref": {
+          "en": "2024 notice, section 4(e) and 4(f)",
+          "hi": "2024 की अधिसूचना, खंड 4(e) और 4(f)"
+        }
+      },
+      "groups": [
+        {
+          "id": "general",
+          "name": {
+            "en": "None of the groups below",
+            "hi": "नीचे के किसी समूह में नहीं"
+          },
+          "male": {
+            "height": 167,
+            "chestU": 78,
+            "chestE": 83,
+            "weight": 57
+          },
+          "female": {
+            "height": 160,
+            "weight": 49
+          }
+        },
+        {
+          "id": "relaxed",
+          "name": {
+            "en": "Gorkha, Garhwali, Rajbanshi and ST candidates",
+            "hi": "गोरखा, गढ़वाली, राजबंशी और ST उम्मीदवार"
+          },
+          "male": {
+            "height": 160
+          },
+          "female": {
+            "height": 152
+          }
+        }
+      ],
+      "tests": {
+        "male": {
+          "en": "Race: 1600 m in 6 minutes 30 seconds.",
+          "hi": "दौड़: 1600 मीटर 6 मिनट 30 सेकंड में।"
+        },
+        "female": {
+          "en": "Race: 800 m in 4 minutes.",
+          "hi": "दौड़: 800 मीटर 4 मिनट में।"
+        }
+      },
+      "notes": [
+        {
+          "en": "For the Gorkha, Garhwali, Rajbanshi and ST group we show only the lower height. Check the notice for that group's chest and weight rules.",
+          "hi": "गोरखा, गढ़वाली, राजबंशी और ST समूह के लिए हम केवल कम लंबाई दिखाते हैं। उस समूह के सीने और वज़न के नियम नोटिस में देखें।"
+        }
+      ]
+    },
+    {
+      "id": "capf-ac-2026",
+      "exams": [
+        "capf-ac"
+      ],
+      "name": {
+        "en": "UPSC CAPF Assistant Commandants 2026",
+        "hi": "UPSC CAPF असिस्टेंट कमांडेंट 2026"
+      },
+      "source": {
+        "url": "https://upsc.gov.in/uploads/2026/05/Central-Armed-Police-Forces-ACs-Examination-2026-Notice-E.pdf",
+        "ref": {
+          "en": "2026 notice, Appendix V(A) and Appendix I(A)(ii)",
+          "hi": "2026 की अधिसूचना, परिशिष्ट V(A) और परिशिष्ट I(A)(ii)"
+        }
+      },
+      "groups": [
+        {
+          "id": "all",
+          "name": {
+            "en": "All candidates",
+            "hi": "सभी उम्मीदवार"
+          },
+          "male": {
+            "height": 165,
+            "chestU": 81,
+            "weight": 50
+          },
+          "female": {
+            "height": 157,
+            "weight": 46
+          }
+        }
+      ],
+      "tests": {
+        "male": {
+          "en": "Physical efficiency tests: 100 m in 16 seconds, 800 m in 3 min 45 sec, long jump 3.5 m (3 chances), shot put 7.26 kg to 4.5 m (3 chances).",
+          "hi": "शारीरिक दक्षता परीक्षा: 100 मीटर 16 सेकंड में, 800 मीटर 3 मिनट 45 सेकंड में, लंबी कूद 3.5 मीटर (3 मौके), 7.26 किग्रा गोला 4.5 मीटर (3 मौके)।"
+        },
+        "female": {
+          "en": "Physical efficiency tests: 100 m in 18 seconds, 800 m in 4 min 45 sec, long jump 3.0 m (3 chances).",
+          "hi": "शारीरिक दक्षता परीक्षा: 100 मीटर 18 सेकंड में, 800 मीटर 4 मिनट 45 सेकंड में, लंबी कूद 3.0 मीटर (3 मौके)।"
+        }
+      },
+      "notes": []
+    },
+    {
+      "id": "agniveervayu-01-2027",
+      "exams": [
+        "agniveervayu"
+      ],
+      "name": {
+        "en": "Agniveervayu Intake 01/2027",
+        "hi": "अग्निवीरवायु इनटेक 01/2027"
+      },
+      "source": {
+        "url": "https://meghalaya.gov.in/sites/default/files/announcement/Advt_Agniveervayu_01_of_27.pdf",
+        "ref": {
+          "en": "Intake 01/2027 advertisement, para 9.1 and PFT paragraph",
+          "hi": "इनटेक 01/2027 विज्ञापन, पैरा 9.1 और PFT पैरा"
+        }
+      },
+      "groups": [
+        {
+          "id": "general",
+          "name": {
+            "en": "None of the groups below",
+            "hi": "नीचे के किसी समूह में नहीं"
+          },
+          "male": {
+            "height": 152
+          },
+          "female": {
+            "height": 152
+          }
+        },
+        {
+          "id": "ne-uk",
+          "name": {
+            "en": "Women from the North East or hilly Uttarakhand",
+            "hi": "पूर्वोत्तर या पहाड़ी उत्तराखंड की महिलाएँ"
+          },
+          "male": null,
+          "female": {
+            "height": 147
+          }
+        },
+        {
+          "id": "lakshadweep",
+          "name": {
+            "en": "Women from Lakshadweep",
+            "hi": "लक्षद्वीप की महिलाएँ"
+          },
+          "male": null,
+          "female": {
+            "height": 150
+          }
+        }
+      ],
+      "tests": {
+        "male": {
+          "en": "1.6 km run in 7 minutes, then 10 push-ups in 1 minute, 10 sit-ups in 1 minute and 20 squats in 1 minute.",
+          "hi": "1.6 किमी दौड़ 7 मिनट में, फिर 1 मिनट में 10 पुश-अप, 1 मिनट में 10 सिट-अप और 1 मिनट में 20 स्क्वैट।"
+        },
+        "female": {
+          "en": "1.6 km run in 8 minutes, then 10 sit-ups in 1 min 30 sec and 15 squats in 1 minute.",
+          "hi": "1.6 किमी दौड़ 8 मिनट में, फिर 1 मिनट 30 सेकंड में 10 सिट-अप और 1 मिनट में 15 स्क्वैट।"
+        }
+      },
+      "notes": []
+    },
+    {
+      "id": "navy-agniveer-02-2024",
+      "exams": [
+        "navy-agniveer-ssr",
+        "navy-agniveer-mr"
+      ],
+      "name": {
+        "en": "Navy Agniveer (SSR and MR) 02/2024",
+        "hi": "नौसेना अग्निवीर (SSR और MR) 02/2024"
+      },
+      "source": {
+        "url": "https://cbcindia.gov.in/cbc/public/uploads/client-request/English-10701-11-0001-2425-663336fed9a35-1714632446-creatives.pdf",
+        "ref": {
+          "en": "02/2024 advertisement, PFT",
+          "hi": "02/2024 विज्ञापन, PFT"
+        }
+      },
+      "groups": [
+        {
+          "id": "all",
+          "name": {
+            "en": "All candidates",
+            "hi": "सभी उम्मीदवार"
+          },
+          "male": {
+            "height": 157
+          },
+          "female": {
+            "height": 157
+          }
+        }
+      ],
+      "tests": {
+        "male": {
+          "en": "1.6 km run in 6 min 30 sec, 20 squats (uthak baithak), 15 push-ups, 15 bent-knee sit-ups.",
+          "hi": "1.6 किमी दौड़ 6 मिनट 30 सेकंड में, 20 उठक-बैठक, 15 पुश-अप, 15 घुटने मोड़कर सिट-अप।"
+        },
+        "female": {
+          "en": "1.6 km run in 8 min 15 sec.",
+          "hi": "1.6 किमी दौड़ 8 मिनट 15 सेकंड में।"
+        }
+      },
+      "notes": [
+        {
+          "en": "Each batch sets its own rules, so check the advertisement of the batch you apply for.",
+          "hi": "हर बैच के अपने नियम होते हैं, इसलिए जिस बैच के लिए आवेदन करें उसका विज्ञापन देखें।"
+        }
+      ]
+    },
+    {
+      "id": "icg-navik-01-2025",
+      "exams": [
+        "icg-navik-gd"
+      ],
+      "name": {
+        "en": "Indian Coast Guard Navik (GD), CGEPT 01/2025",
+        "hi": "भारतीय तटरक्षक नाविक (GD), CGEPT 01/2025"
+      },
+      "source": {
+        "url": "https://joinindiancoastguard.cdac.in/cgept/assets/img/news/CGEPT01-2025adv.pdf",
+        "ref": {
+          "en": "CGEPT 01/2025 notice, paras 6(b) and 11(b)",
+          "hi": "CGEPT 01/2025 नोटिस, पैरा 6(b) और 11(b)"
+        }
+      },
+      "groups": [
+        {
+          "id": "general",
+          "name": {
+            "en": "None of the groups below",
+            "hi": "नीचे के किसी समूह में नहीं"
+          },
+          "male": {
+            "height": 157
+          },
+          "female": null
+        },
+        {
+          "id": "ne",
+          "name": {
+            "en": "Domiciles of the listed north-eastern states, Garhwal, Sikkim and Andaman and Nicobar (up to 5 cm less)",
+            "hi": "सूची वाले पूर्वोत्तर राज्य, गढ़वाल, सिक्किम और अंडमान-निकोबार के निवासी (5 सेमी तक कम)"
+          },
+          "male": {
+            "height": 152
+          },
+          "female": null
+        },
+        {
+          "id": "lakshadweep",
+          "name": {
+            "en": "Domiciles of Lakshadweep (up to 2 cm less)",
+            "hi": "लक्षद्वीप के निवासी (2 सेमी तक कम)"
+          },
+          "male": {
+            "height": 155
+          },
+          "female": null
+        }
+      ],
+      "tests": {
+        "male": {
+          "en": "Physical fitness test: 1.6 km run in 7 minutes, 20 squat-ups (uthak baithak) and 10 push-ups, one after another without a break.",
+          "hi": "शारीरिक फ़िटनेस टेस्ट: 1.6 किमी दौड़ 7 मिनट में, 20 उठक-बैठक और 10 पुश-अप, बिना रुके एक के बाद एक।"
+        }
+      },
+      "notes": [
+        {
+          "en": "Navik (GD) is for men only.",
+          "hi": "नाविक (GD) केवल पुरुषों के लिए है।"
+        }
+      ]
+    },
+    {
+      "id": "rrb-group-d-cen-09-2025",
+      "exams": [
+        "rrb-group-d"
+      ],
+      "name": {
+        "en": "RRB Group D (CEN 09/2025)",
+        "hi": "RRB ग्रुप डी (CEN 09/2025)"
+      },
+      "source": {
+        "url": "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf",
+        "ref": {
+          "en": "CEN 09/2025, para 14.2",
+          "hi": "CEN 09/2025, पैरा 14.2"
+        }
+      },
+      "groups": [],
+      "tests": {
+        "male": {
+          "en": "PET (qualifying only): carry 35 kg for 100 m in 2 minutes, and run 1000 m in 4 minutes 15 seconds.",
+          "hi": "PET (केवल पास करनी है): 35 किग्रा वज़न लेकर 100 मीटर 2 मिनट में चलना, और 1000 मीटर दौड़ 4 मिनट 15 सेकंड में।"
+        },
+        "female": {
+          "en": "PET (qualifying only): carry 20 kg for 100 m in 2 minutes, and run 1000 m in 5 minutes 40 seconds.",
+          "hi": "PET (केवल पास करनी है): 20 किग्रा वज़न लेकर 100 मीटर 2 मिनट में चलना, और 1000 मीटर दौड़ 5 मिनट 40 सेकंड में।"
+        }
+      },
+      "notes": [
+        {
+          "en": "RRB Group D has no height or chest test; the PET above is the physical stage.",
+          "hi": "RRB ग्रुप डी में लंबाई या सीने की जाँच नहीं है; ऊपर दी गई PET ही शारीरिक चरण है।"
+        }
+      ]
+    }
+  ]
+}

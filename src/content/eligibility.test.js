@@ -2,7 +2,7 @@
 import { describe, expect, it } from 'vitest';
 import { categories, eligibilityFor, qualifications } from './eligibility.js';
 import { examById } from './catalog.js';
-import { officialHost } from './examDates.js';
+import { officialSource } from './officialSource.js';
 import { addYears } from '../features/eligibility/dateMath.js';
 
 const data = eligibilityFor('in');
@@ -20,7 +20,8 @@ describe('eligibility rules for India', () => {
 
   it.each(data.cycles.map((c) => [c.id, c]))('%s: source is an official https notice', (id, c) => {
     expect(c.notice.url.startsWith('https://')).toBe(true);
-    expect(officialHost(c.notice.url)).toBe(true);
+    expect(officialSource(c.notice.url)).toBe(true);
+    expect(Number.isInteger(c.notice.year) && c.notice.year >= 2024).toBe(true);
     expect(c.notice.checked).toMatch(iso);
     expect(['confirmed', 'unconfirmed']).toContain(c.status);
     expect(c.ageDate).toMatch(iso);
@@ -43,16 +44,23 @@ describe('eligibility rules for India', () => {
   });
 
   it.each(confirmed.map((c) => [c.id, c]))('%s: every category and qualification is known', (id, c) => {
-    for (const group of [c.relax, c.esm.relax, c.pwbd.allowed ? c.pwbd.relax : {}]) {
+    // esm and pwbd are null where this site has not read those relaxations yet; the checker then says "check the notice".
+    for (const group of [c.relax, c.esm?.relax || {}, c.pwbd?.allowed ? c.pwbd.relax : {}]) {
       for (const [cat, years] of Object.entries(group)) {
         expect(categories).toContain(cat);
         expect(Number.isInteger(years) && years >= 0 && years <= 20).toBe(true);
       }
     }
-    for (const cat of categories) expect(c.relax[cat], cat).toBeTypeOf('number');
+    // A category left out of relax is one whose relaxation this site has not read; UR is always there (it never gets one).
+    expect(c.relax.UR).toBe(0);
     expect(['max', 'unclear']).toContain(c.combine);
     for (const q of c.qualification.accept) expect(qualifications).toContain(q);
     expect(c.qualification.accept.length).toBeGreaterThan(0);
+  });
+
+  it('each exam with an age fact in its pack and an official notice is covered', () => {
+    const covered = new Set(data.cycles.map((c) => c.exam));
+    for (const id of ['ssc-cgl', 'ssc-mts', 'ssc-stenographer', 'delhi-police-constable', 'ibps-po', 'ibps-clerk', 'sbi-po', 'up-police-constable', 'up-police-si', 'upsc-cse-prelims']) expect(covered.has(id), id).toBe(true);
   });
 
   it('unconfirmed cycles carry no rules that could be mistaken for confirmed ones', () => {

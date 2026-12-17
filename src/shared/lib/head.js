@@ -21,7 +21,15 @@ export function headTags(route, seo) {
   const langs = langsFor(route);
   for (const l of langs) tags.push(`<link rel="alternate" hreflang="${hreflang(route, l)}" href="${esc(config.siteUrl + pathFor({ ...route, lang: l }))}">`);
   if (langs.length) tags.push(`<link rel="alternate" hreflang="x-default" href="${esc(config.siteUrl + pathFor({ ...route, lang: langs.includes('en') ? 'en' : langs[0] }))}">`);
+  if (seo.crumbs) tags.push(crumbsLd(seo.crumbs, { name: seo.title, path: pathFor(route) }));
   return tags.filter(Boolean).join('\n    ');
+}
+
+// BreadcrumbList structured data: the parent pages given in seo.crumbs ({ name, path }), then this page.
+export function crumbsLd(crumbs, page) {
+  const itemListElement = [...crumbs, page].map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: config.siteUrl + c.path }));
+  const json = JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement }).replace(/</g, '\\u003c');
+  return `<script type="application/ld+json">${json}</script>`;
 }
 
 // Page data goes in a JSON block that never runs as code. "<" is escaped so text cannot close the tag.

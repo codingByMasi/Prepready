@@ -5,6 +5,7 @@ import './styles/main.css';
 import './styles/dates.css';
 import './styles/home.css';
 import './styles/eligibility.css';
+import './styles/tools.css';
 import './styles/physical.css';
 import './styles/marks.css';
 import './styles/science.css';

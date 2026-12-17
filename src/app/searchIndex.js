@@ -23,6 +23,7 @@ const pageTitles = {
   practiceIndex: ['practiceTitle', 'page'], scienceIndex: ['sciIndexTitle', 'page'], notesIndex: ['notesIndexTitle', 'page'],
   daily: ['dailyTitle', 'tool'], marks: ['marksTitle', 'tool'], typing: ['typingTitle', 'tool'], dates: ['datesTitle', 'tool'],
   eligibility: ['eligTitle', 'tool'], gdPhysical: ['physTitle', 'tool'], mistakes: ['mistakesTitle', 'tool'],
+  standards: ['stdTitle', 'tool'], normalisation: ['normTitle', 'page'], cutoffIndex: ['cutIndexTitle', 'page'],
 };
 const infoTitles = { about: 'aboutTitle', 'how-we-check': 'howTitle', privacy: 'privacyTitle', contact: 'contactTitle' };
 // Pages that are not results: the home pages (every result is reachable from them) and the search page itself.
