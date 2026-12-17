@@ -1,0 +1,590 @@
+{
+  "slug": "english-vocabulary-set-3",
+  "subject": "english",
+  "topic": "vocabulary",
+  "level": "easy",
+  "exams": [
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "English language: vocabulary set 3",
+    "hi": "अंग्रेज़ी भाषा: शब्दावली सेट 3"
+  },
+  "topicName": {
+    "en": "English vocabulary",
+    "hi": "अंग्रेज़ी शब्दावली"
+  },
+  "intro": {
+    "en": [
+      "Synonyms, antonyms, one-word and spelling questions, plus pairs of words that look alike but mean different things: adverse and averse, illusion and allusion, advice and advise, allude and elude.",
+      "The look-alike pairs and the silent letter follow the NCERT Class 10 English workbook Words and Expressions 2. Synonyms and antonyms were checked on the Merriam-Webster thesaurus, and the wrong options were checked so that only one answer fits."
+    ],
+    "hi": [
+      "समानार्थी, विलोम, एक शब्द और spelling के प्रश्न, और ऐसे जोड़े जो दिखते मिलते-जुलते हैं पर अर्थ अलग है: adverse और averse, illusion और allusion, advice और advise, allude और elude।",
+      "मिलते-जुलते जोड़े और silent अक्षर NCERT कक्षा 10 की अंग्रेज़ी workbook Words and Expressions 2 पर आधारित हैं। समानार्थी और विलोम Merriam-Webster thesaurus पर जाँचे गए हैं, और गलत विकल्प भी जाँचे गए हैं ताकि सिर्फ़ एक उत्तर सही हो।"
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "questions": [
+    {
+      "id": "eng9-01",
+      "q": {
+        "en": "Choose the word closest in meaning to \"diligent\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"diligent\""
+      },
+      "options": {
+        "en": [
+          "industrious",
+          "lazy",
+          "careless",
+          "rude"
+        ],
+        "hi": [
+          "industrious",
+          "lazy",
+          "careless",
+          "rude"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"diligent\" means \"industrious\". The other options do not have the same meaning.",
+        "hi": "\"diligent\" का अर्थ है \"industrious\" (मेहनती)। बाकी विकल्पों का अर्थ यह नहीं है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/diligent (read 17 Dec 2026): industrious listed as a synonym; lazy, careless and rude not listed"
+    },
+    {
+      "id": "eng9-02",
+      "q": {
+        "en": "Choose the word closest in meaning to \"obey\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"obey\""
+      },
+      "options": {
+        "en": [
+          "defy",
+          "follow",
+          "ignore",
+          "refuse"
+        ],
+        "hi": [
+          "defy",
+          "follow",
+          "ignore",
+          "refuse"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"obey\" means \"follow\". The other options do not have the same meaning.",
+        "hi": "\"obey\" का अर्थ है \"follow\" (आज्ञा मानना)। बाकी विकल्पों का अर्थ यह नहीं है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/obey (read 17 Dec 2026): follow listed as a synonym; defy, ignore and refuse listed as antonyms"
+    },
+    {
+      "id": "eng9-03",
+      "q": {
+        "en": "Choose the word closest in meaning to \"reluctant\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"reluctant\""
+      },
+      "options": {
+        "en": [
+          "eager",
+          "keen",
+          "unwilling",
+          "ready"
+        ],
+        "hi": [
+          "eager",
+          "keen",
+          "unwilling",
+          "ready"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"reluctant\" means \"unwilling\". The other options do not have the same meaning.",
+        "hi": "\"reluctant\" का अर्थ है \"unwilling\" (अनिच्छुक)। बाकी विकल्पों का अर्थ यह नहीं है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/reluctant (read 17 Dec 2026): unwilling listed as a synonym; eager, keen and ready listed as antonyms"
+    },
+    {
+      "id": "eng9-04",
+      "q": {
+        "en": "Choose the word closest in meaning to \"wander\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"wander\""
+      },
+      "options": {
+        "en": [
+          "hurry",
+          "halt",
+          "settle",
+          "roam"
+        ],
+        "hi": [
+          "hurry",
+          "halt",
+          "settle",
+          "roam"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"wander\" means \"roam\". The other options do not have the same meaning.",
+        "hi": "\"wander\" का अर्थ है \"roam\" (इधर-उधर घूमना)। बाकी विकल्पों का अर्थ यह नहीं है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/wander (read 17 Dec 2026): roam listed first as a synonym; hurry, halt and settle not listed. NCERT jewe208 also pairs wander with roam"
+    },
+    {
+      "id": "eng9-05",
+      "q": {
+        "en": "Choose the word opposite in meaning to \"humble\".",
+        "hi": "इस शब्द का विलोम (antonym) चुनें: \"humble\""
+      },
+      "options": {
+        "en": [
+          "modest",
+          "arrogant",
+          "meek",
+          "simple"
+        ],
+        "hi": [
+          "modest",
+          "arrogant",
+          "meek",
+          "simple"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The opposite of \"humble\" is \"arrogant\". \"Modest\", \"meek\" and \"simple\" are synonyms of humble.",
+        "hi": "\"humble\" का उल्टा अर्थ \"arrogant\" (घमंडी) है। \"modest\", \"meek\" और \"simple\" humble के समानार्थी हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/humble (read 17 Dec 2026): arrogant listed as an antonym; modest, meek and simple listed as synonyms"
+    },
+    {
+      "id": "eng9-06",
+      "q": {
+        "en": "Choose the word opposite in meaning to \"shallow\".",
+        "hi": "इस शब्द का विलोम (antonym) चुनें: \"shallow\""
+      },
+      "options": {
+        "en": [
+          "superficial",
+          "flat",
+          "deep",
+          "level"
+        ],
+        "hi": [
+          "superficial",
+          "flat",
+          "deep",
+          "level"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The opposite of \"shallow\" is \"deep\".",
+        "hi": "\"shallow\" का उल्टा अर्थ \"deep\" (गहरा) है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/shallow (read 17 Dec 2026): deep listed as an antonym; superficial, flat and level listed as synonyms"
+    },
+    {
+      "id": "eng9-07",
+      "q": {
+        "en": "Choose the word opposite in meaning to \"artificial\".",
+        "hi": "इस शब्द का विलोम (antonym) चुनें: \"artificial\""
+      },
+      "options": {
+        "en": [
+          "fake",
+          "synthetic",
+          "man-made",
+          "natural"
+        ],
+        "hi": [
+          "fake",
+          "synthetic",
+          "man-made",
+          "natural"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The opposite of \"artificial\" is \"natural\". The other three are synonyms of artificial.",
+        "hi": "\"artificial\" का उल्टा अर्थ \"natural\" (प्राकृतिक) है। बाकी तीन artificial के समानार्थी हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/artificial (read 17 Dec 2026): natural listed as an antonym; fake, synthetic and man-made listed as synonyms"
+    },
+    {
+      "id": "eng9-08",
+      "q": {
+        "en": "Choose the word opposite in meaning to \"transparent\".",
+        "hi": "इस शब्द का विलोम (antonym) चुनें: \"transparent\""
+      },
+      "options": {
+        "en": [
+          "opaque",
+          "clear",
+          "see-through",
+          "glassy"
+        ],
+        "hi": [
+          "opaque",
+          "clear",
+          "see-through",
+          "glassy"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The opposite of \"transparent\" is \"opaque\". The other three are synonyms of transparent.",
+        "hi": "\"transparent\" का उल्टा अर्थ \"opaque\" (जिसके आर-पार न दिखे) है। बाकी तीन transparent के समानार्थी हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/transparent (read 17 Dec 2026): opaque listed as an antonym; clear, see-through and glassy listed as synonyms"
+    },
+    {
+      "id": "eng9-09",
+      "q": {
+        "en": "Choose the word opposite in meaning to \"mobile\".",
+        "hi": "इस शब्द का विलोम (antonym) चुनें: \"mobile\""
+      },
+      "options": {
+        "en": [
+          "movable",
+          "immobile",
+          "portable",
+          "moving"
+        ],
+        "hi": [
+          "movable",
+          "immobile",
+          "portable",
+          "moving"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The opposite of \"mobile\" is \"immobile\". Adding the prefix im- makes the opposite.",
+        "hi": "\"mobile\" का उल्टा अर्थ \"immobile\" (जो हिल न सके) है। उपसर्ग im- जोड़ने से उल्टा अर्थ बनता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/mobile (read 17 Dec 2026): immobile listed as an antonym; movable, portable and moving listed as synonyms. NCERT jewe203 also gives mobile—immobile"
+    },
+    {
+      "id": "eng9-10",
+      "q": {
+        "en": "Choose the meaning of \"affluence\".",
+        "hi": "\"affluence\" का अर्थ चुनें।"
+      },
+      "options": {
+        "en": [
+          "wealth",
+          "poverty",
+          "waste water",
+          "illness"
+        ],
+        "hi": [
+          "wealth",
+          "poverty",
+          "waste water",
+          "illness"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"Affluence\" means having a lot of money or property: wealth. Do not mix it up with \"effluence\", which is something that flows out.",
+        "hi": "\"affluence\" का अर्थ है बहुत धन या संपत्ति होना (wealth, समृद्धि)। इसे \"effluence\" से न मिलाएँ, जिसका अर्थ है बाहर बहने वाली चीज़।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Words and Expressions 2 (Class 10), Unit 6 Mijbil the Otter, Fun Facts (ncert.nic.in/textbook/pdf/jewe206.pdf, read 17 Dec 2026): 'Affluence' means 'having a great deal of money'; also https://www.merriam-webster.com/dictionary/affluence: 'abundance of property : wealth'"
+    },
+    {
+      "id": "eng9-11",
+      "q": {
+        "en": "Choose the meaning of \"elude\".",
+        "hi": "\"elude\" का अर्थ चुनें।"
+      },
+      "options": {
+        "en": [
+          "refer",
+          "escape",
+          "praise",
+          "invite"
+        ],
+        "hi": [
+          "refer",
+          "escape",
+          "praise",
+          "invite"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Elude\" means to escape or avoid. Do not mix it up with \"allude\", which means to refer to something.",
+        "hi": "\"elude\" का अर्थ है बच निकलना (escape)। इसे \"allude\" से न मिलाएँ, जिसका अर्थ है किसी बात की ओर इशारा करना (refer)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Words and Expressions 2 (Class 10), Unit 8 The Sermon at Benares (ncert.nic.in/textbook/pdf/jewe208.pdf, read 17 Dec 2026), Fun Facts: 'Allude — refer' and 'Elude — escape'; https://www.merriam-webster.com/dictionary/elude: 'to avoid adroitly : evade'"
+    },
+    {
+      "id": "eng9-12",
+      "q": {
+        "en": "Choose the correct word to fill in the blank: Heavy rain had an ___ effect on the crops.",
+        "hi": "रिक्त स्थान के लिए सही शब्द चुनें: Heavy rain had an ___ effect on the crops."
+      },
+      "options": {
+        "en": [
+          "adverse",
+          "averse",
+          "adverb",
+          "advise"
+        ],
+        "hi": [
+          "adverse",
+          "averse",
+          "adverb",
+          "advise"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"Adverse\" means harmful or unfavourable and is used for effects and conditions. \"Averse\" means having a dislike.",
+        "hi": "\"adverse\" का अर्थ है हानिकारक या प्रतिकूल, यह असर और हालात के लिए आता है। \"averse\" का अर्थ है नापसंद करना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Words and Expressions 2 (Class 10), Unit 5 Glimpses of India, Fun Facts (ncert.nic.in/textbook/pdf/jewe205.pdf, read 17 Dec 2026): 'Adverse — difficult', 'Averse — strong feelings against'; https://www.merriam-webster.com/dictionary/adverse: 'causing harm : harmful'"
+    },
+    {
+      "id": "eng9-13",
+      "q": {
+        "en": "Choose the correct word to fill in the blank: The coin did not really disappear; it was only an ___.",
+        "hi": "रिक्त स्थान के लिए सही शब्द चुनें: The coin did not really disappear; it was only an ___."
+      },
+      "options": {
+        "en": [
+          "allusion",
+          "illusion",
+          "elusion",
+          "allude"
+        ],
+        "hi": [
+          "allusion",
+          "illusion",
+          "elusion",
+          "allude"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "An \"illusion\" is something that tricks the eye or the mind. An \"allusion\" is an indirect reference.",
+        "hi": "\"illusion\" का अर्थ है भ्रम, जो आँख या मन को धोखा दे। \"allusion\" का अर्थ है किसी बात का अप्रत्यक्ष ज़िक्र।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Words and Expressions 2 (Class 10), Unit 7 Madam Rides the Bus, Fun Facts (ncert.nic.in/textbook/pdf/jewe207.pdf, read 17 Dec 2026): 'Illusion — a mirage, hallucination, or magic trick'; 'Allusion — a reference'"
+    },
+    {
+      "id": "eng9-14",
+      "q": {
+        "en": "Choose the correct word to fill in the blank: In his speech, the leader made an ___ to an old folk tale.",
+        "hi": "रिक्त स्थान के लिए सही शब्द चुनें: In his speech, the leader made an ___ to an old folk tale."
+      },
+      "options": {
+        "en": [
+          "illusion",
+          "elusion",
+          "allusion",
+          "illude"
+        ],
+        "hi": [
+          "illusion",
+          "elusion",
+          "allusion",
+          "illude"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "An \"allusion\" is an indirect reference to something. \"Made an allusion to\" means referred to it.",
+        "hi": "\"allusion\" का अर्थ है किसी चीज़ का अप्रत्यक्ष ज़िक्र। \"made an allusion to\" का अर्थ है उसकी ओर इशारा किया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Words and Expressions 2 (Class 10), Unit 7 Madam Rides the Bus, Fun Facts (ncert.nic.in/textbook/pdf/jewe207.pdf, read 17 Dec 2026): 'Allusion — a reference'; https://www.merriam-webster.com/dictionary/allusion: 'an implied or indirect reference'"
+    },
+    {
+      "id": "eng9-15",
+      "q": {
+        "en": "Choose the correct word to fill in the blank: Please ___ me on which book to buy.",
+        "hi": "रिक्त स्थान के लिए सही शब्द चुनें: Please ___ me on which book to buy."
+      },
+      "options": {
+        "en": [
+          "advice",
+          "advise",
+          "adverse",
+          "advisory"
+        ],
+        "hi": [
+          "advice",
+          "advise",
+          "adverse",
+          "advisory"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "After \"Please\" we need a verb. \"Advise\" is the verb; \"advice\" is the noun.",
+        "hi": "\"Please\" के बाद क्रिया चाहिए। \"advise\" क्रिया है; \"advice\" संज्ञा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Words and Expressions 2 (Class 10), Unit 5 Glimpses of India, Fun Facts (ncert.nic.in/textbook/pdf/jewe205.pdf, read 17 Dec 2026): 'Advice — noun', 'Advise — verb'"
+    },
+    {
+      "id": "eng9-16",
+      "q": {
+        "en": "Choose one word for: a person who writes poetry.",
+        "hi": "एक शब्द चुनें: वह व्यक्ति जो कविता लिखता है।"
+      },
+      "options": {
+        "en": [
+          "novelist",
+          "poet",
+          "editor",
+          "critic"
+        ],
+        "hi": [
+          "novelist",
+          "poet",
+          "editor",
+          "critic"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "A \"poet\" writes poetry. A novelist writes novels, an editor corrects and prepares writing, and a critic judges it.",
+        "hi": "\"poet\" (कवि) कविता लिखता है। novelist उपन्यास लिखता है, editor लेख सुधारता है और critic उसकी समीक्षा करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/poet (read 17 Dec 2026): 'one who writes poetry : a maker of verses'"
+    },
+    {
+      "id": "eng9-17",
+      "q": {
+        "en": "Choose one word for: a word of opposite meaning.",
+        "hi": "एक शब्द चुनें: उल्टे अर्थ वाला शब्द।"
+      },
+      "options": {
+        "en": [
+          "synonym",
+          "homonym",
+          "antonym",
+          "acronym"
+        ],
+        "hi": [
+          "synonym",
+          "homonym",
+          "antonym",
+          "acronym"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "An \"antonym\" is a word with the opposite meaning, like hot and cold. A synonym has the same meaning.",
+        "hi": "\"antonym\" (विलोम) उल्टे अर्थ वाला शब्द है, जैसे hot और cold। synonym (समानार्थी) का अर्थ समान होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/antonym (read 17 Dec 2026): 'a word of opposite meaning'"
+    },
+    {
+      "id": "eng9-18",
+      "q": {
+        "en": "Choose the correctly spelt word.",
+        "hi": "सही वर्तनी (spelling) वाला शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "occurence",
+          "ocurrence",
+          "occurrence",
+          "occurrance"
+        ],
+        "hi": [
+          "occurence",
+          "ocurrence",
+          "occurrence",
+          "occurrance"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The correct spelling has double c, double r and ends in -ence: occurrence.",
+        "hi": "सही spelling में दो c, दो r हैं और अंत में -ence है: occurrence।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/occurrence (read 17 Dec 2026): headword spelt 'occurrence'"
+    },
+    {
+      "id": "eng9-19",
+      "q": {
+        "en": "Choose the correctly spelt word.",
+        "hi": "सही वर्तनी (spelling) वाला शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "goverment",
+          "government",
+          "govermant",
+          "governmant"
+        ],
+        "hi": [
+          "goverment",
+          "government",
+          "govermant",
+          "governmant"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The correct spelling keeps the n before -ment: govern + ment = government.",
+        "hi": "सही spelling में -ment से पहले n रहता है: govern + ment = government।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/government (read 17 Dec 2026): headword spelt 'government'"
+    },
+    {
+      "id": "eng9-20",
+      "q": {
+        "en": "In which word is the letter \"w\" silent?",
+        "hi": "किस शब्द में \"w\" अक्षर नहीं बोला जाता (silent है)?"
+      },
+      "options": {
+        "en": [
+          "water",
+          "swim",
+          "wrist",
+          "twin"
+        ],
+        "hi": [
+          "water",
+          "swim",
+          "wrist",
+          "twin"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "In \"wrist\" the w is not spoken; the word starts with an r sound. In water, swim and twin the w is spoken.",
+        "hi": "\"wrist\" में w नहीं बोला जाता; शब्द r की ध्वनि से शुरू होता है। water, swim और twin में w बोला जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Words and Expressions 2 (Class 10), Unit 8 The Sermon at Benares (ncert.nic.in/textbook/pdf/jewe208.pdf, read 17 Dec 2026), Fun Facts: 'Silent letter: W' with examples Wrap, Wrist, Wreck"
+    }
+  ]
+}

@@ -1,0 +1,590 @@
+{
+  "slug": "english-grammar-set-3",
+  "subject": "english",
+  "topic": "grammar",
+  "level": "medium",
+  "exams": [
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "English language: grammar set 3",
+    "hi": "अंग्रेज़ी भाषा: व्याकरण सेट 3"
+  },
+  "topicName": {
+    "en": "English grammar",
+    "hi": "अंग्रेज़ी व्याकरण"
+  },
+  "intro": {
+    "en": [
+      "This set covers the passive, reported speech, -ed and -ing adjectives, the past perfect, the third conditional, question tags, the with unique things, in and on with months and dates, many, should and who and which.",
+      "Each answer names its rule. The passive, reported speech, phrasal verb and relative clause items follow the NCERT Class 10 English workbook Words and Expressions 2; the others were checked against the British Council LearnEnglish grammar reference."
+    ],
+    "hi": [
+      "इस सेट में passive, reported speech, -ed और -ing वाले विशेषण, past perfect, third conditional, question tags, एक ही होने वाली चीज़ों के साथ the, महीनों और तारीख़ों के साथ in और on, many, should और who व which हैं।",
+      "हर उत्तर में उसका नियम दिया है। passive, reported speech, phrasal verb और relative clause वाले प्रश्न NCERT कक्षा 10 की अंग्रेज़ी workbook Words and Expressions 2 पर आधारित हैं; बाकी British Council LearnEnglish के व्याकरण पेज से जाँचे गए हैं।"
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "questions": [
+    {
+      "id": "eng7-01",
+      "q": {
+        "en": "Fill in the blank: My room ___ every morning.",
+        "hi": "रिक्त स्थान भरें: My room ___ every morning."
+      },
+      "options": {
+        "en": [
+          "cleans",
+          "is cleaning",
+          "is cleaned",
+          "has cleaning"
+        ],
+        "hi": [
+          "cleans",
+          "is cleaning",
+          "is cleaned",
+          "has cleaning"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The room does not do the cleaning; someone cleans it. So we use the passive: is + past participle (is cleaned).",
+        "hi": "कमरा खुद सफ़ाई नहीं करता, कोई उसे साफ़ करता है। इसलिए passive लगेगा: is + past participle (is cleaned)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Words and Expressions 2 (Class 10 English workbook), Unit 3 Two Stories about Flying, Grammar B (ncert.nic.in/textbook/pdf/jewe203.pdf, read 17 Dec 2026): passive example 'My room is cleaned everyday in the morning.'"
+    },
+    {
+      "id": "eng7-02",
+      "q": {
+        "en": "Fill in the blank: The documents have ___ by the principal.",
+        "hi": "रिक्त स्थान भरें: The documents have ___ by the principal."
+      },
+      "options": {
+        "en": [
+          "signed",
+          "being signed",
+          "sign",
+          "been signed"
+        ],
+        "hi": [
+          "signed",
+          "being signed",
+          "sign",
+          "been signed"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The documents are what the action is done to, and \"by the principal\" names the doer. The present perfect passive is have been + past participle.",
+        "hi": "काम documents पर हुआ है और \"by the principal\" करने वाले को बताता है। present perfect passive का रूप है have been + past participle।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Words and Expressions 2 (Class 10 English workbook), Unit 3 Two Stories about Flying, Grammar B (ncert.nic.in/textbook/pdf/jewe203.pdf, read 17 Dec 2026): 'The documents have been signed by the principal.'"
+    },
+    {
+      "id": "eng7-03",
+      "q": {
+        "en": "Fill in the blank: The boy said, \"I am hungry.\" In reported speech: The boy said that ___ was hungry.",
+        "hi": "रिक्त स्थान भरें: The boy said, \"I am hungry.\" In reported speech: The boy said that ___ was hungry."
+      },
+      "options": {
+        "en": [
+          "he",
+          "I",
+          "you",
+          "we"
+        ],
+        "hi": [
+          "he",
+          "I",
+          "you",
+          "we"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "In reported speech the speaker's \"I\" changes to fit the reporter: \"I\" becomes \"he\" for the boy.",
+        "hi": "reported speech में बोलने वाले का \"I\" बदल जाता है: लड़के के लिए \"I\" की जगह \"he\" आएगा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Words and Expressions 2 (Class 10), Unit 8 The Sermon at Benares, Reported Speech (ncert.nic.in/textbook/pdf/jewe208.pdf, read 17 Dec 2026): 'Riki said that he was hungry.' (pronoun I changes to he)"
+    },
+    {
+      "id": "eng7-04",
+      "q": {
+        "en": "Fill in the blank: Asha asked Meena ___ she had visited Puducherry.",
+        "hi": "रिक्त स्थान भरें: Asha asked Meena ___ she had visited Puducherry."
+      },
+      "options": {
+        "en": [
+          "that",
+          "if",
+          "what",
+          "do"
+        ],
+        "hi": [
+          "that",
+          "if",
+          "what",
+          "do"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "A yes/no question is reported with \"if\" (or \"whether\"), not with \"that\".",
+        "hi": "हाँ/ना वाले प्रश्न को reported speech में \"if\" (या \"whether\") से जोड़ते हैं, \"that\" से नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Words and Expressions 2 (Class 10), Unit 8 The Sermon at Benares, Reported Speech (ncert.nic.in/textbook/pdf/jewe208.pdf, read 17 Dec 2026): 'Alexa asked Meena if she had visited her home town Puducherry.'"
+    },
+    {
+      "id": "eng7-05",
+      "q": {
+        "en": "Fill in the blank: The doctor told me ___ eight glasses of water a day.",
+        "hi": "रिक्त स्थान भरें: The doctor told me ___ eight glasses of water a day."
+      },
+      "options": {
+        "en": [
+          "drink",
+          "drinking",
+          "to drink",
+          "drank"
+        ],
+        "hi": [
+          "drink",
+          "drinking",
+          "to drink",
+          "drank"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "After \"tell + person\" we report an instruction with the to-infinitive: told me to drink.",
+        "hi": "\"tell + व्यक्ति\" के बाद निर्देश को to-infinitive से बताते हैं: told me to drink।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Words and Expressions 2 (Class 10), Unit 8 The Sermon at Benares, Reported Speech (ncert.nic.in/textbook/pdf/jewe208.pdf, read 17 Dec 2026): 'The doctor told me to drink eight glasses of water to avoid acidity.'"
+    },
+    {
+      "id": "eng7-06",
+      "q": {
+        "en": "Fill in the blank: My mother asked me ___ the door to strangers.",
+        "hi": "रिक्त स्थान भरें: My mother asked me ___ the door to strangers."
+      },
+      "options": {
+        "en": [
+          "not open",
+          "don't open",
+          "to not opening",
+          "not to open"
+        ],
+        "hi": [
+          "not open",
+          "don't open",
+          "to not opening",
+          "not to open"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "A reported negative instruction uses \"not to\" + verb: asked me not to open.",
+        "hi": "मना करने वाले निर्देश को \"not to\" + verb से बताते हैं: asked me not to open।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Words and Expressions 2 (Class 10), Unit 8 The Sermon at Benares, Reported Speech (ncert.nic.in/textbook/pdf/jewe208.pdf, read 17 Dec 2026): 'Amita asked me not to tell anyone about her illness.'"
+    },
+    {
+      "id": "eng7-07",
+      "q": {
+        "en": "Fill in the blank: The film was so long that we felt ___.",
+        "hi": "रिक्त स्थान भरें: The film was so long that we felt ___."
+      },
+      "options": {
+        "en": [
+          "bored",
+          "boring",
+          "bore",
+          "bores"
+        ],
+        "hi": [
+          "bored",
+          "boring",
+          "bore",
+          "bores"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"-ed\" adjectives describe how people feel. We felt bored; the film was boring.",
+        "hi": "\"-ed\" वाले विशेषण बताते हैं कि लोग कैसा महसूस करते हैं। हम bored थे; फ़िल्म boring थी।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/adjectives-ending-ed-ing (read 17 Dec 2026): 'Adjectives that end in -ed generally describe emotions'"
+    },
+    {
+      "id": "eng7-08",
+      "q": {
+        "en": "Fill in the blank: The story was so ___ that I read it twice.",
+        "hi": "रिक्त स्थान भरें: The story was so ___ that I read it twice."
+      },
+      "options": {
+        "en": [
+          "interested",
+          "interesting",
+          "interest",
+          "interests"
+        ],
+        "hi": [
+          "interested",
+          "interesting",
+          "interest",
+          "interests"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"-ing\" adjectives describe the thing that causes the feeling. The story was interesting; I was interested.",
+        "hi": "\"-ing\" वाले विशेषण उस चीज़ के बारे में बताते हैं जिससे भाव पैदा होता है। कहानी interesting थी; मैं interested था।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/adjectives-ending-ed-ing (read 17 Dec 2026): '-ing generally describe the thing that causes the emotion'"
+    },
+    {
+      "id": "eng7-09",
+      "q": {
+        "en": "Fill in the blank: Can you ___ me up from the station at six?",
+        "hi": "रिक्त स्थान भरें: Can you ___ me up from the station at six?"
+      },
+      "options": {
+        "en": [
+          "look",
+          "give",
+          "pick",
+          "run"
+        ],
+        "hi": [
+          "look",
+          "give",
+          "pick",
+          "run"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"Pick up\" is a phrasal verb meaning to collect someone, often in a vehicle.",
+        "hi": "\"pick up\" एक phrasal verb है, जिसका अर्थ है किसी को (अक्सर गाड़ी से) लेने जाना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Words and Expressions 2 (Class 10), Unit 7 Madam Rides the Bus, Phrasal verbs (ncert.nic.in/textbook/pdf/jewe207.pdf, read 17 Dec 2026): 'This way she picked up various small details.'; phrasal verb = verb + up/on etc."
+    },
+    {
+      "id": "eng7-10",
+      "q": {
+        "en": "Fill in the blank: A dictionary is a book ___ gives the meanings of words.",
+        "hi": "रिक्त स्थान भरें: A dictionary is a book ___ gives the meanings of words."
+      },
+      "options": {
+        "en": [
+          "who",
+          "whose",
+          "whom",
+          "which"
+        ],
+        "hi": [
+          "who",
+          "whose",
+          "whom",
+          "which"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "We use \"which\" for things and \"who\" for people. A dictionary is a thing.",
+        "hi": "चीज़ों के लिए \"which\" और लोगों के लिए \"who\" लगता है। dictionary एक चीज़ है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses (read 17 Dec 2026): 'who and whom for people', 'which for things'"
+    },
+    {
+      "id": "eng7-11",
+      "q": {
+        "en": "Fill in the blank: Please be quiet. The baby ___.",
+        "hi": "रिक्त स्थान भरें: Please be quiet. The baby ___."
+      },
+      "options": {
+        "en": [
+          "is sleeping",
+          "sleeps",
+          "slept",
+          "has sleep"
+        ],
+        "hi": [
+          "is sleeping",
+          "sleeps",
+          "slept",
+          "has sleep"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "For an action going on at the moment of speaking we use the present continuous: is + -ing.",
+        "hi": "बोलते समय चल रहे काम के लिए present continuous लगता है: is + -ing।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-continuous (read 17 Dec 2026): 'activities at the moment of speaking'; example 'Please be quiet. The children are sleeping.'"
+    },
+    {
+      "id": "eng7-12",
+      "q": {
+        "en": "Fill in the blank: When we reached the station, the train ___ already left.",
+        "hi": "रिक्त स्थान भरें: When we reached the station, the train ___ already left."
+      },
+      "options": {
+        "en": [
+          "has",
+          "had",
+          "have",
+          "was"
+        ],
+        "hi": [
+          "has",
+          "had",
+          "have",
+          "was"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The train left before we reached. For the earlier of two past actions we use the past perfect: had + past participle.",
+        "hi": "ट्रेन हमारे पहुँचने से पहले चली गई थी। दो बीते कामों में पहले वाले के लिए past perfect लगता है: had + past participle।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/past-perfect (read 17 Dec 2026): past perfect 'shows the earlier action and the past simple shows the later action'"
+    },
+    {
+      "id": "eng7-13",
+      "q": {
+        "en": "Fill in the blank: If you had worked harder, you ___ passed the exam.",
+        "hi": "रिक्त स्थान भरें: If you had worked harder, you ___ passed the exam."
+      },
+      "options": {
+        "en": [
+          "will have",
+          "would",
+          "would have",
+          "had"
+        ],
+        "hi": [
+          "will have",
+          "would",
+          "would have",
+          "had"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "This imagines a different past (third conditional): If + past perfect, would have + past participle.",
+        "hi": "यह बीते समय को अलग सोचने वाला वाक्य है (third conditional): If + past perfect, would have + past participle।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed (read 17 Dec 2026): 'If + past perfect >> would have + past participle'"
+    },
+    {
+      "id": "eng7-14",
+      "q": {
+        "en": "Fill in the blank: She is a nurse, ___?",
+        "hi": "रिक्त स्थान भरें: She is a nurse, ___?"
+      },
+      "options": {
+        "en": [
+          "is she",
+          "doesn't she",
+          "wasn't she",
+          "isn't she"
+        ],
+        "hi": [
+          "is she",
+          "doesn't she",
+          "wasn't she",
+          "isn't she"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "A positive sentence takes a negative question tag, using the same verb (is): isn't she?",
+        "hi": "हाँ वाले (positive) वाक्य के बाद नकारात्मक question tag आता है, उसी verb (is) से: isn't she?"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/question-tags (read 17 Dec 2026): 'when the statement is positive, we use a negative question tag'"
+    },
+    {
+      "id": "eng7-15",
+      "q": {
+        "en": "Fill in the blank: He isn't at home, ___?",
+        "hi": "रिक्त स्थान भरें: He isn't at home, ___?"
+      },
+      "options": {
+        "en": [
+          "is he",
+          "isn't he",
+          "does he",
+          "was he"
+        ],
+        "hi": [
+          "is he",
+          "isn't he",
+          "does he",
+          "was he"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "A negative sentence takes a positive question tag with the same verb: is he?",
+        "hi": "नकारात्मक वाक्य के बाद positive question tag आता है, उसी verb से: is he?"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/question-tags (read 17 Dec 2026): 'If the statement is negative, we use a positive question tag'; 'He isn't here, is he?'"
+    },
+    {
+      "id": "eng7-16",
+      "q": {
+        "en": "Fill in the blank: ___ moon looks very bright tonight.",
+        "hi": "रिक्त स्थान भरें: ___ moon looks very bright tonight."
+      },
+      "options": {
+        "en": [
+          "A",
+          "The",
+          "An",
+          "No article"
+        ],
+        "hi": [
+          "A",
+          "The",
+          "An",
+          "No article"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "There is only one moon, so we use \"the\".",
+        "hi": "चाँद एक ही है, इसलिए \"the\" लगता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/definite-article (read 17 Dec 2026): 'because there is only one'; 'The moon is very bright tonight.'"
+    },
+    {
+      "id": "eng7-17",
+      "q": {
+        "en": "Fill in the blank: Schools in our town reopen ___ June.",
+        "hi": "रिक्त स्थान भरें: Schools in our town reopen ___ June."
+      },
+      "options": {
+        "en": [
+          "on",
+          "at",
+          "in",
+          "of"
+        ],
+        "hi": [
+          "on",
+          "at",
+          "in",
+          "of"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "We use \"in\" with months, seasons and years: in June.",
+        "hi": "महीनों, मौसमों और सालों के साथ \"in\" लगता है: in June।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/prepositions-of-time-at-in-on (read 17 Dec 2026): 'in with ... months, seasons and years'"
+    },
+    {
+      "id": "eng7-18",
+      "q": {
+        "en": "Fill in the blank: We will meet ___ 15 August.",
+        "hi": "रिक्त स्थान भरें: We will meet ___ 15 August."
+      },
+      "options": {
+        "en": [
+          "in",
+          "at",
+          "of",
+          "on"
+        ],
+        "hi": [
+          "in",
+          "at",
+          "of",
+          "on"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "We use \"on\" with days and dates: on 15 August.",
+        "hi": "दिनों और तारीख़ों के साथ \"on\" लगता है: on 15 August।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/prepositions-of-time-at-in-on (read 17 Dec 2026): 'We usually use on with days and dates.'"
+    },
+    {
+      "id": "eng7-19",
+      "q": {
+        "en": "Fill in the blank: How ___ students are there in your class?",
+        "hi": "रिक्त स्थान भरें: How ___ students are there in your class?"
+      },
+      "options": {
+        "en": [
+          "many",
+          "much",
+          "a little",
+          "little"
+        ],
+        "hi": [
+          "many",
+          "much",
+          "a little",
+          "little"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"Students\" can be counted, so we use \"many\". \"Much\" and \"a little\" go with uncountable nouns like water.",
+        "hi": "\"students\" गिने जा सकते हैं, इसलिए \"many\" लगेगा। \"much\" और \"a little\" पानी जैसे न गिने जाने वाले शब्दों के साथ लगते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/quantifiers (read 17 Dec 2026): '(not) many' only with count nouns; '(not) much', 'a little' only with uncount nouns"
+    },
+    {
+      "id": "eng7-20",
+      "q": {
+        "en": "Fill in the blank: You look very tired. You ___ take some rest.",
+        "hi": "रिक्त स्थान भरें: You look very tired. You ___ take some rest."
+      },
+      "options": {
+        "en": [
+          "mustn't",
+          "should",
+          "needn't",
+          "shouldn't"
+        ],
+        "hi": [
+          "mustn't",
+          "should",
+          "needn't",
+          "shouldn't"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "To give advice we use \"should\". \"Mustn't\" and \"shouldn't\" would tell the person not to rest, which does not fit.",
+        "hi": "सलाह देने के लिए \"should\" लगता है। \"mustn't\" और \"shouldn't\" का अर्थ होगा आराम न करें, जो यहाँ ठीक नहीं बैठता।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/suggestions-obligations (read 17 Dec 2026): 'We use should and shouldn't to make suggestions and give advice'"
+    }
+  ]
+}
