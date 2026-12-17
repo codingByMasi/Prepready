@@ -34,7 +34,7 @@ export function ExamPage({ route, data, t }) {
       <p><a href={`/${country}/${lang}/eligibility/#${exam.id}`}>{t('examEligLink', { exam: exam.name })}</a></p>
       {exam.id === 'ssc-gd' && <p><a href={`/${country}/${lang}/ssc-gd-physical/`}>{t('examPhysLink')}</a></p>}
       {data.science && <p><a href={`/${country}/${lang}/science/`}>{t('examSciLink', { exam: exam.name })}</a></p>}
-      {data.notes && <p><a href={`/${country}/${lang}/notes/`}>{t('examNotesLink', { exam: exam.name })}</a></p>}
+      {(data.notes || data.gaNotes) && <p><a href={`/${country}/${lang}/notes/`}>{t('examNotesLink', { exam: exam.name })}</a></p>}
       <p className="small">{t('examOfficial')}<a href={exam.official.url} rel="noopener">{exam.official.name}</a>. {t('examOfficialNote')}</p>
 
       <h2>{t('examMocksTitle')}</h2>

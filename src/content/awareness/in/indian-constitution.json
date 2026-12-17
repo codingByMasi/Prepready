@@ -1,0 +1,204 @@
+{
+  "slug": "indian-constitution",
+  "order": 1,
+  "area": "awareness",
+  "syllabusItem": {
+    "en": "Politics (RRB); General Polity including the Indian Constitution (SSC GD)",
+    "hi": "राजनीति (RRB); भारतीय संविधान सहित सामान्य राजव्यवस्था (SSC GD)"
+  },
+  "exams": ["rrb-group-d", "rrb-ntpc", "ssc-gd"],
+  "related": ["indian-polity-set-1", "indian-polity-set-2"],
+  "name": { "en": "Indian Constitution basics", "hi": "भारतीय संविधान की मूल बातें" },
+  "summary": {
+    "en": "Preamble, Parts and Schedules, Fundamental Rights, Duties, key Articles and amendments, with 15 practice questions.",
+    "hi": "उद्देशिका, भाग और अनुसूचियाँ, मौलिक अधिकार, कर्तव्य, मुख्य अनुच्छेद और संशोधन, साथ में 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    { "name": "NCERT Class 11 Political Science, Indian Constitution at Work, ch. 2 Rights", "url": "https://ncert.nic.in/textbook/pdf/keps202.pdf" },
+    { "name": "Wikipedia: Constitution of India", "url": "https://en.wikipedia.org/wiki/Constitution_of_India" },
+    { "name": "Wikipedia: Fundamental rights in India", "url": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India" },
+    { "name": "Wikipedia: Fundamental Duties of India", "url": "https://en.wikipedia.org/wiki/Fundamental_Duties_of_India" }
+  ],
+  "notes": {
+    "en": [
+      "The Constitution of India is the highest law of the country. It was written by the Constituent Assembly, which first met in December 1946. The Assembly adopted the Constitution on 26 November 1949, and it came into force on 26 January 1950. So 26 November is Constitution Day and 26 January is Republic Day. Dr B.R. Ambedkar chaired the Drafting Committee and Dr Rajendra Prasad was the President of the Assembly.",
+      "The Preamble is the short opening statement. It calls India a sovereign, socialist, secular, democratic republic, and it promises justice, liberty, equality and fraternity to every citizen. The words socialist and secular, and also the word integrity, were not there at the start. They were added by the 42nd Amendment in 1976.",
+      "The Constitution is very long. It began with 395 Articles in 22 Parts and 8 Schedules. After many amendments it now has more than 450 Articles in 25 Parts, and 12 Schedules. New Articles get numbers such as 21A, so the old numbers stay the same. The Seventh Schedule divides law-making subjects into three lists: the Union List, the State List and the Concurrent List. The Eighth Schedule lists the 22 scheduled languages.",
+      "Part III holds the Fundamental Rights. They are grouped under six heads: the right to equality, the right to freedom, the right against exploitation, the right to freedom of religion, cultural and educational rights, and the right to constitutional remedies. Article 14 gives equality before law. Article 19 gives freedoms such as speech and expression. Article 21 protects life and personal liberty. Article 32 lets a person go straight to the Supreme Court when a right is broken. The right to property was removed from this list by the 44th Amendment in 1978; it is now a legal right under Article 300A.",
+      "Part IV holds the Directive Principles of State Policy. They guide the government in making laws, such as working for a fair share of wealth, but a court cannot force the government to follow them. Part IVA holds the Fundamental Duties in Article 51A. The 42nd Amendment added them in 1976 on the advice of the Swaran Singh Committee. There were 10 duties at first; the 86th Amendment of 2002 added the duty of parents to give their children education, so there are 11 now.",
+      "The President is the head of the country and is elected by elected MPs and MLAs. The President appoints the Prime Minister, who with the Council of Ministers runs the government and answers to the Lok Sabha. Parliament has the President, the Lok Sabha and the Rajya Sabha. The Supreme Court is the highest court.",
+      "A few other Articles come up often. Article 324 sets up the Election Commission, which holds elections to Parliament, the state assemblies and the offices of President and Vice-President. Article 343 makes Hindi in the Devanagari script the official language of the Union. Article 368 tells how the Constitution is amended: most changes need a special majority in each House, and some also need the approval of half of the states.",
+      "For the exam, learn each Article number together with what it says, and learn which amendment made which change."
+    ],
+    "hi": [
+      "भारत का संविधान देश का सबसे ऊँचा कानून है। इसे संविधान सभा ने लिखा, जिसकी पहली बैठक दिसंबर 1946 में हुई। सभा ने 26 नवंबर 1949 को संविधान अपनाया और यह 26 जनवरी 1950 को लागू हुआ। इसलिए 26 नवंबर संविधान दिवस है और 26 जनवरी गणतंत्र दिवस। डॉ. बी.आर. आंबेडकर प्रारूप समिति के अध्यक्ष थे और डॉ. राजेंद्र प्रसाद संविधान सभा के अध्यक्ष थे।",
+      "उद्देशिका (प्रस्तावना) संविधान का छोटा आरंभिक कथन है। यह भारत को संप्रभु, समाजवादी, पंथनिरपेक्ष, लोकतांत्रिक गणराज्य कहती है और हर नागरिक को न्याय, स्वतंत्रता, समता और बंधुता का वचन देती है। समाजवादी और पंथनिरपेक्ष शब्द, और अखंडता शब्द भी, शुरू में नहीं थे। इन्हें 1976 में 42वें संशोधन ने जोड़ा।",
+      "संविधान बहुत लंबा है। शुरू में इसमें 22 भागों में 395 अनुच्छेद और 8 अनुसूचियाँ थीं। कई संशोधनों के बाद अब इसमें 25 भागों में 450 से अधिक अनुच्छेद और 12 अनुसूचियाँ हैं। नए अनुच्छेदों को 21A जैसे नंबर दिए जाते हैं, ताकि पुराने नंबर न बदलें। सातवीं अनुसूची कानून बनाने के विषयों को तीन सूचियों में बाँटती है: संघ सूची, राज्य सूची और समवर्ती सूची। आठवीं अनुसूची में 22 अनुसूचित भाषाएँ हैं।",
+      "भाग III में मौलिक अधिकार हैं। ये छह शीर्षकों में बँटे हैं: समता का अधिकार, स्वतंत्रता का अधिकार, शोषण के विरुद्ध अधिकार, धार्मिक स्वतंत्रता का अधिकार, सांस्कृतिक और शैक्षिक अधिकार, और संवैधानिक उपचारों का अधिकार। अनुच्छेद 14 कानून के सामने समता देता है। अनुच्छेद 19 बोलने और अभिव्यक्ति जैसी स्वतंत्रताएँ देता है। अनुच्छेद 21 जीवन और निजी स्वतंत्रता की रक्षा करता है। अनुच्छेद 32 से कोई अधिकार टूटने पर व्यक्ति सीधे सर्वोच्च न्यायालय जा सकता है। संपत्ति का अधिकार 1978 में 44वें संशोधन से इस सूची से हटाया गया; अब यह अनुच्छेद 300A के तहत कानूनी अधिकार है।",
+      "भाग IV में राज्य के नीति निदेशक तत्व हैं। ये कानून बनाने में सरकार का मार्गदर्शन करते हैं, जैसे धन का उचित बँटवारा, पर अदालत सरकार को इन्हें मानने के लिए बाध्य नहीं कर सकती। भाग IVA में अनुच्छेद 51A के मौलिक कर्तव्य हैं। इन्हें 1976 में 42वें संशोधन ने स्वर्ण सिंह समिति की सलाह पर जोड़ा। पहले 10 कर्तव्य थे; 2002 के 86वें संशोधन ने माता-पिता का अपने बच्चों को शिक्षा दिलाने का कर्तव्य जोड़ा, इसलिए अब 11 कर्तव्य हैं।",
+      "राष्ट्रपति देश के प्रमुख हैं और उन्हें चुने हुए सांसद और विधायक चुनते हैं। राष्ट्रपति प्रधानमंत्री को नियुक्त करते हैं, जो मंत्रिपरिषद के साथ सरकार चलाते हैं और लोकसभा के प्रति उत्तरदायी होते हैं। संसद में राष्ट्रपति, लोकसभा और राज्यसभा आते हैं। सर्वोच्च न्यायालय सबसे ऊँची अदालत है।",
+      "कुछ और अनुच्छेद अक्सर पूछे जाते हैं। अनुच्छेद 324 निर्वाचन आयोग बनाता है, जो संसद, राज्य विधानसभाओं और राष्ट्रपति व उपराष्ट्रपति पद के चुनाव कराता है। अनुच्छेद 343 देवनागरी लिपि में हिंदी को संघ की राजभाषा बनाता है। अनुच्छेद 368 बताता है कि संविधान में संशोधन कैसे होता है: ज़्यादातर बदलावों के लिए हर सदन में विशेष बहुमत चाहिए, और कुछ के लिए आधे राज्यों की मंज़ूरी भी।",
+      "परीक्षा के लिए हर अनुच्छेद का नंबर उसके विषय के साथ याद करें, और याद रखें कि किस संशोधन ने कौन-सा बदलाव किया।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "Adopted 26 November 1949; in force from 26 January 1950",
+      "Preamble: sovereign, socialist, secular, democratic republic (socialist and secular added in 1976)",
+      "12 Schedules now; the Eighth Schedule lists 22 languages",
+      "Article 14: equality before law. Article 19: freedom of speech. Article 21: life and personal liberty",
+      "Article 32: the right to go to the Supreme Court for Fundamental Rights",
+      "Right to property: a legal right under Article 300A since the 44th Amendment (1978)",
+      "Article 51A: 11 Fundamental Duties (added in 1976, the 11th in 2002)",
+      "Article 324: Election Commission. Article 343: Hindi in Devanagari. Article 368: amendments"
+    ],
+    "hi": [
+      "26 नवंबर 1949 को अपनाया; 26 जनवरी 1950 से लागू",
+      "उद्देशिका: संप्रभु, समाजवादी, पंथनिरपेक्ष, लोकतांत्रिक गणराज्य (समाजवादी और पंथनिरपेक्ष 1976 में जुड़े)",
+      "अब 12 अनुसूचियाँ; आठवीं अनुसूची में 22 भाषाएँ",
+      "अनुच्छेद 14: कानून के सामने समता। अनुच्छेद 19: बोलने की स्वतंत्रता। अनुच्छेद 21: जीवन और निजी स्वतंत्रता",
+      "अनुच्छेद 32: मौलिक अधिकारों के लिए सर्वोच्च न्यायालय जाने का अधिकार",
+      "संपत्ति का अधिकार: 44वें संशोधन (1978) से अनुच्छेद 300A के तहत कानूनी अधिकार",
+      "अनुच्छेद 51A: 11 मौलिक कर्तव्य (1976 में जुड़े, 11वाँ 2002 में)",
+      "अनुच्छेद 324: निर्वाचन आयोग। अनुच्छेद 343: देवनागरी में हिंदी। अनुच्छेद 368: संशोधन"
+    ]
+  },
+  "questions": [
+    {
+      "id": "ga-con-01",
+      "q": { "en": "Which words were added to the Preamble by the 42nd Amendment in 1976?", "hi": "1976 में 42वें संशोधन द्वारा उद्देशिका में कौन-से शब्द जोड़े गए?" },
+      "options": { "en": ["Sovereign and democratic", "Socialist and secular", "Justice and liberty", "Republic and fraternity"], "hi": ["संप्रभु और लोकतांत्रिक", "समाजवादी और पंथनिरपेक्ष", "न्याय और स्वतंत्रता", "गणराज्य और बंधुता"] },
+      "answer": 1,
+      "explain": { "en": "The 42nd Amendment (1976) added 'socialist' and 'secular', and also 'integrity'. Sovereign, democratic and republic were there from the start.", "hi": "42वें संशोधन (1976) ने 'समाजवादी' और 'पंथनिरपेक्ष', और 'अखंडता' भी जोड़ा। संप्रभु, लोकतांत्रिक और गणराज्य शुरू से थे।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Constitution of India (en.wikipedia.org/wiki/Constitution_of_India, read 17 Dec 2026): the 42nd Amendment in 1976 added the words 'socialist', 'secular' and 'integrity' to the Preamble."
+    },
+    {
+      "id": "ga-con-02",
+      "q": { "en": "Which Article of the Constitution gives equality before law?", "hi": "संविधान का कौन-सा अनुच्छेद कानून के सामने समता देता है?" },
+      "options": { "en": ["Article 14", "Article 19", "Article 21", "Article 32"], "hi": ["अनुच्छेद 14", "अनुच्छेद 19", "अनुच्छेद 21", "अनुच्छेद 32"] },
+      "answer": 0,
+      "explain": { "en": "Article 14 gives equality before law and equal protection of laws. It is part of the right to equality.", "hi": "अनुच्छेद 14 कानून के सामने समता और कानूनों का समान संरक्षण देता है। यह समता के अधिकार का भाग है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Fundamental rights in India (en.wikipedia.org/wiki/Fundamental_rights_in_India, read 17 Dec 2026): Article 14 'guarantees equality before law as well as equal protection of the law'. NCERT Class 11 Political Science ch. 2 (ncert.nic.in/textbook/pdf/keps202.pdf, read 17 Dec 2026) lists 'Equality before law' under the right to equality."
+    },
+    {
+      "id": "ga-con-03",
+      "q": { "en": "Freedom of speech and expression is given to citizens under which Article?", "hi": "नागरिकों को बोलने और अभिव्यक्ति की स्वतंत्रता किस अनुच्छेद के तहत मिलती है?" },
+      "options": { "en": ["Article 14", "Article 17", "Article 19", "Article 51A"], "hi": ["अनुच्छेद 14", "अनुच्छेद 17", "अनुच्छेद 19", "अनुच्छेद 51A"] },
+      "answer": 2,
+      "explain": { "en": "Article 19 lists six freedoms of citizens, and freedom of speech and expression is the first. These freedoms can have reasonable limits, for example for public order.", "hi": "अनुच्छेद 19 नागरिकों की छह स्वतंत्रताएँ देता है, जिनमें पहली बोलने और अभिव्यक्ति की स्वतंत्रता है। इन पर उचित सीमाएँ लग सकती हैं, जैसे सार्वजनिक व्यवस्था के लिए।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Fundamental rights in India (en.wikipedia.org/wiki/Fundamental_rights_in_India, read 17 Dec 2026): Article 19 lists 'freedom of speech and expression' among six freedoms available only to citizens, subject to reasonable restrictions."
+    },
+    {
+      "id": "ga-con-04",
+      "q": { "en": "Article 21 of the Constitution protects which right?", "hi": "संविधान का अनुच्छेद 21 किस अधिकार की रक्षा करता है?" },
+      "options": { "en": ["The right to vote", "Life and personal liberty", "The right to property", "Freedom of religion"], "hi": ["मत देने का अधिकार", "जीवन और निजी स्वतंत्रता", "संपत्ति का अधिकार", "धर्म की स्वतंत्रता"] },
+      "answer": 1,
+      "explain": { "en": "Article 21: no person shall lose life or personal liberty except by the procedure set by law. Courts have read many rights into it, such as a clean environment.", "hi": "अनुच्छेद 21: कानून की प्रक्रिया के बिना किसी व्यक्ति का जीवन या निजी स्वतंत्रता नहीं छीनी जा सकती। अदालतों ने इसमें कई अधिकार माने हैं, जैसे स्वच्छ पर्यावरण।" },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Political Science, Indian Constitution at Work, ch. 2 Rights (ncert.nic.in/textbook/pdf/keps202.pdf, read 17 Dec 2026): 'No person shall be deprived of his life or personal liberty except according to procedure established by law.'"
+    },
+    {
+      "id": "ga-con-05",
+      "q": { "en": "After the 44th Amendment (1978), what kind of right is the right to property?", "hi": "44वें संशोधन (1978) के बाद संपत्ति का अधिकार किस प्रकार का अधिकार है?" },
+      "options": { "en": ["A Fundamental Right under Article 31", "A legal right under Article 300A", "A Directive Principle", "A Fundamental Duty"], "hi": ["अनुच्छेद 31 के तहत मौलिक अधिकार", "अनुच्छेद 300A के तहत कानूनी अधिकार", "एक नीति निदेशक तत्व", "एक मौलिक कर्तव्य"] },
+      "answer": 1,
+      "explain": { "en": "The 44th Amendment removed the right to property from the Fundamental Rights. It is now a legal right under Article 300A.", "hi": "44वें संशोधन ने संपत्ति के अधिकार को मौलिक अधिकारों से हटा दिया। अब यह अनुच्छेद 300A के तहत कानूनी अधिकार है।" },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Political Science ch. 2 Rights (ncert.nic.in/textbook/pdf/keps202.pdf, read 17 Dec 2026): 'the 44th amendment to the Constitution removed the right to property from the list of Fundamental Rights' and made it 'a simple legal right under article 300 A'."
+    },
+    {
+      "id": "ga-con-06",
+      "q": { "en": "Under how many heads are the Fundamental Rights grouped in the Constitution today?", "hi": "आज संविधान में मौलिक अधिकार कितने शीर्षकों में बँटे हैं?" },
+      "options": { "en": ["Five", "Six", "Seven", "Eight"], "hi": ["पाँच", "छह", "सात", "आठ"] },
+      "answer": 1,
+      "explain": { "en": "Six: equality, freedom, against exploitation, freedom of religion, cultural and educational rights, and constitutional remedies. Property was the seventh until 1978.", "hi": "छह: समता, स्वतंत्रता, शोषण के विरुद्ध, धार्मिक स्वतंत्रता, सांस्कृतिक और शैक्षिक अधिकार, और संवैधानिक उपचार। 1978 तक संपत्ति सातवाँ अधिकार था।" },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Political Science ch. 2 Rights (ncert.nic.in/textbook/pdf/keps202.pdf, read 17 Dec 2026): the chapter's list of Fundamental Rights has six headings, from 'Right to Equality' to 'Right to Constitutional Remedies'."
+    },
+    {
+      "id": "ga-con-07",
+      "q": { "en": "Which amendment first added the Fundamental Duties to the Constitution?", "hi": "किस संशोधन ने पहली बार संविधान में मौलिक कर्तव्य जोड़े?" },
+      "options": { "en": ["42nd Amendment, 1976", "44th Amendment, 1978", "52nd Amendment, 1985", "86th Amendment, 2002"], "hi": ["42वाँ संशोधन, 1976", "44वाँ संशोधन, 1978", "52वाँ संशोधन, 1985", "86वाँ संशोधन, 2002"] },
+      "answer": 0,
+      "explain": { "en": "The 42nd Amendment of 1976 added Part IVA with the Fundamental Duties. The 86th Amendment of 2002 only added one more duty.", "hi": "1976 के 42वें संशोधन ने मौलिक कर्तव्यों वाला भाग IVA जोड़ा। 2002 के 86वें संशोधन ने केवल एक और कर्तव्य जोड़ा।" },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Political Science ch. 2 Rights (ncert.nic.in/textbook/pdf/keps202.pdf, read 17 Dec 2026): the 42nd amendment (1976) 'inserted a list of Fundamental Duties of Citizens'. Wikipedia: Fundamental Duties of India (read 17 Dec 2026) for the 86th Amendment."
+    },
+    {
+      "id": "ga-con-08",
+      "q": { "en": "How many Fundamental Duties are there in the Constitution now?", "hi": "अब संविधान में कितने मौलिक कर्तव्य हैं?" },
+      "options": { "en": ["6", "10", "11", "12"], "hi": ["6", "10", "11", "12"] },
+      "answer": 2,
+      "explain": { "en": "The 42nd Amendment gave 10 duties. The 86th Amendment (2002) added the 11th: parents must give their child aged 6 to 14 a chance of education.", "hi": "42वें संशोधन ने 10 कर्तव्य दिए। 86वें संशोधन (2002) ने 11वाँ जोड़ा: माता-पिता 6 से 14 वर्ष के बच्चे को शिक्षा का अवसर दें।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Fundamental Duties of India (en.wikipedia.org/wiki/Fundamental_Duties_of_India, read 17 Dec 2026): 11 duties; the 42nd Amendment (1976) brought ten and the 86th Amendment (2002) added the eleventh."
+    },
+    {
+      "id": "ga-con-09",
+      "q": { "en": "Which committee recommended adding Fundamental Duties to the Constitution?", "hi": "संविधान में मौलिक कर्तव्य जोड़ने की सिफ़ारिश किस समिति ने की?" },
+      "options": { "en": ["Swaran Singh Committee", "Sarkaria Commission", "Kothari Commission", "Mandal Commission"], "hi": ["स्वर्ण सिंह समिति", "सरकारिया आयोग", "कोठारी आयोग", "मंडल आयोग"] },
+      "answer": 0,
+      "explain": { "en": "The Swaran Singh Committee, set up in 1976, recommended the duties. The other bodies dealt with Centre-State relations, education and backward classes.", "hi": "1976 में बनी स्वर्ण सिंह समिति ने कर्तव्यों की सिफ़ारिश की। बाकी आयोग केंद्र-राज्य संबंध, शिक्षा और पिछड़े वर्गों से जुड़े थे।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Fundamental Duties of India (en.wikipedia.org/wiki/Fundamental_Duties_of_India, read 17 Dec 2026): the 42nd Amendment introduced the duties 'on the recommendations of the Swaran Singh Committee'."
+    },
+    {
+      "id": "ga-con-10",
+      "q": { "en": "How many Schedules does the Constitution of India have now?", "hi": "भारत के संविधान में अब कितनी अनुसूचियाँ हैं?" },
+      "options": { "en": ["8", "10", "12", "14"], "hi": ["8", "10", "12", "14"] },
+      "answer": 2,
+      "explain": { "en": "The Constitution began with 8 Schedules. Later amendments raised the number to 12.", "hi": "संविधान 8 अनुसूचियों से शुरू हुआ था। बाद के संशोधनों से यह संख्या 12 हो गई।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Constitution of India (en.wikipedia.org/wiki/Constitution_of_India, read 17 Dec 2026): the amended constitution 'has 12 schedules'; it originally had 8."
+    },
+    {
+      "id": "ga-con-11",
+      "q": { "en": "Which Schedule contains the Union List, the State List and the Concurrent List?", "hi": "संघ सूची, राज्य सूची और समवर्ती सूची किस अनुसूची में हैं?" },
+      "options": { "en": ["First Schedule", "Seventh Schedule", "Eighth Schedule", "Tenth Schedule"], "hi": ["पहली अनुसूची", "सातवीं अनुसूची", "आठवीं अनुसूची", "दसवीं अनुसूची"] },
+      "answer": 1,
+      "explain": { "en": "The Seventh Schedule divides law-making subjects between the Union and the States. Defence is in the Union List, police in the State List and education in the Concurrent List.", "hi": "सातवीं अनुसूची कानून बनाने के विषयों को संघ और राज्यों में बाँटती है। रक्षा संघ सूची में, पुलिस राज्य सूची में और शिक्षा समवर्ती सूची में है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Constitution of India (en.wikipedia.org/wiki/Constitution_of_India, read 17 Dec 2026): the Seventh Schedule has the Union List (defence), State List (police) and Concurrent List (education)."
+    },
+    {
+      "id": "ga-con-12",
+      "q": { "en": "How many languages are listed in the Eighth Schedule of the Constitution?", "hi": "संविधान की आठवीं अनुसूची में कितनी भाषाएँ हैं?" },
+      "options": { "en": ["18", "20", "22", "24"], "hi": ["18", "20", "22", "24"] },
+      "answer": 2,
+      "explain": { "en": "The Eighth Schedule lists 22 languages, such as Hindi, Bengali, Tamil, Marathi and Urdu.", "hi": "आठवीं अनुसूची में 22 भाषाएँ हैं, जैसे हिंदी, बांग्ला, तमिल, मराठी और उर्दू।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Official languages of India (en.wikipedia.org/wiki/Official_languages_of_India, read 17 Dec 2026): the Eighth Schedule lists 22 languages. Wikipedia: Constitution of India (read 17 Dec 2026): '22 scheduled languages'."
+    },
+    {
+      "id": "ga-con-13",
+      "q": { "en": "Which Article of the Constitution sets up the Election Commission?", "hi": "संविधान का कौन-सा अनुच्छेद निर्वाचन आयोग बनाता है?" },
+      "options": { "en": ["Article 280", "Article 324", "Article 352", "Article 368"], "hi": ["अनुच्छेद 280", "अनुच्छेद 324", "अनुच्छेद 352", "अनुच्छेद 368"] },
+      "answer": 1,
+      "explain": { "en": "Article 324 sets up the Election Commission. Article 280 is about the Finance Commission, 352 about emergency and 368 about amendments.", "hi": "अनुच्छेद 324 निर्वाचन आयोग बनाता है। अनुच्छेद 280 वित्त आयोग, 352 आपातकाल और 368 संशोधन से जुड़ा है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Election Commission of India (en.wikipedia.org/wiki/Election_Commission_of_India, read 17 Dec 2026): Article 324 of the Constitution provides the Commission's powers; it was formed on 25 January 1950."
+    },
+    {
+      "id": "ga-con-14",
+      "q": { "en": "Who appoints the Prime Minister of India?", "hi": "भारत के प्रधानमंत्री को कौन नियुक्त करता है?" },
+      "options": { "en": ["The Chief Justice of India", "The Speaker of the Lok Sabha", "The President", "The Vice-President"], "hi": ["भारत के मुख्य न्यायाधीश", "लोकसभा अध्यक्ष", "राष्ट्रपति", "उपराष्ट्रपति"] },
+      "answer": 2,
+      "explain": { "en": "The President appoints as Prime Minister the person most likely to have the support of a majority in the Lok Sabha.", "hi": "राष्ट्रपति उस व्यक्ति को प्रधानमंत्री नियुक्त करते हैं जिसे लोकसभा में बहुमत का समर्थन मिलने की सबसे अधिक संभावना हो।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: President of India (en.wikipedia.org/wiki/President_of_India, read 17 Dec 2026): 'The president appoints as prime minister the person most likely to command the support of the majority in the Lok Sabha.'"
+    },
+    {
+      "id": "ga-con-15",
+      "q": { "en": "Under Article 343, what is the official language of the Union?", "hi": "अनुच्छेद 343 के अनुसार संघ की राजभाषा क्या है?" },
+      "options": { "en": ["English only", "Hindi in the Devanagari script", "Sanskrit", "Hindi in the Roman script"], "hi": ["केवल अंग्रेज़ी", "देवनागरी लिपि में हिंदी", "संस्कृत", "रोमन लिपि में हिंदी"] },
+      "answer": 1,
+      "explain": { "en": "Article 343 makes Hindi in the Devanagari script the official language of the Union. English is also used for official work.", "hi": "अनुच्छेद 343 देवनागरी लिपि में हिंदी को संघ की राजभाषा बनाता है। सरकारी कामकाज में अंग्रेज़ी का भी उपयोग होता है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Official languages of India (en.wikipedia.org/wiki/Official_languages_of_India, read 17 Dec 2026): the Constitution 'declared Hindi in Devanagari script to be the official language of the union' (Article 343)."
+    }
+  ]
+}

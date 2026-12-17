@@ -1,0 +1,204 @@
+{
+  "slug": "sports-and-awards",
+  "order": 6,
+  "area": "awareness",
+  "syllabusItem": {
+    "en": "Sports and personalities (RRB); Sports (SSC GD)",
+    "hi": "खेल और व्यक्तित्व (RRB); खेल (SSC GD)"
+  },
+  "exams": ["rrb-group-d", "rrb-ntpc", "ssc-gd"],
+  "related": [],
+  "name": { "en": "Sports and awards", "hi": "खेल और पुरस्कार" },
+  "summary": {
+    "en": "Civilian, gallantry, sports, film and literature awards, plus milestones in Indian sport, with 15 practice questions.",
+    "hi": "नागरिक, वीरता, खेल, फ़िल्म और साहित्य पुरस्कार, और भारतीय खेलों की बड़ी उपलब्धियाँ, साथ में 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    { "name": "PIB: National Sports Awards release (Khel Ratna, Arjuna, Dronacharya)", "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1771249" },
+    { "name": "PIB: National Sports Day release", "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2161947" },
+    { "name": "Wikipedia: Orders, decorations, and medals of India", "url": "https://en.wikipedia.org/wiki/Orders,_decorations,_and_medals_of_India" },
+    { "name": "Wikipedia: Dadasaheb Phalke Award", "url": "https://en.wikipedia.org/wiki/Dadasaheb_Phalke_Award" }
+  ],
+  "notes": {
+    "en": [
+      "This page covers awards and sports facts that do not change from year to year. Exams also ask who won an award this year, but such current affairs change quickly, so read the news for those and use this page for the fixed basics.",
+      "The Bharat Ratna is India's highest civilian award. It was first given in 1954. Below it come the Padma awards, in this order from highest to lowest: Padma Vibhushan, Padma Bhushan and Padma Shri. These awards honour service in any field, such as art, science, public life or social work.",
+      "Gallantry awards honour bravery. The Param Vir Chakra is the highest military award for bravery in the presence of the enemy. The Ashoka Chakra is the highest award for bravery in peacetime, away from the battlefield. Below them come awards such as the Maha Vir Chakra and Kirti Chakra.",
+      "The government's sports awards are given each year. The highest sports honour has been called the Major Dhyan Chand Khel Ratna since 2021, named after the hockey great. The Arjuna Award honours good performance by sportspersons over the previous four years, along with leadership, sportsmanship and discipline, and the Dronacharya Award is given to coaches for outstanding work done steadily over the years. National Sports Day is on 29 August, the birth anniversary of Major Dhyan Chand.",
+      "Other fields have their own top awards. The Dadasaheb Phalke Award is India's highest award in cinema. Its first winner, in 1969, was the actress Devika Rani. The Jnanpith Award is a major literary award. Its first winner, in 1965, was the Malayalam poet G. Sankara Kurup.",
+      "Some sports milestones come up again and again. The first Asian Games were held in New Delhi in 1951. India won the Cricket World Cup in 1983 under Kapil Dev, beating the West Indies in the final at Lord's. Abhinav Bindra won India's first individual Olympic gold medal, in 10 m air rifle shooting at Beijing in 2008. Before that, India's Olympic golds had come in team hockey.",
+      "Know the trophies and terms of each game. The Ranji Trophy is India's main domestic cricket competition between state teams; it is named after Ranjitsinhji. In kabaddi each team has 7 players on the court. Words like checkmate (chess), love (tennis), bully (hockey) and smash (badminton) belong to particular games.",
+      "Make a small list of each award with its field and first winner. Keep current award winners in a separate list that you update from the news."
+    ],
+    "hi": [
+      "यह पेज उन पुरस्कारों और खेल तथ्यों के बारे में है जो हर साल नहीं बदलते। परीक्षा में यह भी पूछा जाता है कि इस साल पुरस्कार किसे मिला, पर ऐसे करंट अफेयर्स जल्दी बदलते हैं, इसलिए उनके लिए समाचार पढ़ें और तय मूल बातों के लिए यह पेज देखें।",
+      "भारत रत्न भारत का सबसे बड़ा नागरिक पुरस्कार है। यह पहली बार 1954 में दिया गया। इसके नीचे पद्म पुरस्कार आते हैं, ऊपर से नीचे इस क्रम में: पद्म विभूषण, पद्म भूषण और पद्म श्री। ये पुरस्कार किसी भी क्षेत्र में सेवा के लिए दिए जाते हैं, जैसे कला, विज्ञान, सार्वजनिक जीवन या समाज सेवा।",
+      "वीरता पुरस्कार बहादुरी का सम्मान करते हैं। परमवीर चक्र शत्रु के सामने बहादुरी के लिए सबसे बड़ा सैन्य पुरस्कार है। अशोक चक्र युद्धक्षेत्र से दूर, शांति काल में बहादुरी का सबसे बड़ा पुरस्कार है। इनके नीचे महावीर चक्र और कीर्ति चक्र जैसे पुरस्कार आते हैं।",
+      "सरकार के खेल पुरस्कार हर साल दिए जाते हैं। 2021 से सबसे बड़े खेल सम्मान का नाम हॉकी के महान खिलाड़ी के नाम पर मेजर ध्यानचंद खेल रत्न है। अर्जुन पुरस्कार पिछले चार वर्षों में खिलाड़ियों के अच्छे प्रदर्शन के साथ नेतृत्व, खेल भावना और अनुशासन का सम्मान करता है, और द्रोणाचार्य पुरस्कार प्रशिक्षकों को वर्षों तक लगातार उत्कृष्ट काम के लिए मिलता है। राष्ट्रीय खेल दिवस 29 अगस्त को, मेजर ध्यानचंद की जयंती पर, मनाया जाता है।",
+      "दूसरे क्षेत्रों के अपने बड़े पुरस्कार हैं। दादा साहब फाल्के पुरस्कार सिनेमा में भारत का सबसे बड़ा पुरस्कार है। 1969 में इसकी पहली विजेता अभिनेत्री देविका रानी थीं। ज्ञानपीठ पुरस्कार एक बड़ा साहित्य पुरस्कार है। 1965 में इसके पहले विजेता मलयालम कवि जी. शंकर कुरुप थे।",
+      "कुछ खेल उपलब्धियाँ बार-बार पूछी जाती हैं। पहले एशियाई खेल 1951 में नई दिल्ली में हुए। भारत ने 1983 में कपिल देव की कप्तानी में क्रिकेट विश्व कप जीता, और लॉर्ड्स में फ़ाइनल में वेस्ट इंडीज़ को हराया। अभिनव बिंद्रा ने 2008 में बीजिंग में 10 m एयर राइफल निशानेबाज़ी में भारत का पहला व्यक्तिगत ओलंपिक स्वर्ण जीता। इससे पहले भारत के ओलंपिक स्वर्ण टीम हॉकी में आए थे।",
+      "हर खेल की ट्रॉफी और शब्द जानें। रणजी ट्रॉफी राज्य टीमों के बीच भारत की मुख्य घरेलू क्रिकेट प्रतियोगिता है; इसका नाम रणजीतसिंहजी के नाम पर है। कबड्डी में हर टीम के 7 खिलाड़ी मैदान पर होते हैं। चेकमेट (शतरंज), लव (टेनिस), बुली (हॉकी) और स्मैश (बैडमिंटन) जैसे शब्द खास खेलों के हैं।",
+      "हर पुरस्कार की उसके क्षेत्र और पहले विजेता के साथ एक छोटी सूची बनाएँ। मौजूदा विजेताओं की अलग सूची रखें जिसे आप समाचार से अपडेट करते रहें।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "Bharat Ratna: highest civilian award, first given in 1954",
+      "Padma awards, highest first: Vibhushan, Bhushan, Shri",
+      "Param Vir Chakra: highest wartime gallantry award; Ashoka Chakra: highest peacetime",
+      "Major Dhyan Chand Khel Ratna: highest sports honour (this name since 2021)",
+      "Dronacharya Award: for coaches; Arjuna Award: for sportspersons",
+      "Dadasaheb Phalke Award: cinema, first winner Devika Rani (1969)",
+      "Jnanpith Award: literature, first winner G. Sankara Kurup (1965)",
+      "National Sports Day: 29 August, birth anniversary of Dhyan Chand"
+    ],
+    "hi": [
+      "भारत रत्न: सबसे बड़ा नागरिक पुरस्कार, पहली बार 1954 में",
+      "पद्म पुरस्कार, ऊपर से: विभूषण, भूषण, श्री",
+      "परमवीर चक्र: युद्ध काल का सबसे बड़ा वीरता पुरस्कार; अशोक चक्र: शांति काल का सबसे बड़ा",
+      "मेजर ध्यानचंद खेल रत्न: सबसे बड़ा खेल सम्मान (यह नाम 2021 से)",
+      "द्रोणाचार्य पुरस्कार: प्रशिक्षकों के लिए; अर्जुन पुरस्कार: खिलाड़ियों के लिए",
+      "दादा साहब फाल्के पुरस्कार: सिनेमा, पहली विजेता देविका रानी (1969)",
+      "ज्ञानपीठ पुरस्कार: साहित्य, पहले विजेता जी. शंकर कुरुप (1965)",
+      "राष्ट्रीय खेल दिवस: 29 अगस्त, ध्यानचंद की जयंती"
+    ]
+  },
+  "questions": [
+    {
+      "id": "ga-spo-01",
+      "q": { "en": "Which is India's highest civilian award?", "hi": "भारत का सबसे बड़ा नागरिक पुरस्कार कौन-सा है?" },
+      "options": { "en": ["Padma Vibhushan", "Bharat Ratna", "Padma Shri", "Param Vir Chakra"], "hi": ["पद्म विभूषण", "भारत रत्न", "पद्म श्री", "परमवीर चक्र"] },
+      "answer": 1,
+      "explain": { "en": "The Bharat Ratna is the highest civilian award. The Padma Vibhushan is the second highest. The Param Vir Chakra is a military award.", "hi": "भारत रत्न सबसे बड़ा नागरिक पुरस्कार है। पद्म विभूषण दूसरे स्थान पर है। परमवीर चक्र सैन्य पुरस्कार है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Orders, decorations, and medals of India (en.wikipedia.org/wiki/Orders,_decorations,_and_medals_of_India, read 17 Dec 2026): Bharat Ratna is the highest civilian award, instituted in 1954; Padma Vibhushan second highest."
+    },
+    {
+      "id": "ga-spo-02",
+      "q": { "en": "In which year was the Bharat Ratna first given?", "hi": "भारत रत्न पहली बार किस वर्ष दिया गया?" },
+      "options": { "en": ["1950", "1954", "1962", "1971"], "hi": ["1950", "1954", "1962", "1971"] },
+      "answer": 1,
+      "explain": { "en": "The Bharat Ratna was instituted and first awarded in 1954, together with the Padma awards.", "hi": "भारत रत्न 1954 में, पद्म पुरस्कारों के साथ, शुरू हुआ और पहली बार दिया गया।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Orders, decorations, and medals of India (en.wikipedia.org/wiki/Orders,_decorations,_and_medals_of_India, read 17 Dec 2026): Bharat Ratna established 1954."
+    },
+    {
+      "id": "ga-spo-03",
+      "q": { "en": "Which is the correct order of the Padma awards from highest to lowest?", "hi": "पद्म पुरस्कारों का ऊपर से नीचे सही क्रम कौन-सा है?" },
+      "options": { "en": ["Padma Shri, Padma Bhushan, Padma Vibhushan", "Padma Bhushan, Padma Vibhushan, Padma Shri", "Padma Vibhushan, Padma Bhushan, Padma Shri", "Padma Vibhushan, Padma Shri, Padma Bhushan"], "hi": ["पद्म श्री, पद्म भूषण, पद्म विभूषण", "पद्म भूषण, पद्म विभूषण, पद्म श्री", "पद्म विभूषण, पद्म भूषण, पद्म श्री", "पद्म विभूषण, पद्म श्री, पद्म भूषण"] },
+      "answer": 2,
+      "explain": { "en": "Padma Vibhushan is the highest of the three, then Padma Bhushan, then Padma Shri.", "hi": "तीनों में पद्म विभूषण सबसे ऊपर है, फिर पद्म भूषण, फिर पद्म श्री।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Padma Vibhushan (en.wikipedia.org/wiki/Padma_Vibhushan, read 17 Dec 2026): second-highest civilian award, followed by the Padma Bhushan and the Padma Shri."
+    },
+    {
+      "id": "ga-spo-04",
+      "q": { "en": "India's highest sports honour is now named after which sportsperson?", "hi": "भारत का सबसे बड़ा खेल सम्मान अब किस खिलाड़ी के नाम पर है?" },
+      "options": { "en": ["Milkha Singh", "Major Dhyan Chand", "Sachin Tendulkar", "P. T. Usha"], "hi": ["मिल्खा सिंह", "मेजर ध्यानचंद", "सचिन तेंदुलकर", "पी. टी. उषा"] },
+      "answer": 1,
+      "explain": { "en": "Since 2021 the award has been called the Major Dhyan Chand Khel Ratna, after the hockey great.", "hi": "2021 से इस पुरस्कार का नाम हॉकी के महान खिलाड़ी के नाम पर मेजर ध्यानचंद खेल रत्न है।" },
+      "checkedBy": "hand",
+      "checkNote": "PIB, Ministry of Youth Affairs and Sports, National Sports Awards release (pib.gov.in/PressReleasePage.aspx?PRID=1771249, read 17 Dec 2026): the 2021 awards list the 'Major Dhyan Chand Khel Ratna Award', 'given for the spectacular and most outstanding performance in the field of sports by a sportsperson'."
+    },
+    {
+      "id": "ga-spo-05",
+      "q": { "en": "The Dronacharya Award is given to:", "hi": "द्रोणाचार्य पुरस्कार किसे दिया जाता है?" },
+      "options": { "en": ["sportspersons", "sports coaches", "scientists", "writers"], "hi": ["खिलाड़ियों को", "खेल प्रशिक्षकों को", "वैज्ञानिकों को", "लेखकों को"] },
+      "answer": 1,
+      "explain": { "en": "The Dronacharya Award honours coaches for outstanding work done steadily over the years. The Arjuna Award is for sportspersons.", "hi": "द्रोणाचार्य पुरस्कार प्रशिक्षकों को वर्षों तक लगातार उत्कृष्ट काम के लिए मिलता है। अर्जुन पुरस्कार खिलाड़ियों के लिए है।" },
+      "checkedBy": "hand",
+      "checkNote": "PIB, National Sports Awards release (pib.gov.in/PressReleasePage.aspx?PRID=1771249, read 17 Dec 2026): Dronacharya Award 'is given to coaches for doing outstanding and meritorious work on a consistent basis'; Arjuna Award 'is given for good performance over a period of previous four years'."
+    },
+    {
+      "id": "ga-spo-06",
+      "q": { "en": "The Dadasaheb Phalke Award is given for contribution to:", "hi": "दादा साहब फाल्के पुरस्कार किस क्षेत्र में योगदान के लिए दिया जाता है?" },
+      "options": { "en": ["literature", "cinema", "sports", "science"], "hi": ["साहित्य", "सिनेमा", "खेल", "विज्ञान"] },
+      "answer": 1,
+      "explain": { "en": "The Dadasaheb Phalke Award is India's highest award in cinema. It is named after the maker of India's first full-length feature film.", "hi": "दादा साहब फाल्के पुरस्कार सिनेमा में भारत का सबसे बड़ा पुरस्कार है। इसका नाम भारत की पहली पूरी लंबाई की फ़ीचर फ़िल्म बनाने वाले के नाम पर है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Dadasaheb Phalke Award (en.wikipedia.org/wiki/Dadasaheb_Phalke_Award, read 17 Dec 2026): India's highest award in cinema, named after Dadasaheb Phalke, maker of India's first full-length feature film."
+    },
+    {
+      "id": "ga-spo-07",
+      "q": { "en": "Who was the first person to receive the Dadasaheb Phalke Award, in 1969?", "hi": "1969 में दादा साहब फाल्के पुरस्कार पाने वाली पहली व्यक्ति कौन थीं?" },
+      "options": { "en": ["Lata Mangeshkar", "Devika Rani", "Nargis", "Madhubala"], "hi": ["लता मंगेशकर", "देविका रानी", "नरगिस", "मधुबाला"] },
+      "answer": 1,
+      "explain": { "en": "The actress Devika Rani was the first winner of the Dadasaheb Phalke Award, in 1969.", "hi": "अभिनेत्री देविका रानी 1969 में दादा साहब फाल्के पुरस्कार की पहली विजेता थीं।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Dadasaheb Phalke Award (en.wikipedia.org/wiki/Dadasaheb_Phalke_Award, read 17 Dec 2026): first recipient was actress Devika Rani, for 1969."
+    },
+    {
+      "id": "ga-spo-08",
+      "q": { "en": "The Jnanpith Award is given in which field?", "hi": "ज्ञानपीठ पुरस्कार किस क्षेत्र में दिया जाता है?" },
+      "options": { "en": ["Music", "Literature", "Dance", "Painting"], "hi": ["संगीत", "साहित्य", "नृत्य", "चित्रकला"] },
+      "answer": 1,
+      "explain": { "en": "The Jnanpith Award is a literary award. Its first winner, in 1965, was the Malayalam poet G. Sankara Kurup.", "hi": "ज्ञानपीठ पुरस्कार साहित्य का पुरस्कार है। 1965 में इसके पहले विजेता मलयालम कवि जी. शंकर कुरुप थे।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Jnanpith Award (en.wikipedia.org/wiki/Jnanpith_Award, read 17 Dec 2026): Indian literary award; first given in 1965 to G. Sankara Kurup for Odakkuzhal (Malayalam)."
+    },
+    {
+      "id": "ga-spo-09",
+      "q": { "en": "Which is India's highest military award for bravery in the presence of the enemy?", "hi": "शत्रु के सामने बहादुरी के लिए भारत का सबसे बड़ा सैन्य पुरस्कार कौन-सा है?" },
+      "options": { "en": ["Maha Vir Chakra", "Vir Chakra", "Param Vir Chakra", "Kirti Chakra"], "hi": ["महावीर चक्र", "वीर चक्र", "परमवीर चक्र", "कीर्ति चक्र"] },
+      "answer": 2,
+      "explain": { "en": "The Param Vir Chakra is the highest military decoration, given for the most conspicuous bravery in the presence of the enemy.", "hi": "परमवीर चक्र सबसे बड़ा सैन्य सम्मान है, जो शत्रु के सामने सबसे असाधारण बहादुरी के लिए दिया जाता है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Param Vir Chakra (en.wikipedia.org/wiki/Param_Vir_Chakra, read 17 Dec 2026): India's highest military decoration, awarded for 'most conspicuous bravery' in the presence of the enemy."
+    },
+    {
+      "id": "ga-spo-10",
+      "q": { "en": "Which is India's highest peacetime gallantry award?", "hi": "भारत का शांति काल का सबसे बड़ा वीरता पुरस्कार कौन-सा है?" },
+      "options": { "en": ["Ashoka Chakra", "Shaurya Chakra", "Vir Chakra", "Sena Medal"], "hi": ["अशोक चक्र", "शौर्य चक्र", "वीर चक्र", "सेना मेडल"] },
+      "answer": 0,
+      "explain": { "en": "The Ashoka Chakra is the highest gallantry award for bravery away from the battlefield. It can also be given to civilians.", "hi": "अशोक चक्र युद्धक्षेत्र से दूर बहादुरी का सबसे बड़ा वीरता पुरस्कार है। यह नागरिकों को भी दिया जा सकता है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Ashoka Chakra (military decoration) (en.wikipedia.org/wiki/Ashoka_Chakra_(military_decoration), read 17 Dec 2026): 'India's highest award for peacetime gallantry'; civilians may also receive it."
+    },
+    {
+      "id": "ga-spo-11",
+      "q": { "en": "How many players of each team are on the court in kabaddi?", "hi": "कबड्डी में हर टीम के कितने खिलाड़ी मैदान पर होते हैं?" },
+      "options": { "en": ["5", "6", "7", "11"], "hi": ["5", "6", "7", "11"] },
+      "answer": 2,
+      "explain": { "en": "In standard kabaddi each team has 7 players on the court, with extra players kept as substitutes.", "hi": "सामान्य कबड्डी में हर टीम के 7 खिलाड़ी मैदान पर होते हैं, और बाकी खिलाड़ी बदले जाने के लिए रखे जाते हैं।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Kabaddi (en.wikipedia.org/wiki/Kabaddi, read 17 Dec 2026): 'In the standard version of kabaddi, two teams of seven members each compete against each other.'"
+    },
+    {
+      "id": "ga-spo-12",
+      "q": { "en": "In the 1983 Cricket World Cup final, India beat which team?", "hi": "1983 क्रिकेट विश्व कप के फ़ाइनल में भारत ने किस टीम को हराया?" },
+      "options": { "en": ["Australia", "England", "West Indies", "Pakistan"], "hi": ["ऑस्ट्रेलिया", "इंग्लैंड", "वेस्ट इंडीज़", "पाकिस्तान"] },
+      "answer": 2,
+      "explain": { "en": "India, captained by Kapil Dev, beat the West Indies in the final at Lord's to win the 1983 World Cup.", "hi": "कपिल देव की कप्तानी में भारत ने लॉर्ड्स में फ़ाइनल में वेस्ट इंडीज़ को हराकर 1983 का विश्व कप जीता।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, 1983 Cricket World Cup (en.wikipedia.org/wiki/1983_Cricket_World_Cup, read 17 Dec 2026): India, captained by Kapil Dev, beat the West Indies in the final at Lord's."
+    },
+    {
+      "id": "ga-spo-13",
+      "q": { "en": "Who won India's first individual Olympic gold medal?", "hi": "भारत का पहला व्यक्तिगत ओलंपिक स्वर्ण पदक किसने जीता?" },
+      "options": { "en": ["Milkha Singh", "Abhinav Bindra", "Leander Paes", "Rajyavardhan Rathore"], "hi": ["मिल्खा सिंह", "अभिनव बिंद्रा", "लिएंडर पेस", "राज्यवर्धन राठौड़"] },
+      "answer": 1,
+      "explain": { "en": "Abhinav Bindra won gold in the 10 m air rifle at the 2008 Beijing Olympics, India's first individual Olympic gold.", "hi": "अभिनव बिंद्रा ने 2008 के बीजिंग ओलंपिक में 10 m एयर राइफल में स्वर्ण जीता, जो भारत का पहला व्यक्तिगत ओलंपिक स्वर्ण था।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Abhinav Bindra (en.wikipedia.org/wiki/Abhinav_Bindra, read 17 Dec 2026): won the 10 m air rifle at the 2008 Beijing Olympics, the first Indian to win an individual Olympic gold medal."
+    },
+    {
+      "id": "ga-spo-14",
+      "q": { "en": "National Sports Day on 29 August marks the birth anniversary of:", "hi": "29 अगस्त को राष्ट्रीय खेल दिवस किसकी जयंती पर मनाया जाता है?" },
+      "options": { "en": ["Milkha Singh", "Major Dhyan Chand", "K. D. Jadhav", "Prakash Padukone"], "hi": ["मिल्खा सिंह", "मेजर ध्यानचंद", "के. डी. जाधव", "प्रकाश पादुकोण"] },
+      "answer": 1,
+      "explain": { "en": "National Sports Day is observed on 29 August, the birth anniversary of hockey legend Major Dhyan Chand.", "hi": "राष्ट्रीय खेल दिवस 29 अगस्त को, हॉकी के महान खिलाड़ी मेजर ध्यानचंद की जयंती पर, मनाया जाता है।" },
+      "checkedBy": "hand",
+      "checkNote": "PIB, Ministry of Youth Affairs and Sports release (pib.gov.in/PressReleasePage.aspx?PRID=2161947, read 17 Dec 2026): National Sports Day, 29 August, celebrated on the birth anniversary of Major Dhyan Chand."
+    },
+    {
+      "id": "ga-spo-15",
+      "q": { "en": "The Ranji Trophy is related to which sport?", "hi": "रणजी ट्रॉफी किस खेल से जुड़ी है?" },
+      "options": { "en": ["Hockey", "Football", "Cricket", "Badminton"], "hi": ["हॉकी", "फ़ुटबॉल", "क्रिकेट", "बैडमिंटन"] },
+      "answer": 2,
+      "explain": { "en": "The Ranji Trophy is India's main domestic first-class cricket competition between state teams. It is named after Ranjitsinhji.", "hi": "रणजी ट्रॉफी राज्य टीमों के बीच भारत की मुख्य घरेलू प्रथम श्रेणी क्रिकेट प्रतियोगिता है। इसका नाम रणजीतसिंहजी के नाम पर है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Ranji Trophy (en.wikipedia.org/wiki/Ranji_Trophy, read 17 Dec 2026): domestic first-class cricket championship in India between state and regional teams, named after Ranjitsinhji; first season 1934–35."
+    }
+  ]
+}

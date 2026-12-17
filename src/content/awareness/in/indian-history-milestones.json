@@ -1,0 +1,204 @@
+{
+  "slug": "indian-history-milestones",
+  "order": 2,
+  "area": "awareness",
+  "syllabusItem": {
+    "en": "Culture and Personalities (RRB); History and Culture (SSC GD)",
+    "hi": "संस्कृति और व्यक्तित्व (RRB); इतिहास और संस्कृति (SSC GD)"
+  },
+  "exams": ["rrb-group-d", "rrb-ntpc", "ssc-gd"],
+  "related": ["modern-indian-history-set-1", "modern-indian-history-set-2"],
+  "name": { "en": "Indian history milestones", "hi": "भारतीय इतिहास की मुख्य घटनाएँ" },
+  "summary": {
+    "en": "From the Harappan cities to the Mauryas, the Sultanate, the Mughals, the Marathas and independence, with 15 practice questions.",
+    "hi": "हड़प्पा के नगरों से मौर्य, सल्तनत, मुग़ल, मराठा और स्वतंत्रता तक, साथ में 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    { "name": "NCERT Class 12 History, Themes in Indian History I, ch. 1 Bricks, Beads and Bones", "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf" },
+    { "name": "Wikipedia: Maurya Empire", "url": "https://en.wikipedia.org/wiki/Maurya_Empire" },
+    { "name": "Wikipedia: First Battle of Panipat", "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat" },
+    { "name": "Wikipedia: C. Rajagopalachari", "url": "https://en.wikipedia.org/wiki/C._Rajagopalachari" }
+  ],
+  "notes": {
+    "en": [
+      "Indian history in exams is usually split into three parts: ancient, medieval and modern. A good way to learn it is as a line of milestones, each with a date, a place and a person.",
+      "The earliest cities of India belong to the Harappan civilisation. Its urban phase, called the Mature Harappan, lasted from about 2600 BCE to 1900 BCE. Harappa was the first site to be found; Daya Ram Sahni began digging there in 1921. Mohenjodaro is known for the Great Bath, a large brick tank in a courtyard. Lothal in Gujarat and Dholavira are other well-known sites. The people used standard bricks, weights and seals with a script that has not yet been read.",
+      "In the 6th century BCE two great teachers lived in the Ganga plains. Gautama Buddha gave his first sermon at Sarnath, near Varanasi. Vardhamana Mahavira was the 24th tirthankara of Jainism. Both taught in the language of ordinary people.",
+      "Chandragupta Maurya founded the Maurya Empire in about 320 BCE, with Pataliputra (today's Patna) as its capital. His grandson Ashoka fought the Kalinga war in about 261 BCE. The killing made him sad, so he gave up war and followed Buddhism, and he spread his message through inscriptions on rocks and pillars. The Lion Capital of his pillar at Sarnath is now the State Emblem of India. Later, under the Guptas, art, science and Sanskrit writing grew.",
+      "The Delhi Sultanate began in the 13th century. Qutbuddin Aibak began the Qutb Minar in Delhi in 1199, and Iltutmish added more storeys. In 1526 Babur defeated Ibrahim Lodi at the First Battle of Panipat and started Mughal rule. Akbar built a large, well-run empire. Shah Jahan built the Taj Mahal at Agra, on the Yamuna, in memory of his wife Mumtaz Mahal. In the west, Shivaji built a Maratha kingdom and was crowned at Raigad in 1674 with the title Chhatrapati.",
+      "Europeans came by sea. Vasco da Gama reached Kozhikode (Calicut) in 1498, opening a sea route from Europe to India. The British East India Company won at Plassey in 1757 and slowly took control. After the revolt of 1857, the British Crown took over from the Company in 1858.",
+      "The 19th century saw social reform. Raja Ram Mohan Roy founded the Brahmo Samaj in Calcutta in 1828 and spoke against practices such as sati. The Indian National Congress was founded in 1885. Under Mahatma Gandhi the freedom movement reached villages, and India became free on 15 August 1947. C. Rajagopalachari was the last Governor-General and the only Indian to hold that post, until India became a republic on 26 January 1950.",
+      "For the exam, keep a simple timeline in your notebook and add one new date to it every day."
+    ],
+    "hi": [
+      "परीक्षाओं में भारतीय इतिहास को अक्सर तीन भागों में बाँटा जाता है: प्राचीन, मध्यकालीन और आधुनिक। इसे सीखने का अच्छा तरीका है मुख्य घटनाओं की एक रेखा बनाना, जिसमें हर घटना के साथ तिथि, स्थान और व्यक्ति हो।",
+      "भारत के सबसे पुराने नगर हड़प्पा सभ्यता के हैं। इसका नगरीय चरण, जिसे परिपक्व हड़प्पा कहते हैं, लगभग 2600 ईसा पूर्व से 1900 ईसा पूर्व तक चला। हड़प्पा सबसे पहले खोजा गया स्थल था; दया राम साहनी ने 1921 में वहाँ खुदाई शुरू की। मोहनजोदड़ो विशाल स्नानागार के लिए जाना जाता है, जो एक आँगन में बना बड़ा ईंटों का कुंड है। गुजरात का लोथल और धोलावीरा भी प्रसिद्ध स्थल हैं। लोग एक जैसी ईंटें, बाट और मुहरें इस्तेमाल करते थे, जिनकी लिपि अभी तक पढ़ी नहीं जा सकी है।",
+      "ईसा पूर्व 6वीं शताब्दी में गंगा के मैदानों में दो महान शिक्षक हुए। गौतम बुद्ध ने अपना पहला उपदेश वाराणसी के पास सारनाथ में दिया। वर्धमान महावीर जैन धर्म के 24वें तीर्थंकर थे। दोनों ने आम लोगों की भाषा में शिक्षा दी।",
+      "चंद्रगुप्त मौर्य ने लगभग 320 ईसा पूर्व मौर्य साम्राज्य की नींव रखी, जिसकी राजधानी पाटलिपुत्र (आज का पटना) थी। उनके पोते अशोक ने लगभग 261 ईसा पूर्व कलिंग युद्ध लड़ा। हिंसा देखकर वे दुखी हुए, इसलिए उन्होंने युद्ध छोड़ दिया और बौद्ध धर्म अपनाया, और चट्टानों व स्तंभों पर लेखों से अपना संदेश फैलाया। सारनाथ के उनके स्तंभ का सिंह शीर्ष आज भारत का राजचिह्न है। बाद में गुप्त काल में कला, विज्ञान और संस्कृत साहित्य बढ़ा।",
+      "दिल्ली सल्तनत 13वीं शताब्दी में शुरू हुई। कुतुबुद्दीन ऐबक ने 1199 में दिल्ली में कुतुब मीनार बनवाना शुरू किया, और इल्तुतमिश ने इसमें और मंज़िलें जोड़ीं। 1526 में बाबर ने पानीपत के पहले युद्ध में इब्राहिम लोदी को हराया और मुग़ल शासन शुरू किया। अकबर ने एक बड़ा और सुव्यवस्थित साम्राज्य बनाया। शाहजहाँ ने अपनी पत्नी मुमताज़ महल की याद में आगरा में यमुना के किनारे ताजमहल बनवाया। पश्चिम में शिवाजी ने मराठा राज्य बनाया और 1674 में रायगढ़ में छत्रपति की उपाधि के साथ उनका राज्याभिषेक हुआ।",
+      "यूरोपीय लोग समुद्र के रास्ते आए। वास्को द गामा 1498 में कोझिकोड (कालीकट) पहुँचा, जिससे यूरोप से भारत का समुद्री मार्ग खुला। ब्रिटिश ईस्ट इंडिया कंपनी ने 1757 में प्लासी में जीत हासिल की और धीरे-धीरे नियंत्रण बढ़ाया। 1857 के विद्रोह के बाद 1858 में ब्रिटिश ताज ने कंपनी से शासन अपने हाथ में ले लिया।",
+      "19वीं शताब्दी में समाज सुधार हुए। राजा राम मोहन राय ने 1828 में कलकत्ता में ब्रह्म समाज की स्थापना की और सती जैसी प्रथाओं का विरोध किया। भारतीय राष्ट्रीय कांग्रेस की स्थापना 1885 में हुई। महात्मा गांधी के नेतृत्व में स्वतंत्रता आंदोलन गाँवों तक पहुँचा, और भारत 15 अगस्त 1947 को स्वतंत्र हुआ। सी. राजगोपालाचारी अंतिम गवर्नर-जनरल थे और इस पद पर रहने वाले एकमात्र भारतीय थे, जब तक भारत 26 जनवरी 1950 को गणराज्य नहीं बन गया।",
+      "परीक्षा के लिए अपनी कॉपी में एक सरल समय-रेखा रखें और उसमें हर दिन एक नई तिथि जोड़ें।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "Mature Harappan phase: about 2600 BCE to 1900 BCE; Great Bath at Mohenjodaro",
+      "Buddha's first sermon: Sarnath. Mahavira: 24th tirthankara of Jainism",
+      "Maurya Empire founded by Chandragupta Maurya, about 320 BCE; capital Pataliputra",
+      "Ashoka turned to Buddhism after the Kalinga war (about 261 BCE)",
+      "Qutb Minar begun by Qutbuddin Aibak, 1199",
+      "First Battle of Panipat, 1526: Babur defeats Ibrahim Lodi, Mughal rule begins",
+      "Shivaji crowned at Raigad, 1674. Vasco da Gama at Kozhikode, 1498",
+      "Brahmo Samaj, 1828. Independence, 15 August 1947"
+    ],
+    "hi": [
+      "परिपक्व हड़प्पा चरण: लगभग 2600 ईसा पूर्व से 1900 ईसा पूर्व; विशाल स्नानागार मोहनजोदड़ो में",
+      "बुद्ध का पहला उपदेश: सारनाथ। महावीर: जैन धर्म के 24वें तीर्थंकर",
+      "मौर्य साम्राज्य की स्थापना चंद्रगुप्त मौर्य ने, लगभग 320 ईसा पूर्व; राजधानी पाटलिपुत्र",
+      "कलिंग युद्ध (लगभग 261 ईसा पूर्व) के बाद अशोक ने बौद्ध धर्म अपनाया",
+      "कुतुब मीनार कुतुबुद्दीन ऐबक ने 1199 में शुरू करवाई",
+      "पानीपत का पहला युद्ध, 1526: बाबर ने इब्राहिम लोदी को हराया, मुग़ल शासन शुरू",
+      "शिवाजी का राज्याभिषेक रायगढ़ में, 1674। वास्को द गामा कोझिकोड में, 1498",
+      "ब्रह्म समाज, 1828। स्वतंत्रता, 15 अगस्त 1947"
+    ]
+  },
+  "questions": [
+    {
+      "id": "ga-his-01",
+      "q": { "en": "In which Harappan city was the Great Bath found?", "hi": "विशाल स्नानागार हड़प्पा सभ्यता के किस नगर में मिला?" },
+      "options": { "en": ["Harappa", "Mohenjodaro", "Lothal", "Kalibangan"], "hi": ["हड़प्पा", "मोहनजोदड़ो", "लोथल", "कालीबंगा"] },
+      "answer": 1,
+      "explain": { "en": "The Great Bath is on the Citadel at Mohenjodaro. It is a large rectangular tank in a courtyard with a corridor on all four sides.", "hi": "विशाल स्नानागार मोहनजोदड़ो के दुर्ग भाग में है। यह एक आँगन में बना बड़ा आयताकार कुंड है, जिसके चारों ओर गलियारा है।" },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 12 History, Themes in Indian History I, ch. 1 (ncert.nic.in/textbook/pdf/lehs101.pdf, read 17 Dec 2026): 'The Great Bath was a large rectangular tank in a courtyard surrounded by a corridor on all four sides', in the Mohenjodaro Citadel section."
+    },
+    {
+      "id": "ga-his-02",
+      "q": { "en": "Which Harappan site was the first to be discovered?", "hi": "हड़प्पा सभ्यता का कौन-सा स्थल सबसे पहले खोजा गया?" },
+      "options": { "en": ["Mohenjodaro", "Dholavira", "Harappa", "Lothal"], "hi": ["मोहनजोदड़ो", "धोलावीरा", "हड़प्पा", "लोथल"] },
+      "answer": 2,
+      "explain": { "en": "Harappa was found first, and the whole civilisation is named after it. Daya Ram Sahni began excavating there in 1921.", "hi": "हड़प्पा सबसे पहले खोजा गया, और पूरी सभ्यता का नाम इसी पर है। दया राम साहनी ने 1921 में वहाँ खुदाई शुरू की।" },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 12 History ch. 1 (ncert.nic.in/textbook/pdf/lehs101.pdf, read 17 Dec 2026): 'Although Harappa was the first site to be discovered, it was badly destroyed by brick robbers.' Timeline: '1921 Daya Ram Sahni begins excavations at Harappa'."
+    },
+    {
+      "id": "ga-his-03",
+      "q": { "en": "The Mature Harappan (city) phase is dated to about:", "hi": "परिपक्व हड़प्पा (नगरीय) चरण का समय लगभग है:" },
+      "options": { "en": ["2600 BCE to 1900 BCE", "1500 BCE to 600 BCE", "321 BCE to 185 BCE", "3000 BCE to 2800 BCE"], "hi": ["2600 ईसा पूर्व से 1900 ईसा पूर्व", "1500 ईसा पूर्व से 600 ईसा पूर्व", "321 ईसा पूर्व से 185 ईसा पूर्व", "3000 ईसा पूर्व से 2800 ईसा पूर्व"] },
+      "answer": 0,
+      "explain": { "en": "The urban phase, called the Mature Harappan, ran from about 2600 BCE to 1900 BCE and was the most prosperous phase.", "hi": "नगरीय चरण, जिसे परिपक्व हड़प्पा कहते हैं, लगभग 2600 ईसा पूर्व से 1900 ईसा पूर्व तक चला और सबसे समृद्ध चरण था।" },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 12 History ch. 1 (ncert.nic.in/textbook/pdf/lehs101.pdf, read 17 Dec 2026): 'The urban phase of the civilisation, termed as Mature Harappan (2600 BCE-1900 BCE) is the most prosperous phase.'"
+    },
+    {
+      "id": "ga-his-04",
+      "q": { "en": "Lothal, a Harappan site, is in which present-day state?", "hi": "हड़प्पा सभ्यता का स्थल लोथल आज किस राज्य में है?" },
+      "options": { "en": ["Rajasthan", "Punjab", "Gujarat", "Haryana"], "hi": ["राजस्थान", "पंजाब", "गुजरात", "हरियाणा"] },
+      "answer": 2,
+      "explain": { "en": "Lothal is in Gujarat. Tools for making beads have been found there, as at Chanhudaro and Dholavira.", "hi": "लोथल गुजरात में है। वहाँ मनके बनाने के औज़ार मिले हैं, जैसे चन्हुदड़ो और धोलावीरा में।" },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 12 History ch. 1 (ncert.nic.in/textbook/pdf/lehs101.pdf, read 17 Dec 2026): Lothal is placed in Gujarat, and 'Specialised drills have been found at Chanhudaro, Lothal and more recently at Dholavira.'"
+    },
+    {
+      "id": "ga-his-05",
+      "q": { "en": "Where did the Buddha give his first sermon?", "hi": "बुद्ध ने अपना पहला उपदेश कहाँ दिया?" },
+      "options": { "en": ["Bodh Gaya", "Sarnath", "Kushinagar", "Lumbini"], "hi": ["बोधगया", "सारनाथ", "कुशीनगर", "लुंबिनी"] },
+      "answer": 1,
+      "explain": { "en": "The Buddha gave his first sermon at Sarnath, near Varanasi. He gained enlightenment at Bodh Gaya, was born at Lumbini and died at Kushinagar.", "hi": "बुद्ध ने पहला उपदेश वाराणसी के पास सारनाथ में दिया। उन्हें ज्ञान बोधगया में मिला, जन्म लुंबिनी में हुआ और देहांत कुशीनगर में।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Sarnath (en.wikipedia.org/wiki/Sarnath, read 17 Dec 2026): Sarnath, about 10 km north-east of Varanasi, 'is where the Buddha gave his first teaching after attaining enlightenment'."
+    },
+    {
+      "id": "ga-his-06",
+      "q": { "en": "Mahavira was the 24th tirthankara of which religion?", "hi": "महावीर किस धर्म के 24वें तीर्थंकर थे?" },
+      "options": { "en": ["Buddhism", "Jainism", "Sikhism", "Zoroastrianism"], "hi": ["बौद्ध धर्म", "जैन धर्म", "सिख धर्म", "पारसी धर्म"] },
+      "answer": 1,
+      "explain": { "en": "Vardhamana Mahavira was the 24th and last tirthankara of Jainism. Parshvanatha came before him.", "hi": "वर्धमान महावीर जैन धर्म के 24वें और अंतिम तीर्थंकर थे। उनसे पहले पार्श्वनाथ थे।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Mahavira (en.wikipedia.org/wiki/Mahavira, read 17 Dec 2026): 'the 24th and final Tirthankara' of Jainism; Parshvanatha was his predecessor."
+    },
+    {
+      "id": "ga-his-07",
+      "q": { "en": "Who founded the Maurya Empire?", "hi": "मौर्य साम्राज्य की स्थापना किसने की?" },
+      "options": { "en": ["Ashoka", "Bindusara", "Chandragupta Maurya", "Samudragupta"], "hi": ["अशोक", "बिंदुसार", "चंद्रगुप्त मौर्य", "समुद्रगुप्त"] },
+      "answer": 2,
+      "explain": { "en": "Chandragupta Maurya founded the empire in about 320 BCE. Bindusara was his son and Ashoka his grandson. Samudragupta was a Gupta king.", "hi": "चंद्रगुप्त मौर्य ने लगभग 320 ईसा पूर्व साम्राज्य की स्थापना की। बिंदुसार उनके पुत्र और अशोक पोते थे। समुद्रगुप्त गुप्त वंश के राजा थे।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Maurya Empire (en.wikipedia.org/wiki/Maurya_Empire, read 17 Dec 2026): founded by Chandragupta Maurya around 320 BCE, capital Pataliputra."
+    },
+    {
+      "id": "ga-his-08",
+      "q": { "en": "After which war did Ashoka give up war and turn to Buddhism?", "hi": "किस युद्ध के बाद अशोक ने युद्ध छोड़कर बौद्ध धर्म अपनाया?" },
+      "options": { "en": ["The Kalinga war", "The Battle of the Hydaspes", "The Battle of Tarain", "The Battle of Panipat"], "hi": ["कलिंग युद्ध", "हाइडेस्पीज़ (झेलम) का युद्ध", "तराइन का युद्ध", "पानीपत का युद्ध"] },
+      "answer": 0,
+      "explain": { "en": "Ashoka conquered Kalinga in about 261 BCE. The great loss of life filled him with sorrow, and he gave up war and followed Buddhism.", "hi": "अशोक ने लगभग 261 ईसा पूर्व कलिंग जीता। भारी जनहानि से वे दुखी हुए, और उन्होंने युद्ध छोड़कर बौद्ध धर्म अपनाया।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Maurya Empire (en.wikipedia.org/wiki/Maurya_Empire, read 17 Dec 2026): Ashoka conquered Kalinga around 261 BCE, felt remorse, 'embraced Buddhism' and renounced war."
+    },
+    {
+      "id": "ga-his-09",
+      "q": { "en": "Who began building the Qutb Minar in Delhi in 1199?", "hi": "1199 में दिल्ली में कुतुब मीनार बनवाना किसने शुरू किया?" },
+      "options": { "en": ["Iltutmish", "Qutbuddin Aibak", "Alauddin Khalji", "Balban"], "hi": ["इल्तुतमिश", "कुतुबुद्दीन ऐबक", "अलाउद्दीन ख़िलजी", "बलबन"] },
+      "answer": 1,
+      "explain": { "en": "Qutbuddin Aibak built the first storey. His successor Iltutmish added three more storeys.", "hi": "कुतुबुद्दीन ऐबक ने पहली मंज़िल बनवाई। उनके उत्तराधिकारी इल्तुतमिश ने तीन और मंज़िलें जोड़ीं।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Qutb Minar (en.wikipedia.org/wiki/Qutb_Minar, read 17 Dec 2026): Qutb-ud-din Aibak started the tower in 1199; Iltutmish added the next three storeys."
+    },
+    {
+      "id": "ga-his-10",
+      "q": { "en": "In 1526, Babur won the First Battle of Panipat against whom?", "hi": "1526 में बाबर ने पानीपत का पहला युद्ध किसके विरुद्ध जीता?" },
+      "options": { "en": ["Ibrahim Lodi", "Hemu", "Rana Sanga", "Sher Shah Suri"], "hi": ["इब्राहिम लोदी", "हेमू", "राणा सांगा", "शेरशाह सूरी"] },
+      "answer": 0,
+      "explain": { "en": "Babur defeated Ibrahim Lodi, the Sultan of Delhi, on 21 April 1526. This began Mughal rule in India.", "hi": "बाबर ने 21 अप्रैल 1526 को दिल्ली के सुल्तान इब्राहिम लोदी को हराया। इससे भारत में मुग़ल शासन शुरू हुआ।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: First Battle of Panipat (en.wikipedia.org/wiki/First_Battle_of_Panipat, read 17 Dec 2026): 21 April 1526, Babur against Ibrahim Lodi, Sultan of Delhi; the victory 'marked the beginning of Mughal rule in India'."
+    },
+    {
+      "id": "ga-his-11",
+      "q": { "en": "The Taj Mahal at Agra was built by Shah Jahan in memory of:", "hi": "आगरा का ताजमहल शाहजहाँ ने किसकी याद में बनवाया?" },
+      "options": { "en": ["Nur Jahan", "Mumtaz Mahal", "Gulbadan Begum", "Jahanara"], "hi": ["नूरजहाँ", "मुमताज़ महल", "गुलबदन बेगम", "जहाँआरा"] },
+      "answer": 1,
+      "explain": { "en": "Shah Jahan began the Taj Mahal in 1631 for his wife Mumtaz Mahal. It stands on the bank of the Yamuna in Agra.", "hi": "शाहजहाँ ने 1631 में अपनी पत्नी मुमताज़ महल के लिए ताजमहल बनवाना शुरू किया। यह आगरा में यमुना के किनारे है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Taj Mahal (en.wikipedia.org/wiki/Taj_Mahal, read 17 Dec 2026): commissioned in 1631 by Shah Jahan for his wife Mumtaz Mahal; on the bank of the Yamuna in Agra."
+    },
+    {
+      "id": "ga-his-12",
+      "q": { "en": "In which year was Shivaji crowned at Raigad with the title Chhatrapati?", "hi": "किस वर्ष रायगढ़ में छत्रपति की उपाधि के साथ शिवाजी का राज्याभिषेक हुआ?" },
+      "options": { "en": ["1659", "1674", "1680", "1707"], "hi": ["1659", "1674", "1680", "1707"] },
+      "answer": 1,
+      "explain": { "en": "Shivaji was crowned at Raigad Fort in 1674 and took the title Chhatrapati.", "hi": "1674 में रायगढ़ किले में शिवाजी का राज्याभिषेक हुआ और उन्होंने छत्रपति की उपाधि ली।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Shivaji (en.wikipedia.org/wiki/Shivaji, read 17 Dec 2026): crowned in 1674 at Raigad Fort, where he took the title Chhatrapati (first ceremony 6 June 1674)."
+    },
+    {
+      "id": "ga-his-13",
+      "q": { "en": "In which year did Vasco da Gama reach Kozhikode (Calicut) by sea?", "hi": "वास्को द गामा समुद्र के रास्ते कोझिकोड (कालीकट) किस वर्ष पहुँचा?" },
+      "options": { "en": ["1453", "1498", "1526", "1600"], "hi": ["1453", "1498", "1526", "1600"] },
+      "answer": 1,
+      "explain": { "en": "Vasco da Gama landed at Kozhikode on 20 May 1498. His voyage opened a direct sea route from Europe to India.", "hi": "वास्को द गामा 20 मई 1498 को कोझिकोड पहुँचा। उसकी यात्रा से यूरोप से भारत का सीधा समुद्री मार्ग खुला।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Vasco da Gama (en.wikipedia.org/wiki/Vasco_da_Gama, read 17 Dec 2026): 'he landed at Kozhikode on 20 May 1498'; the first voyage to link Europe and Asia by an ocean route."
+    },
+    {
+      "id": "ga-his-14",
+      "q": { "en": "Who founded the Brahmo Samaj in 1828?", "hi": "1828 में ब्रह्म समाज की स्थापना किसने की?" },
+      "options": { "en": ["Swami Dayanand Saraswati", "Raja Ram Mohan Roy", "Swami Vivekananda", "Jyotiba Phule"], "hi": ["स्वामी दयानंद सरस्वती", "राजा राम मोहन राय", "स्वामी विवेकानंद", "ज्योतिबा फुले"] },
+      "answer": 1,
+      "explain": { "en": "Raja Ram Mohan Roy founded the Brahmo Samaj in Calcutta in 1828, with Dwarkanath Tagore. Dayanand Saraswati founded the Arya Samaj.", "hi": "राजा राम मोहन राय ने द्वारकानाथ टैगोर के साथ 1828 में कलकत्ता में ब्रह्म समाज की स्थापना की। दयानंद सरस्वती ने आर्य समाज की स्थापना की।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Brahmo Samaj (en.wikipedia.org/wiki/Brahmo_Samaj, read 17 Dec 2026): founded by Raja Ram Mohan Roy and Dwarkanath Tagore on 20 August 1828 in Calcutta."
+    },
+    {
+      "id": "ga-his-15",
+      "q": { "en": "Who was the only Indian to serve as Governor-General of independent India?", "hi": "स्वतंत्र भारत के गवर्नर-जनरल बनने वाले एकमात्र भारतीय कौन थे?" },
+      "options": { "en": ["Lord Mountbatten", "C. Rajagopalachari", "Dr Rajendra Prasad", "Sardar Vallabhbhai Patel"], "hi": ["लॉर्ड माउंटबेटन", "सी. राजगोपालाचारी", "डॉ. राजेंद्र प्रसाद", "सरदार वल्लभभाई पटेल"] },
+      "answer": 1,
+      "explain": { "en": "C. Rajagopalachari was Governor-General from 21 June 1948 to 26 January 1950, when the post ended. He was the last Governor-General and the only Indian to hold it.", "hi": "सी. राजगोपालाचारी 21 जून 1948 से 26 जनवरी 1950 तक गवर्नर-जनरल रहे, जब यह पद समाप्त हुआ। वे अंतिम गवर्नर-जनरल थे और इस पद पर रहने वाले एकमात्र भारतीय थे।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: C. Rajagopalachari (en.wikipedia.org/wiki/C._Rajagopalachari, read 17 Dec 2026): last Governor-General of India, 21 June 1948 to 26 January 1950, 'the only Indian citizen ever to hold the office'."
+    }
+  ]
+}

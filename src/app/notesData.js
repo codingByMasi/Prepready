@@ -1,6 +1,8 @@
-// Build time: the maths and reasoning notes index and topic pages for one country in the page language.
+// Build time: the notes index and topic pages (maths, reasoning and general awareness) for one country in the page language.
 import { examById, setBySlug } from '../content/catalog.js';
 import { notesForSet, notesIn, notesSyllabus, notesTopic } from '../content/notes.js';
+import { awarenessForSet, awarenessIn } from '../content/awareness.js';
+import { awarenessSummary, awarenessTopicData } from './awarenessData.js';
 import { pick } from '../shared/i18n/i18n.js';
 
 const topicSummary = (s, lang) => ({ slug: s.slug, area: s.area, name: pick(s.name, lang), summary: pick(s.summary, lang) });
@@ -10,15 +12,18 @@ const relatedSet = (s, lang) => ({ slug: s.slug, title: pick(s.title, lang), sub
 // The worked examples go to the page without their machine checks.
 const example = (e, lang) => ({ id: e.id, question: pick(e.question, lang), steps: pick(e.steps, lang), answer: pick(e.answer, lang) });
 
+// Every notes page slug of a country, maths and reasoning first, then general awareness.
+export const notesPages = (country) => [...notesIn(country), ...awarenessIn(country)].map((s) => s.slug);
+
 export function notesIndexData(country, lang) {
-  const list = notesIn(country);
-  if (!list.length) return null;
-  return { topics: list.map((s) => topicSummary(s, lang)), syllabus: notesSyllabus[country] || null };
+  const topics = [...notesIn(country).map((s) => topicSummary(s, lang)), ...awarenessIn(country).map((s) => awarenessSummary(s, lang))];
+  if (!topics.length) return null;
+  return { topics, syllabus: notesSyllabus[country] || null };
 }
 
 export function notesTopicData(country, slug, lang) {
   const s = notesTopic(country, slug);
-  if (!s) return null;
+  if (!s) return awarenessTopicData(country, slug, lang);
   const list = notesIn(country);
   const after = list[(list.indexOf(s) + 1) % list.length];
   return {
@@ -33,8 +38,8 @@ export function notesTopicData(country, slug, lang) {
   };
 }
 
-// The short link a practice set page shows back to its notes page, or null.
+// The short link a practice set page shows back to its notes page, or null; area says which kind of notes it is.
 export function notesLinkForSet(country, setSlug, lang) {
-  const s = notesForSet(country, setSlug);
-  return s ? { slug: s.slug, name: pick(s.name, lang) } : null;
+  const s = notesForSet(country, setSlug) || awarenessForSet(country, setSlug);
+  return s ? { slug: s.slug, name: pick(s.name, lang), area: s.area } : null;
 }

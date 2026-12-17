@@ -1,0 +1,204 @@
+{
+  "slug": "science-and-technology-in-india",
+  "order": 8,
+  "area": "awareness",
+  "syllabusItem": {
+    "en": "Science and Technology (RRB); Scientific research (SSC GD)",
+    "hi": "विज्ञान और प्रौद्योगिकी (RRB); वैज्ञानिक शोध (SSC GD)"
+  },
+  "exams": ["rrb-group-d", "rrb-ntpc", "ssc-gd"],
+  "related": [],
+  "name": { "en": "Science and technology in India", "hi": "भारत में विज्ञान और प्रौद्योगिकी" },
+  "summary": {
+    "en": "ISRO and its missions, India's nuclear programme, famous scientists and technology firsts, with 15 practice questions.",
+    "hi": "ISRO और उसके मिशन, भारत का परमाणु कार्यक्रम, प्रसिद्ध वैज्ञानिक और प्रौद्योगिकी की पहली उपलब्धियाँ, साथ में 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    { "name": "ISRO: Genesis of the Indian space programme", "url": "https://www.isro.gov.in/genesis.html" },
+    { "name": "ISRO: PSLV-C25 / Mars Orbiter Mission", "url": "https://www.isro.gov.in/mission_PSLV_C25.html" },
+    { "name": "ISRO: Aditya-L1", "url": "https://www.isro.gov.in/Aditya_L1.html" },
+    { "name": "PIB: National Technology Day release", "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2259658" }
+  ],
+  "notes": {
+    "en": [
+      "Questions on science and technology in India usually ask about space missions, nuclear science and well-known scientists. This page keeps to facts that will not change; new launches are current affairs, so follow the news for those.",
+      "The Indian Space Research Organisation (ISRO) was formed in August 1969. Before it, the Indian National Committee for Space Research (INCOSPAR) was set up in 1962. Dr. Vikram Sarabhai is called the founding father of the Indian space programme. The Space Commission and the Department of Space were created in June 1972 to guide and run the programme. India's main launch site is the Satish Dhawan Space Centre at Sriharikota in Andhra Pradesh.",
+      "India's first satellite, Aryabhata, was launched on 19 April 1975 by a Soviet rocket. The Polar Satellite Launch Vehicle (PSLV), first launched in 1993, became ISRO's most used rocket. Rakesh Sharma became the first Indian in space on 3 April 1984, flying on the Soviet Soyuz T-11.",
+      "The Mars Orbiter Mission was launched on 5 November 2013 by PSLV-C25 and entered orbit around Mars on 24 September 2014. India was the first country to reach Mars orbit on its first attempt, and the first in Asia to reach Mars. Chandrayaan-3 made a soft landing near the south pole of the Moon on 23 August 2023, making India the first country to land near that region, and that date is now National Space Day. Aditya-L1, launched on 2 September 2023 by PSLV-C57, is India's first space-based mission to study the Sun. It watches the Sun from the L1 point, about 1.5 million km from Earth.",
+      "Dr. Homi J. Bhabha is known as the father of India's nuclear programme. APSARA, Asia's first research reactor, began working at Trombay in August 1956. India's first nuclear test was held on 18 May 1974 at Pokhran in Rajasthan. Further tests at Pokhran in May 1998 are remembered on 11 May, National Technology Day.",
+      "C. V. Raman discovered the Raman Effect, which is about how light scatters. He won the Nobel Prize in Physics in 1930, the first Asian to win a Nobel in science. National Science Day on 28 February marks his discovery.",
+      "India also built its own computers. PARAM 8000, made in 1991 by the Centre for Development of Advanced Computing (C-DAC) in Pune, is called India's first supercomputer.",
+      "For revision, link each mission to its year and its target, such as Mars, the Moon or the Sun, and each scientist to their field. Remember that ISRO is for space, while Bhabha's work at Trombay is about nuclear science; exams often mix the two in the options."
+    ],
+    "hi": [
+      "भारत में विज्ञान और प्रौद्योगिकी के प्रश्न आमतौर पर अंतरिक्ष मिशन, परमाणु विज्ञान और प्रसिद्ध वैज्ञानिकों के बारे में होते हैं। यह पेज उन तथ्यों पर है जो नहीं बदलेंगे; नए प्रक्षेपण करंट अफेयर्स हैं, इसलिए उनके लिए समाचार देखें।",
+      "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) अगस्त 1969 में बना। इससे पहले 1962 में भारतीय राष्ट्रीय अंतरिक्ष अनुसंधान समिति (INCOSPAR) बनी थी। डॉ. विक्रम साराभाई को भारतीय अंतरिक्ष कार्यक्रम का संस्थापक जनक कहा जाता है। कार्यक्रम को दिशा देने और चलाने के लिए जून 1972 में अंतरिक्ष आयोग और अंतरिक्ष विभाग बने। भारत का मुख्य प्रक्षेपण स्थल आंध्र प्रदेश के श्रीहरिकोटा में सतीश धवन अंतरिक्ष केंद्र है।",
+      "भारत का पहला उपग्रह, आर्यभट, 19 अप्रैल 1975 को एक सोवियत रॉकेट से छोड़ा गया। ध्रुवीय उपग्रह प्रक्षेपण यान (PSLV), जो पहली बार 1993 में छोड़ा गया, ISRO का सबसे ज़्यादा इस्तेमाल होने वाला रॉकेट बना। राकेश शर्मा 3 अप्रैल 1984 को सोवियत सोयुज़ T-11 से अंतरिक्ष जाने वाले पहले भारतीय बने।",
+      "मंगलयान (मार्स ऑर्बिटर मिशन) 5 नवंबर 2013 को PSLV-C25 से छोड़ा गया और 24 सितंबर 2014 को मंगल की कक्षा में पहुँचा। भारत पहले ही प्रयास में मंगल की कक्षा में पहुँचने वाला पहला देश बना, और मंगल तक पहुँचने वाला एशिया का पहला देश। चंद्रयान-3 ने 23 अगस्त 2023 को चंद्रमा के दक्षिणी ध्रुव के पास सॉफ्ट लैंडिंग की, जिससे भारत उस क्षेत्र के पास उतरने वाला पहला देश बना, और अब यह तिथि राष्ट्रीय अंतरिक्ष दिवस है। आदित्य-L1, जो 2 सितंबर 2023 को PSLV-C57 से छोड़ा गया, सूर्य का अध्ययन करने वाला भारत का पहला अंतरिक्ष आधारित मिशन है। यह पृथ्वी से लगभग 1.5 मिलियन km दूर L1 बिंदु से सूर्य को देखता है।",
+      "डॉ. होमी जे. भाभा को भारत के परमाणु कार्यक्रम का जनक कहा जाता है। एशिया का पहला अनुसंधान रिएक्टर, अप्सरा, अगस्त 1956 में ट्रॉम्बे में शुरू हुआ। भारत का पहला परमाणु परीक्षण 18 मई 1974 को राजस्थान के पोखरण में हुआ। मई 1998 में पोखरण में हुए परीक्षणों को 11 मई, राष्ट्रीय प्रौद्योगिकी दिवस, पर याद किया जाता है।",
+      "सी. वी. रमन ने रमन प्रभाव की खोज की, जो प्रकाश के बिखरने से जुड़ा है। उन्हें 1930 में भौतिकी का नोबेल पुरस्कार मिला, और वे विज्ञान में नोबेल पाने वाले पहले एशियाई थे। 28 फ़रवरी को राष्ट्रीय विज्ञान दिवस उनकी खोज की याद में है।",
+      "भारत ने अपने कंप्यूटर भी बनाए। पुणे के प्रगत संगणन विकास केंद्र (C-DAC) द्वारा 1991 में बने PARAM 8000 को भारत का पहला सुपरकंप्यूटर कहा जाता है।",
+      "दोहराने के लिए हर मिशन को उसके वर्ष और लक्ष्य, जैसे मंगल, चंद्रमा या सूर्य, से जोड़ें, और हर वैज्ञानिक को उसके क्षेत्र से। याद रखें कि ISRO अंतरिक्ष से जुड़ा है, जबकि ट्रॉम्बे में भाभा का काम परमाणु विज्ञान से; परीक्षा के विकल्पों में अक्सर दोनों को मिला दिया जाता है।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "ISRO: formed August 1969; Vikram Sarabhai, founding father of the space programme",
+      "Aryabhata, first Indian satellite: 19 April 1975",
+      "Rakesh Sharma, first Indian in space: 3 April 1984",
+      "Mars Orbiter Mission: launched 5 November 2013, reached Mars orbit 24 September 2014",
+      "Chandrayaan-3: landed near the Moon's south pole on 23 August 2023 (National Space Day)",
+      "Aditya-L1: India's first space mission to study the Sun",
+      "Homi J. Bhabha: father of the nuclear programme; first nuclear test at Pokhran, 18 May 1974",
+      "C. V. Raman: Nobel Prize in Physics 1930; National Technology Day 11 May"
+    ],
+    "hi": [
+      "ISRO: अगस्त 1969 में बना; विक्रम साराभाई, अंतरिक्ष कार्यक्रम के संस्थापक जनक",
+      "आर्यभट, पहला भारतीय उपग्रह: 19 अप्रैल 1975",
+      "राकेश शर्मा, अंतरिक्ष जाने वाले पहले भारतीय: 3 अप्रैल 1984",
+      "मंगलयान: 5 नवंबर 2013 को छोड़ा, 24 सितंबर 2014 को मंगल की कक्षा में",
+      "चंद्रयान-3: 23 अगस्त 2023 को चंद्रमा के दक्षिणी ध्रुव के पास उतरा (राष्ट्रीय अंतरिक्ष दिवस)",
+      "आदित्य-L1: सूर्य का अध्ययन करने वाला भारत का पहला अंतरिक्ष मिशन",
+      "होमी जे. भाभा: परमाणु कार्यक्रम के जनक; पहला परमाणु परीक्षण पोखरण में, 18 मई 1974",
+      "सी. वी. रमन: भौतिकी नोबेल 1930; राष्ट्रीय प्रौद्योगिकी दिवस 11 मई"
+    ]
+  },
+  "questions": [
+    {
+      "id": "ga-sci-01",
+      "q": { "en": "In which year was ISRO formed?", "hi": "ISRO किस वर्ष बना?" },
+      "options": { "en": ["1962", "1969", "1972", "1975"], "hi": ["1962", "1969", "1972", "1975"] },
+      "answer": 1,
+      "explain": { "en": "ISRO was formed in August 1969. INCOSPAR came before it in 1962, and the Department of Space was set up in 1972.", "hi": "ISRO अगस्त 1969 में बना। इससे पहले 1962 में INCOSPAR बनी, और अंतरिक्ष विभाग 1972 में बना।" },
+      "checkedBy": "hand",
+      "checkNote": "ISRO, Genesis (isro.gov.in/genesis.html, read 17 Dec 2026): INCOSPAR set up in 1962; ISRO formed in August 1969; Department of Space constituted in June 1972."
+    },
+    {
+      "id": "ga-sci-02",
+      "q": { "en": "Who is called the founding father of the Indian space programme?", "hi": "भारतीय अंतरिक्ष कार्यक्रम का संस्थापक जनक किसे कहा जाता है?" },
+      "options": { "en": ["Homi J. Bhabha", "Vikram Sarabhai", "A. P. J. Abdul Kalam", "Satish Dhawan"], "hi": ["होमी जे. भाभा", "विक्रम साराभाई", "ए. पी. जे. अब्दुल कलाम", "सतीश धवन"] },
+      "answer": 1,
+      "explain": { "en": "Dr. Vikram Sarabhai is widely called the founding father of the Indian space programme. Homi J. Bhabha led the nuclear programme.", "hi": "डॉ. विक्रम साराभाई को भारतीय अंतरिक्ष कार्यक्रम का संस्थापक जनक कहा जाता है। होमी जे. भाभा ने परमाणु कार्यक्रम का नेतृत्व किया।" },
+      "checkedBy": "hand",
+      "checkNote": "ISRO, Genesis (isro.gov.in/genesis.html, read 17 Dec 2026): 'Dr.Vikram Sarabhai, the founding father of Indian space programme'."
+    },
+    {
+      "id": "ga-sci-03",
+      "q": { "en": "In which year was India's first satellite, Aryabhata, launched?", "hi": "भारत का पहला उपग्रह, आर्यभट, किस वर्ष छोड़ा गया?" },
+      "options": { "en": ["1969", "1975", "1980", "1984"], "hi": ["1969", "1975", "1980", "1984"] },
+      "answer": 1,
+      "explain": { "en": "Aryabhata was launched on 19 April 1975 on a Soviet Kosmos-3M rocket.", "hi": "आर्यभट 19 अप्रैल 1975 को सोवियत कॉसमॉस-3M रॉकेट से छोड़ा गया।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Aryabhata (satellite) (en.wikipedia.org/wiki/Aryabhata_(satellite), read 17 Dec 2026): India's first satellite, launched on 19 April 1975 on a Kosmos-3M rocket."
+    },
+    {
+      "id": "ga-sci-04",
+      "q": { "en": "Who is known as the father of India's nuclear programme?", "hi": "भारत के परमाणु कार्यक्रम का जनक किसे कहा जाता है?" },
+      "options": { "en": ["Homi J. Bhabha", "C. V. Raman", "Meghnad Saha", "Jagadish Chandra Bose"], "hi": ["होमी जे. भाभा", "सी. वी. रमन", "मेघनाद साहा", "जगदीश चंद्र बोस"] },
+      "answer": 0,
+      "explain": { "en": "Homi J. Bhabha founded India's nuclear programme. Under him, APSARA, Asia's first research reactor, started at Trombay in 1956.", "hi": "होमी जे. भाभा ने भारत के परमाणु कार्यक्रम की नींव रखी। उनके समय में एशिया का पहला अनुसंधान रिएक्टर, अप्सरा, 1956 में ट्रॉम्बे में शुरू हुआ।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Homi J. Bhabha (en.wikipedia.org/wiki/Homi_J._Bhabha, read 17 Dec 2026): known as the father of the Indian nuclear programme; APSARA research reactor became operational in August 1956."
+    },
+    {
+      "id": "ga-sci-05",
+      "q": { "en": "Where did India conduct its first nuclear test on 18 May 1974?", "hi": "भारत ने 18 मई 1974 को अपना पहला परमाणु परीक्षण कहाँ किया?" },
+      "options": { "en": ["Sriharikota", "Pokhran", "Thumba", "Kalpakkam"], "hi": ["श्रीहरिकोटा", "पोखरण", "थुम्बा", "कलपक्कम"] },
+      "answer": 1,
+      "explain": { "en": "The first test, code-named Smiling Buddha, was held at Pokhran in Rajasthan on 18 May 1974.", "hi": "पहला परीक्षण, जिसका कोड नाम स्माइलिंग बुद्धा था, 18 मई 1974 को राजस्थान के पोखरण में हुआ।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Smiling Buddha (en.wikipedia.org/wiki/Smiling_Buddha, read 17 Dec 2026): India's first nuclear test, conducted on 18 May 1974 at the Pokhran Test Range in Rajasthan."
+    },
+    {
+      "id": "ga-sci-06",
+      "q": { "en": "National Technology Day on 11 May remembers:", "hi": "11 मई को राष्ट्रीय प्रौद्योगिकी दिवस किसकी याद में है?" },
+      "options": { "en": ["the launch of Aryabhata", "the Pokhran nuclear tests of 1998", "the founding of ISRO", "the Chandrayaan-3 landing"], "hi": ["आर्यभट का प्रक्षेपण", "1998 के पोखरण परमाणु परीक्षण", "ISRO की स्थापना", "चंद्रयान-3 की लैंडिंग"] },
+      "answer": 1,
+      "explain": { "en": "National Technology Day marks the successful nuclear tests at Pokhran in May 1998. The Chandrayaan-3 landing is marked on 23 August as National Space Day.", "hi": "राष्ट्रीय प्रौद्योगिकी दिवस मई 1998 में पोखरण में हुए सफल परमाणु परीक्षणों की याद में है। चंद्रयान-3 की लैंडिंग 23 अगस्त को राष्ट्रीय अंतरिक्ष दिवस के रूप में मनाई जाती है।" },
+      "checkedBy": "hand",
+      "checkNote": "PIB, National Technology Day release (pib.gov.in/PressReleasePage.aspx?PRID=2259658, read 17 Dec 2026): observed on 11 May to commemorate the Pokhran nuclear tests of 1998."
+    },
+    {
+      "id": "ga-sci-07",
+      "q": { "en": "In which year did C. V. Raman receive the Nobel Prize in Physics?", "hi": "सी. वी. रमन को भौतिकी का नोबेल पुरस्कार किस वर्ष मिला?" },
+      "options": { "en": ["1913", "1930", "1950", "1968"], "hi": ["1913", "1930", "1950", "1968"] },
+      "answer": 1,
+      "explain": { "en": "C. V. Raman won the Nobel Prize in Physics in 1930 for the Raman Effect. 1913 is the year Rabindranath Tagore won the Nobel Prize in Literature.", "hi": "सी. वी. रमन को रमन प्रभाव के लिए 1930 में भौतिकी का नोबेल पुरस्कार मिला। 1913 में रवींद्रनाथ टैगोर को साहित्य का नोबेल मिला था।" },
+      "checkedBy": "hand",
+      "checkNote": "PIB background note on National Science Day 2024 (static.pib.gov.in/WriteReadData/specificdocs/documents/2024/feb/doc2024228314801.pdf, read 17 Dec 2026): Raman was awarded the Nobel Prize in Physics in 1930 for the Raman Effect."
+    },
+    {
+      "id": "ga-sci-08",
+      "q": { "en": "Who was the first Indian to travel into space?", "hi": "अंतरिक्ष जाने वाले पहले भारतीय कौन थे?" },
+      "options": { "en": ["Rakesh Sharma", "Kalpana Chawla", "Vikram Sarabhai", "Satish Dhawan"], "hi": ["राकेश शर्मा", "कल्पना चावला", "विक्रम साराभाई", "सतीश धवन"] },
+      "answer": 0,
+      "explain": { "en": "Rakesh Sharma flew to space on 3 April 1984 aboard the Soviet Soyuz T-11.", "hi": "राकेश शर्मा 3 अप्रैल 1984 को सोवियत सोयुज़ T-11 से अंतरिक्ष गए।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Rakesh Sharma (en.wikipedia.org/wiki/Rakesh_Sharma, read 17 Dec 2026): first Indian citizen in space, flew aboard Soyuz T-11 launched on 3 April 1984 from Baikonur."
+    },
+    {
+      "id": "ga-sci-09",
+      "q": { "en": "Which rocket launched India's Mars Orbiter Mission in 2013?", "hi": "2013 में भारत का मंगलयान किस रॉकेट से छोड़ा गया?" },
+      "options": { "en": ["SLV", "ASLV", "PSLV", "GSLV"], "hi": ["SLV", "ASLV", "PSLV", "GSLV"] },
+      "answer": 2,
+      "explain": { "en": "The Mars Orbiter Mission was launched on 5 November 2013 by PSLV-C25 from Sriharikota.", "hi": "मंगलयान 5 नवंबर 2013 को श्रीहरिकोटा से PSLV-C25 द्वारा छोड़ा गया।" },
+      "checkedBy": "hand",
+      "checkNote": "ISRO, PSLV-C25 / Mars Orbiter Mission (isro.gov.in/mission_PSLV_C25.html, read 17 Dec 2026): PSLV-C25 launched the Mars Orbiter Mission spacecraft on 5 November 2013 from SDSC SHAR, Sriharikota."
+    },
+    {
+      "id": "ga-sci-10",
+      "q": { "en": "In 2014 India became the first country to reach the orbit of which planet on its first attempt?", "hi": "2014 में भारत पहले ही प्रयास में किस ग्रह की कक्षा में पहुँचने वाला पहला देश बना?" },
+      "options": { "en": ["Venus", "Mars", "Jupiter", "Mercury"], "hi": ["शुक्र", "मंगल", "बृहस्पति", "बुध"] },
+      "answer": 1,
+      "explain": { "en": "The Mars Orbiter Mission entered Mars orbit on 24 September 2014. India was the first nation to do this on its first attempt and the first in Asia to reach Mars.", "hi": "मंगलयान 24 सितंबर 2014 को मंगल की कक्षा में पहुँचा। भारत पहले ही प्रयास में ऐसा करने वाला पहला देश और मंगल तक पहुँचने वाला एशिया का पहला देश बना।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Mars Orbiter Mission (en.wikipedia.org/wiki/Mars_Orbiter_Mission, read 17 Dec 2026): entered Mars orbit on 24 September 2014; India became the first Asian nation to reach Mars orbit and the first nation to do so on its first attempt."
+    },
+    {
+      "id": "ga-sci-11",
+      "q": { "en": "Chandrayaan-3 made a soft landing near which part of the Moon?", "hi": "चंद्रयान-3 ने चंद्रमा के किस भाग के पास सॉफ्ट लैंडिंग की?" },
+      "options": { "en": ["The north pole", "The south pole", "The equator", "The far side's centre"], "hi": ["उत्तरी ध्रुव", "दक्षिणी ध्रुव", "भूमध्य रेखा", "पिछले भाग का केंद्र"] },
+      "answer": 1,
+      "explain": { "en": "Chandrayaan-3 landed near the lunar south pole on 23 August 2023, making India the first country to land near that region.", "hi": "चंद्रयान-3 23 अगस्त 2023 को चंद्रमा के दक्षिणी ध्रुव के पास उतरा, और भारत उस क्षेत्र के पास उतरने वाला पहला देश बना।" },
+      "checkedBy": "hand",
+      "checkNote": "PIB background note on Chandrayaan-3 (static.pib.gov.in/WriteReadData/specificdocs/documents/2023/aug/doc2023825244301.pdf, read 17 Dec 2026): soft landing near the lunar south pole on 23 August 2023; first country to land near the south pole."
+    },
+    {
+      "id": "ga-sci-12",
+      "q": { "en": "On which date is National Space Day observed in India?", "hi": "भारत में राष्ट्रीय अंतरिक्ष दिवस किस तिथि को मनाया जाता है?" },
+      "options": { "en": ["23 August", "15 August", "11 May", "28 February"], "hi": ["23 अगस्त", "15 अगस्त", "11 मई", "28 फ़रवरी"] },
+      "answer": 0,
+      "explain": { "en": "National Space Day is on 23 August, the day Chandrayaan-3 landed on the Moon in 2023. 11 May is National Technology Day and 28 February is National Science Day.", "hi": "राष्ट्रीय अंतरिक्ष दिवस 23 अगस्त को है, जिस दिन 2023 में चंद्रयान-3 चंद्रमा पर उतरा। 11 मई राष्ट्रीय प्रौद्योगिकी दिवस और 28 फ़रवरी राष्ट्रीय विज्ञान दिवस है।" },
+      "checkedBy": "hand",
+      "checkNote": "ISRO, National Space Day 2024 page (isro.gov.in/NSPD2024/, read 17 Dec 2026): 23 August declared National Space Day to mark the Chandrayaan-3 landing of 2023."
+    },
+    {
+      "id": "ga-sci-13",
+      "q": { "en": "What does the Aditya-L1 mission study?", "hi": "आदित्य-L1 मिशन किसका अध्ययन करता है?" },
+      "options": { "en": ["The Moon", "Mars", "The Sun", "Venus"], "hi": ["चंद्रमा", "मंगल", "सूर्य", "शुक्र"] },
+      "answer": 2,
+      "explain": { "en": "Aditya-L1 is India's first space-based mission to study the Sun. It observes from the L1 point, about 1.5 million km from Earth.", "hi": "आदित्य-L1 सूर्य का अध्ययन करने वाला भारत का पहला अंतरिक्ष आधारित मिशन है। यह पृथ्वी से लगभग 1.5 मिलियन km दूर L1 बिंदु से देखता है।" },
+      "checkedBy": "hand",
+      "checkNote": "ISRO, Aditya-L1 (isro.gov.in/Aditya_L1.html, read 17 Dec 2026): 'the first space based Indian mission to study the Sun', placed around the L1 point about 1.5 million km from Earth; launched 2 September 2023 by PSLV-C57."
+    },
+    {
+      "id": "ga-sci-14",
+      "q": { "en": "What is the full form of PSLV?", "hi": "PSLV का पूरा रूप क्या है?" },
+      "options": { "en": ["Polar Satellite Launch Vehicle", "Primary Space Launch Vehicle", "Polar Space Landing Vehicle", "Public Satellite Launch Vehicle"], "hi": ["Polar Satellite Launch Vehicle", "Primary Space Launch Vehicle", "Polar Space Landing Vehicle", "Public Satellite Launch Vehicle"] },
+      "answer": 0,
+      "explain": { "en": "PSLV stands for Polar Satellite Launch Vehicle. It was first launched in 1993 and has carried many Indian missions.", "hi": "PSLV का पूरा रूप Polar Satellite Launch Vehicle यानी ध्रुवीय उपग्रह प्रक्षेपण यान है। यह पहली बार 1993 में छोड़ा गया और कई भारतीय मिशन ले गया।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Polar Satellite Launch Vehicle (en.wikipedia.org/wiki/Polar_Satellite_Launch_Vehicle, read 17 Dec 2026): Polar Satellite Launch Vehicle developed by ISRO; first launch 20 September 1993."
+    },
+    {
+      "id": "ga-sci-15",
+      "q": { "en": "Sriharikota, home of the Satish Dhawan Space Centre, is in which state?", "hi": "सतीश धवन अंतरिक्ष केंद्र का स्थान श्रीहरिकोटा किस राज्य में है?" },
+      "options": { "en": ["Tamil Nadu", "Andhra Pradesh", "Odisha", "Kerala"], "hi": ["तमिलनाडु", "आंध्र प्रदेश", "ओडिशा", "केरल"] },
+      "answer": 1,
+      "explain": { "en": "Sriharikota is an island on the coast of Andhra Pradesh. ISRO launches its rockets from the Satish Dhawan Space Centre there.", "hi": "श्रीहरिकोटा आंध्र प्रदेश के तट पर एक द्वीप है। ISRO वहाँ के सतीश धवन अंतरिक्ष केंद्र से रॉकेट छोड़ता है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Satish Dhawan Space Centre (en.wikipedia.org/wiki/Satish_Dhawan_Space_Centre, read 17 Dec 2026): ISRO's spaceport at Sriharikota in Tirupati district, Andhra Pradesh."
+    }
+  ]
+}
