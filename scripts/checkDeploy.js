@@ -53,7 +53,8 @@ for (const loc of locs) {
   sitemapPaths.add(path);
   if (!candidateFiles(path).some(exists)) fail(`Sitemap address has no page in dist: ${loc}`);
 }
-const notInSitemap = pages.filter((f) => !sitemapPaths.has(fileToPath(f)));
+// Pages marked noindex (such as "My mistakes") stay out of the sitemap on purpose.
+const notInSitemap = pages.filter((f) => !sitemapPaths.has(fileToPath(f)) && !read(f).includes('<meta name="robots" content="noindex">'));
 if (notInSitemap.length) warnings.push(`${notInSitemap.length} page(s) not in the sitemap, e.g. ${notInSitemap.slice(0, 3).join(', ')}`);
 
 // 5. Canonical, internal links and inline code, page by page.

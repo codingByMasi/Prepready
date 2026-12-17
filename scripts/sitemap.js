@@ -3,7 +3,7 @@ const esc = (s) => s.replace(/&/g, '&amp;');
 
 export function buildSitemap(ssr, today) {
   const { config } = ssr;
-  const urls = ssr.allRoutes().map((r) => {
+  const urls = ssr.allRoutes().filter((r) => !ssr.isNoindex(r)).map((r) => {
     const alts = ssr.langsFor(r).map((l) => `    <xhtml:link rel="alternate" hreflang="${ssr.hreflang(r, l)}" href="${esc(config.siteUrl + ssr.pathFor({ ...r, lang: l }))}"/>`);
     return ['  <url>', `    <loc>${esc(config.siteUrl + ssr.pathFor(r))}</loc>`, `    <lastmod>${today}</lastmod>`, ...alts, '  </url>'].join('\n');
   });

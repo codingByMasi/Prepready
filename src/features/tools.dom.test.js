@@ -70,6 +70,10 @@ describe('tool pages in a browser', () => {
     const saved = JSON.parse(localStorage.getItem('readyprep.mocks.v1'))['in/ssc-gd/1/hindi'];
     expect(saved.max).toBe(160);
     expect(saved.last).toBeGreaterThanOrEqual(2 - 0.25);
+    // Only the wrong answer goes to "My mistakes"; the right one and the blank ones do not.
+    const second = data.mock.sections[0].questions[1];
+    const mistakes = JSON.parse(localStorage.getItem('readyprep.mistakes.v1') || '[]').map((e) => e.id);
+    expect(mistakes).toEqual(second.answer === 0 ? [] : [second.id]);
     act(() => root.unmount());
   });
 

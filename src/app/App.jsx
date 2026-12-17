@@ -20,12 +20,13 @@ import { ScienceIndex } from '../pages/ScienceIndex.jsx';
 import { SciencePage } from '../pages/SciencePage.jsx';
 import { NotesIndex } from '../pages/NotesIndex.jsx';
 import { NotesPage } from '../pages/NotesPage.jsx';
+import { MistakesPage } from '../pages/MistakesPage.jsx';
 
 const pages = {
   world: WorldHome, country: CountryHome, exam: ExamPage, practiceIndex: PracticeIndex, set: SetPage, info: InfoPage,
   daily: DailyPage, marks: MarksPage, typing: TypingPage, mock: MockPage, dates: DatesPage, eligibility: EligibilityPage,
   gdPhysical: PhysicalPage, scienceIndex: ScienceIndex, scienceTopic: SciencePage,
-  notesIndex: NotesIndex, notesTopic: NotesPage,
+  notesIndex: NotesIndex, notesTopic: NotesPage, mistakes: MistakesPage,
 };
 
 export function App({ route, data }) {
@@ -36,7 +37,7 @@ export function App({ route, data }) {
   // Info pages are shared by all countries, so their logo goes to the world home.
   const homeHref = route.country ? `/${route.country}/${lang}/` : '/';
   return (
-    <Layout lang={lang} t={t} homeHref={homeHref} switchHref={other ? pathFor(other) : null}>
+    <Layout lang={lang} t={t} homeHref={homeHref} switchHref={other ? pathFor(other) : null} mistakesHref={route.country ? pathFor({ kind: 'mistakes', country: route.country, lang }) : null}>
       <Page route={route} data={data} t={t} />
     </Layout>
   );

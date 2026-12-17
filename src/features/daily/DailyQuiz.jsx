@@ -6,6 +6,7 @@ import { localDay } from '../../shared/lib/timeText.js';
 import { pickDaily } from './pickDaily.js';
 import { readDaily, saveDaily, streak } from './dailyStore.js';
 import { DailyResult } from './DailyResult.jsx';
+import { noteAnswer } from '../mistakes/mistakesStore.js';
 
 export function DailyQuiz({ pool, country, lang, t }) {
   const [day, setDay] = useState(null);
@@ -29,7 +30,11 @@ export function DailyQuiz({ pool, country, lang, t }) {
   }, [score.done]); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!day) return <p className="muted" id="daily-loading">{t('dailyLoading')}</p>;
-  const choose = (id, i) => setChosen((c) => (c[id] === undefined ? { ...c, [id]: i } : c));
+  const choose = (id, i) => {
+    if (chosen[id] !== undefined) return;
+    noteAnswer(questions.find((q) => q.id === id), i);
+    setChosen((c) => (c[id] === undefined ? { ...c, [id]: i } : c));
+  };
   return (
     <>
       {record?.before && !score.done && <p className="notice">{t('dailyAlreadyDone', { best: record.best, n: questions.length })}</p>}

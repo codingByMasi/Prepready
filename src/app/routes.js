@@ -23,11 +23,15 @@ export function pathFor(r) {
     case 'scienceTopic': return `/${r.country}/${r.lang}/science/${r.topic}/`;
     case 'notesIndex': return `/${r.country}/${r.lang}/notes/`;
     case 'notesTopic': return `/${r.country}/${r.lang}/notes/${r.topic}/`;
+    case 'mistakes': return `/${r.country}/${r.lang}/mistakes/`;
     case 'mock': return `/${r.country}/${r.lang}/${r.exam}/mock-test-${r.mock}/`;
     case 'info': return `/${r.lang}/${r.page}/`;
     default: return '/404';
   }
 }
+
+// Private pages (built from this browser's own data) that search engines should not list.
+export const isNoindex = (r) => r.kind === 'notFound' || r.kind === 'mistakes';
 
 // Languages this page exists in.
 export function langsFor(r) {

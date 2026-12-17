@@ -4,6 +4,7 @@ import { QuestionCard } from './QuestionCard.jsx';
 import { ResultCard } from './ResultCard.jsx';
 import { scoreSet } from './scoreSet.js';
 import { saveAttempt } from './progressStore.js';
+import { noteAnswer } from '../mistakes/mistakesStore.js';
 
 export function PracticeSet({ set, country, lang, t }) {
   const [chosen, setChosen] = useState({});
@@ -17,7 +18,11 @@ export function PracticeSet({ set, country, lang, t }) {
     document.getElementById('result')?.focus({ preventScroll: true });
   }, [score.done]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const choose = (id, i) => setChosen((c) => (c[id] === undefined ? { ...c, [id]: i } : c));
+  const choose = (id, i) => {
+    if (chosen[id] !== undefined) return;
+    noteAnswer(set.questions.find((q) => q.id === id), i);
+    setChosen((c) => (c[id] === undefined ? { ...c, [id]: i } : c));
+  };
   const retry = () => {
     setChosen({});
     setBest(null);

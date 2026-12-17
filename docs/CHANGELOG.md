@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.18.0 (not released)
+- New "My mistakes" page in English and Hindi at /<country>/<lang>/mistakes/. Every question answered wrong in a practice set, a science or notes quiz, the daily quiz or a mock test is listed with its right answer, its solution and a link to where it came from. "Got it, remove" takes a question off the list. "Retry my mistakes" runs the newest 20 as a quiz: a right answer takes the question off, a wrong one keeps it. Mock questions left blank are not counted as mistakes.
+- Only question ids and a time are saved, in this browser (localStorage key readyprep.mistakes.v1), newest first, at most 200 (the oldest drop off). No account. A question changed or removed from the site since it was saved quietly leaves the list.
+- The page fetches the question text from a new file per language, /data/<country>/<lang>/questions.json, written at build time, so no other page gets heavier. The Hindi file is about 780 KB, about 120 KB compressed. The build stops if two questions ever share an id.
+- The page is noindex, has no ad slot and is not in the sitemap. The deploy check no longer warns about noindex pages missing from the sitemap. The 404 page keeps its noindex and still has no canonical address.
+- Linked from the "Your progress" box on the country home (with the count) and from the footer of every country page. The privacy page now says the mistakes list is saved on the device too.
+
 ## 0.17.0 (not released)
 - Computer basics for RRB NTPC: a new general awareness notes page in English and Hindi at /<country>/<lang>/notes/computer-basics/ (CPU, RAM and ROM, bits and bytes, binary and hexadecimal, input and output devices, operating systems and Office files, the web, email and Windows shortcuts). It has about 590 words of original notes, a quick facts box and a 15-question quiz with explanations, all checked by hand against named Wikipedia pages (each question has a note naming the page and the line read).
 - New practice set "Computer basics set 1" (15 questions): 7 number questions proven by a check that works them out (binary, hexadecimal, bytes), and 8 checked by hand. The notes page links the set and the set page links back.
