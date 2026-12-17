@@ -1,0 +1,590 @@
+{
+  "slug": "bihar-gk-set-1",
+  "subject": "awareness",
+  "topic": "bihar-gk",
+  "level": "easy",
+  "region": "bihar",
+  "exams": [
+    "bihar-police-constable",
+    "bihar-police-si"
+  ],
+  "title": {
+    "en": "Bihar GK set 1: history and heritage",
+    "hi": "बिहार GK सेट 1: इतिहास और विरासत"
+  },
+  "topicName": {
+    "en": "Bihar general knowledge",
+    "hi": "बिहार सामान्य ज्ञान"
+  },
+  "intro": {
+    "en": [
+      "Questions on the history of Bihar, for the general knowledge part of the Bihar Police Constable and Bihar Police SI exams: Buddhist and Jain places, Nalanda and Vikramashila, Sher Shah Suri, 1857, the freedom struggle and the making of the state. Each answer was checked against the page named in its note: the Government of Bihar portal or the Government of India's Know India site."
+    ],
+    "hi": [
+      "बिहार पुलिस सिपाही और बिहार पुलिस SI परीक्षा के सामान्य ज्ञान भाग के लिए बिहार के इतिहास पर प्रश्न: बौद्ध और जैन स्थल, नालंदा और विक्रमशिला, शेरशाह सूरी, 1857, स्वतंत्रता संग्राम और राज्य का बनना। हर उत्तर उसके नोट में लिखे पेज से जाँचा गया है: बिहार सरकार का पोर्टल या भारत सरकार की Know India वेबसाइट।"
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "questions": [
+    {
+      "id": "bhgk1-01",
+      "q": {
+        "en": "What does the name 'Bihar' come from?",
+        "hi": "'बिहार' नाम किस शब्द से बना है?"
+      },
+      "options": {
+        "en": [
+          "Vihara, a resting place of Buddhist monks",
+          "Vaishali, an ancient city",
+          "Videha, an ancient kingdom",
+          "Vajji, an ancient republic"
+        ],
+        "hi": [
+          "विहार, बौद्ध भिक्षुओं का निवास स्थान",
+          "वैशाली, एक प्राचीन नगर",
+          "विदेह, एक प्राचीन राज्य",
+          "वज्जि, एक प्राचीन गणराज्य"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The name Bihar comes from 'vihara', the word for a place where Buddhist monks stayed.",
+        "hi": "बिहार नाम 'विहार' शब्द से बना है, जिसका अर्थ है बौद्ध भिक्षुओं के ठहरने की जगह।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, About Bihar (betastate.bihar.gov.in/AboutUs, read 18 Dec 2026): 'The word 'Bihar' comes from the word 'Viharas,''"
+    },
+    {
+      "id": "bhgk1-02",
+      "q": {
+        "en": "On which date was Bihar made a separate province?",
+        "hi": "बिहार को अलग प्रांत किस तारीख़ को बनाया गया?"
+      },
+      "options": {
+        "en": [
+          "15 August 1947",
+          "26 January 1950",
+          "22 March 1912",
+          "1 November 1956"
+        ],
+        "hi": [
+          "15 अगस्त 1947",
+          "26 जनवरी 1950",
+          "22 मार्च 1912",
+          "1 नवंबर 1956"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Bihar became a separate province on 22 March 1912, with Patna as its capital.",
+        "hi": "बिहार 22 मार्च 1912 को अलग प्रांत बना और पटना इसकी राजधानी बनी।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, About Bihar (betastate.bihar.gov.in/AboutUs, read 18 Dec 2026): 'Bihar was constituted as a separate province on March 22nd, 1912.'"
+    },
+    {
+      "id": "bhgk1-03",
+      "q": {
+        "en": "Where was Mahavira, the 24th Jain Tirthankara, born?",
+        "hi": "24वें जैन तीर्थंकर महावीर का जन्म कहाँ हुआ था?"
+      },
+      "options": {
+        "en": [
+          "Pawapuri",
+          "Vaishali",
+          "Rajgir",
+          "Bodh Gaya"
+        ],
+        "hi": [
+          "पावापुरी",
+          "वैशाली",
+          "राजगीर",
+          "बोधगया"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Mahavira was born in Vaishali around the sixth century BC. He attained nirvana at Pawapuri.",
+        "hi": "महावीर का जन्म लगभग छठी शताब्दी ईसा पूर्व में वैशाली में हुआ था। उन्हें पावापुरी में निर्वाण मिला।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, About Bihar (betastate.bihar.gov.in/AboutUs, read 18 Dec 2026): 'was born in Vaishali around sixth century B.C.'"
+    },
+    {
+      "id": "bhgk1-04",
+      "q": {
+        "en": "At which place in Bihar did Mahavira attain nirvana?",
+        "hi": "महावीर को बिहार के किस स्थान पर निर्वाण प्राप्त हुआ?"
+      },
+      "options": {
+        "en": [
+          "Vaishali",
+          "Kesaria",
+          "Bodh Gaya",
+          "Pawapuri"
+        ],
+        "hi": [
+          "वैशाली",
+          "केसरिया",
+          "बोधगया",
+          "पावापुरी"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Mahavira attained nirvana at Pawapuri. Bodh Gaya is where the Buddha attained enlightenment.",
+        "hi": "महावीर को पावापुरी में निर्वाण मिला। बोधगया वह जगह है जहाँ बुद्ध को ज्ञान प्राप्त हुआ।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, About Bihar (betastate.bihar.gov.in/AboutUs, read 18 Dec 2026): 'Mahavir achieved nirvana in Pawapuri'"
+    },
+    {
+      "id": "bhgk1-05",
+      "q": {
+        "en": "During whose reign was the famous Nalanda University founded?",
+        "hi": "प्रसिद्ध नालंदा विश्वविद्यालय की स्थापना किसके शासनकाल में हुई?"
+      },
+      "options": {
+        "en": [
+          "Ashoka",
+          "Chandragupta Maurya",
+          "Kumaragupta",
+          "Sher Shah Suri"
+        ],
+        "hi": [
+          "अशोक",
+          "चंद्रगुप्त मौर्य",
+          "कुमारगुप्त",
+          "शेरशाह सूरी"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Nalanda University was founded in the reign of the Gupta ruler Kumaragupta (AD 415 to 455).",
+        "hi": "नालंदा विश्वविद्यालय की स्थापना गुप्त शासक कुमारगुप्त (ई. 415 से 455) के शासनकाल में हुई।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, About Bihar (betastate.bihar.gov.in/AboutUs, read 18 Dec 2026): 'The reign of Kumaragupta (A.D. 415-455) saw the foundation of the famed Nalanda University.'"
+    },
+    {
+      "id": "bhgk1-06",
+      "q": {
+        "en": "Which Pala king founded the Vikramashila monastery?",
+        "hi": "विक्रमशिला महाविहार की स्थापना किस पाल राजा ने की?"
+      },
+      "options": {
+        "en": [
+          "Dharmapala",
+          "Gopala",
+          "Devapala",
+          "Mahipala"
+        ],
+        "hi": [
+          "धर्मपाल",
+          "गोपाल",
+          "देवपाल",
+          "महिपाल"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Dharmapala (770 to 810 AD) of the Pala dynasty founded the Vikramashila monastery in present-day Bhagalpur district.",
+        "hi": "पाल वंश के धर्मपाल (770 से 810 ई.) ने आज के भागलपुर ज़िले में विक्रमशिला महाविहार की स्थापना की।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, About Bihar (betastate.bihar.gov.in/AboutUs, read 18 Dec 2026): 'Dharmapala (770-810 A.D.) founded the Vikaramasila monastery,'"
+    },
+    {
+      "id": "bhgk1-07",
+      "q": {
+        "en": "The tomb of Sher Shah Suri is at which place in Bihar?",
+        "hi": "शेरशाह सूरी का मकबरा बिहार के किस स्थान पर है?"
+      },
+      "options": {
+        "en": [
+          "Patna",
+          "Munger",
+          "Buxar",
+          "Sasaram"
+        ],
+        "hi": [
+          "पटना",
+          "मुंगेर",
+          "बक्सर",
+          "सासाराम"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Sher Shah Suri's tomb is at Sasaram in Rohtas district.",
+        "hi": "शेरशाह सूरी का मकबरा रोहतास ज़िले के सासाराम में है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Know India (Government of India), Bihar page (knowindia.india.gov.in/states-uts/bihar.php, read 18 Dec 2026): 'Sasaram (tomb of Shershah Suri)'"
+    },
+    {
+      "id": "bhgk1-08",
+      "q": {
+        "en": "Which ruler, linked to Sasaram, built the historic Grand Trunk Road?",
+        "hi": "सासाराम से जुड़े किस शासक ने ऐतिहासिक ग्रैंड ट्रंक रोड बनवाई?"
+      },
+      "options": {
+        "en": [
+          "Akbar",
+          "Sher Shah Suri",
+          "Sikandar Lodi",
+          "Muhammad bin Tughluq"
+        ],
+        "hi": [
+          "अकबर",
+          "शेरशाह सूरी",
+          "सिकंदर लोदी",
+          "मुहम्मद बिन तुगलक"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Sher Shah Suri, who came from Sasaram, built the Grand Trunk Road and also brought in the rupee coin.",
+        "hi": "सासाराम के शेरशाह सूरी ने ग्रैंड ट्रंक रोड बनवाई और रुपया सिक्का भी चलाया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, About Bihar (betastate.bihar.gov.in/AboutUs, read 18 Dec 2026): 'also built the historic Grand Trunk Road.'"
+    },
+    {
+      "id": "bhgk1-09",
+      "q": {
+        "en": "In which year was Guru Gobind Singh born at Patna Sahib?",
+        "hi": "गुरु गोबिंद सिंह का जन्म पटना साहिब में किस वर्ष हुआ?"
+      },
+      "options": {
+        "en": [
+          "1666",
+          "1469",
+          "1699",
+          "1708"
+        ],
+        "hi": [
+          "1666",
+          "1469",
+          "1699",
+          "1708"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Guru Gobind Singh was born at Patna Sahib in 1666. Takhat Sri Patna Sahib stands there today.",
+        "hi": "गुरु गोबिंद सिंह का जन्म 1666 में पटना साहिब में हुआ। आज वहाँ तख़्त श्री पटना साहिब है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, About Bihar (betastate.bihar.gov.in/AboutUs, read 18 Dec 2026): 'Guru Gobind Singh Ji Maharaj, was born at Patna Sahib in 1666.'"
+    },
+    {
+      "id": "bhgk1-10",
+      "q": {
+        "en": "Pataliputra was renamed Azimabad in 1704 by whom?",
+        "hi": "1704 में पाटलिपुत्र का नाम अज़ीमाबाद किसने रखा?"
+      },
+      "options": {
+        "en": [
+          "Aurangzeb",
+          "Sher Shah Suri",
+          "Azim-us-Shan",
+          "Akbar"
+        ],
+        "hi": [
+          "औरंगज़ेब",
+          "शेरशाह सूरी",
+          "अज़ीम-उश-शान",
+          "अकबर"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Azim-us-Shan renamed Pataliputra as Azimabad in 1704.",
+        "hi": "अज़ीम-उश-शान ने 1704 में पाटलिपुत्र का नाम अज़ीमाबाद रखा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, About Bihar (betastate.bihar.gov.in/AboutUs, read 18 Dec 2026): 'He renamed Pataliputra as Azimabad in 1704.' (about Azim-us-Shan)"
+    },
+    {
+      "id": "bhgk1-11",
+      "q": {
+        "en": "In which year was the Battle of Buxar fought?",
+        "hi": "बक्सर का युद्ध किस वर्ष लड़ा गया?"
+      },
+      "options": {
+        "en": [
+          "1757",
+          "1764",
+          "1857",
+          "1772"
+        ],
+        "hi": [
+          "1757",
+          "1764",
+          "1857",
+          "1772"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Battle of Buxar was fought in 1764. After it the British gained effective control over Bihar. Plassey was in 1757.",
+        "hi": "बक्सर का युद्ध 1764 में लड़ा गया। इसके बाद बिहार पर अंग्रेज़ों का असली नियंत्रण हो गया। प्लासी का युद्ध 1757 में हुआ था।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, About Bihar (betastate.bihar.gov.in/AboutUs, read 18 Dec 2026): 'Battle of Buxar, which was fought on 21 October 1764,'"
+    },
+    {
+      "id": "bhgk1-12",
+      "q": {
+        "en": "Golghar in Patna, built in 1786, was built as what?",
+        "hi": "पटना का गोलघर, जो 1786 में बना, किस काम के लिए बनाया गया था?"
+      },
+      "options": {
+        "en": [
+          "A fort for soldiers",
+          "A temple",
+          "A library",
+          "A granary to store grain"
+        ],
+        "hi": [
+          "सैनिकों का किला",
+          "एक मंदिर",
+          "एक पुस्तकालय",
+          "अनाज रखने का भंडार"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Captain John Garstin built Golghar in 1786 as a huge granary, after the famine of 1783.",
+        "hi": "कैप्टन जॉन गार्स्टिन ने 1783 के अकाल के बाद 1786 में गोलघर को एक विशाल अन्न भंडार के रूप में बनवाया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, About Bihar (betastate.bihar.gov.in/AboutUs, read 18 Dec 2026): 'The huge granary was built by Captain John Garstin in the year 1786 A.D.'"
+    },
+    {
+      "id": "bhgk1-13",
+      "q": {
+        "en": "Who led the revolt of 1857 in Bihar from Jagdishpur?",
+        "hi": "1857 के विद्रोह में बिहार में जगदीशपुर से किसने नेतृत्व किया?"
+      },
+      "options": {
+        "en": [
+          "Tatya Tope",
+          "Mangal Pandey",
+          "Babu Kunwar Singh",
+          "Rani Lakshmibai"
+        ],
+        "hi": [
+          "तात्या टोपे",
+          "मंगल पांडे",
+          "बाबू कुंवर सिंह",
+          "रानी लक्ष्मीबाई"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Babu Kunwar Singh of Jagdishpur (Bhojpur) led the revolt of 1857 in Bihar. 23 April is marked as Vijay Utsav in his memory.",
+        "hi": "जगदीशपुर (भोजपुर) के बाबू कुंवर सिंह ने बिहार में 1857 के विद्रोह का नेतृत्व किया। उनकी याद में 23 अप्रैल को विजय उत्सव मनाया जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, About Bihar (betastate.bihar.gov.in/AboutUs, read 18 Dec 2026): 'The most famous rebel, Babu Kunwar Singh of Jagdishpur,'"
+    },
+    {
+      "id": "bhgk1-14",
+      "q": {
+        "en": "On which date were seven students killed at the Patna Secretariat during the Quit India Movement?",
+        "hi": "भारत छोड़ो आंदोलन के दौरान पटना सचिवालय पर सात छात्र किस तारीख़ को शहीद हुए?"
+      },
+      "options": {
+        "en": [
+          "11 August 1942",
+          "9 August 1942",
+          "15 August 1947",
+          "13 April 1919"
+        ],
+        "hi": [
+          "11 अगस्त 1942",
+          "9 अगस्त 1942",
+          "15 अगस्त 1947",
+          "13 अप्रैल 1919"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "On 11 August 1942 a group of students marched to the Patna Secretariat, and seven of them were killed.",
+        "hi": "11 अगस्त 1942 को छात्रों का एक दल पटना सचिवालय की ओर बढ़ा, और उनमें से सात छात्र शहीद हुए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, About Bihar (betastate.bihar.gov.in/AboutUs, read 18 Dec 2026): 'On August 11, 1942, a band of students marched'"
+    },
+    {
+      "id": "bhgk1-15",
+      "q": {
+        "en": "Who was the first Chief Minister of Bihar?",
+        "hi": "बिहार के पहले मुख्यमंत्री कौन थे?"
+      },
+      "options": {
+        "en": [
+          "Dr. Rajendra Prasad",
+          "Karpoori Thakur",
+          "Jayaprakash Narayan",
+          "Dr. Srikrishna Singh"
+        ],
+        "hi": [
+          "डॉ. राजेंद्र प्रसाद",
+          "कर्पूरी ठाकुर",
+          "जयप्रकाश नारायण",
+          "डॉ. श्रीकृष्ण सिंह"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Dr. Srikrishna Singh was the first Chief Minister of Bihar. Dr. Rajendra Prasad became the first President of India.",
+        "hi": "डॉ. श्रीकृष्ण सिंह बिहार के पहले मुख्यमंत्री थे। डॉ. राजेंद्र प्रसाद भारत के पहले राष्ट्रपति बने।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, About Bihar (betastate.bihar.gov.in/AboutUs, read 18 Dec 2026): 'under the leadership of Dr. Srikrishna Singh as its first Chief Minister'"
+    },
+    {
+      "id": "bhgk1-16",
+      "q": {
+        "en": "On which date was the southern part of Bihar separated to form Jharkhand?",
+        "hi": "बिहार का दक्षिणी भाग अलग होकर झारखंड किस तारीख़ को बना?"
+      },
+      "options": {
+        "en": [
+          "1 November 2000",
+          "15 November 2000",
+          "9 November 2000",
+          "15 August 2000"
+        ],
+        "hi": [
+          "1 नवंबर 2000",
+          "15 नवंबर 2000",
+          "9 नवंबर 2000",
+          "15 अगस्त 2000"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Jharkhand was formed from southern Bihar on 15 November 2000. Bihar lost most of its mineral areas.",
+        "hi": "15 नवंबर 2000 को दक्षिणी बिहार से झारखंड बना। इससे बिहार के ज़्यादातर खनिज क्षेत्र चले गए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, About Bihar (betastate.bihar.gov.in/AboutUs, read 18 Dec 2026): 'On 15 November 2000, the southern part of Bihar was separated'"
+    },
+    {
+      "id": "bhgk1-17",
+      "q": {
+        "en": "Valmiki, the author of the Ramayana, is said to have lived at Valmikinagar. Which district is it in?",
+        "hi": "रामायण के रचयिता वाल्मीकि के बारे में कहा जाता है कि वे वाल्मीकिनगर में रहते थे। यह किस ज़िले में है?"
+      },
+      "options": {
+        "en": [
+          "West Champaran",
+          "Gaya",
+          "Nalanda",
+          "Vaishali"
+        ],
+        "hi": [
+          "पश्चिमी चंपारण",
+          "गया",
+          "नालंदा",
+          "वैशाली"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Valmikinagar is in West Champaran district, where the Valmiki Tiger Reserve also lies.",
+        "hi": "वाल्मीकिनगर पश्चिमी चंपारण ज़िले में है, जहाँ वाल्मीकि टाइगर रिज़र्व भी है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, About Bihar (betastate.bihar.gov.in/AboutUs, read 18 Dec 2026): 'is also said to have lived in Bihar at Valmikinagar in West Champaran.'"
+    },
+    {
+      "id": "bhgk1-18",
+      "q": {
+        "en": "Sita was the daughter of King Janak of which ancient kingdom?",
+        "hi": "सीता किस प्राचीन राज्य के राजा जनक की पुत्री थीं?"
+      },
+      "options": {
+        "en": [
+          "Magadha",
+          "Anga",
+          "Videha",
+          "Kosala"
+        ],
+        "hi": [
+          "मगध",
+          "अंग",
+          "विदेह",
+          "कोसल"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Sita was the daughter of King Janak of Videha, in the Mithila region of north Bihar.",
+        "hi": "सीता उत्तर बिहार के मिथिला क्षेत्र में स्थित विदेह के राजा जनक की पुत्री थीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, About Bihar (betastate.bihar.gov.in/AboutUs, read 18 Dec 2026): 'She was the daughter of King Janak of Videha.'"
+    },
+    {
+      "id": "bhgk1-19",
+      "q": {
+        "en": "Pataliputra was founded where the Ganga meets which river?",
+        "hi": "पाटलिपुत्र गंगा और किस नदी के संगम पर बसाया गया था?"
+      },
+      "options": {
+        "en": [
+          "Gandak",
+          "Sone",
+          "Kosi",
+          "Punpun"
+        ],
+        "hi": [
+          "गंडक",
+          "सोन",
+          "कोसी",
+          "पुनपुन"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Pataliputra (today's Patna) was founded at the confluence of the Ganga and the Sone.",
+        "hi": "पाटलिपुत्र (आज का पटना) गंगा और सोन के संगम पर बसाया गया था।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, About Bihar (betastate.bihar.gov.in/AboutUs, read 18 Dec 2026): 'At the confluence of the Ganga and Sone rivers'"
+    },
+    {
+      "id": "bhgk1-20",
+      "q": {
+        "en": "Chandragupta Maurya founded the Mauryan dynasty with the help of which mentor?",
+        "hi": "चंद्रगुप्त मौर्य ने किस गुरु की मदद से मौर्य वंश की स्थापना की?"
+      },
+      "options": {
+        "en": [
+          "Megasthenes",
+          "Bindusara",
+          "Upagupta",
+          "Chanakya"
+        ],
+        "hi": [
+          "मेगस्थनीज़",
+          "बिंदुसार",
+          "उपगुप्त",
+          "चाणक्य"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Chandragupta Maurya founded the Mauryan dynasty with the help of his mentor Chanakya.",
+        "hi": "चंद्रगुप्त मौर्य ने अपने गुरु चाणक्य की मदद से मौर्य वंश की स्थापना की।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, About Bihar (betastate.bihar.gov.in/AboutUs, read 18 Dec 2026): 'founded by Chandragupta Maurya with the help of his mentor Chanakya'"
+    }
+  ]
+}
