@@ -1,0 +1,301 @@
+{
+  "slug": "speed-time-distance-set-3",
+  "subject": "maths",
+  "topic": "speed-time-distance",
+  "level": "hard",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd",
+    "up-police-constable"
+  ],
+  "title": {
+    "en": "Speed, time and distance practice set 3",
+    "hi": "चाल, समय और दूरी अभ्यास सेट 3"
+  },
+  "topicName": {
+    "en": "speed, time and distance",
+    "hi": "चाल, समय और दूरी"
+  },
+  "intro": {
+    "en": [
+      "This set is at exam level: trains passing a walking man and each other, boats on two trips, races and a train that starts later. Change km/h to m/s by × 5/18 when lengths are in metres, and use relative speed whenever two things move."
+    ],
+    "hi": [
+      "यह सेट परीक्षा के स्तर का है: चलते व्यक्ति और एक-दूसरे को पार करती रेलगाड़ियाँ, दो यात्राओं वाली नाव, दौड़ और बाद में चलने वाली रेलगाड़ी। जब लंबाई मीटर में हो तो किमी/घंटा को × 5/18 से मी/से में बदलें, और जब दो चीज़ें चलें तो सापेक्ष चाल लें।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "std3-01",
+      "q": {
+        "en": "A 300 m long train passes a man walking at 6 km/h in the same direction in 30 seconds. What is the speed of the train?",
+        "hi": "300 मी लंबी एक रेलगाड़ी उसी दिशा में 6 किमी/घंटा से चल रहे व्यक्ति को 30 सेकंड में पार करती है। रेलगाड़ी की चाल कितनी है?"
+      },
+      "options": {
+        "en": [
+          "36 km/h",
+          "42 km/h",
+          "40 km/h",
+          "48 km/h"
+        ],
+        "hi": [
+          "36 किमी/घंटा",
+          "42 किमी/घंटा",
+          "40 किमी/घंटा",
+          "48 किमी/घंटा"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Relative speed = 300 ÷ 30 = 10 m/s = 10 × 18/5 = 36 km/h.\nSame direction, so train speed = 36 + 6 = 42 km/h.",
+        "hi": "सापेक्ष चाल = 300 ÷ 30 = 10 मी/से = 10 × 18/5 = 36 किमी/घंटा।\nदिशा एक ही है, इसलिए रेलगाड़ी की चाल = 36 + 6 = 42 किमी/घंटा।"
+      },
+      "check": "300/30*18/5+6"
+    },
+    {
+      "id": "std3-02",
+      "q": {
+        "en": "Two trains, 140 m and 160 m long, run in the same direction at 72 km/h and 54 km/h. How long does the faster train take to pass the slower one completely?",
+        "hi": "140 मी और 160 मी लंबी दो रेलगाड़ियाँ एक ही दिशा में 72 किमी/घंटा और 54 किमी/घंटा से चल रही हैं। तेज़ रेलगाड़ी धीमी को पूरी तरह पार करने में कितना समय लेगी?"
+      },
+      "options": {
+        "en": [
+          "30 seconds",
+          "45 seconds",
+          "60 seconds",
+          "75 seconds"
+        ],
+        "hi": [
+          "30 सेकंड",
+          "45 सेकंड",
+          "60 सेकंड",
+          "75 सेकंड"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Relative speed = 72 − 54 = 18 km/h = 5 m/s. Distance = 140 + 160 = 300 m.\nTime = 300 ÷ 5 = 60 seconds.",
+        "hi": "सापेक्ष चाल = 72 − 54 = 18 किमी/घंटा = 5 मी/से। दूरी = 140 + 160 = 300 मी।\nसमय = 300 ÷ 5 = 60 सेकंड।"
+      },
+      "check": "(140+160)/((72-54)*5/18)"
+    },
+    {
+      "id": "std3-03",
+      "q": {
+        "en": "A boat goes 30 km upstream and 44 km downstream in 10 hours. It goes 40 km upstream and 55 km downstream in 13 hours. What is the speed of the boat in still water?",
+        "hi": "एक नाव 10 घंटे में 30 किमी धारा के विरुद्ध और 44 किमी धारा के साथ जाती है। वह 13 घंटे में 40 किमी धारा के विरुद्ध और 55 किमी धारा के साथ जाती है। शांत जल में नाव की चाल कितनी है?"
+      },
+      "options": {
+        "en": [
+          "8 km/h",
+          "6 km/h",
+          "10 km/h",
+          "9 km/h"
+        ],
+        "hi": [
+          "8 किमी/घंटा",
+          "6 किमी/घंटा",
+          "10 किमी/घंटा",
+          "9 किमी/घंटा"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Let the upstream speed be U and downstream speed D. 30/U + 44/D = 10 and 40/U + 55/D = 13.\nSolving: D = 11 km/h and U = 5 km/h. Boat speed = (11 + 5) ÷ 2 = 8 km/h.",
+        "hi": "धारा के विरुद्ध चाल U और धारा के साथ चाल D मानें। 30/U + 44/D = 10 और 40/U + 55/D = 13।\nहल करने पर: D = 11 किमी/घंटा और U = 5 किमी/घंटा। नाव की चाल = (11 + 5) ÷ 2 = 8 किमी/घंटा।"
+      },
+      "check": "((a,b)=>(1/a+1/b)/2)((10*55-44*13)/(30*55-44*40),(30*13-40*10)/(30*55-44*40))"
+    },
+    {
+      "id": "std3-04",
+      "q": {
+        "en": "A man rides a scooter to a place at 30 km/h and comes back at 20 km/h. The two trips take 5 hours in all. How far away is the place?",
+        "hi": "एक व्यक्ति स्कूटर से किसी स्थान तक 30 किमी/घंटा से जाता है और 20 किमी/घंटा से लौटता है। दोनों यात्राओं में कुल 5 घंटे लगते हैं। वह स्थान कितनी दूर है?"
+      },
+      "options": {
+        "en": [
+          "50 km",
+          "75 km",
+          "60 km",
+          "72 km"
+        ],
+        "hi": [
+          "50 किमी",
+          "75 किमी",
+          "60 किमी",
+          "72 किमी"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "d ÷ 30 + d ÷ 20 = 5, so d × (2 + 3) ÷ 60 = 5.\nd = 5 × 60 ÷ 5 = 60 km.",
+        "hi": "d ÷ 30 + d ÷ 20 = 5, इसलिए d × (2 + 3) ÷ 60 = 5।\nd = 5 × 60 ÷ 5 = 60 किमी।"
+      },
+      "check": "5/(1/30+1/20)"
+    },
+    {
+      "id": "std3-05",
+      "q": {
+        "en": "In a 1 km race, A beats B by 50 m or by 10 seconds. How long does A take to run the race?",
+        "hi": "1 किमी की दौड़ में A, B को 50 मी या 10 सेकंड से हराता है। A दौड़ पूरी करने में कितना समय लेता है?"
+      },
+      "options": {
+        "en": [
+          "200 seconds",
+          "190 seconds",
+          "180 seconds",
+          "210 seconds"
+        ],
+        "hi": [
+          "200 सेकंड",
+          "190 सेकंड",
+          "180 सेकंड",
+          "210 सेकंड"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "B runs 50 m in 10 seconds, so B runs at 5 m/s and takes 1,000 ÷ 5 = 200 seconds.\nA finishes 10 seconds earlier: 190 seconds.",
+        "hi": "B 10 सेकंड में 50 मी दौड़ता है, यानी 5 मी/से, और उसे 1,000 ÷ 5 = 200 सेकंड लगते हैं।\nA 10 सेकंड पहले पूरी करता है: 190 सेकंड।"
+      },
+      "check": "1000/(50/10)-10"
+    },
+    {
+      "id": "std3-06",
+      "q": {
+        "en": "A train leaves a station at 6 AM at 60 km/h. Another train leaves the same station at 8 AM in the same direction at 80 km/h. How far from the station will the second train catch the first?",
+        "hi": "एक रेलगाड़ी सुबह 6 बजे 60 किमी/घंटा से स्टेशन से चलती है। दूसरी रेलगाड़ी उसी स्टेशन से सुबह 8 बजे उसी दिशा में 80 किमी/घंटा से चलती है। स्टेशन से कितनी दूरी पर दूसरी रेलगाड़ी पहली को पकड़ लेगी?"
+      },
+      "options": {
+        "en": [
+          "360 km",
+          "420 km",
+          "480 km",
+          "540 km"
+        ],
+        "hi": [
+          "360 किमी",
+          "420 किमी",
+          "480 किमी",
+          "540 किमी"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "By 8 AM the first train is 60 × 2 = 120 km ahead. The gap closes at 80 − 60 = 20 km/h, so it takes 6 hours.\nDistance = 80 × 6 = 480 km.",
+        "hi": "सुबह 8 बजे तक पहली रेलगाड़ी 60 × 2 = 120 किमी आगे है। अंतर 80 − 60 = 20 किमी/घंटा से घटता है, इसलिए 6 घंटे लगते हैं।\nदूरी = 80 × 6 = 480 किमी।"
+      },
+      "check": "60*2/(80-60)*80"
+    },
+    {
+      "id": "std3-07",
+      "q": {
+        "en": "A man walks to a place and rides back in 6 hours 15 minutes. He would take 7 hours 45 minutes to walk both ways. How many minutes would he take to ride both ways?",
+        "hi": "एक व्यक्ति किसी स्थान तक पैदल जाकर सवारी से लौटने में 6 घंटे 15 मिनट लेता है। दोनों ओर पैदल चलने में उसे 7 घंटे 45 मिनट लगते। दोनों ओर सवारी से जाने में उसे कितने मिनट लगेंगे?"
+      },
+      "options": {
+        "en": [
+          "285 minutes",
+          "270 minutes",
+          "300 minutes",
+          "255 minutes"
+        ],
+        "hi": [
+          "285 मिनट",
+          "270 मिनट",
+          "300 मिनट",
+          "255 मिनट"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Walk one way = 465 ÷ 2 = 232.5 minutes. Ride one way = 375 − 232.5 = 142.5 minutes.\nRide both ways = 2 × 142.5 = 285 minutes (4 hours 45 minutes).",
+        "hi": "एक ओर पैदल = 465 ÷ 2 = 232.5 मिनट। एक ओर सवारी = 375 − 232.5 = 142.5 मिनट।\nदोनों ओर सवारी = 2 × 142.5 = 285 मिनट (4 घंटे 45 मिनट)।"
+      },
+      "check": "2*375-465"
+    },
+    {
+      "id": "std3-08",
+      "q": {
+        "en": "Without stops a bus runs at 54 km/h. With stops its average speed is 45 km/h. For how many minutes does the bus stop each hour?",
+        "hi": "बिना रुके एक बस 54 किमी/घंटा से चलती है। रुकते हुए उसकी औसत चाल 45 किमी/घंटा है। बस हर घंटे कितने मिनट रुकती है?"
+      },
+      "options": {
+        "en": [
+          "9 minutes",
+          "12 minutes",
+          "10 minutes",
+          "15 minutes"
+        ],
+        "hi": [
+          "9 मिनट",
+          "12 मिनट",
+          "10 मिनट",
+          "15 मिनट"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Each hour the bus covers 9 km less. At 54 km/h, 9 km takes 9 ÷ 54 hours.\n9 ÷ 54 × 60 = 10 minutes.",
+        "hi": "हर घंटे बस 9 किमी कम चलती है। 54 किमी/घंटा से 9 किमी में 9 ÷ 54 घंटे लगते हैं।\n9 ÷ 54 × 60 = 10 मिनट।"
+      },
+      "check": "(54-45)/54*60"
+    },
+    {
+      "id": "std3-09",
+      "q": {
+        "en": "Two cyclists start at the same time from P and Q, which are 90 km apart, and ride towards each other at 12 km/h and 18 km/h. How far from P do they meet?",
+        "hi": "दो साइकिल सवार एक ही समय पर P और Q से, जो 90 किमी दूर हैं, एक-दूसरे की ओर 12 किमी/घंटा और 18 किमी/घंटा से चलते हैं। वे P से कितनी दूरी पर मिलेंगे?"
+      },
+      "options": {
+        "en": [
+          "45 km",
+          "54 km",
+          "30 km",
+          "36 km"
+        ],
+        "hi": [
+          "45 किमी",
+          "54 किमी",
+          "30 किमी",
+          "36 किमी"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "They close the gap at 12 + 18 = 30 km/h, so they meet after 90 ÷ 30 = 3 hours.\nThe cyclist from P covers 12 × 3 = 36 km.",
+        "hi": "वे 12 + 18 = 30 किमी/घंटा से पास आते हैं, इसलिए 90 ÷ 30 = 3 घंटे बाद मिलते हैं।\nP वाला साइकिल सवार 12 × 3 = 36 किमी चलता है।"
+      },
+      "check": "90/(12+18)*12"
+    },
+    {
+      "id": "std3-10",
+      "q": {
+        "en": "A goods train runs at 36 km/h. A man sitting in a passenger train going the other way at 45 km/h sees the goods train pass him in 12 seconds. How long is the goods train?",
+        "hi": "एक मालगाड़ी 36 किमी/घंटा से चल रही है। उलटी दिशा में 45 किमी/घंटा से जा रही यात्री गाड़ी में बैठा एक व्यक्ति देखता है कि मालगाड़ी उसे 12 सेकंड में पार करती है। मालगाड़ी कितनी लंबी है?"
+      },
+      "options": {
+        "en": [
+          "240 m",
+          "300 m",
+          "270 m",
+          "320 m"
+        ],
+        "hi": [
+          "240 मी",
+          "300 मी",
+          "270 मी",
+          "320 मी"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Opposite directions: relative speed = 36 + 45 = 81 km/h = 22.5 m/s.\nLength = 22.5 × 12 = 270 m.",
+        "hi": "उलटी दिशा: सापेक्ष चाल = 36 + 45 = 81 किमी/घंटा = 22.5 मी/से।\nलंबाई = 22.5 × 12 = 270 मी।"
+      },
+      "check": "(36+45)*5/18*12"
+    }
+  ]
+}

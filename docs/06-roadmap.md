@@ -11,6 +11,7 @@
 ## Step 2: question bank
 - [x] 20 sets / 300 checked maths and reasoning questions (26 sets, 391 questions)
 - [x] A second set for each of the 26 topics (58 sets, 745 questions in all)
+- [x] A third, harder set for 13 maths and reasoning topics, every answer recomputed by the test (79 sets, 955 questions in all)
 - [x] General science and general awareness sets (hand-checked, with NCERT chapter or official page as source)
 
 ## Step 3 to 8 (from the plan)

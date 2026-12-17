@@ -1,0 +1,301 @@
+{
+  "slug": "mensuration-set-3",
+  "subject": "maths",
+  "topic": "mensuration",
+  "level": "hard",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd",
+    "up-police-constable"
+  ],
+  "title": {
+    "en": "Mensuration (area and volume) practice set 3",
+    "hi": "क्षेत्रमिति (क्षेत्रफल और आयतन) अभ्यास सेट 3"
+  },
+  "topicName": {
+    "en": "mensuration",
+    "hi": "क्षेत्रमिति"
+  },
+  "intro": {
+    "en": [
+      "This set is at exam level: paths round a field, diagonals of a box, cutting and melting solids, a sheet rolled into a cylinder and percent changes in area. Draw a rough sketch and write the formula before putting in numbers."
+    ],
+    "hi": [
+      "यह सेट परीक्षा के स्तर का है: मैदान के चारों ओर रास्ता, डिब्बे का विकर्ण, ठोस को काटना और पिघलाना, चादर को मोड़कर बेलन बनाना, और क्षेत्रफल में प्रतिशत बदलाव। एक कच्चा चित्र बनाएँ और संख्याएँ रखने से पहले सूत्र लिखें।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "mens3-01",
+      "q": {
+        "en": "The length of a rectangle is increased by 20% and its width is decreased by 20%. What happens to its area?",
+        "hi": "एक आयत की लंबाई 20% बढ़ाई जाती है और चौड़ाई 20% घटाई जाती है। उसके क्षेत्रफल में क्या बदलाव होता है?"
+      },
+      "options": {
+        "en": [
+          "No change",
+          "4% decrease",
+          "4% increase",
+          "2% decrease"
+        ],
+        "hi": [
+          "कोई बदलाव नहीं",
+          "4% की कमी",
+          "4% की बढ़ोतरी",
+          "2% की कमी"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "New area = 1.2 × 0.8 = 0.96 of the old area.\nSo the area falls by 4%.",
+        "hi": "नया क्षेत्रफल = पुराने का 1.2 × 0.8 = 0.96।\nइसलिए क्षेत्रफल 4% घटता है।"
+      },
+      "check": "1.2*0.8<1?Math.round((1-1.2*0.8)*100)+'% decrease':'?'"
+    },
+    {
+      "id": "mens3-02",
+      "q": {
+        "en": "A circular field of radius 21 m has a path 7 m wide all round it on the outside. What is the area of the path? (Take π = 22/7.)",
+        "hi": "21 मी त्रिज्या वाले एक वृत्ताकार मैदान के चारों ओर बाहर की तरफ़ 7 मी चौड़ा रास्ता है। रास्ते का क्षेत्रफल कितना है? (π = 22/7 लें।)"
+      },
+      "options": {
+        "en": [
+          "1,078 m²",
+          "924 m²",
+          "1,232 m²",
+          "1,386 m²"
+        ],
+        "hi": [
+          "1,078 मी²",
+          "924 मी²",
+          "1,232 मी²",
+          "1,386 मी²"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Outer radius = 21 + 7 = 28 m. Path = π × (28² − 21²) = 22/7 × (784 − 441).\n22/7 × 343 = 1,078 m².",
+        "hi": "बाहरी त्रिज्या = 21 + 7 = 28 मी। रास्ता = π × (28² − 21²) = 22/7 × (784 − 441)।\n22/7 × 343 = 1,078 मी²।"
+      },
+      "check": "22/7*(28*28-21*21)"
+    },
+    {
+      "id": "mens3-03",
+      "q": {
+        "en": "A box is 12 cm long, 9 cm wide and 8 cm high. How long is the longest rod that fits inside it?",
+        "hi": "एक डिब्बा 12 सेमी लंबा, 9 सेमी चौड़ा और 8 सेमी ऊँचा है। इसमें आने वाली सबसे लंबी छड़ कितनी लंबी होगी?"
+      },
+      "options": {
+        "en": [
+          "15 cm",
+          "16 cm",
+          "17 cm",
+          "18 cm"
+        ],
+        "hi": [
+          "15 सेमी",
+          "16 सेमी",
+          "17 सेमी",
+          "18 सेमी"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The longest rod lies along the inside diagonal: √(12² + 9² + 8²).\n√(144 + 81 + 64) = √289 = 17 cm.",
+        "hi": "सबसे लंबी छड़ अंदर के विकर्ण पर आती है: √(12² + 9² + 8²)।\n√(144 + 81 + 64) = √289 = 17 सेमी।"
+      },
+      "check": "Math.sqrt(12*12+9*9+8*8)"
+    },
+    {
+      "id": "mens3-04",
+      "q": {
+        "en": "How many cubes of edge 3 cm can be cut from a block 18 cm × 12 cm × 9 cm?",
+        "hi": "18 सेमी × 12 सेमी × 9 सेमी के एक ब्लॉक से 3 सेमी किनारे वाले कितने घन काटे जा सकते हैं?"
+      },
+      "options": {
+        "en": [
+          "54",
+          "64",
+          "81",
+          "72"
+        ],
+        "hi": [
+          "54",
+          "64",
+          "81",
+          "72"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Along each side: 18 ÷ 3 = 6, 12 ÷ 3 = 4, 9 ÷ 3 = 3.\n6 × 4 × 3 = 72 cubes.",
+        "hi": "हर भुजा पर: 18 ÷ 3 = 6, 12 ÷ 3 = 4, 9 ÷ 3 = 3।\n6 × 4 × 3 = 72 घन।"
+      },
+      "check": "(18/3)*(12/3)*(9/3)"
+    },
+    {
+      "id": "mens3-05",
+      "q": {
+        "en": "The volume of a cylinder is 1,540 cm³ and its height is 10 cm. What is its radius? (Take π = 22/7.)",
+        "hi": "एक बेलन का आयतन 1,540 सेमी³ और ऊँचाई 10 सेमी है। उसकी त्रिज्या कितनी है? (π = 22/7 लें।)"
+      },
+      "options": {
+        "en": [
+          "7 cm",
+          "14 cm",
+          "3.5 cm",
+          "10.5 cm"
+        ],
+        "hi": [
+          "7 सेमी",
+          "14 सेमी",
+          "3.5 सेमी",
+          "10.5 सेमी"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "22/7 × r² × 10 = 1,540, so r² = 1,540 × 7 ÷ 220 = 49.\nr = 7 cm.",
+        "hi": "22/7 × r² × 10 = 1,540, इसलिए r² = 1,540 × 7 ÷ 220 = 49।\nr = 7 सेमी।"
+      },
+      "check": "Math.sqrt(1540/(22/7*10))"
+    },
+    {
+      "id": "mens3-06",
+      "q": {
+        "en": "A solid metal ball of radius 6 cm is melted and made into small balls of radius 2 cm. How many small balls are made?",
+        "hi": "6 सेमी त्रिज्या वाली धातु की एक ठोस गेंद को पिघलाकर 2 सेमी त्रिज्या वाली छोटी गेंदें बनाई जाती हैं। कितनी छोटी गेंदें बनेंगी?"
+      },
+      "options": {
+        "en": [
+          "9",
+          "18",
+          "27",
+          "36"
+        ],
+        "hi": [
+          "9",
+          "18",
+          "27",
+          "36"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The volume of a ball goes with the cube of its radius.\nNumber = (6 ÷ 2)³ = 3³ = 27.",
+        "hi": "गेंद का आयतन उसकी त्रिज्या के घन के अनुसार होता है।\nसंख्या = (6 ÷ 2)³ = 3³ = 27।"
+      },
+      "check": "(6/2)**3"
+    },
+    {
+      "id": "mens3-07",
+      "q": {
+        "en": "The diagonal of a square is 12√2 cm. What is its area?",
+        "hi": "एक वर्ग का विकर्ण 12√2 सेमी है। उसका क्षेत्रफल कितना है?"
+      },
+      "options": {
+        "en": [
+          "288 cm²",
+          "144 cm²",
+          "72 cm²",
+          "196 cm²"
+        ],
+        "hi": [
+          "288 सेमी²",
+          "144 सेमी²",
+          "72 सेमी²",
+          "196 सेमी²"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The diagonal of a square is side × √2, so the side is 12 cm.\nArea = 12 × 12 = 144 cm². (Or area = diagonal² ÷ 2 = 288 ÷ 2.)",
+        "hi": "वर्ग का विकर्ण = भुजा × √2, इसलिए भुजा 12 सेमी है।\nक्षेत्रफल = 12 × 12 = 144 सेमी²। (या क्षेत्रफल = विकर्ण² ÷ 2 = 288 ÷ 2।)"
+      },
+      "check": "(12*Math.SQRT2)**2/2"
+    },
+    {
+      "id": "mens3-08",
+      "q": {
+        "en": "The perimeter of a triangle with three equal sides is 36 cm. What is its area, to 2 decimal places?",
+        "hi": "तीन बराबर भुजाओं वाले एक त्रिभुज का परिमाप 36 सेमी है। 2 दशमलव स्थान तक उसका क्षेत्रफल कितना है?"
+      },
+      "options": {
+        "en": [
+          "72 cm²",
+          "54.00 cm²",
+          "62.35 cm²",
+          "64.25 cm²"
+        ],
+        "hi": [
+          "72 सेमी²",
+          "54.00 सेमी²",
+          "62.35 सेमी²",
+          "64.25 सेमी²"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Each side = 36 ÷ 3 = 12 cm. Area = √3/4 × 12² = 36√3.\n36 × 1.7321 = 62.35 cm².",
+        "hi": "हर भुजा = 36 ÷ 3 = 12 सेमी। क्षेत्रफल = √3/4 × 12² = 36√3।\n36 × 1.7321 = 62.35 सेमी²।"
+      },
+      "check": "Math.sqrt(3)/4*(36/3)**2"
+    },
+    {
+      "id": "mens3-09",
+      "q": {
+        "en": "A sheet 44 cm × 18 cm is rolled so that the 44 cm side goes round to make a hollow cylinder 18 cm high. What is the volume of the cylinder? (Take π = 22/7.)",
+        "hi": "44 सेमी × 18 सेमी की एक चादर को इस तरह मोड़ा जाता है कि 44 सेमी वाली भुजा घेरा बने और 18 सेमी ऊँचा खोखला बेलन बने। बेलन का आयतन कितना है? (π = 22/7 लें।)"
+      },
+      "options": {
+        "en": [
+          "2,772 cm³",
+          "2,464 cm³",
+          "1,386 cm³",
+          "5,544 cm³"
+        ],
+        "hi": [
+          "2,772 सेमी³",
+          "2,464 सेमी³",
+          "1,386 सेमी³",
+          "5,544 सेमी³"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The 44 cm side is the circumference: 2 × 22/7 × r = 44, so r = 7 cm.\nVolume = 22/7 × 7 × 7 × 18 = 2,772 cm³.",
+        "hi": "44 सेमी की भुजा परिधि है: 2 × 22/7 × r = 44, इसलिए r = 7 सेमी।\nआयतन = 22/7 × 7 × 7 × 18 = 2,772 सेमी³।"
+      },
+      "check": "(r=>22/7*r*r*18)(44/(2*22/7))"
+    },
+    {
+      "id": "mens3-10",
+      "q": {
+        "en": "The radius of a circle is increased by 50%. By what percent does its area increase?",
+        "hi": "एक वृत्त की त्रिज्या 50% बढ़ाई जाती है। उसका क्षेत्रफल कितने प्रतिशत बढ़ता है?"
+      },
+      "options": {
+        "en": [
+          "50%",
+          "100%",
+          "150%",
+          "125%"
+        ],
+        "hi": [
+          "50%",
+          "100%",
+          "150%",
+          "125%"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Area goes with the square of the radius: 1.5 × 1.5 = 2.25.\nThe area becomes 2.25 times, an increase of 125%.",
+        "hi": "क्षेत्रफल त्रिज्या के वर्ग के अनुसार होता है: 1.5 × 1.5 = 2.25।\nक्षेत्रफल 2.25 गुना हो जाता है, यानी 125% बढ़ता है।"
+      },
+      "check": "(1.5*1.5-1)*100"
+    }
+  ]
+}

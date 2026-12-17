@@ -3,6 +3,9 @@
 ## 0.16.0 (not released)
 - 30 questions in the second practice sets were the same as a first-set question (same numbers or same pairs, only reworded). They are replaced with new, original questions in English and Hindi, keeping their ids: alphabet series (4), analogy (3, checked by hand with a note), average (3), classification (1), clock and calendar (2), direction sense (2), mensuration (2), number series (4), number system (1), percentage (1), problems on ages (1), profit and loss (2), ratio and proportion (1), simple interest (1), time and work (2). Every non-analogy answer is recomputed by the test. A script check finds no question in sets 1 and 2 that repeats another with the same numbers and the same sum.
 
+## 0.15.0 (not released)
+- Practice set 3 for 13 topics: 11 maths topics (average, percentage, profit and loss, ratio and proportion, simple interest, speed time and distance, time and work, problems on ages, mensuration, number system, simplification) plus number series and clock and calendar. Each set has 10 new exam-level questions in English and Hindi with a worked solution, marked "Medium to hard". All 130 answers have a check expression that the test recomputes, and the test also proves no other option is right. No question repeats sets 1 and 2. Same exams as each topic's set 2. Bank now 79 sets and 955 questions. 26 new pages in the sitemap (275 in all). No ad slot.
+
 ## 0.14.0 (not released)
 - Answer re-check: 118 of the 1,185 questions (10%), picked at random with a fixed seed, were worked out again by hand: 70 hand-checked and 48 test-checked. The Hindi text was read against the English for each. All 118 answers were correct and nothing needed a change. Method, seed, the full list and what the re-check does not cover are in docs/07-answer-recheck.md. The roadmap item is split: the re-check is done, the real-phone review is still open.
 
