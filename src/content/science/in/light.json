@@ -1,0 +1,146 @@
+{
+  "slug": "light",
+  "order": 2,
+  "area": "physics",
+  "level": "easy",
+  "exams": ["rrb-group-d", "rrb-ntpc"],
+  "related": ["physics-basics-set-1"],
+  "name": { "en": "Light: reflection, refraction and the eye", "hi": "प्रकाश: परावर्तन, अपवर्तन और नेत्र" },
+  "summary": {
+    "en": "Mirrors, refraction, lenses, power, eye defects and the colours of light, with 10 practice questions.",
+    "hi": "दर्पण, अपवर्तन, लेंस, क्षमता, नेत्र दोष और प्रकाश के रंग, साथ में 10 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    { "name": "OpenStax College Physics 2e, chapters 25 and 26 (CC BY 4.0)", "url": "https://openstax.org/details/books/college-physics-2e" },
+    { "name": "Wikipedia: Twinkling (CC BY-SA 4.0)", "url": "https://en.wikipedia.org/wiki/Twinkling" }
+  ],
+  "notes": {
+    "en": [
+      "Light travels in straight lines, which is why objects cast sharp shadows. In empty space and in air it moves at about 3 × 10⁸ m/s, the fastest speed known. When light falls on a smooth shiny surface it bounces back; this is reflection. Two rules always hold: the angle of reflection equals the angle of incidence, and the incident ray, the reflected ray and the normal (the line at right angles to the surface) all lie in the same plane. Both angles are measured from the normal, not from the mirror.",
+      "A plane (flat) mirror forms an image that is virtual, upright and the same size as the object. The image looks as far behind the mirror as the object is in front of it, and left and right appear swapped. A virtual image cannot be caught on a screen. Curved mirrors are spherical. A concave mirror curves inwards and can form real, inverted images; it is used in torches, headlights and by dentists. A convex mirror curves outwards and always gives a small, upright, virtual image, so it shows a wide view and is used as a rear-view mirror in vehicles. For a spherical mirror, the focal length is half the radius of curvature: f = R/2.",
+      "Refraction is the bending of light when it passes from one medium into another, because its speed changes. When light enters a denser medium such as glass or water, it slows down and bends towards the normal. When it comes out into air, it speeds up and bends away from the normal. This is why a pencil in a glass of water looks bent and a pool looks shallower than it is. The refractive index of a medium tells how much it slows light: n = speed of light in air (or vacuum) ÷ speed of light in the medium. Glass has n of about 1.5 and water about 1.33.",
+      "Lenses work by refraction. A convex lens is thicker in the middle and brings parallel rays together, so it is called a converging lens; a magnifying glass is one. A concave lens is thinner in the middle and spreads rays apart, so it is a diverging lens. A concave lens always forms a virtual, upright image that is smaller than the object. The power of a lens is P = 1/f, where f is the focal length in metres. Its unit is the dioptre (D). A convex lens has positive power and a concave lens negative power, so a lens of -2 D is concave with a focal length of -50 cm.",
+      "The human eye has a convex lens that focuses light on the retina. In myopia (short-sightedness) a person sees near things clearly but distant things look blurred; it is corrected with a concave (diverging) lens. In hypermetropia (long-sightedness) distant things are clear but near things are blurred; it is corrected with a convex (converging) lens. With age the eye lens becomes less flexible, which is called presbyopia, and many people then need bifocal glasses.",
+      "White light is a mix of colours. A glass prism splits it into a band of seven colours, VIBGYOR, called a spectrum; this splitting is dispersion. Red bends the least and violet the most. A rainbow forms when sunlight is dispersed by raindrops. Stars twinkle because their light passes through layers of moving air with slightly different densities, so the refraction keeps changing; planets are closer and look like small discs, so they hardly twinkle. The sky looks blue because air scatters blue light more than red."
+    ],
+    "hi": [
+      "प्रकाश सीधी रेखा में चलता है, इसीलिए वस्तुओं की छाया तीखी बनती है। खाली स्थान और हवा में इसकी चाल लगभग 3 × 10⁸ m/s है, जो सबसे तेज़ ज्ञात चाल है। जब प्रकाश किसी चिकनी चमकीली सतह पर पड़कर लौटता है, तो इसे परावर्तन कहते हैं। दो नियम हमेशा लागू होते हैं: परावर्तन कोण आपतन कोण के बराबर होता है, और आपतित किरण, परावर्तित किरण तथा अभिलंब (सतह पर समकोण वाली रेखा) एक ही तल में होते हैं। दोनों कोण दर्पण से नहीं, अभिलंब से मापे जाते हैं।",
+      "समतल दर्पण का प्रतिबिंब आभासी, सीधा और वस्तु के बराबर आकार का होता है। प्रतिबिंब दर्पण के पीछे उतनी ही दूरी पर दिखता है जितनी दूरी पर वस्तु आगे है, और बायाँ-दायाँ उलटा दिखता है। आभासी प्रतिबिंब परदे पर नहीं लिया जा सकता। वक्र दर्पण गोलीय होते हैं। अवतल दर्पण अंदर की ओर मुड़ा होता है और वास्तविक, उलटे प्रतिबिंब बना सकता है; यह टॉर्च, हेडलाइट और दंत चिकित्सक के काम आता है। उत्तल दर्पण बाहर की ओर मुड़ा होता है और हमेशा छोटा, सीधा, आभासी प्रतिबिंब देता है, इसलिए यह बड़ा दृश्य दिखाता है और वाहनों में पीछे देखने के दर्पण के रूप में लगता है। गोलीय दर्पण की फोकस दूरी वक्रता त्रिज्या की आधी होती है: f = R/2।",
+      "अपवर्तन प्रकाश का एक माध्यम से दूसरे में जाते समय मुड़ना है, क्योंकि उसकी चाल बदल जाती है। जब प्रकाश काँच या पानी जैसे सघन माध्यम में जाता है, तो धीमा होकर अभिलंब की ओर मुड़ता है। हवा में वापस आने पर तेज़ होकर अभिलंब से दूर मुड़ता है। इसी से पानी के गिलास में पेंसिल मुड़ी दिखती है और तालाब असल से उथला लगता है। किसी माध्यम का अपवर्तनांक बताता है कि वह प्रकाश को कितना धीमा करता है: n = हवा (या निर्वात) में प्रकाश की चाल ÷ माध्यम में प्रकाश की चाल। काँच का n लगभग 1.5 और पानी का लगभग 1.33 है।",
+      "लेंस अपवर्तन से काम करते हैं। उत्तल लेंस बीच में मोटा होता है और समांतर किरणों को एक जगह मिलाता है, इसलिए इसे अभिसारी लेंस कहते हैं; आवर्धक लेंस इसका उदाहरण है। अवतल लेंस बीच में पतला होता है और किरणों को फैलाता है, इसलिए यह अपसारी लेंस है। अवतल लेंस हमेशा आभासी, सीधा और वस्तु से छोटा प्रतिबिंब बनाता है। लेंस की क्षमता P = 1/f है, जहाँ f मीटर में फोकस दूरी है। इसका मात्रक डायोप्टर (D) है। उत्तल लेंस की क्षमता धनात्मक और अवतल लेंस की ऋणात्मक होती है, इसलिए -2 D का लेंस अवतल है और उसकी फोकस दूरी -50 cm है।",
+      "मानव नेत्र में एक उत्तल लेंस होता है जो प्रकाश को रेटिना पर फोकस करता है। निकट दृष्टि दोष (मायोपिया) में व्यक्ति को पास की चीज़ें साफ़ और दूर की धुंधली दिखती हैं; इसे अवतल (अपसारी) लेंस से ठीक करते हैं। दूर दृष्टि दोष (हाइपरमेट्रोपिया) में दूर की चीज़ें साफ़ और पास की धुंधली दिखती हैं; इसे उत्तल (अभिसारी) लेंस से ठीक करते हैं। उम्र के साथ नेत्र लेंस का लचीलापन घटता है, जिसे जरा-दूरदृष्टिता (प्रेसबायोपिया) कहते हैं, और तब कई लोगों को द्विफोकसी चश्मा चाहिए होता है।",
+      "सफ़ेद प्रकाश कई रंगों का मेल है। काँच का प्रिज़्म इसे सात रंगों की पट्टी, VIBGYOR, में बाँट देता है, जिसे स्पेक्ट्रम कहते हैं; यह बँटना विक्षेपण कहलाता है। लाल रंग सबसे कम और बैंगनी सबसे अधिक मुड़ता है। वर्षा की बूँदों से सूर्य के प्रकाश के विक्षेपण से इंद्रधनुष बनता है। तारे इसलिए टिमटिमाते हैं क्योंकि उनका प्रकाश थोड़े अलग घनत्व वाली हिलती हवा की परतों से गुज़रता है, जिससे अपवर्तन बदलता रहता है; ग्रह पास हैं और छोटी चकती जैसे दिखते हैं, इसलिए वे लगभग नहीं टिमटिमाते। आकाश नीला दिखता है क्योंकि हवा नीले प्रकाश को लाल से अधिक बिखेरती है।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "Speed of light in air ≈ 3 × 10⁸ m/s",
+      "Angle of reflection = angle of incidence",
+      "Plane mirror: virtual, upright, same size image",
+      "Spherical mirror: f = R/2",
+      "Refractive index n = speed in air ÷ speed in medium (glass ≈ 1.5)",
+      "Lens power P = 1/f (f in metres), unit dioptre; concave lens has negative power",
+      "Myopia: concave lens. Hypermetropia: convex lens",
+      "Prism splits white light (dispersion); stars twinkle due to atmospheric refraction"
+    ],
+    "hi": [
+      "हवा में प्रकाश की चाल ≈ 3 × 10⁸ m/s",
+      "परावर्तन कोण = आपतन कोण",
+      "समतल दर्पण: आभासी, सीधा, बराबर आकार का प्रतिबिंब",
+      "गोलीय दर्पण: f = R/2",
+      "अपवर्तनांक n = हवा में चाल ÷ माध्यम में चाल (काँच ≈ 1.5)",
+      "लेंस क्षमता P = 1/f (f मीटर में), मात्रक डायोप्टर; अवतल लेंस की क्षमता ऋणात्मक",
+      "निकट दृष्टि दोष: अवतल लेंस। दूर दृष्टि दोष: उत्तल लेंस",
+      "प्रिज़्म सफ़ेद प्रकाश को बाँटता है (विक्षेपण); तारे वायुमंडलीय अपवर्तन से टिमटिमाते हैं"
+    ]
+  },
+  "questions": [
+    {
+      "id": "sci-li-01",
+      "q": { "en": "A ray of light falls on a plane mirror with an angle of incidence of 30°. What is the angle of reflection?", "hi": "प्रकाश की एक किरण समतल दर्पण पर 30° के आपतन कोण से पड़ती है। परावर्तन कोण क्या है?" },
+      "options": { "en": ["60°", "30°", "90°", "15°"], "hi": ["60°", "30°", "90°", "15°"] },
+      "answer": 1,
+      "explain": { "en": "By the law of reflection, the angle of reflection equals the angle of incidence, so it is 30°. Both angles are measured from the normal.", "hi": "परावर्तन के नियम से परावर्तन कोण आपतन कोण के बराबर होता है, इसलिए यह 30° है। दोनों कोण अभिलंब से मापे जाते हैं।" },
+      "check": "30"
+    },
+    {
+      "id": "sci-li-02",
+      "q": { "en": "The image formed by a plane mirror is:", "hi": "समतल दर्पण से बना प्रतिबिंब होता है:" },
+      "options": { "en": ["Real and inverted", "Virtual and smaller than the object", "Virtual, upright and the same size", "Real and larger than the object"], "hi": ["वास्तविक और उलटा", "आभासी और वस्तु से छोटा", "आभासी, सीधा और बराबर आकार का", "वास्तविक और वस्तु से बड़ा"] },
+      "answer": 2,
+      "explain": { "en": "A plane mirror gives a virtual, upright image of the same size, as far behind the mirror as the object is in front of it.", "hi": "समतल दर्पण आभासी, सीधा और बराबर आकार का प्रतिबिंब देता है, जो दर्पण के पीछे उतनी ही दूरी पर होता है जितनी दूरी पर वस्तु आगे है।" },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax College Physics 2e, chapter 25 summary: a plane mirror forms a virtual image at the same distance behind the mirror."
+    },
+    {
+      "id": "sci-li-03",
+      "q": { "en": "Light travels at 3 × 10⁸ m/s in air and at 2 × 10⁸ m/s in a glass. What is the refractive index of the glass?", "hi": "प्रकाश की चाल हवा में 3 × 10⁸ m/s और एक काँच में 2 × 10⁸ m/s है। काँच का अपवर्तनांक क्या है?" },
+      "options": { "en": ["0.67", "6", "1.5", "5"], "hi": ["0.67", "6", "1.5", "5"] },
+      "answer": 2,
+      "explain": { "en": "n = speed in air ÷ speed in glass = (3 × 10⁸) ÷ (2 × 10⁸) = 1.5. A refractive index is never less than 1, so 0.67 cannot be right.", "hi": "n = हवा में चाल ÷ काँच में चाल = (3 × 10⁸) ÷ (2 × 10⁸) = 1.5। अपवर्तनांक कभी 1 से कम नहीं होता, इसलिए 0.67 सही नहीं हो सकता।" },
+      "check": "3/2"
+    },
+    {
+      "id": "sci-li-04",
+      "q": { "en": "When light passes from air into glass, it:", "hi": "जब प्रकाश हवा से काँच में जाता है, तो वह:" },
+      "options": { "en": ["Speeds up and bends away from the normal", "Slows down and bends towards the normal", "Does not bend at all", "Is fully reflected back"], "hi": ["तेज़ होकर अभिलंब से दूर मुड़ता है", "धीमा होकर अभिलंब की ओर मुड़ता है", "बिल्कुल नहीं मुड़ता", "पूरा वापस परावर्तित हो जाता है"] },
+      "answer": 1,
+      "explain": { "en": "Glass is optically denser than air, so light slows down in it and bends towards the normal. (A ray that hits the surface straight along the normal goes through without bending.)", "hi": "काँच हवा से प्रकाशीय रूप से सघन है, इसलिए प्रकाश उसमें धीमा होकर अभिलंब की ओर मुड़ता है। (जो किरण अभिलंब के साथ सीधी पड़ती है वह बिना मुड़े निकल जाती है।)" },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax College Physics 2e, section 25.3: a ray moves closer to the perpendicular when it slows down."
+    },
+    {
+      "id": "sci-li-05",
+      "q": { "en": "A person can see distant objects clearly but not nearby ones. Which lens corrects this?", "hi": "एक व्यक्ति दूर की वस्तुएँ साफ़ देख सकता है पर पास की नहीं। यह किस लेंस से ठीक होता है?" },
+      "options": { "en": ["Concave lens", "Cylindrical lens", "Plane glass", "Convex lens"], "hi": ["अवतल लेंस", "बेलनाकार लेंस", "समतल काँच", "उत्तल लेंस"] },
+      "answer": 3,
+      "explain": { "en": "This is hypermetropia (long-sightedness). It is corrected with a convex, that is converging, lens. A concave lens is used for myopia.", "hi": "यह दूर दृष्टि दोष (हाइपरमेट्रोपिया) है। इसे उत्तल यानी अभिसारी लेंस से ठीक करते हैं। अवतल लेंस निकट दृष्टि दोष के लिए होता है।" },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax College Physics 2e, chapter 26 summary: farsightedness is corrected with a converging lens, nearsightedness with a diverging lens."
+    },
+    {
+      "id": "sci-li-06",
+      "q": { "en": "Why do stars twinkle?", "hi": "तारे क्यों टिमटिमाते हैं?" },
+      "options": { "en": ["Their light changes colour in space", "Their light is refracted by moving layers of air", "They switch on and off", "The Moon reflects their light"], "hi": ["उनका प्रकाश अंतरिक्ष में रंग बदलता है", "उनका प्रकाश हवा की हिलती परतों से अपवर्तित होता है", "वे जलते-बुझते रहते हैं", "चंद्रमा उनका प्रकाश परावर्तित करता है"] },
+      "answer": 1,
+      "explain": { "en": "Starlight passes through layers of moving air of slightly different density. The changing refraction makes the star's brightness and position flicker. This is atmospheric refraction.", "hi": "तारों का प्रकाश थोड़े अलग घनत्व वाली हिलती हवा की परतों से गुज़रता है। बदलते अपवर्तन से तारे की चमक और स्थिति काँपती दिखती है। यह वायुमंडलीय अपवर्तन है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Twinkling: caused by light passing through different layers of a turbulent atmosphere; planets twinkle less."
+    },
+    {
+      "id": "sci-li-07",
+      "q": { "en": "The splitting of white light into its colours by a prism is called:", "hi": "प्रिज़्म द्वारा सफ़ेद प्रकाश का उसके रंगों में बँटना क्या कहलाता है?" },
+      "options": { "en": ["Reflection", "Scattering", "Dispersion", "Total internal reflection"], "hi": ["परावर्तन", "प्रकीर्णन", "विक्षेपण", "पूर्ण आंतरिक परावर्तन"] },
+      "answer": 2,
+      "explain": { "en": "Each colour bends by a different amount in glass, so white light spreads into a spectrum. This is dispersion. Scattering is what makes the sky blue.", "hi": "काँच में हर रंग अलग मात्रा में मुड़ता है, इसलिए सफ़ेद प्रकाश स्पेक्ट्रम में फैल जाता है। यह विक्षेपण है। प्रकीर्णन से आकाश नीला दिखता है।" },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax College Physics 2e, chapter 25 summary: dispersion is the spreading of white light into its full range of wavelengths."
+    },
+    {
+      "id": "sci-li-08",
+      "q": { "en": "The image formed by a concave lens is always:", "hi": "अवतल लेंस से बना प्रतिबिंब हमेशा होता है:" },
+      "options": { "en": ["Virtual, upright and smaller", "Real, inverted and larger", "Real and the same size", "Virtual and larger"], "hi": ["आभासी, सीधा और छोटा", "वास्तविक, उलटा और बड़ा", "वास्तविक और बराबर आकार का", "आभासी और बड़ा"] },
+      "answer": 0,
+      "explain": { "en": "A concave lens spreads light out, so wherever the object is, the image is virtual, upright and smaller than the object, on the same side as the object.", "hi": "अवतल लेंस प्रकाश को फैलाता है, इसलिए वस्तु कहीं भी हो, प्रतिबिंब आभासी, सीधा और वस्तु से छोटा होता है, वस्तु की ही ओर।" },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax College Physics 2e, section 25.6: a diverging lens forms an upright, smaller, virtual image on the same side as the object."
+    },
+    {
+      "id": "sci-li-09",
+      "q": { "en": "A lens has a power of -4 D. What is its focal length?", "hi": "एक लेंस की क्षमता -4 D है। उसकी फोकस दूरी क्या है?" },
+      "options": { "en": ["25 cm", "-25 cm", "-4 cm", "-0.4 cm"], "hi": ["25 cm", "-25 cm", "-4 cm", "-0.4 cm"] },
+      "answer": 1,
+      "explain": { "en": "f = 1/P = 1/(-4) m = -0.25 m = -25 cm. The minus sign shows it is a concave (diverging) lens.", "hi": "f = 1/P = 1/(-4) m = -0.25 m = -25 cm। ऋण चिह्न बताता है कि यह अवतल (अपसारी) लेंस है।" },
+      "check": "100/(-4)"
+    },
+    {
+      "id": "sci-li-10",
+      "q": { "en": "A concave mirror has a radius of curvature of 20 cm. What is its focal length?", "hi": "एक अवतल दर्पण की वक्रता त्रिज्या 20 cm है। उसकी फोकस दूरी क्या है?" },
+      "options": { "en": ["20 cm", "40 cm", "10 cm", "5 cm"], "hi": ["20 cm", "40 cm", "10 cm", "5 cm"] },
+      "answer": 2,
+      "explain": { "en": "For a spherical mirror, f = R/2 = 20 cm ÷ 2 = 10 cm.", "hi": "गोलीय दर्पण के लिए f = R/2 = 20 cm ÷ 2 = 10 cm।" },
+      "check": "20/2"
+    }
+  ]
+}

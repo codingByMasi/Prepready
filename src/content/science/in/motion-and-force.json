@@ -1,0 +1,151 @@
+{
+  "slug": "motion-and-force",
+  "order": 1,
+  "area": "physics",
+  "level": "easy",
+  "exams": ["rrb-group-d", "rrb-ntpc"],
+  "related": ["physics-basics-set-1", "physics-basics-set-2"],
+  "name": { "en": "Motion and force", "hi": "गति और बल" },
+  "summary": {
+    "en": "Speed, velocity, acceleration, the three laws of motion, momentum and gravity, with 10 practice questions.",
+    "hi": "चाल, वेग, त्वरण, गति के तीन नियम, संवेग और गुरुत्व, साथ में 10 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "syllabusNote": {
+    "en": "The Group D notice asks for Physics of 10th standard level (CBSE). Motion and force is taught in Class 9 and is used all through Class 10 physics, so it is part of that level.",
+    "hi": "ग्रुप डी अधिसूचना 10वीं स्तर (CBSE) की भौतिकी माँगती है। गति और बल कक्षा 9 में पढ़ाया जाता है और कक्षा 10 की पूरी भौतिकी में काम आता है, इसलिए यह उसी स्तर का हिस्सा है।"
+  },
+  "sources": [
+    { "name": "OpenStax College Physics 2e, chapters 2 and 4 (CC BY 4.0)", "url": "https://openstax.org/details/books/college-physics-2e" },
+    { "name": "Wikipedia: Mass versus weight (CC BY-SA 4.0)", "url": "https://en.wikipedia.org/wiki/Mass_versus_weight" }
+  ],
+  "notes": {
+    "en": [
+      "Motion means a change of position with time. To describe it we first pick a reference point, such as a railway station, and then say how far and in which direction the object has moved from it. Distance is the full length of the path travelled. Displacement is the shortest straight line from the start to the end, with a direction. If you walk 3 km to a shop and 3 km back home, your distance is 6 km but your displacement is zero, because you ended where you started.",
+      "Speed tells how fast something moves: speed = distance ÷ time. Its SI unit is metre per second (m/s), and on roads we also use km/h. Average speed is the total distance divided by the total time, even if the object stopped or slowed on the way. Velocity is speed in a stated direction, so two trains at 60 km/h going opposite ways have the same speed but different velocities. To change km/h into m/s, multiply by 5/18; for example 72 km/h is 20 m/s.",
+      "Acceleration is the rate at which velocity changes: acceleration = change in velocity ÷ time taken. Its SI unit is m/s². A train leaving a platform speeds up, so its acceleration is positive; a train braking slows down, which is negative acceleration, also called retardation. For uniform acceleration three equations are used again and again: v = u + at, s = ut + ½at², and v² = u² + 2as. Here u is the starting velocity, v the final velocity, a the acceleration, t the time and s the displacement. When an object starts from rest, u = 0, which makes most exam sums short.",
+      "A force is a push or a pull. It can start motion, stop it, change its speed or direction, or change an object's shape. Newton's first law says an object stays at rest, or keeps moving in a straight line at steady speed, unless an unbalanced force acts on it. This property of resisting change is called inertia, which is why the first law is also known as the law of inertia. Passengers fall forward when a bus brakes suddenly because their bodies tend to keep moving. A heavier object has more inertia than a lighter one.",
+      "Momentum is mass × velocity (p = mv), with the unit kg m/s. Newton's second law says the force on an object equals its mass multiplied by its acceleration: F = ma. One newton (N) is the force that gives a 1 kg mass an acceleration of 1 m/s². This is why it is harder to push a loaded trolley than an empty one. Newton's third law says that when one object pushes another, the second pushes back with an equal force in the opposite direction. A gun moves backwards (recoils) when it fires a bullet, and a rocket rises because hot gases are pushed out downwards.",
+      "Every object attracts every other object; this pull is gravitation. Near the Earth's surface it makes falling objects speed up at about 9.8 m/s², written g. Mass is the amount of matter in a body and stays the same everywhere. Weight is the force of gravity on that mass (W = mg), measured in newtons, so it changes from place to place. On the Moon, gravity is about one-sixth of Earth's, so a person weighs about one-sixth as much there, but their mass does not change at all.",
+      "Exam tip: most questions here are either a definition (which law, which unit) or a one-step sum using v = u + at, F = ma or p = mv. Write the formula first, put in the numbers with their units, and check that the unit of your answer matches the options."
+    ],
+    "hi": [
+      "गति का अर्थ है समय के साथ स्थिति का बदलना। इसे बताने के लिए पहले एक संदर्भ बिंदु चुनते हैं, जैसे रेलवे स्टेशन, फिर बताते हैं कि वस्तु उससे कितनी दूर और किस दिशा में गई। दूरी तय किए गए पूरे रास्ते की लंबाई है। विस्थापन आरंभ से अंत तक की सबसे छोटी सीधी रेखा है, जिसकी एक दिशा होती है। अगर आप 3 km दुकान तक जाएँ और 3 km लौटकर घर आएँ, तो दूरी 6 km है पर विस्थापन शून्य है, क्योंकि आप वहीं पहुँच गए जहाँ से चले थे।",
+      "चाल बताती है कि वस्तु कितनी तेज़ चल रही है: चाल = दूरी ÷ समय। इसका SI मात्रक मीटर प्रति सेकंड (m/s) है, और सड़क पर km/h भी चलता है। औसत चाल कुल दूरी को कुल समय से भाग देकर मिलती है, भले ही वस्तु रास्ते में रुकी या धीमी हुई हो। वेग किसी तय दिशा में चाल है, इसलिए उलटी दिशाओं में 60 km/h से चल रही दो रेलगाड़ियों की चाल बराबर है पर वेग अलग है। km/h को m/s में बदलने के लिए 5/18 से गुणा करें; जैसे 72 km/h = 20 m/s।",
+      "त्वरण वेग बदलने की दर है: त्वरण = वेग में परिवर्तन ÷ लगा समय। इसका SI मात्रक m/s² है। प्लेटफ़ॉर्म छोड़ती रेलगाड़ी की चाल बढ़ती है, तो त्वरण धनात्मक है; ब्रेक लगाती रेलगाड़ी धीमी होती है, यह ऋणात्मक त्वरण या मंदन कहलाता है। समान त्वरण के लिए तीन समीकरण बार-बार काम आते हैं: v = u + at, s = ut + ½at² और v² = u² + 2as। यहाँ u प्रारंभिक वेग, v अंतिम वेग, a त्वरण, t समय और s विस्थापन है। जब वस्तु विराम से चलती है तो u = 0 होता है, जिससे परीक्षा के ज़्यादातर सवाल छोटे हो जाते हैं।",
+      "बल एक धक्का या खिंचाव है। यह गति शुरू कर सकता है, रोक सकता है, चाल या दिशा बदल सकता है, या वस्तु का आकार बदल सकता है। न्यूटन का पहला नियम कहता है कि वस्तु विराम में रहती है, या सीधी रेखा में एक जैसी चाल से चलती रहती है, जब तक उस पर कोई असंतुलित बल न लगे। बदलाव का विरोध करने का यह गुण जड़त्व कहलाता है, इसीलिए पहले नियम को जड़त्व का नियम भी कहते हैं। बस अचानक रुकने पर यात्री आगे की ओर गिरते हैं, क्योंकि उनका शरीर चलते रहना चाहता है। भारी वस्तु में हल्की वस्तु से अधिक जड़त्व होता है।",
+      "संवेग = द्रव्यमान × वेग (p = mv), इसका मात्रक kg m/s है। न्यूटन का दूसरा नियम कहता है कि वस्तु पर बल उसके द्रव्यमान और त्वरण के गुणनफल के बराबर है: F = ma। एक न्यूटन (N) वह बल है जो 1 kg द्रव्यमान में 1 m/s² का त्वरण पैदा करे। इसी कारण भरी ट्रॉली खाली ट्रॉली से धकेलने में कठिन है। न्यूटन का तीसरा नियम कहता है कि जब एक वस्तु दूसरी को धकेलती है, तो दूसरी भी उतने ही बल से उलटी दिशा में धकेलती है। गोली चलाने पर बंदूक पीछे हटती है (प्रतिक्षेप), और रॉकेट ऊपर इसलिए जाता है क्योंकि गर्म गैसें नीचे की ओर निकलती हैं।",
+      "हर वस्तु हर दूसरी वस्तु को अपनी ओर खींचती है; यह खिंचाव गुरुत्वाकर्षण है। पृथ्वी की सतह के पास इससे गिरती वस्तुओं की चाल लगभग 9.8 m/s² से बढ़ती है, जिसे g लिखते हैं। द्रव्यमान किसी वस्तु में पदार्थ की मात्रा है और हर जगह एक जैसा रहता है। भार उस द्रव्यमान पर गुरुत्व बल है (W = mg), जो न्यूटन में मापा जाता है, इसलिए यह जगह के साथ बदलता है। चंद्रमा पर गुरुत्व पृथ्वी का लगभग छठा भाग है, इसलिए वहाँ व्यक्ति का भार लगभग छठा भाग रह जाता है, पर द्रव्यमान बिल्कुल नहीं बदलता।",
+      "परीक्षा सुझाव: यहाँ ज़्यादातर प्रश्न या तो परिभाषा के होते हैं (कौन-सा नियम, कौन-सा मात्रक) या v = u + at, F = ma या p = mv से एक कदम का सवाल। पहले सूत्र लिखें, फिर मात्रक के साथ संख्याएँ रखें, और देखें कि उत्तर का मात्रक विकल्पों से मिलता है।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "Speed = distance ÷ time; SI unit m/s (multiply km/h by 5/18 to get m/s)",
+      "Acceleration = change in velocity ÷ time; SI unit m/s²",
+      "v = u + at, s = ut + ½at², v² = u² + 2as",
+      "First law = law of inertia",
+      "Second law: F = ma; 1 N = 1 kg × 1 m/s²",
+      "Third law: equal and opposite forces (gun recoil, rocket)",
+      "Momentum p = mv, unit kg m/s",
+      "g ≈ 9.8 m/s²; weight W = mg; mass stays the same on the Moon"
+    ],
+    "hi": [
+      "चाल = दूरी ÷ समय; SI मात्रक m/s (km/h को 5/18 से गुणा करने पर m/s)",
+      "त्वरण = वेग में परिवर्तन ÷ समय; SI मात्रक m/s²",
+      "v = u + at, s = ut + ½at², v² = u² + 2as",
+      "पहला नियम = जड़त्व का नियम",
+      "दूसरा नियम: F = ma; 1 N = 1 kg × 1 m/s²",
+      "तीसरा नियम: बराबर और विपरीत बल (बंदूक का प्रतिक्षेप, रॉकेट)",
+      "संवेग p = mv, मात्रक kg m/s",
+      "g ≈ 9.8 m/s²; भार W = mg; चंद्रमा पर द्रव्यमान वही रहता है"
+    ]
+  },
+  "questions": [
+    {
+      "id": "sci-mf-01",
+      "q": { "en": "A car covers 150 km in 3 hours. What is its average speed?", "hi": "एक कार 3 घंटे में 150 km चलती है। उसकी औसत चाल क्या है?" },
+      "options": { "en": ["45 km/h", "50 km/h", "75 km/h", "30 km/h"], "hi": ["45 km/h", "50 km/h", "75 km/h", "30 km/h"] },
+      "answer": 1,
+      "explain": { "en": "Average speed = total distance ÷ total time = 150 km ÷ 3 h = 50 km/h.", "hi": "औसत चाल = कुल दूरी ÷ कुल समय = 150 km ÷ 3 h = 50 km/h।" },
+      "check": "150/3"
+    },
+    {
+      "id": "sci-mf-02",
+      "q": { "en": "A bus starts from rest and speeds up at 2 m/s² for 5 s. What is its speed now?", "hi": "एक बस विराम से चलकर 5 s तक 2 m/s² से अपनी चाल बढ़ाती है। अब उसकी चाल क्या है?" },
+      "options": { "en": ["7 m/s", "2.5 m/s", "10 m/s", "25 m/s"], "hi": ["7 m/s", "2.5 m/s", "10 m/s", "25 m/s"] },
+      "answer": 2,
+      "explain": { "en": "Use v = u + at. The bus starts from rest, so u = 0. v = 0 + 2 × 5 = 10 m/s.", "hi": "v = u + at लगाएँ। बस विराम से चली, इसलिए u = 0। v = 0 + 2 × 5 = 10 m/s।" },
+      "check": "0+2*5"
+    },
+    {
+      "id": "sci-mf-03",
+      "q": { "en": "What force is needed to give a 5 kg box an acceleration of 4 m/s²?", "hi": "5 kg के डिब्बे में 4 m/s² का त्वरण लाने के लिए कितना बल चाहिए?" },
+      "options": { "en": ["20 N", "9 N", "1.25 N", "1 N"], "hi": ["20 N", "9 N", "1.25 N", "1 N"] },
+      "answer": 0,
+      "explain": { "en": "By Newton's second law, F = ma = 5 kg × 4 m/s² = 20 N.", "hi": "न्यूटन के दूसरे नियम से, F = ma = 5 kg × 4 m/s² = 20 N।" },
+      "check": "5*4"
+    },
+    {
+      "id": "sci-mf-04",
+      "q": { "en": "A ball of mass 2 kg moves at 3 m/s. What is its momentum?", "hi": "2 kg द्रव्यमान की एक गेंद 3 m/s से चल रही है। उसका संवेग क्या है?" },
+      "options": { "en": ["5 kg m/s", "1.5 kg m/s", "9 kg m/s", "6 kg m/s"], "hi": ["5 kg m/s", "1.5 kg m/s", "9 kg m/s", "6 kg m/s"] },
+      "answer": 3,
+      "explain": { "en": "Momentum p = mass × velocity = 2 kg × 3 m/s = 6 kg m/s.", "hi": "संवेग p = द्रव्यमान × वेग = 2 kg × 3 m/s = 6 kg m/s।" },
+      "check": "2*3"
+    },
+    {
+      "id": "sci-mf-05",
+      "q": { "en": "Newton's first law of motion is also called the law of:", "hi": "न्यूटन के गति के पहले नियम को और किस नाम से जाना जाता है?" },
+      "options": { "en": ["Inertia", "Momentum", "Gravitation", "Action and reaction"], "hi": ["जड़त्व का नियम", "संवेग का नियम", "गुरुत्वाकर्षण का नियम", "क्रिया-प्रतिक्रिया का नियम"] },
+      "answer": 0,
+      "explain": { "en": "The first law says a body keeps its state of rest or steady motion unless an unbalanced force acts. This tendency is inertia, so it is called the law of inertia. Action and reaction is the third law.", "hi": "पहला नियम कहता है कि वस्तु अपनी विराम या एक जैसी गति की अवस्था बनाए रखती है जब तक असंतुलित बल न लगे। यह प्रवृत्ति जड़त्व है, इसलिए इसे जड़त्व का नियम कहते हैं। क्रिया-प्रतिक्रिया तीसरा नियम है।" },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax College Physics 2e, chapter 4 summary: the first law is also known as the law of inertia."
+    },
+    {
+      "id": "sci-mf-06",
+      "q": { "en": "A gun moves backwards when it fires a bullet. Which law explains this?", "hi": "गोली चलाने पर बंदूक पीछे की ओर हटती है। यह किस नियम से समझाया जाता है?" },
+      "options": { "en": ["Newton's first law", "Newton's second law", "Newton's third law", "Law of gravitation"], "hi": ["न्यूटन का पहला नियम", "न्यूटन का दूसरा नियम", "न्यूटन का तीसरा नियम", "गुरुत्वाकर्षण का नियम"] },
+      "answer": 2,
+      "explain": { "en": "The gun pushes the bullet forward, and the bullet pushes the gun back with an equal and opposite force. That is Newton's third law (action and reaction).", "hi": "बंदूक गोली को आगे धकेलती है, और गोली बंदूक को उतने ही बल से उलटी दिशा में धकेलती है। यही न्यूटन का तीसरा नियम (क्रिया-प्रतिक्रिया) है।" },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax College Physics 2e, chapter 4 summary: the third law gives equal and opposite forces between two bodies."
+    },
+    {
+      "id": "sci-mf-07",
+      "q": { "en": "What is the SI unit of acceleration?", "hi": "त्वरण का SI मात्रक क्या है?" },
+      "options": { "en": ["m/s", "m/s²", "N", "kg m/s"], "hi": ["m/s", "m/s²", "N", "kg m/s"] },
+      "answer": 1,
+      "explain": { "en": "Acceleration is change in velocity (m/s) divided by time (s), so its unit is m/s². m/s is speed, N is force and kg m/s is momentum.", "hi": "त्वरण वेग में परिवर्तन (m/s) को समय (s) से भाग देने पर मिलता है, इसलिए इसका मात्रक m/s² है। m/s चाल का, N बल का और kg m/s संवेग का मात्रक है।" },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax College Physics 2e, chapter 2 summary: the SI unit for acceleration is m/s²."
+    },
+    {
+      "id": "sci-mf-08",
+      "q": { "en": "Near the Earth's surface, the acceleration due to gravity (g) is about:", "hi": "पृथ्वी की सतह के पास गुरुत्वीय त्वरण (g) लगभग कितना है?" },
+      "options": { "en": ["98 m/s²", "0.98 m/s²", "1.6 m/s²", "9.8 m/s²"], "hi": ["98 m/s²", "0.98 m/s²", "1.6 m/s²", "9.8 m/s²"] },
+      "answer": 3,
+      "explain": { "en": "Objects falling near the Earth speed up by about 9.8 m/s every second, so g ≈ 9.8 m/s². About 1.6 m/s² is the value on the Moon.", "hi": "पृथ्वी के पास गिरती वस्तुओं की चाल हर सेकंड लगभग 9.8 m/s बढ़ती है, इसलिए g ≈ 9.8 m/s²। लगभग 1.6 m/s² चंद्रमा पर का मान है।" },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax College Physics 2e, chapter 2 summary: g averages 9.80 m/s² on Earth."
+    },
+    {
+      "id": "sci-mf-09",
+      "q": { "en": "A car starts from rest with an acceleration of 2 m/s². How far does it go in 4 s?", "hi": "एक कार विराम से 2 m/s² के त्वरण से चलती है। 4 s में वह कितनी दूरी तय करती है?" },
+      "options": { "en": ["8 m", "16 m", "32 m", "4 m"], "hi": ["8 m", "16 m", "32 m", "4 m"] },
+      "answer": 1,
+      "explain": { "en": "Use s = ut + ½at². With u = 0: s = ½ × 2 × 4 × 4 = 16 m.", "hi": "s = ut + ½at² लगाएँ। u = 0 रखने पर: s = ½ × 2 × 4 × 4 = 16 m।" },
+      "check": "0.5*2*4*4"
+    },
+    {
+      "id": "sci-mf-10",
+      "q": { "en": "A person has a mass of 60 kg on Earth. What is their mass on the Moon?", "hi": "पृथ्वी पर एक व्यक्ति का द्रव्यमान 60 kg है। चंद्रमा पर उसका द्रव्यमान कितना होगा?" },
+      "options": { "en": ["10 kg", "360 kg", "60 kg", "0 kg"], "hi": ["10 kg", "360 kg", "60 kg", "0 kg"] },
+      "answer": 2,
+      "explain": { "en": "Mass is the amount of matter and does not depend on place, so it stays 60 kg. Only the weight drops to about one-sixth on the Moon.", "hi": "द्रव्यमान पदार्थ की मात्रा है और जगह पर निर्भर नहीं करता, इसलिए यह 60 kg ही रहेगा। चंद्रमा पर केवल भार घटकर लगभग छठा भाग रह जाता है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Mass versus weight: on the Moon weight is about one-sixth but mass remains unchanged."
+    }
+  ]
+}

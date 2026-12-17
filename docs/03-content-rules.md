@@ -80,3 +80,11 @@ Each exam pack names its source and `lastChecked` date, and the guide page shows
 - When a value cannot be read from an official file, the entry says "unconfirmed" and links the official page, and the calculator says so on that tab. An unconfirmed cut-off has no numbers.
 - The calculator shows raw marks only. It never predicts a normalised score, and the cut-off line says normalised marks can be higher or lower.
 - src/content/marking.test.js keeps a second copy of every number typed from the notices, and checks the file agrees with the question counts and marks in the exam packs.
+
+## General science topic pages (`src/content/science/<country>/<topic>.json`)
+- Topics come only from the official notice: RRB CEN 09/2025 para 14.1(c) asks for Physics, Chemistry and Life Sciences of Class 10 (CBSE) level. Coaching topic lists are leads only.
+- Each file has: slug, order, area (physics, chemistry or life), exams, related practice sets, name, summary, about 600 words of notes in each language, a key facts list, sources, lastChecked and exactly 10 questions in the practice set format.
+- Notes and questions are written in our own words at Class 10 level. Never copy NCERT, coaching sites or apps. Facts are checked against free-to-reuse sources (OpenStax books under CC BY 4.0, Wikipedia under CC BY-SA 4.0); the test only accepts those two sites as sources and wants the licence in the source name.
+- Sums carry a `check` the test works out again. Every other answer is `checkedBy: "hand"` with a `checkNote` naming the source and section it was checked against.
+- Before adding questions, look through the existing science sets so the topic page does not repeat their questions.
+- No ad slot on these pages: the quiz sits inside the page.

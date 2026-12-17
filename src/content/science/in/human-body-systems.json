@@ -1,0 +1,359 @@
+{
+  "slug": "human-body-systems",
+  "order": 5,
+  "area": "life",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc"
+  ],
+  "related": [
+    "biology-basics-set-1",
+    "biology-basics-set-2"
+  ],
+  "name": {
+    "en": "Human body systems",
+    "hi": "मानव शरीर के तंत्र"
+  },
+  "summary": {
+    "en": "Skeleton, blood and circulation, breathing, digestion, nerves and vitamins, with 10 practice questions.",
+    "hi": "कंकाल, रक्त और परिसंचरण, श्वसन, पाचन, तंत्रिकाएँ और विटामिन, साथ में 10 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    {
+      "name": "OpenStax Anatomy and Physiology 2e, sections 5.3, 7.1, 12.1, 18.4 and 24.7 (CC BY 4.0)",
+      "url": "https://openstax.org/details/books/anatomy-and-physiology-2e"
+    },
+    {
+      "name": "OpenStax Concepts of Biology, section 16.3 (CC BY 4.0)",
+      "url": "https://openstax.org/details/books/concepts-biology"
+    }
+  ],
+  "notes": {
+    "en": [
+      "The human body is built from cells. Cells of one kind form tissues, tissues form organs, and organs that work together form an organ system. The main systems asked about in railway exams are the skeletal, circulatory, respiratory, digestive, excretory and nervous systems. The skin and its parts, such as hair and nails, form the largest organ system of the body.",
+      "The skeleton gives the body its shape, protects soft organs and works with muscles to make movement possible. An adult skeleton has 206 bones; a newborn baby has more, because some bones join together as the child grows. The skull protects the brain, the rib cage protects the heart and lungs, and the backbone (vertebral column) protects the spinal cord. Bone marrow inside some bones makes blood cells. Places where bones meet are joints; the knee is a hinge joint and the shoulder is a ball-and-socket joint.",
+      "Blood carries oxygen, food, waste and heat around the body. It has a liquid part, plasma, and three kinds of cells. Red blood cells contain haemoglobin and carry oxygen. White blood cells protect the body against germs. Platelets help blood clot, which stops bleeding from a cut. The heart is a muscular pump with four chambers: two atria above and two ventricles below. Arteries carry blood away from the heart, and most of them carry oxygen-rich blood. Veins bring blood back to the heart and have valves that stop it from flowing backwards. Tiny capillaries join arteries to veins and let materials pass to and from the cells.",
+      "In the respiratory system, air enters through the nose, passes down the windpipe (trachea) and into two bronchi, which divide into smaller tubes ending in millions of tiny air sacs called alveoli. Gas exchange happens only in the alveoli: oxygen passes into the blood and carbon dioxide passes out to be breathed away. The diaphragm, a sheet of muscle under the lungs, moves down to pull air in and up to push it out.",
+      "Digestion breaks food into small molecules the body can absorb. It starts in the mouth, where saliva begins to break down starch. The stomach adds acid and enzymes to start protein digestion. The liver makes bile, which helps digest fats. Most digestion and absorption happens in the small intestine, and the large intestine takes back water. The kidneys clean the blood by filtering out waste such as urea and making urine.",
+      "The nervous system controls and coordinates the body. The brain and the spinal cord together form the central nervous system (CNS). Nerves branch out from them to every part of the body and form the peripheral nervous system. A quick automatic response, such as pulling your hand away from a hot pan, is a reflex action and is controlled by the spinal cord.",
+      "Vitamins are needed in small amounts, and a lack of one causes a deficiency disease. A lack of vitamin C causes scurvy, with bleeding gums. A lack of vitamin D causes rickets, in which bones become soft and bent in children. Our skin makes vitamin D when it is exposed to the ultraviolet rays of sunlight. A lack of vitamin A causes night blindness, and a lack of vitamin B1 causes beriberi.",
+      "Exam tip: most questions match a body part to its job (alveoli: gas exchange, platelets: clotting, liver: bile) or a vitamin to its deficiency disease. Make a two-column list of each and revise it often; that covers nearly every question on this topic."
+    ],
+    "hi": [
+      "मानव शरीर कोशिकाओं से बना है। एक तरह की कोशिकाएँ ऊतक बनाती हैं, ऊतक अंग बनाते हैं, और साथ काम करने वाले अंग एक अंग तंत्र बनाते हैं। रेलवे परीक्षाओं में मुख्य रूप से कंकाल, परिसंचरण, श्वसन, पाचन, उत्सर्जन और तंत्रिका तंत्र पूछे जाते हैं। त्वचा और उसके भाग, जैसे बाल और नाखून, शरीर का सबसे बड़ा अंग तंत्र बनाते हैं।",
+      "कंकाल शरीर को आकार देता है, कोमल अंगों की रक्षा करता है और मांसपेशियों के साथ मिलकर गति संभव बनाता है। वयस्क कंकाल में 206 हड्डियाँ होती हैं; नवजात शिशु में अधिक होती हैं, क्योंकि बढ़ने के साथ कुछ हड्डियाँ आपस में जुड़ जाती हैं। खोपड़ी मस्तिष्क की, पसलियों का पिंजरा हृदय और फेफड़ों की, और रीढ़ की हड्डी (मेरुदंड) मेरुरज्जु की रक्षा करती है। कुछ हड्डियों के अंदर की अस्थि मज्जा रक्त कोशिकाएँ बनाती है। जहाँ हड्डियाँ मिलती हैं वहाँ जोड़ होते हैं; घुटना कब्ज़ा जोड़ और कंधा कंदुक-खल्लिका जोड़ है।",
+      "रक्त ऑक्सीजन, भोजन, अपशिष्ट और ऊष्मा को पूरे शरीर में ले जाता है। इसमें एक तरल भाग, प्लाज़्मा, और तीन तरह की कोशिकाएँ होती हैं। लाल रक्त कोशिकाओं में हीमोग्लोबिन होता है और वे ऑक्सीजन ले जाती हैं। श्वेत रक्त कोशिकाएँ शरीर की रोगाणुओं से रक्षा करती हैं। प्लेटलेट्स रक्त का थक्का बनाने में मदद करते हैं, जिससे कटने पर खून बहना रुकता है। हृदय चार कक्षों वाला मांसल पंप है: ऊपर दो आलिंद और नीचे दो निलय। धमनियाँ रक्त को हृदय से दूर ले जाती हैं, और उनमें से ज़्यादातर ऑक्सीजन युक्त रक्त ले जाती हैं। शिराएँ रक्त को हृदय में वापस लाती हैं और उनमें वाल्व होते हैं जो रक्त को उलटा बहने से रोकते हैं। बारीक केशिकाएँ धमनियों को शिराओं से जोड़ती हैं और कोशिकाओं तक पदार्थों का आना-जाना करवाती हैं।",
+      "श्वसन तंत्र में हवा नाक से घुसकर श्वासनली से नीचे जाती है और दो श्वसनियों में पहुँचती है, जो छोटी नलियों में बँटकर लाखों बारीक वायु कोषों में खत्म होती हैं, जिन्हें कूपिकाएँ (एल्वियोलाई) कहते हैं। गैसों का आदान-प्रदान केवल कूपिकाओं में होता है: ऑक्सीजन रक्त में जाती है और कार्बन डाइऑक्साइड बाहर निकलकर साँस के साथ छोड़ी जाती है। फेफड़ों के नीचे की मांसपेशी की परत, डायाफ़्राम, नीचे जाकर हवा अंदर खींचता है और ऊपर आकर बाहर धकेलता है।",
+      "पाचन भोजन को ऐसे छोटे अणुओं में तोड़ता है जिन्हें शरीर सोख सके। यह मुँह से शुरू होता है, जहाँ लार स्टार्च को तोड़ना शुरू करती है। आमाशय अम्ल और एंज़ाइम मिलाकर प्रोटीन का पाचन शुरू करता है। यकृत पित्त बनाता है, जो वसा के पाचन में मदद करता है। ज़्यादातर पाचन और अवशोषण छोटी आँत में होता है, और बड़ी आँत पानी वापस सोखती है। गुर्दे यूरिया जैसे अपशिष्ट छानकर रक्त साफ़ करते हैं और मूत्र बनाते हैं।",
+      "तंत्रिका तंत्र शरीर का नियंत्रण और समन्वय करता है। मस्तिष्क और मेरुरज्जु मिलकर केंद्रीय तंत्रिका तंत्र (CNS) बनाते हैं। उनसे तंत्रिकाएँ शरीर के हर भाग तक फैलती हैं और परिधीय तंत्रिका तंत्र बनाती हैं। तेज़, अपने-आप होने वाली प्रतिक्रिया, जैसे गर्म कड़ाही से हाथ हटा लेना, प्रतिवर्ती क्रिया है और इसे मेरुरज्जु नियंत्रित करती है।",
+      "विटामिन कम मात्रा में चाहिए होते हैं, और किसी एक की कमी से अभाव रोग होता है। विटामिन C की कमी से स्कर्वी होता है, जिसमें मसूड़ों से खून आता है। विटामिन D की कमी से बच्चों में रिकेट्स होता है, जिसमें हड्डियाँ नरम होकर मुड़ जाती हैं। सूर्य की पराबैंगनी किरणें पड़ने पर हमारी त्वचा विटामिन D बनाती है। विटामिन A की कमी से रतौंधी और विटामिन B1 की कमी से बेरी-बेरी होता है।",
+      "परीक्षा सुझाव: ज़्यादातर प्रश्न शरीर के किसी भाग को उसके काम से (कूपिकाएँ: गैस आदान-प्रदान, प्लेटलेट्स: थक्का, यकृत: पित्त) या किसी विटामिन को उसके अभाव रोग से मिलाते हैं। दोनों की दो कॉलम वाली सूची बनाएँ और बार-बार दोहराएँ; इससे इस विषय के लगभग सभी प्रश्न आ जाते हैं।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "Adult skeleton: 206 bones",
+      "Red cells carry oxygen; white cells fight germs; platelets help clotting",
+      "Heart has 4 chambers: 2 atria and 2 ventricles",
+      "Arteries carry blood away from the heart; veins have valves",
+      "Gas exchange happens in the alveoli",
+      "CNS = brain + spinal cord; reflexes are run by the spinal cord",
+      "Skin makes vitamin D in sunlight",
+      "No vitamin C: scurvy. No vitamin D: rickets. No vitamin A: night blindness"
+    ],
+    "hi": [
+      "वयस्क कंकाल: 206 हड्डियाँ",
+      "लाल कोशिकाएँ ऑक्सीजन ले जाती हैं; श्वेत कोशिकाएँ रोगाणुओं से लड़ती हैं; प्लेटलेट्स थक्का बनाने में मदद करते हैं",
+      "हृदय में 4 कक्ष: 2 आलिंद और 2 निलय",
+      "धमनियाँ रक्त हृदय से दूर ले जाती हैं; शिराओं में वाल्व होते हैं",
+      "गैसों का आदान-प्रदान कूपिकाओं में होता है",
+      "CNS = मस्तिष्क + मेरुरज्जु; प्रतिवर्ती क्रिया मेरुरज्जु चलाती है",
+      "धूप में त्वचा विटामिन D बनाती है",
+      "विटामिन C की कमी: स्कर्वी। विटामिन D की कमी: रिकेट्स। विटामिन A की कमी: रतौंधी"
+    ]
+  },
+  "questions": [
+    {
+      "id": "sci-hb-01",
+      "q": {
+        "en": "How many bones are there in an adult human skeleton?",
+        "hi": "वयस्क मानव कंकाल में कितनी हड्डियाँ होती हैं?"
+      },
+      "options": {
+        "en": [
+          "186",
+          "306",
+          "212",
+          "206"
+        ],
+        "hi": [
+          "186",
+          "306",
+          "212",
+          "206"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "An adult has 206 bones. A newborn has more, because some bones, such as those of the skull, join together during growth.",
+        "hi": "वयस्क में 206 हड्डियाँ होती हैं। नवजात में अधिक होती हैं, क्योंकि खोपड़ी जैसी कुछ हड्डियाँ बढ़ने के साथ आपस में जुड़ जाती हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax Anatomy and Physiology 2e, section 7.1: for adults, there are 206 bones in the skeleton."
+    },
+    {
+      "id": "sci-hb-02",
+      "q": {
+        "en": "Which blood vessels carry blood away from the heart?",
+        "hi": "कौन-सी रक्त वाहिकाएँ रक्त को हृदय से दूर ले जाती हैं?"
+      },
+      "options": {
+        "en": [
+          "Arteries",
+          "Veins",
+          "Lymph vessels",
+          "Nerves"
+        ],
+        "hi": [
+          "धमनियाँ",
+          "शिराएँ",
+          "लसीका वाहिकाएँ",
+          "तंत्रिकाएँ"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Arteries carry blood away from the heart. Veins bring it back. Capillaries join the two.",
+        "hi": "धमनियाँ रक्त को हृदय से दूर ले जाती हैं। शिराएँ उसे वापस लाती हैं। केशिकाएँ दोनों को जोड़ती हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax Concepts of Biology, section 16.3: arteries take blood away from the heart."
+    },
+    {
+      "id": "sci-hb-03",
+      "q": {
+        "en": "In the lungs, oxygen and carbon dioxide are exchanged in the:",
+        "hi": "फेफड़ों में ऑक्सीजन और कार्बन डाइऑक्साइड का आदान-प्रदान कहाँ होता है?"
+      },
+      "options": {
+        "en": [
+          "Trachea",
+          "Bronchi",
+          "Alveoli",
+          "Diaphragm"
+        ],
+        "hi": [
+          "श्वासनली",
+          "श्वसनियाँ",
+          "कूपिकाएँ (एल्वियोलाई)",
+          "डायाफ़्राम"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Gas exchange happens only in the alveoli, the tiny air sacs at the ends of the smallest tubes. The trachea and bronchi only carry air.",
+        "hi": "गैसों का आदान-प्रदान केवल कूपिकाओं में होता है, जो सबसे छोटी नलियों के सिरों पर बारीक वायु कोष हैं। श्वासनली और श्वसनियाँ केवल हवा ले जाती हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax Concepts of Biology, section 16.3: gas exchange occurs only in the alveoli."
+    },
+    {
+      "id": "sci-hb-04",
+      "q": {
+        "en": "What stops blood from flowing backwards in the veins?",
+        "hi": "शिराओं में रक्त को उलटा बहने से क्या रोकता है?"
+      },
+      "options": {
+        "en": [
+          "Platelets",
+          "Valves",
+          "Thick muscle walls",
+          "Haemoglobin"
+        ],
+        "hi": [
+          "प्लेटलेट्स",
+          "वाल्व",
+          "मोटी मांसल दीवारें",
+          "हीमोग्लोबिन"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Blood in veins is at low pressure, so veins have valves that let blood move only towards the heart. Thick muscle walls belong to arteries.",
+        "hi": "शिराओं में रक्त का दाब कम होता है, इसलिए उनमें वाल्व होते हैं जो रक्त को केवल हृदय की ओर जाने देते हैं। मोटी मांसल दीवारें धमनियों की होती हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax Concepts of Biology, section 16.3: veins have valves that prevent the backflow of blood."
+    },
+    {
+      "id": "sci-hb-05",
+      "q": {
+        "en": "Which part of the blood helps it to clot and stop bleeding?",
+        "hi": "रक्त का कौन-सा भाग थक्का बनाकर खून बहना रोकने में मदद करता है?"
+      },
+      "options": {
+        "en": [
+          "Red blood cells",
+          "Plasma",
+          "White blood cells",
+          "Platelets"
+        ],
+        "hi": [
+          "लाल रक्त कोशिकाएँ",
+          "प्लाज़्मा",
+          "श्वेत रक्त कोशिकाएँ",
+          "प्लेटलेट्स"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Platelets gather at a cut and help form a clot, which stops blood loss. Red cells carry oxygen and white cells fight germs.",
+        "hi": "प्लेटलेट्स कटी जगह पर इकट्ठा होकर थक्का बनाने में मदद करते हैं, जिससे खून बहना रुकता है। लाल कोशिकाएँ ऑक्सीजन ले जाती हैं और श्वेत कोशिकाएँ रोगाणुओं से लड़ती हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax Anatomy and Physiology 2e, section 18.4: platelets are critical to hemostasis, the stoppage of blood loss."
+    },
+    {
+      "id": "sci-hb-06",
+      "q": {
+        "en": "Which blood cells protect the body against germs?",
+        "hi": "कौन-सी रक्त कोशिकाएँ शरीर की रोगाणुओं से रक्षा करती हैं?"
+      },
+      "options": {
+        "en": [
+          "White blood cells",
+          "Red blood cells",
+          "Platelets",
+          "Bone cells"
+        ],
+        "hi": [
+          "श्वेत रक्त कोशिकाएँ",
+          "लाल रक्त कोशिकाएँ",
+          "प्लेटलेट्स",
+          "अस्थि कोशिकाएँ"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "White blood cells (leukocytes) find and destroy bacteria, viruses and other germs that enter the body.",
+        "hi": "श्वेत रक्त कोशिकाएँ (ल्यूकोसाइट) शरीर में घुसे जीवाणुओं, विषाणुओं और दूसरे रोगाणुओं को ढूँढकर नष्ट करती हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax Anatomy and Physiology 2e, section 18.4: leukocytes protect the body against invading microorganisms."
+    },
+    {
+      "id": "sci-hb-07",
+      "q": {
+        "en": "The central nervous system is made of:",
+        "hi": "केंद्रीय तंत्रिका तंत्र किससे बना है?"
+      },
+      "options": {
+        "en": [
+          "Brain and nerves of the arms",
+          "Brain and spinal cord",
+          "Spinal cord and heart",
+          "Nerves of the whole body"
+        ],
+        "hi": [
+          "मस्तिष्क और बाँहों की तंत्रिकाएँ",
+          "मस्तिष्क और मेरुरज्जु",
+          "मेरुरज्जु और हृदय",
+          "पूरे शरीर की तंत्रिकाएँ"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The CNS is the brain and the spinal cord. The nerves that spread from them to the rest of the body form the peripheral nervous system.",
+        "hi": "CNS मस्तिष्क और मेरुरज्जु है। उनसे बाकी शरीर तक फैलने वाली तंत्रिकाएँ परिधीय तंत्रिका तंत्र बनाती हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax Anatomy and Physiology 2e, section 12.1: the central nervous system is the brain and spinal cord."
+    },
+    {
+      "id": "sci-hb-08",
+      "q": {
+        "en": "Our skin makes which vitamin when it is exposed to sunlight?",
+        "hi": "धूप पड़ने पर हमारी त्वचा कौन-सा विटामिन बनाती है?"
+      },
+      "options": {
+        "en": [
+          "Vitamin A",
+          "Vitamin C",
+          "Vitamin D",
+          "Vitamin K"
+        ],
+        "hi": [
+          "विटामिन A",
+          "विटामिन C",
+          "विटामिन D",
+          "विटामिन K"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The outer layer of the skin makes vitamin D when ultraviolet rays from the sun fall on it. Vitamin D helps the body use calcium for strong bones.",
+        "hi": "सूर्य की पराबैंगनी किरणें पड़ने पर त्वचा की बाहरी परत विटामिन D बनाती है। विटामिन D मज़बूत हड्डियों के लिए शरीर को कैल्सियम लेने में मदद करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax Anatomy and Physiology 2e, section 5.3: the epidermis synthesizes vitamin D when exposed to UV radiation."
+    },
+    {
+      "id": "sci-hb-09",
+      "q": {
+        "en": "A lack of vitamin D in children causes:",
+        "hi": "बच्चों में विटामिन D की कमी से कौन-सा रोग होता है?"
+      },
+      "options": {
+        "en": [
+          "Scurvy",
+          "Night blindness",
+          "Beriberi",
+          "Rickets"
+        ],
+        "hi": [
+          "स्कर्वी",
+          "रतौंधी",
+          "बेरी-बेरी",
+          "रिकेट्स"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Without enough vitamin D, children's bones do not harden properly and can bend; this is rickets. Scurvy comes from a lack of vitamin C and night blindness from a lack of vitamin A.",
+        "hi": "पर्याप्त विटामिन D न होने पर बच्चों की हड्डियाँ ठीक से कठोर नहीं होतीं और मुड़ सकती हैं; यह रिकेट्स है। स्कर्वी विटामिन C की कमी से और रतौंधी विटामिन A की कमी से होती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax Anatomy and Physiology 2e, section 24.7: vitamin D deficiency gives rickets."
+    },
+    {
+      "id": "sci-hb-10",
+      "q": {
+        "en": "Bleeding gums and slow healing of wounds are signs of scurvy. It is caused by a lack of:",
+        "hi": "मसूड़ों से खून आना और घाव देर से भरना स्कर्वी के लक्षण हैं। यह किसकी कमी से होता है?"
+      },
+      "options": {
+        "en": [
+          "Vitamin C",
+          "Vitamin D",
+          "Iron",
+          "Vitamin B12"
+        ],
+        "hi": [
+          "विटामिन C",
+          "विटामिन D",
+          "लोहा",
+          "विटामिन B12"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Scurvy is caused by a lack of vitamin C, found in citrus fruits such as oranges and amla.",
+        "hi": "स्कर्वी विटामिन C की कमी से होता है, जो संतरे और आँवले जैसे खट्टे फलों में मिलता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax Anatomy and Physiology 2e, section 24.7: vitamin C deficiency can lead to scurvy."
+    }
+  ]
+}

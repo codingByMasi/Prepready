@@ -1,0 +1,155 @@
+{
+  "slug": "acids-bases-and-salts",
+  "order": 4,
+  "area": "chemistry",
+  "level": "easy",
+  "exams": ["rrb-group-d", "rrb-ntpc"],
+  "related": ["chemistry-basics-set-1", "chemistry-basics-set-2"],
+  "name": { "en": "Acids, bases and salts", "hi": "अम्ल, क्षारक और लवण" },
+  "summary": {
+    "en": "Indicators, the pH scale, neutralisation, reactions with metals and everyday salts, with 10 practice questions.",
+    "hi": "सूचक, pH पैमाना, उदासीनीकरण, धातुओं से अभिक्रिया और रोज़ के लवण, साथ में 10 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    { "name": "OpenStax Chemistry 2e, sections 14.2 and 14.7 (CC BY 4.0)", "url": "https://openstax.org/details/books/chemistry-2e" },
+    { "name": "Wikipedia: Litmus (CC BY-SA 4.0)", "url": "https://en.wikipedia.org/wiki/Litmus" },
+    { "name": "Wikipedia: Neutralization (chemistry) (CC BY-SA 4.0)", "url": "https://en.wikipedia.org/wiki/Neutralization_(chemistry)" },
+    { "name": "Wikipedia: Sulfuric acid (CC BY-SA 4.0)", "url": "https://en.wikipedia.org/wiki/Sulfuric_acid" },
+    { "name": "Wikipedia: Plaster of Paris, Magnesium hydroxide, Calcium hypochlorite, Sodium chloride (CC BY-SA 4.0)", "url": "https://en.wikipedia.org/wiki/Plaster_of_Paris" }
+  ],
+  "notes": {
+    "en": [
+      "Acids taste sour and bases taste bitter and feel soapy, but in a laboratory we never taste or touch chemicals to find out. We use indicators, substances that change colour in acids or bases. Litmus is the best known: blue litmus turns red in an acid, and red litmus turns blue in a base. Phenolphthalein is colourless in acids and in neutral water but turns pink in a base. Methyl orange is red in acid and yellow in base. Some smells also change, which is why onion and clove oil are called olfactory indicators.",
+      "An acid in water gives hydrogen ions (H⁺); this is what makes it acidic. Common acids include hydrochloric acid (HCl), sulphuric acid (H2SO4) and nitric acid (HNO3), which are strong mineral acids, and weak natural acids such as citric acid in lemons and acetic acid in vinegar. A base gives hydroxide ions (OH⁻) in water. Bases that dissolve in water are called alkalis, for example sodium hydroxide (NaOH) and calcium hydroxide (lime water).",
+      "The pH scale shows how acidic or basic a solution is, usually from 0 to 14. At room temperature pure water has pH 7 and is neutral. A pH below 7 is acidic, and the lower the number, the stronger the acid; lime juice is about pH 2 and stomach juice about 1.5. A pH above 7 is basic. Our body works within a narrow pH range, plants grow best in soil of suitable pH, and tooth decay starts when the mouth becomes too acidic. Universal indicator shows the pH by a range of colours.",
+      "When an acid and a base react, they cancel each other's properties and form a salt and water: acid + base → salt + water. This is called neutralisation. For example, HCl + NaOH → NaCl + H2O. The same idea is used every day: an antacid such as milk of magnesia, which is magnesium hydroxide, neutralises extra acid in the stomach; a bee sting, which is acidic, can be soothed with a mild base like baking soda; and farmers add lime to soil that is too acidic.",
+      "Acids react with many metals to give a salt and hydrogen gas. For example, zinc with dilute sulphuric acid gives zinc sulphate and hydrogen: Zn + H2SO4 → ZnSO4 + H2. The hydrogen burns with a pop sound when a lit match is brought near it. Acids also react with metal carbonates and hydrogencarbonates to give a salt, water and carbon dioxide, which turns lime water milky. Mixing a concentrated acid with water gives out a lot of heat, so the acid must always be added slowly to water, never water to acid, or the mixture can boil and splash.",
+      "A salt is formed when the hydrogen of an acid is replaced by a metal. Common salt, sodium chloride (NaCl), comes from sea water and rock salt deposits and is the starting point for many chemicals. Baking soda is sodium hydrogencarbonate (NaHCO3), used in cooking and in antacids. Washing soda is sodium carbonate (Na2CO3·10H2O), used for cleaning and softening water. Bleaching powder, whose main active chemical is calcium hypochlorite, is used to bleach cloth and to disinfect drinking water. Plaster of Paris is calcium sulphate hemihydrate (CaSO4·½H2O); it is made by heating gypsum and sets hard when mixed with water, so doctors use it to hold broken bones in place.",
+      "Exam tip: learn each indicator's colour change and the common names with formulas of the five everyday salts. Most questions are one-line matches between a name, a formula and a use."
+    ],
+    "hi": [
+      "अम्ल खट्टे और क्षारक कड़वे व साबुन जैसे चिकने लगते हैं, पर प्रयोगशाला में रसायनों को कभी चखकर या छूकर नहीं पहचानते। हम सूचकों का उपयोग करते हैं, जो अम्ल या क्षारक में रंग बदलते हैं। लिटमस सबसे जाना-पहचाना है: नीला लिटमस अम्ल में लाल हो जाता है, और लाल लिटमस क्षारक में नीला हो जाता है। फ़ीनॉल्फ़्थेलिन अम्ल और उदासीन पानी में रंगहीन रहता है पर क्षारक में गुलाबी हो जाता है। मेथिल ऑरेंज अम्ल में लाल और क्षारक में पीला होता है। कुछ चीज़ों की गंध भी बदलती है, इसीलिए प्याज़ और लौंग के तेल को गंधीय सूचक कहते हैं।",
+      "अम्ल पानी में हाइड्रोजन आयन (H⁺) देता है; इसी से वह अम्लीय होता है। आम अम्लों में हाइड्रोक्लोरिक अम्ल (HCl), सल्फ़्यूरिक अम्ल (H2SO4) और नाइट्रिक अम्ल (HNO3) जैसे प्रबल खनिज अम्ल हैं, और नींबू में सिट्रिक अम्ल व सिरके में ऐसीटिक अम्ल जैसे दुर्बल प्राकृतिक अम्ल हैं। क्षारक पानी में हाइड्रॉक्साइड आयन (OH⁻) देता है। पानी में घुलने वाले क्षारक क्षार कहलाते हैं, जैसे सोडियम हाइड्रॉक्साइड (NaOH) और कैल्सियम हाइड्रॉक्साइड (चूने का पानी)।",
+      "pH पैमाना बताता है कि कोई विलयन कितना अम्लीय या क्षारीय है, आमतौर पर 0 से 14 तक। कमरे के ताप पर शुद्ध पानी का pH 7 है और वह उदासीन है। 7 से कम pH अम्लीय है, और संख्या जितनी कम, अम्ल उतना प्रबल; नींबू के रस का pH लगभग 2 और आमाशय के रस का लगभग 1.5 है। 7 से अधिक pH क्षारीय है। हमारा शरीर एक सँकरे pH दायरे में काम करता है, पौधे सही pH की मिट्टी में अच्छे उगते हैं, और मुँह ज़्यादा अम्लीय होने पर दाँतों में सड़न शुरू होती है। सार्वत्रिक सूचक रंगों की एक श्रृंखला से pH बताता है।",
+      "जब अम्ल और क्षारक अभिक्रिया करते हैं, तो एक-दूसरे के गुण खत्म कर लवण और पानी बनाते हैं: अम्ल + क्षारक → लवण + पानी। इसे उदासीनीकरण कहते हैं। जैसे HCl + NaOH → NaCl + H2O। यह विचार रोज़ काम आता है: मिल्क ऑफ़ मैग्नीशिया जैसा प्रतिअम्ल, जो मैग्नीशियम हाइड्रॉक्साइड है, आमाशय के अतिरिक्त अम्ल को उदासीन करता है; मधुमक्खी का डंक, जो अम्लीय है, बेकिंग सोडा जैसे हल्के क्षारक से शांत किया जा सकता है; और किसान बहुत अम्लीय मिट्टी में चूना डालते हैं।",
+      "अम्ल कई धातुओं से अभिक्रिया कर लवण और हाइड्रोजन गैस देते हैं। जैसे जिंक तनु सल्फ़्यूरिक अम्ल से जिंक सल्फ़ेट और हाइड्रोजन देता है: Zn + H2SO4 → ZnSO4 + H2। जलती तीली पास लाने पर हाइड्रोजन 'पॉप' की आवाज़ के साथ जलती है। अम्ल धातु कार्बोनेट और हाइड्रोजनकार्बोनेट से भी अभिक्रिया कर लवण, पानी और कार्बन डाइऑक्साइड देते हैं, जो चूने के पानी को दूधिया कर देती है। सांद्र अम्ल को पानी में मिलाने पर बहुत ऊष्मा निकलती है, इसलिए अम्ल को हमेशा धीरे-धीरे पानी में डालें, पानी को अम्ल में कभी नहीं, वरना मिश्रण उबलकर छिटक सकता है।",
+      "जब अम्ल का हाइड्रोजन किसी धातु से बदल जाता है तो लवण बनता है। साधारण नमक, सोडियम क्लोराइड (NaCl), समुद्री पानी और सेंधा नमक के भंडारों से मिलता है और कई रसायनों का आधार है। बेकिंग सोडा सोडियम हाइड्रोजनकार्बोनेट (NaHCO3) है, जो खाना पकाने और प्रतिअम्ल में काम आता है। धोने का सोडा सोडियम कार्बोनेट (Na2CO3·10H2O) है, जो सफ़ाई और पानी को मृदु करने में काम आता है। विरंजक चूर्ण, जिसका मुख्य सक्रिय रसायन कैल्सियम हाइपोक्लोराइट है, कपड़े विरंजित करने और पीने के पानी को रोगाणुमुक्त करने में काम आता है। प्लास्टर ऑफ़ पेरिस कैल्सियम सल्फ़ेट हेमीहाइड्रेट (CaSO4·½H2O) है; यह जिप्सम को गर्म करके बनता है और पानी मिलाने पर कठोर हो जाता है, इसलिए डॉक्टर टूटी हड्डी को स्थिर रखने में इसका उपयोग करते हैं।",
+      "परीक्षा सुझाव: हर सूचक का रंग परिवर्तन और रोज़ के पाँच लवणों के सामान्य नाम सूत्र सहित याद करें। ज़्यादातर प्रश्न नाम, सूत्र और उपयोग को एक पंक्ति में मिलाने वाले होते हैं।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "Blue litmus → red in acid; red litmus → blue in base",
+      "Phenolphthalein: colourless in acid, pink in base",
+      "pH 7 neutral; below 7 acidic; above 7 basic",
+      "Acid + base → salt + water (neutralisation)",
+      "Acid + metal → salt + hydrogen (burns with a pop)",
+      "Always add acid to water, slowly",
+      "NaCl common salt; NaHCO3 baking soda; Na2CO3·10H2O washing soda",
+      "Plaster of Paris: CaSO4·½H2O; milk of magnesia: magnesium hydroxide"
+    ],
+    "hi": [
+      "नीला लिटमस → अम्ल में लाल; लाल लिटमस → क्षारक में नीला",
+      "फ़ीनॉल्फ़्थेलिन: अम्ल में रंगहीन, क्षारक में गुलाबी",
+      "pH 7 उदासीन; 7 से कम अम्लीय; 7 से अधिक क्षारीय",
+      "अम्ल + क्षारक → लवण + पानी (उदासीनीकरण)",
+      "अम्ल + धातु → लवण + हाइड्रोजन ('पॉप' के साथ जलती है)",
+      "हमेशा अम्ल को धीरे-धीरे पानी में डालें",
+      "NaCl साधारण नमक; NaHCO3 बेकिंग सोडा; Na2CO3·10H2O धोने का सोडा",
+      "प्लास्टर ऑफ़ पेरिस: CaSO4·½H2O; मिल्क ऑफ़ मैग्नीशिया: मैग्नीशियम हाइड्रॉक्साइड"
+    ]
+  },
+  "questions": [
+    {
+      "id": "sci-ab-01",
+      "q": { "en": "What colour does red litmus paper turn in a basic solution?", "hi": "क्षारीय विलयन में लाल लिटमस पत्र किस रंग का हो जाता है?" },
+      "options": { "en": ["Blue", "Green", "It stays red", "Colourless"], "hi": ["नीला", "हरा", "लाल ही रहता है", "रंगहीन"] },
+      "answer": 0,
+      "explain": { "en": "Bases turn red litmus blue. Acids do the opposite and turn blue litmus red.", "hi": "क्षारक लाल लिटमस को नीला करते हैं। अम्ल उलटा करते हैं और नीले लिटमस को लाल कर देते हैं।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Litmus: blue litmus turns red under acidic conditions and red litmus turns blue under basic conditions."
+    },
+    {
+      "id": "sci-ab-02",
+      "q": { "en": "Which of these pH values shows the most acidic solution?", "hi": "इनमें से कौन-सा pH मान सबसे अधिक अम्लीय विलयन दिखाता है?" },
+      "options": { "en": ["pH 7", "pH 9", "pH 2", "pH 13"], "hi": ["pH 7", "pH 9", "pH 2", "pH 13"] },
+      "answer": 2,
+      "explain": { "en": "Below 7 is acidic, and the lower the pH, the more acidic. pH 2 (about the pH of lime juice) is the most acidic here. pH 7 is neutral; 9 and 13 are basic.", "hi": "7 से कम pH अम्लीय है, और pH जितना कम, उतना अधिक अम्लीय। यहाँ pH 2 (लगभग नींबू के रस का pH) सबसे अम्लीय है। pH 7 उदासीन है; 9 और 13 क्षारीय हैं।" },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax Chemistry 2e, section 14.2: acidic solutions have pH below 7.00 at 25 °C; lime juice is listed at about pH 2."
+    },
+    {
+      "id": "sci-ab-03",
+      "q": { "en": "What is the chemical formula of common salt?", "hi": "साधारण नमक का रासायनिक सूत्र क्या है?" },
+      "options": { "en": ["KCl", "NaCl", "Na2CO3", "NaHCO3"], "hi": ["KCl", "NaCl", "Na2CO3", "NaHCO3"] },
+      "answer": 1,
+      "explain": { "en": "Common salt is sodium chloride, NaCl. Na2CO3 is washing soda (without its water of crystallisation) and NaHCO3 is baking soda.", "hi": "साधारण नमक सोडियम क्लोराइड, NaCl है। Na2CO3 धोने का सोडा (क्रिस्टलन जल के बिना) और NaHCO3 बेकिंग सोडा है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Sodium chloride: formula NaCl; in its edible form it is common table salt."
+    },
+    {
+      "id": "sci-ab-04",
+      "q": { "en": "The reaction of an acid with a base to give a salt and water is called:", "hi": "अम्ल और क्षारक की अभिक्रिया से लवण और पानी बनना क्या कहलाता है?" },
+      "options": { "en": ["Oxidation", "Decomposition", "Corrosion", "Neutralisation"], "hi": ["ऑक्सीकरण", "अपघटन", "संक्षारण", "उदासीनीकरण"] },
+      "answer": 3,
+      "explain": { "en": "Acid + base → salt + water is neutralisation, for example HCl + NaOH → NaCl + H2O.", "hi": "अम्ल + क्षारक → लवण + पानी उदासीनीकरण है, जैसे HCl + NaOH → NaCl + H2O।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Neutralization (chemistry): acid + base (alkali) → salt + water."
+    },
+    {
+      "id": "sci-ab-05",
+      "q": { "en": "Zinc reacts with dilute sulphuric acid. Which gas is given off?", "hi": "जिंक तनु सल्फ़्यूरिक अम्ल से अभिक्रिया करता है। कौन-सी गैस निकलती है?" },
+      "options": { "en": ["Oxygen", "Hydrogen", "Carbon dioxide", "Chlorine"], "hi": ["ऑक्सीजन", "हाइड्रोजन", "कार्बन डाइऑक्साइड", "क्लोरीन"] },
+      "answer": 1,
+      "explain": { "en": "Zn + H2SO4 → ZnSO4 + H2. Acids react with active metals to give a salt and hydrogen gas, which burns with a pop sound.", "hi": "Zn + H2SO4 → ZnSO4 + H2। अम्ल सक्रिय धातुओं से अभिक्रिया कर लवण और हाइड्रोजन गैस देते हैं, जो 'पॉप' की आवाज़ के साथ जलती है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Sulfuric acid: even diluted sulfuric acid reacts with metals such as zinc, producing hydrogen gas and the metal sulfate."
+    },
+    {
+      "id": "sci-ab-06",
+      "q": { "en": "Plaster of Paris is chemically:", "hi": "रासायनिक रूप से प्लास्टर ऑफ़ पेरिस है:" },
+      "options": { "en": ["Calcium carbonate (CaCO3)", "Calcium oxide (CaO)", "Calcium sulphate hemihydrate (CaSO4·½H2O)", "Calcium hydroxide (Ca(OH)2)"], "hi": ["कैल्सियम कार्बोनेट (CaCO3)", "कैल्सियम ऑक्साइड (CaO)", "कैल्सियम सल्फ़ेट हेमीहाइड्रेट (CaSO4·½H2O)", "कैल्सियम हाइड्रॉक्साइड (Ca(OH)2)"] },
+      "answer": 2,
+      "explain": { "en": "Plaster of Paris is calcium sulphate hemihydrate, made by heating gypsum. With water it sets hard again, which is why it is used for casts on broken bones.", "hi": "प्लास्टर ऑफ़ पेरिस कैल्सियम सल्फ़ेट हेमीहाइड्रेट है, जो जिप्सम को गर्म करके बनता है। पानी मिलाने पर यह फिर कठोर हो जाता है, इसलिए टूटी हड्डियों पर इसका प्लास्टर चढ़ाया जाता है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Plaster of Paris: calcium sulfate hemihydrate, made by heating gypsum."
+    },
+    {
+      "id": "sci-ab-07",
+      "q": { "en": "Bleaching powder is commonly used to:", "hi": "विरंजक चूर्ण का आम उपयोग है:" },
+      "options": { "en": ["Make glass", "Disinfect drinking water", "Raise cake batter", "Make cement set"], "hi": ["काँच बनाना", "पीने के पानी को रोगाणुमुक्त करना", "केक का घोल फुलाना", "सीमेंट जमाना"] },
+      "answer": 1,
+      "explain": { "en": "Bleaching powder releases chlorine-based chemicals that kill germs, so it is used to treat drinking water and to bleach cloth. Raising cake batter is the job of baking soda.", "hi": "विरंजक चूर्ण क्लोरीन वाले रसायन छोड़ता है जो रोगाणु मारते हैं, इसलिए पीने के पानी के उपचार और कपड़ा विरंजन में काम आता है। केक फुलाना बेकिंग सोडा का काम है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Calcium hypochlorite: the main active ingredient of bleaching powder, used for water treatment and as a bleaching agent."
+    },
+    {
+      "id": "sci-ab-08",
+      "q": { "en": "Phenolphthalein is added to a solution and it turns pink. The solution is:", "hi": "एक विलयन में फ़ीनॉल्फ़्थेलिन डालने पर वह गुलाबी हो जाता है। विलयन है:" },
+      "options": { "en": ["Basic", "Acidic", "Neutral", "Pure water"], "hi": ["क्षारीय", "अम्लीय", "उदासीन", "शुद्ध पानी"] },
+      "answer": 0,
+      "explain": { "en": "Phenolphthalein stays colourless in acidic and neutral solutions and turns pink in a basic one.", "hi": "फ़ीनॉल्फ़्थेलिन अम्लीय और उदासीन विलयन में रंगहीन रहता है और क्षारीय विलयन में गुलाबी हो जाता है।" },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax Chemistry 2e, section 14.7: phenolphthalein is colourless below about pH 8.3 and red or pink above it."
+    },
+    {
+      "id": "sci-ab-09",
+      "q": { "en": "Milk of magnesia, taken for acidity, is:", "hi": "अम्लता में ली जाने वाली मिल्क ऑफ़ मैग्नीशिया है:" },
+      "options": { "en": ["Sodium chloride", "Acetic acid", "Calcium oxide", "Magnesium hydroxide"], "hi": ["सोडियम क्लोराइड", "ऐसीटिक अम्ल", "कैल्सियम ऑक्साइड", "मैग्नीशियम हाइड्रॉक्साइड"] },
+      "answer": 3,
+      "explain": { "en": "Milk of magnesia is magnesium hydroxide, a mild base. It neutralises extra acid in the stomach, so it works as an antacid.", "hi": "मिल्क ऑफ़ मैग्नीशिया मैग्नीशियम हाइड्रॉक्साइड है, जो एक हल्का क्षारक है। यह आमाशय के अतिरिक्त अम्ल को उदासीन करता है, इसलिए प्रतिअम्ल का काम करता है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Magnesium hydroxide: a common component of antacids, such as milk of magnesia."
+    },
+    {
+      "id": "sci-ab-10",
+      "q": { "en": "What is the safe way to dilute a concentrated acid?", "hi": "सांद्र अम्ल को तनु करने का सुरक्षित तरीका क्या है?" },
+      "options": { "en": ["Pour water quickly into the acid", "Heat the acid first", "Add the acid slowly to water", "Mix both at once in a closed bottle"], "hi": ["अम्ल में जल्दी से पानी डालें", "पहले अम्ल को गर्म करें", "अम्ल को धीरे-धीरे पानी में डालें", "दोनों को एक साथ बंद बोतल में मिलाएँ"] },
+      "answer": 2,
+      "explain": { "en": "Mixing gives out a lot of heat. Adding acid slowly to plenty of water lets the water take up the heat. Adding water to acid can make it boil and splash out.", "hi": "मिलाने पर बहुत ऊष्मा निकलती है। अम्ल को धीरे-धीरे ज़्यादा पानी में डालने से पानी ऊष्मा सोख लेता है। अम्ल में पानी डालने से मिश्रण उबलकर छिटक सकता है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Sulfuric acid: the concentrated acid is added to water and not the other way round, because a thin layer of water on the acid can boil and spray."
+    }
+  ]
+}

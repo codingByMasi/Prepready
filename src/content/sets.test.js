@@ -1,9 +1,9 @@
 // Checks every practice set: shape, both languages, and that every answer is right and the only right one.
 import { describe, expect, it } from 'vitest';
 import { exams, sets } from './catalog.js';
-import { optionMatches, optionNumber, runCheck, shift, rev, pos, opp } from './checkHelpers.js';
+import { optionMatches, optionNumber, shift, rev, pos, opp } from './checkHelpers.js';
+import { questionProblems } from './questionProblems.js';
 
-const numbers = (s) => (String(s).replace(/,/g, '').match(/\d+(\.\d+)?/g) || []).map(Number).sort((a, b) => a - b);
 const both = (o, label) => {
   expect(typeof o?.en, `${label} en`).toBe(typeof o?.hi);
   expect(o?.en && o.en.length > 0, `${label} en`).toBe(true);
@@ -48,23 +48,7 @@ describe('practice sets', () => {
         it(`${q.id} is complete and correct`, () => {
           expect(ids.has(q.id), 'unique id').toBe(false);
           ids.add(q.id);
-          both(q.q, 'question');
-          both(q.explain, 'explain');
-          for (const l of ['en', 'hi']) {
-            expect(q.options[l]).toHaveLength(4);
-            expect(new Set(q.options[l].map((o) => o.trim())).size, `${l} options distinct`).toBe(4);
-          }
-          q.options.en.forEach((o, i) => expect(numbers(q.options.hi[i]), `option ${i} numbers match`).toEqual(numbers(o)));
-          expect(numbers(q.q.hi), 'question numbers match').toEqual(numbers(q.q.en));
-          expect([0, 1, 2, 3]).toContain(q.answer);
-          if (q.checkedBy === 'hand') {
-            expect(q.checkNote, 'hand-checked questions need a note').toBeTruthy();
-            return;
-          }
-          expect(q.check, 'every question needs a check').toBeTruthy();
-          const value = runCheck(q.check);
-          expect(optionMatches(q.options.en[q.answer], value), `answer should be ${value}`).toBe(true);
-          q.options.en.forEach((o, i) => { if (i !== q.answer) expect(optionMatches(o, value), `option ${i} is also right`).toBe(false); });
+          expect(questionProblems(q)).toEqual([]);
         });
       }
     });
