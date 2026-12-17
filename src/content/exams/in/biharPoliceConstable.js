@@ -1,5 +1,6 @@
 // Exam pack: Bihar Police Constable written exam by CSBC, from the Advt. No. 01/2025 notice (guide only).
 const advt = 'https://csbc.bihar.gov.in/Advt/Advt-01-2025-Constables.pdf';
+const sbAdvt = 'https://csbc.bihar.gov.in/Advt/Advt-01-2026-Special%20Branch%20Constable.pdf';
 
 export default {
   id: 'bihar-police-constable',
@@ -57,6 +58,12 @@ export default {
       value: { en: 'Men: 165 cm (unreserved), 160 cm (extremely backward class, SC, ST). Women: 155 cm and at least 48 kg. Men\'s chest 81/86 cm, or 79/84 cm for SC and ST.', hi: 'पुरुष: 165 सेमी (अनारक्षित), 160 सेमी (अत्यंत पिछड़ा वर्ग, अनुसूचित जाति, जनजाति)। महिला: 155 सेमी और कम से कम 48 किलो। पुरुषों का सीना 81/86 सेमी, अनुसूचित जाति और जनजाति के लिए 79/84 सेमी।' },
       ref: { en: 'Advt. 01/2025, physical standards', hi: 'विज्ञापन 01/2025, शारीरिक मानक' },
       url: advt,
+    },
+    {
+      label: { en: 'Special Branch Constable (separate notice)', hi: 'विशेष शाखा सिपाही (अलग विज्ञापन)' },
+      value: { en: 'CSBC Advt. No. 01/2026 is a separate recruitment for 83 Special Branch Constable posts, with its own two-paper written exam. It does not change the 2025 pattern on this page. See the Bihar Police Special Branch Constable guide.', hi: 'CSBC का विज्ञापन संख्या 01/2026 विशेष शाखा सिपाही के 83 पदों की अलग भर्ती है, जिसकी अपनी दो पेपर वाली लिखित परीक्षा है। इससे इस पेज का 2025 का पैटर्न नहीं बदलता। बिहार पुलिस विशेष शाखा सिपाही की गाइड देखें।' },
+      ref: { en: 'Advt. 01/2026, page 1', hi: 'विज्ञापन 01/2026, पेज 1' },
+      url: sbAdvt,
     },
   ],
   pay: [
