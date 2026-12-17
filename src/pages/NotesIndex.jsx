@@ -27,6 +27,12 @@ export function NotesIndex({ route, data, t }) {
           </section>
         );
       })}
+      {data.ca && (
+        <section id="current-affairs">
+          <h2>{t('caHubTitle')}</h2>
+          <p><a href={`/${country}/${lang}/current-affairs/`}>{t('caNotesLink')}</a></p>
+        </section>
+      )}
       <p><a href={`/${country}/${lang}/practice/`}>{t('allSets')}</a></p>
       {data.syllabus && (
         <p className="small">

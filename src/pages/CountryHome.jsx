@@ -25,7 +25,7 @@ export function CountryHome({ route, data, t }) {
       <ExamGroups groups={data.groups} exams={data.exams} country={country} lang={lang} t={t} />
 
       <h2>{t('countryTools')}</h2>
-      <ToolCards country={country} lang={lang} t={t} />
+      <ToolCards country={country} lang={lang} t={t} ca={data.ca} />
 
       <h2>{t('countryMocks')}</h2>
       <ul className="set-list">
@@ -49,6 +49,7 @@ export function CountryHome({ route, data, t }) {
           {g.subject === 'science' && data.science && <p><a href={`/${country}/${lang}/science/`}>{t('sciNotesLink')}</a></p>}
           {g.subject === 'maths' && data.notes && <p><a href={`/${country}/${lang}/notes/`}>{t('notesLink')}</a></p>}
           {g.subject === 'awareness' && data.gaNotes && <p><a href={`/${country}/${lang}/notes/#awareness-notes`}>{t('gaNotesLink')}</a></p>}
+          {g.subject === 'awareness' && data.ca && <p><a href={`/${country}/${lang}/current-affairs/`}>{t('caHomeLink')}</a></p>}
           {(g.subject === 'english' || g.subject === 'hindi') && data.langNotes && <p><a href={`/${country}/${lang}/notes/#${g.subject}-notes`}>{t(`langNotesLink_${g.subject}`)}</a></p>}
           {g.subject === 'pedagogy' && data.pedNotes && <p><a href={`/${country}/${lang}/notes/#pedagogy-notes`}>{t('pedNotesLink')}</a></p>}
         </section>

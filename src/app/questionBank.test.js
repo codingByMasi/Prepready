@@ -6,13 +6,21 @@ import { scienceIn } from '../content/science.js';
 import { awarenessIn } from '../content/awareness.js';
 import { languageIn } from '../content/language.js';
 import { pedagogyIn } from '../content/pedagogy.js';
+import { caItems } from '../content/currentAffairs.js';
 
 describe('question bank', () => {
   it('holds every set and quiz question with a unique id', () => {
     const bank = questionBank('in', 'en');
-    const all = [...setsIn('in'), ...scienceIn('in'), ...awarenessIn('in'), ...languageIn('in'), ...pedagogyIn('in')].flatMap((s) => s.questions);
+    const all = [...setsIn('in'), ...scienceIn('in'), ...awarenessIn('in'), ...languageIn('in'), ...pedagogyIn('in'), ...caItems].flatMap((s) => s.questions);
     expect(Object.keys(bank)).toHaveLength(all.length);
     for (const q of all) expect(bank[q.id]).toBeDefined();
+  });
+
+  it('links current affairs questions to their monthly quiz, in the page language', () => {
+    const item = caItems[0];
+    const q = questionBank('in', 'hi')[item.questions[0].id];
+    expect(q.q).toBe(item.questions[0].question.hi);
+    expect(q.href).toBe(`/in/hi/current-affairs/${item.date.slice(0, 7)}/quiz/`);
   });
 
   it('gives text in the page language and a link to the page the question lives on', () => {

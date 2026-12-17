@@ -25,6 +25,10 @@ export function pathFor(r) {
     case 'notesTopic': return `/${r.country}/${r.lang}/notes/${r.topic}/`;
     case 'mistakes': return `/${r.country}/${r.lang}/mistakes/`;
     case 'search': return `/${r.country}/${r.lang}/search/`;
+    case 'caHub': return `/${r.country}/${r.lang}/current-affairs/`;
+    case 'caDaily': return `/${r.country}/${r.lang}/current-affairs/daily-quiz/`;
+    case 'caMonth': return `/${r.country}/${r.lang}/current-affairs/${r.month}/`;
+    case 'caQuiz': return `/${r.country}/${r.lang}/current-affairs/${r.month}/quiz/`;
     case 'mock': return `/${r.country}/${r.lang}/${r.exam}/mock-test-${r.mock}/`;
     case 'info': return `/${r.lang}/${r.page}/`;
     default: return '/404';

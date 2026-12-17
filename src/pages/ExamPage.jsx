@@ -45,6 +45,7 @@ export function ExamPage({ route, data, t }) {
       {exam.id === 'ssc-gd' && <p><a href={`/${country}/${lang}/ssc-gd-physical/`}>{t('examPhysLink')}</a></p>}
       {data.science && <p><a href={`/${country}/${lang}/science/`}>{t('examSciLink', { exam: exam.name })}</a></p>}
       {(data.notes || data.gaNotes) && <p><a href={`/${country}/${lang}/notes/`}>{t('examNotesLink', { exam: exam.name })}</a></p>}
+      {data.ca && <p><a href={`/${country}/${lang}/current-affairs/`}>{t('examCaLink', { exam: exam.name })}</a></p>}
       {(data.gaOwn || []).map((g) => <p key={g.slug}><a href={`/${country}/${lang}/notes/${g.slug}/`}>{t('examGaOwnLink', { topic: g.name, exam: exam.name })}</a></p>)}
       {data.pedNotes && <p><a href={`/${country}/${lang}/notes/#pedagogy-notes`}>{t(data.pedNotes === 'section' ? 'examPedLink' : 'examPedKvsLink', { exam: exam.name })}</a></p>}
       {data.langNotes && <p><a href={`/${country}/${lang}/notes/#english-notes`}>{t('examLangNotesLink', { exam: exam.name })}</a></p>}
