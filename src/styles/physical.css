@@ -1,0 +1,6 @@
+/* SSC GD physical standards checker: measurement boxes stack on phones and sit in a row on wider screens. */
+.phys-measures { display: grid; gap: 0 12px; grid-template-columns: 1fr; }
+.phys-measures > div { min-width: 0; }
+@media (min-width: 560px) {
+  .phys-measures-male { grid-template-columns: repeat(3, 1fr); align-items: end; }
+}

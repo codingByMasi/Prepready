@@ -6,6 +6,7 @@ import { dailyData, marksData, mockData, typingData } from './toolData.js';
 import { siteLangs } from '../content/countries.js';
 import { datesData } from './datesData.js';
 import { eligibilityData } from './eligibilityData.js';
+import { physicalData } from './physicalData.js';
 
 export function allRoutes() {
   const list = [{ kind: 'world' }];
@@ -18,6 +19,7 @@ export function allRoutes() {
       list.push({ kind: 'typing', country: c.id, lang });
       if (datesData(c.id, lang)) list.push({ kind: 'dates', country: c.id, lang });
       if (eligibilityData(c.id, lang)) list.push({ kind: 'eligibility', country: c.id, lang });
+      if (physicalData(c.id, lang)) list.push({ kind: 'gdPhysical', country: c.id, lang });
       for (const e of examsIn(c.id)) {
         list.push({ kind: 'exam', country: c.id, lang, exam: e.id });
         for (const mock of mockNumbers) list.push({ kind: 'mock', country: c.id, lang, exam: e.id, mock });
@@ -93,6 +95,10 @@ export function dataFor(r) {
     case 'eligibility': {
       const d = eligibilityData(r.country, lang);
       return d ? { seo: { title: t('eligSeoTitle'), description: t('eligSeoDesc') }, ...d } : null;
+    }
+    case 'gdPhysical': {
+      const d = physicalData(r.country, lang);
+      return d ? { seo: { title: t('physSeoTitle'), description: t('physSeoDesc') }, ...d } : null;
     }
     case 'mock': {
       const m = mockNumbers.includes(r.mock) ? mockData(r.country, r.exam, r.mock, lang) : null;

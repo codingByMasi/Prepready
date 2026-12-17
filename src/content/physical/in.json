@@ -1,0 +1,177 @@
+{
+  "lastChecked": "2026-12-17",
+  "exam": "ssc-gd",
+  "name": {
+    "en": "SSC GD Constable 2026",
+    "hi": "SSC GD कांस्टेबल 2026"
+  },
+  "notice": {
+    "no": "F. No. HQ-C-3007/10/2025-C-3",
+    "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf",
+    "checked": "2026-12-17",
+    "date": "2025-12-01"
+  },
+  "groups": [
+    {
+      "id": "general",
+      "name": {
+        "en": "None of the groups below (General, OBC, SC, EWS and others)",
+        "hi": "नीचे के किसी समूह में नहीं (सामान्य, OBC, SC, EWS आदि)"
+      },
+      "height": {
+        "male": 170,
+        "female": 157
+      },
+      "heightPara": "12.5.1.1, 12.5.1.2",
+      "chest": {
+        "unexpanded": 80,
+        "expansion": 5
+      },
+      "chestPara": "12.5.2.1, 12.5.2.2"
+    },
+    {
+      "id": "st",
+      "name": {
+        "en": "Scheduled Tribe (ST), not in the two ST groups below",
+        "hi": "अनुसूचित जनजाति (ST), नीचे के दो ST समूहों के अलावा"
+      },
+      "height": {
+        "male": 162.5,
+        "female": 150
+      },
+      "heightPara": "12.5.1.3 (a)",
+      "chest": {
+        "unexpanded": 76,
+        "expansion": 5
+      },
+      "chestPara": "12.5.2.3 (a)"
+    },
+    {
+      "id": "st-north-east",
+      "name": {
+        "en": "ST of the North Eastern States",
+        "hi": "पूर्वोत्तर राज्यों के ST"
+      },
+      "height": {
+        "male": 157,
+        "female": 147.5
+      },
+      "heightPara": "12.5.1.3 (b)",
+      "chest": {
+        "unexpanded": 76,
+        "expansion": 5
+      },
+      "chestPara": "12.5.2.3 (a)"
+    },
+    {
+      "id": "st-lwe",
+      "name": {
+        "en": "ST of Left-Wing Extremism affected districts",
+        "hi": "वामपंथी उग्रवाद से प्रभावित ज़िलों के ST"
+      },
+      "height": {
+        "male": 160,
+        "female": 147.5
+      },
+      "heightPara": "12.5.1.3 (c)",
+      "chest": {
+        "unexpanded": 76,
+        "expansion": 5
+      },
+      "chestPara": "12.5.2.3 (a)"
+    },
+    {
+      "id": "hill",
+      "name": {
+        "en": "Garhwali, Kumaoni, Dogra or Maratha, or from Assam, Himachal Pradesh, Jammu and Kashmir or Ladakh",
+        "hi": "गढ़वाली, कुमाऊँनी, डोगरा या मराठा, या असम, हिमाचल प्रदेश, जम्मू और कश्मीर या लद्दाख से"
+      },
+      "height": {
+        "male": 165,
+        "female": 155
+      },
+      "heightPara": "12.5.1.3 (d)",
+      "chest": {
+        "unexpanded": 78,
+        "expansion": 5
+      },
+      "chestPara": "12.5.2.3 (b)"
+    },
+    {
+      "id": "north-east-states",
+      "name": {
+        "en": "From Arunachal Pradesh, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim or Tripura",
+        "hi": "अरुणाचल प्रदेश, मणिपुर, मेघालय, मिज़ोरम, नागालैंड, सिक्किम या त्रिपुरा से"
+      },
+      "height": {
+        "male": 162.5,
+        "female": 152.5
+      },
+      "heightPara": "12.5.1.3 (e)",
+      "chest": {
+        "unexpanded": 77,
+        "expansion": 5
+      },
+      "chestPara": "12.5.2.3 (c)"
+    },
+    {
+      "id": "gta",
+      "name": {
+        "en": "From the Gorkha Territorial Administration (GTA) sub-divisions and Mouzas listed in the notice",
+        "hi": "गोरखा टेरिटोरियल एडमिनिस्ट्रेशन (GTA) के उप-मंडलों और नोटिस में दिए मौज़ा से"
+      },
+      "height": {
+        "male": 157,
+        "female": 152.5
+      },
+      "heightPara": "12.5.1.3 (f)",
+      "chest": {
+        "unexpanded": 77,
+        "expansion": 5
+      },
+      "chestPara": "12.5.2.3 (c)"
+    }
+  ],
+  "race": {
+    "para": "12.4",
+    "other": {
+      "male": {
+        "metres": 5000,
+        "minutes": 24
+      },
+      "female": {
+        "metres": 1600,
+        "minutes": 8.5
+      }
+    },
+    "ladakh": {
+      "male": {
+        "metres": 1600,
+        "minutes": 7
+      },
+      "female": {
+        "metres": 800,
+        "minutes": 5
+      }
+    }
+  },
+  "paras": {
+    "femaleChest": "12.5.2.4",
+    "weight": "12.5.3",
+    "certificate": "12.5.4",
+    "appeal": "12.5.5",
+    "esm": "12.3",
+    "pregnancy": "12.4.1"
+  },
+  "bmi": {
+    "min": 18,
+    "max": 25,
+    "para": "2(d)(iv)",
+    "corrigendum": {
+      "date": "2026-04-29",
+      "no": "F. No. HQ-C-3007/10/2025-C-3",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/corrigendum_29042026.pdf",
+      "checked": "2026-12-17"
+    }
+  }
+}
