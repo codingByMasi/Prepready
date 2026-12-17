@@ -14,6 +14,12 @@ import { notesIndexData, notesLinkForSet, notesPages, notesTopicData } from './n
 import { notesIn } from '../content/notes.js';
 import { awarenessIn } from '../content/awareness.js';
 import { languageIn } from '../content/language.js';
+import { datesFor } from '../content/examDates.js';
+import { eligibilityFor } from '../content/eligibility.js';
+import { markingFor } from '../content/marking.js';
+
+// Mock tests only for exams whose full pattern was confirmed from an official notice.
+const mocksFor = (e) => (e.patternConfirmed === false ? [] : mockNumbers);
 
 export function allRoutes() {
   const list = [{ kind: 'world' }];
@@ -33,7 +39,7 @@ export function allRoutes() {
       for (const slug of notesPages(c.id)) list.push({ kind: 'notesTopic', country: c.id, lang, topic: slug });
       for (const e of examsIn(c.id)) {
         list.push({ kind: 'exam', country: c.id, lang, exam: e.id });
-        for (const mock of mockNumbers) list.push({ kind: 'mock', country: c.id, lang, exam: e.id, mock });
+        for (const mock of mocksFor(e)) list.push({ kind: 'mock', country: c.id, lang, exam: e.id, mock });
       }
       for (const s of setsIn(c.id)) list.push({ kind: 'set', country: c.id, lang, set: s.slug });
     }
@@ -46,11 +52,14 @@ const setSummary = (s, lang) => ({ slug: s.slug, title: pick(s.title, lang), sub
 
 const examSummary = (e, lang) => ({
   id: e.id, name: pick(e.name, lang), minutes: e.minutes, neg: pick(e.negative.label, lang),
-  questions: e.sections.reduce((n, s) => n + s.questions, 0),
+  questions: e.totalQuestions ?? e.sections.reduce((n, s) => n + s.questions, 0), mock: mocksFor(e).length > 0,
 });
 
+const localFact = (f, lang) => ({ label: pick(f.label, lang), value: pick(f.value, lang), ref: pick(f.ref, lang), url: f.url });
+
 const localExam = (e, lang) => ({
-  ...examSummary(e, lang), fullName: pick(e.fullName, lang), marksPerQuestion: e.marksPerQuestion,
+  ...examSummary(e, lang), fullName: pick(e.fullName, lang), marksPerQuestion: e.marksPerQuestion, totalMarks: e.totalMarks ?? null,
+  facts: (e.facts || []).map((f) => localFact(f, lang)), notConfirmed: e.notConfirmed ? pick(e.notConfirmed, lang) : [],
   sections: e.sections.map((s) => ({ name: pick(s.name, lang), questions: s.questions })),
   source: e.source, official: { name: pick(e.official.name, lang), url: e.official.url },
   lastChecked: e.lastChecked, intro: pick(e.intro, lang), prepTips: pick(e.prepTips, lang),
@@ -66,6 +75,13 @@ const localSet = (s, lang) => {
     next: next && next !== s ? setSummary(next, lang) : null,
   };
 };
+
+// Which exam tools (dates, eligibility, marks calculator) carry this exam; only those are linked from its guide.
+const examTools = (country, id) => ({
+  dates: Boolean(datesFor(country)?.exams.some((x) => x.exam === id)),
+  eligibility: Boolean(eligibilityFor(country)?.cycles.some((x) => x.exam === id)),
+  marks: Boolean(markingFor(country)?.exams.some((x) => x.exam === id)),
+});
 
 // Returns { seo: { title, description }, ...data } or null if the page does not exist.
 export function dataFor(r) {
@@ -85,7 +101,7 @@ export function dataFor(r) {
       const e = examById(r.country, r.exam);
       if (!e) return null;
       const name = pick(e.name, lang);
-      return { seo: { title: t('examSeoTitle', { exam: name }), description: t('examSeoDesc', { exam: name }) }, exam: localExam(e, lang), sets: setsForExam(e).map((s) => setSummary(s, lang)), mocks: mockNumbers, science: scienceIn(r.country).some((s) => s.exams.includes(e.id)), notes: notesIn(r.country).some((s) => s.exams.includes(e.id)), gaNotes: awarenessIn(r.country).some((s) => s.exams.includes(e.id)), langNotes: languageIn(r.country).some((s) => s.exams.includes(e.id)) };
+      return { seo: { title: t('examSeoTitle', { exam: name }), description: t('examSeoDesc', { exam: name }) }, exam: localExam(e, lang), sets: setsForExam(e).map((s) => setSummary(s, lang)), mocks: mocksFor(e), tools: examTools(r.country, e.id), science: scienceIn(r.country).some((s) => s.exams.includes(e.id)), notes: notesIn(r.country).some((s) => s.exams.includes(e.id)), gaNotes: awarenessIn(r.country).some((s) => s.exams.includes(e.id)), langNotes: languageIn(r.country).some((s) => s.exams.includes(e.id)) };
     }
     case 'set': {
       const s = setBySlug(r.country, r.set);

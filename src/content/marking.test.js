@@ -16,8 +16,10 @@ const fromNotice = {
 const sscCutoff = { UR: 146.17817, EWS: 144.20658, OBC: 145.55766, SC: 140.95414, ST: 135.03155, ESM: 100.52099 };
 
 describe('official marking rules for India', () => {
-  it('covers every India exam once', () => {
-    expect(data.exams.map((e) => e.exam).sort()).toEqual(examsIn('in').map((e) => e.id).sort());
+  // An exam whose full pattern is not confirmed from an official notice (UP Police Constable) has no marking entry.
+  const confirmed = examsIn('in').filter((x) => x.patternConfirmed !== false);
+  it('covers every India exam with a confirmed pattern once, and no other', () => {
+    expect(data.exams.map((e) => e.exam).sort()).toEqual(confirmed.map((e) => e.id).sort());
   });
 
   it.each(data.exams.map((e) => [e.exam, e]))('%s: sources are official and dated', (id, e) => {
@@ -32,7 +34,7 @@ describe('official marking rules for India', () => {
     if (e.status === 'confirmed') expect(e.notice.para).toBeTruthy();
   });
 
-  it.each(examsIn('in').map((x) => [x.id, x]))('%s: the exam pack agrees with the marking file', (id, x) => {
+  it.each(confirmed.map((x) => [x.id, x]))('%s: the exam pack agrees with the marking file', (id, x) => {
     const e = byId[id];
     expect(x.sections.reduce((n, s) => n + s.questions, 0)).toBe(e.questions);
     expect(x.marksPerQuestion).toBe(e.marksPerQuestion);
