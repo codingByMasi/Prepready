@@ -2,6 +2,8 @@
 const notice = 'https://www.cbse.gov.in/cbsenew/documents/Detailed_Notification_KVS_NVS_2025_13112025.pdf';
 const corrigendum3 = 'https://www.cbse.gov.in/cbsenew/documents/Corrigendum_3_10122025.pdf';
 const admitNotice = 'https://www.cbse.gov.in/cbsenew/documents/Public_Notice_KVS_NVS_Admit_Card_08012026.pdf';
+const tier2Notice = 'https://www.cbse.gov.in/cbsenew/documents/Public_Notice_Tier_2_11032026.pdf';
+const resultsNote = 'https://www.cbse.gov.in/cbsenew/documents/KVS_NVS_Recruitment_2025_Press_Note_17082026.pdf';
 
 export default {
   id: 'kvs',
@@ -87,6 +89,18 @@ export default {
       value: { en: '10 January 2026 for PRT and 11 January 2026 for PGT and most other teaching posts.', hi: 'PRT के लिए 10 जनवरी 2026 और PGT व अधिकतर अन्य शिक्षक पदों के लिए 11 जनवरी 2026।' },
       ref: { en: 'CBSE public notice on admit cards, 8 January 2026', hi: 'प्रवेश पत्र पर CBSE की सार्वजनिक सूचना, 8 जनवरी 2026' },
       url: admitNotice,
+    },
+    {
+      label: { en: 'Tier-2 dates (2025 recruitment)', hi: 'टियर-2 की तारीख़ें (भर्ती 2025)' },
+      value: { en: 'Tier-2 was held from 27 to 31 March 2026: PRT on the morning of 28 March, TGT on the morning of 29 March and PGT on the afternoon of 29 March.', hi: 'टियर-2 27 से 31 मार्च 2026 तक हुआ: PRT 28 मार्च की सुबह, TGT 29 मार्च की सुबह और PGT 29 मार्च की दोपहर।' },
+      ref: { en: 'CBSE public notice on Tier-2 exam cities, 10 March 2026', hi: 'टियर-2 परीक्षा शहर पर CBSE की सार्वजनिक सूचना, 10 मार्च 2026' },
+      url: tier2Notice,
+    },
+    {
+      label: { en: 'Tier-2 results', hi: 'टियर-2 के परिणाम' },
+      value: { en: 'CBSE began declaring Tier-2 results in phases on 17 August 2026. The first phase covered PGT and TGT (Computer Science), Finance Officer and Stenographer Grade-I. Interview call letters come in the application login once the interview schedule is fixed.', hi: 'CBSE ने 17 अगस्त 2026 से टियर-2 के परिणाम चरणों में जारी करने शुरू किए। पहले चरण में PGT और TGT (कंप्यूटर साइंस), वित्त अधिकारी और स्टेनोग्राफ़र ग्रेड-I थे। साक्षात्कार का शेड्यूल तय होने पर बुलावा पत्र आवेदन लॉगिन में आता है।' },
+      ref: { en: 'CBSE press note of 17 August 2026', hi: 'CBSE की 17 अगस्त 2026 की प्रेस विज्ञप्ति' },
+      url: resultsNote,
     },
   ],
   pay: [

@@ -1,4 +1,5 @@
-// Exam pack: SSC GD Constable computer based exam.
+// Exam pack: SSC GD Constable computer based exam, from the SSC GD 2026 notice.
+const notice = 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_01122025.pdf';
 export default {
   id: 'ssc-gd',
   country: 'in',
@@ -21,9 +22,49 @@ export default {
       ],
     },
   ],
-  source: { name: 'SATHEE (IIT Kanpur), SSC GD exam pattern', url: 'https://sathee.iitk.ac.in/sathee-ssc/ssc-exams/ssc-cgd/ssc-details/exam-pattern' },
+  source: { name: 'SSC, Constable (GD) in CAPFs and SSF and Rifleman (GD) in Assam Rifles Examination, 2026 notice of 01.12.2025, para 12.1', url: notice },
   official: { name: { en: 'Staff Selection Commission, ssc.gov.in', hi: 'कर्मचारी चयन आयोग, ssc.gov.in' }, url: 'https://ssc.gov.in/' },
-  lastChecked: '2026-12-17',
+  lastChecked: '2026-12-18',
+  facts: [
+    {
+      label: { en: 'Computer based exam (2026 notice)', hi: 'कंप्यूटर आधारित परीक्षा (2026 की अधिसूचना)' },
+      value: { en: '80 questions in four parts of 20 each, 2 marks a question, 160 marks, 60 minutes. 0.25 mark is cut for each wrong answer.', hi: '20-20 प्रश्नों के चार भागों में 80 प्रश्न, हर प्रश्न 2 अंक का, कुल 160 अंक, 60 मिनट। हर गलत उत्तर पर 0.25 अंक कटता है।' },
+      ref: { en: '2026 notice, para 12.1', hi: '2026 की अधिसूचना, पैरा 12.1' },
+      url: notice,
+    },
+    {
+      label: { en: 'Age (2026 notice)', hi: 'आयु (2026 की अधिसूचना)' },
+      value: { en: '18 to 23 years on 01-01-2026 (born not before 02-01-2003 and not later than 01-01-2008).', hi: '01-01-2026 को 18 से 23 वर्ष (जन्म 02-01-2003 से पहले नहीं और 01-01-2008 के बाद नहीं)।' },
+      ref: { en: '2026 notice, para 5', hi: '2026 की अधिसूचना, पैरा 5' },
+      url: notice,
+    },
+    {
+      label: { en: 'Education', hi: 'शिक्षा' },
+      value: { en: 'Matriculation or 10th class passed from a recognized board on or before 01-01-2026.', hi: 'किसी मान्यता प्राप्त बोर्ड से मैट्रिक या 10वीं पास, 01-01-2026 तक।' },
+      ref: { en: '2026 notice, para 7.1', hi: '2026 की अधिसूचना, पैरा 7.1' },
+      url: notice,
+    },
+    {
+      label: { en: 'Race (PET)', hi: 'दौड़ (PET)' },
+      value: { en: 'Men: 5 km in 24 minutes. Women: 1.6 km in 8½ minutes. In the Ladakh region: men 1.6 km in 7 minutes, women 800 metres in 5 minutes.', hi: 'पुरुष: 5 किमी 24 मिनट में। महिला: 1.6 किमी 8½ मिनट में। लद्दाख क्षेत्र में: पुरुष 1.6 किमी 7 मिनट में, महिला 800 मीटर 5 मिनट में।' },
+      ref: { en: '2026 notice, para 12.4', hi: '2026 की अधिसूचना, पैरा 12.4' },
+      url: notice,
+    },
+    {
+      label: { en: 'Vacancies and dates (2026 exam)', hi: 'रिक्तियाँ और तारीख़ें (2026 की परीक्षा)' },
+      value: { en: '25,487 vacancies in total. Applications were open from 01.12.2025 to 31.12.2025, and the computer based exam was planned for February to April 2026.', hi: 'कुल 25,487 रिक्तियाँ। आवेदन 01.12.2025 से 31.12.2025 तक खुले थे, और कंप्यूटर आधारित परीक्षा फ़रवरी से अप्रैल 2026 में तय थी।' },
+      ref: { en: '2026 notice, para 3 (grand total) and cover page', hi: '2026 की अधिसूचना, पैरा 3 (कुल योग) और पहला पेज' },
+      url: notice,
+    },
+  ],
+  pay: [
+    {
+      label: { en: 'All posts', hi: 'सभी पद' },
+      value: { en: 'Pay Level-3 (Rs 21,700 to Rs 69,100)', hi: 'वेतन स्तर-3 (₹21,700 से ₹69,100)' },
+      ref: { en: '2026 notice, para 2', hi: '2026 की अधिसूचना, पैरा 2' },
+      url: notice,
+    },
+  ],
   intro: {
     en: [
       'SSC GD Constable recruits constables for the central armed police forces and other forces. The computer based exam has 80 questions worth 2 marks each, 160 marks in total, in 60 minutes. A wrong answer costs 0.25 marks.',
