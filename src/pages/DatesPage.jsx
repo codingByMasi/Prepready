@@ -42,6 +42,7 @@ export function DatesPage({ route, data, t }) {
 
       <p><a href={`/${country}/${lang}/eligibility/`}>{t('datesEligLink')}</a></p>
       <p><a href={`/${country}/${lang}/ssc-gd-physical/`}>{t('examPhysLink')}</a></p>
+      <p><a href={`/${country}/${lang}/marks-calculator/`}>{t('datesMarksLink')}</a></p>
 
       <h2>{t('datesHowTitle')}</h2>
       <p>{t('datesHowText')}</p>

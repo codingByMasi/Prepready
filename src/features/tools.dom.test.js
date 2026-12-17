@@ -46,8 +46,7 @@ describe('tool pages in a browser', () => {
   it('marks calculator works out RRB Group D marks', () => {
     const { errors, root } = mount({ kind: 'marks', country: 'in', lang: 'en' });
     expect(errors).not.toHaveBeenCalled();
-    const select = document.getElementById('calc-exam');
-    act(() => { select.value = 'rrb-group-d'; select.dispatchEvent(new Event('change', { bubbles: true })); });
+    act(() => document.getElementById('tab-rrb-group-d').dispatchEvent(new MouseEvent('click', { bubbles: true })));
     act(() => typeInto(document.getElementById('calc-right'), '70'));
     act(() => typeInto(document.getElementById('calc-wrong'), '20'));
     expect(document.querySelector('.calc-result').textContent).toContain('63.33');

@@ -1,0 +1,108 @@
+{
+  "lastChecked": "2026-12-17",
+  "exams": [
+    {
+      "exam": "rrb-group-d",
+      "board": "RRB",
+      "status": "confirmed",
+      "notice": {
+        "no": "CEN No. 09/2025",
+        "url": "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf",
+        "checked": "2026-12-17",
+        "para": "14.1"
+      },
+      "questions": 100,
+      "marksPerQuestion": 1,
+      "negative": {
+        "num": 1,
+        "den": 3
+      },
+      "normalized": true,
+      "qualifying": {
+        "percent": {
+          "UR": 40,
+          "EWS": 40,
+          "OBC": 30,
+          "SC": 30,
+          "ST": 30
+        },
+        "para": "14.1"
+      },
+      "cutoff": {
+        "status": "unconfirmed",
+        "cycle": "CEN No. 08/2024",
+        "url": "https://rrbahmedabad.gov.in/results/"
+      }
+    },
+    {
+      "exam": "rrb-ntpc",
+      "board": "RRB",
+      "status": "unconfirmed",
+      "notice": {
+        "no": "CEN No. 06/2025",
+        "url": "https://www.rrbcdg.gov.in/2025-06-ntpcg.php",
+        "checked": "2026-12-17"
+      },
+      "questions": 100,
+      "marksPerQuestion": 1,
+      "negative": {
+        "num": 1,
+        "den": 3
+      },
+      "normalized": true,
+      "qualifying": null,
+      "cutoff": {
+        "status": "unconfirmed",
+        "cycle": "CEN No. 06/2025",
+        "url": "https://www.rrbcdg.gov.in/2025-06-ntpcg.php"
+      }
+    },
+    {
+      "exam": "ssc-gd",
+      "board": "SSC",
+      "status": "confirmed",
+      "notice": {
+        "no": "F. No. HQ-C-3007/10/2025-C-3",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf",
+        "checked": "2026-12-17",
+        "para": "12.1, 12.1.2"
+      },
+      "questions": 80,
+      "marksPerQuestion": 2,
+      "negative": {
+        "num": 1,
+        "den": 4
+      },
+      "normalized": true,
+      "qualifying": {
+        "percent": {
+          "UR": 30,
+          "EWS": 25,
+          "OBC": 25,
+          "SC": 20,
+          "ST": 20,
+          "ESM": 20
+        },
+        "para": "14.2"
+      },
+      "cutoff": {
+        "status": "confirmed",
+        "cycle": "SSC GD 2026",
+        "no": "HQ-C-3/2/2026-C-3",
+        "date": "2026-10-12",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_12102026.pdf",
+        "para": "7.2",
+        "values": {
+          "UR": 146.17817,
+          "EWS": 144.20658,
+          "OBC": 145.55766,
+          "SC": 140.95414,
+          "ST": 135.03155,
+          "ESM": 100.52099
+        },
+        "scope": "SsfMale"
+      },
+      "normalizedPara": "12.1.5"
+    }
+  ]
+}

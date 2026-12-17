@@ -2,7 +2,8 @@
 import { countries, examById, examsIn, setBySlug, setsForExam, setsIn } from '../content/catalog.js';
 import { makeT, pick } from '../shared/i18n/i18n.js';
 import { infoPages, mockNumbers } from './routes.js';
-import { dailyData, marksData, mockData, typingData } from './toolData.js';
+import { dailyData, mockData, typingData } from './toolData.js';
+import { marksData } from './marksData.js';
 import { siteLangs } from '../content/countries.js';
 import { datesData } from './datesData.js';
 import { eligibilityData } from './eligibilityData.js';

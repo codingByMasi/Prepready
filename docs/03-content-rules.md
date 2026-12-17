@@ -74,3 +74,9 @@ Each exam pack names its source and `lastChecked` date, and the guide page shows
 - When a corrigendum changes a limit, update the file, the date checked, and the second copy of the numbers in src/content/physical.test.js.
 - The page says the official measurement at the test is final and gives no medical advice.
 
+## Marking rules and cut-offs (marks calculator)
+- Data lives in src/content/marking/in.json: one entry per exam with the notice number, link, paragraph and date checked, question count, marks per question, the negative mark as a fraction, minimum qualifying percent by category, and last cycle's cut-off.
+- Marking and qualifying marks come only from the official notice PDF. Cut-offs come only from an official result PDF. Coaching and news pages are only leads to find the official file.
+- When a value cannot be read from an official file, the entry says "unconfirmed" and links the official page, and the calculator says so on that tab. An unconfirmed cut-off has no numbers.
+- The calculator shows raw marks only. It never predicts a normalised score, and the cut-off line says normalised marks can be higher or lower.
+- src/content/marking.test.js keeps a second copy of every number typed from the notices, and checks the file agrees with the question counts and marks in the exam packs.

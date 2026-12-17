@@ -5,6 +5,7 @@ import './styles/main.css';
 import './styles/dates.css';
 import './styles/eligibility.css';
 import './styles/physical.css';
+import './styles/marks.css';
 
 const block = document.getElementById('page-data');
 const root = document.getElementById('root');

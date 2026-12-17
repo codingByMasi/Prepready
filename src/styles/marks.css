@@ -1,0 +1,7 @@
+/* Answer key marks calculator: the three count boxes stack on phones and sit in a row on wider screens. */
+.marks-counts { grid-template-columns: 1fr; }
+.marks-counts > div { min-width: 0; }
+.marks-compare { text-align: left; border-top: 1px solid var(--line); margin-top: 1rem; padding-top: 0.5rem; }
+@media (min-width: 560px) {
+  .marks-counts { grid-template-columns: repeat(3, 1fr); align-items: end; }
+}
