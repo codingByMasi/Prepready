@@ -79,10 +79,12 @@ describe('search index', () => {
     expect(aliasMap([['ganit ganith', ['maths']]])).toEqual({ ganit: ['maths'] });
   });
 
-  it('puts exam guides bigger guide first, then by address, whatever the order of the pack files', () => {
-    const exams = index.en.items.filter((i) => i.k === 'exam').map((i) => i.u.split('/')[3]);
-    const size = (id) => { const e = examsIn('in').find((x) => x.id === id); return (e.facts || []).length + (e.syllabus || []).length + (e.pay || []).length + (e.patternConfirmed === false || e.mock === false ? 0 : 3); };
-    const want = [...exams].sort((a, b) => size(b) - size(a) || a.localeCompare(b));
-    expect(exams).toEqual(want);
+  it('puts exam guides with mock tests first, then bigger packs, then by address, whatever the order of the pack files', () => {
+    const ids = index.en.items.filter((i) => i.k === 'exam').map((i) => i.u.split('/')[3]);
+    const pack = (id) => examsIn('in').find((x) => x.id === id);
+    const mocks = (e) => (e.patternConfirmed === false || e.mock === false ? 1 : 0);
+    const want = [...ids].sort((a, b) => mocks(pack(a)) - mocks(pack(b)) || JSON.stringify(pack(b)).length - JSON.stringify(pack(a)).length || a.localeCompare(b));
+    expect(ids).toEqual(want);
+    expect(ids.indexOf('rrb-group-d')).toBeLessThan(ids.indexOf('rrb-alp'));
   });
 });

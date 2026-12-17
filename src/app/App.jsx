@@ -28,6 +28,10 @@ import { NormalisationPage } from '../pages/NormalisationPage.jsx';
 import { StandardsPage } from '../pages/StandardsPage.jsx';
 import { SavedPage } from '../pages/SavedPage.jsx';
 import { OfflinePage } from '../pages/OfflinePage.jsx';
+import { CaHubPage } from '../pages/CaHubPage.jsx';
+import { CaMonthPage } from '../pages/CaMonthPage.jsx';
+import { CaQuizPage } from '../pages/CaQuizPage.jsx';
+import { CaDailyPage } from '../pages/CaDailyPage.jsx';
 
 const pages = {
   world: WorldHome, country: CountryHome, exam: ExamPage, practiceIndex: PracticeIndex, set: SetPage, info: InfoPage,
@@ -35,6 +39,7 @@ const pages = {
   gdPhysical: PhysicalPage, scienceIndex: ScienceIndex, scienceTopic: SciencePage,
   notesIndex: NotesIndex, notesTopic: NotesPage, mistakes: MistakesPage, search: SearchPage, saved: SavedPage, offline: OfflinePage,
   cutoff: CutoffPage, cutoffIndex: CutoffIndex, normalisation: NormalisationPage, standards: StandardsPage,
+  caHub: CaHubPage, caMonth: CaMonthPage, caQuiz: CaQuizPage, caDaily: CaDailyPage,
 };
 
 export function App({ route, data }) {

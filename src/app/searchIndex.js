@@ -1,6 +1,6 @@
 // Build time: the site search index of one country and language, made from the same page list as the sitemap, so it never goes stale.
 import { allRoutes, dataFor } from './pageData.js';
-import { mockNumbers, pathFor } from './routes.js';
+import { pathFor } from './routes.js';
 import { pageSeo } from './pageSeo.js';
 import { examById, setBySlug } from '../content/catalog.js';
 import { groupById, stateById } from '../content/examGroups.js';
@@ -25,6 +25,7 @@ const pageTitles = {
   daily: ['dailyTitle', 'tool'], marks: ['marksTitle', 'tool'], typing: ['typingTitle', 'tool'], dates: ['datesTitle', 'tool'],
   eligibility: ['eligTitle', 'tool'], gdPhysical: ['physTitle', 'tool'], mistakes: ['mistakesTitle', 'tool'], saved: ['savedTitle', 'tool'],
   standards: ['stdTitle', 'tool'], normalisation: ['normTitle', 'page'], cutoffIndex: ['cutIndexTitle', 'page'],
+  caHub: ['caHubTitle', 'page'], caDaily: ['caDailyTitle', 'tool'],
 };
 const infoTitles = { about: 'aboutTitle', 'how-we-check': 'howTitle', privacy: 'privacyTitle', contact: 'contactTitle' };
 // Pages that are not results: the home pages (every result is reachable from them) and the search page itself.
@@ -110,16 +111,17 @@ export function aliasMap(list = searchAliases) {
   return map;
 }
 
-// How much an exam guide holds: its facts, syllabus subjects, pay rows and mock tests. Search shows equally good results in
-// index order, so exam guides are placed bigger guide first, then by address, never by the order of the pack files.
-const guideSize = (e) => (e.facts || []).length + (e.syllabus || []).length + (e.pay || []).length + (e.patternConfirmed === false || e.mock === false ? 0 : mockNumbers.length);
+// Search shows equally good results in index order, so exam guides are placed: guides with full mock tests first, then the
+// bigger pack (more facts, syllabus and notes), then by address. Never by the order of the pack files.
+const hasMocks = (e) => (e.patternConfirmed === false || e.mock === false ? 1 : 0);
+const examOrder = (a, b) => hasMocks(a) - hasMocks(b) || JSON.stringify(b).length - JSON.stringify(a).length || a.id.localeCompare(b.id);
 
-function examsBySize(country, routes) {
+function examsInOrder(country, routes) {
   const at = routes.flatMap((r, i) => (r.kind === 'exam' ? [i] : []));
-  const sorted = at.map((i) => routes[i]).sort((a, b) => guideSize(examById(country, b.exam)) - guideSize(examById(country, a.exam)) || a.exam.localeCompare(b.exam));
+  const sorted = at.map((i) => routes[i]).sort((a, b) => examOrder(examById(country, a.exam), examById(country, b.exam)));
   const out = [...routes];
   at.forEach((i, k) => { out[i] = sorted[k]; });
   return out;
 }
 
-export const searchIndex = (country, lang) => ({ v: 1, aliases: aliasMap(), items: examsBySize(country, searchedRoutes(country, lang)).map((r) => item(r, lang)) });
+export const searchIndex = (country, lang) => ({ v: 1, aliases: aliasMap(), items: examsInOrder(country, searchedRoutes(country, lang)).map((r) => item(r, lang)) });

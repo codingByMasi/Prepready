@@ -1,6 +1,7 @@
 // Build time: the breadcrumb trail of a page, from home to the page itself. The same list draws the visible trail and the BreadcrumbList data.
 import { makeT } from '../shared/i18n/i18n.js';
 import { pathFor } from './routes.js';
+import { monthName } from './currentAffairsData.js';
 
 // One-of-a-kind pages directly under the country home, with the words that name them.
 const single = {
@@ -25,6 +26,10 @@ export function crumbsFor(r, data) {
     case 'set': return [home, under('practiceIndex', 'practiceTitle'), here(data.set.title)];
     case 'scienceTopic': return [home, under('scienceIndex', 'sciIndexShort'), here(data.topic.name)];
     case 'notesTopic': return [home, under('notesIndex', 'notesIndexShort'), here(data.topic.name)];
+    case 'caHub': return [home, here(t('caHubTitle'))];
+    case 'caDaily': return [home, under('caHub', 'caHubTitle'), here(t('caDailyCrumb'))];
+    case 'caMonth': return [home, under('caHub', 'caHubTitle'), here(monthName(r.month, r.lang))];
+    case 'caQuiz': return [home, under('caHub', 'caHubTitle'), { name: monthName(r.month, r.lang), href: pathFor({ ...r, kind: 'caMonth' }) }, here(t('caQuizCrumb'))];
     case 'saved': return [home, under('mistakes', 'mistakesTitle'), here(t('savedTitle'))];
     case 'cutoff': return [home, under('cutoffIndex', 'cutIndexShort'), here(t('cutTitle', { exam: data.exam.name }))];
     default: return single[r.kind] ? [home, here(t(single[r.kind]))] : [];
