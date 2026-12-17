@@ -1,22 +1,26 @@
 // Mock test page: what is in this mock (sections, time, marking), then the test itself after Start.
 import { MockTest } from '../features/mock/MockTest.jsx';
+import { round2 } from '../shared/lib/timeText.js';
 
 export function MockPage({ route, data, t }) {
   const { mock, mocks } = data;
   const { country, lang, exam } = route;
+  // Exams whose sections carry different marks (IBPS PO) show each section's marks instead of one mark per question.
+  const own = mock.sections.some((s) => s.sectionMarks != null);
+  const ownMarks = (s) => round2((s.questions.length * s.sectionMarks) / s.sectionQuestions);
   return (
     <>
       <nav className="crumbs" aria-label="Breadcrumb">
         <a href={`/${country}/${lang}/`}>{t('home')}</a> › <a href={`/${country}/${lang}/${exam}/`}>{mock.exam.name}</a>
       </nav>
       <h1>{t('mockSeoTitle', { exam: mock.exam.name, n: mock.n })}</h1>
-      <p className="lead">{t('mockIntro', { q: mock.count, min: mock.minutes, neg: mock.exam.neg, m: mock.exam.marksPerQuestion })}</p>
+      <p className="lead">{t(own ? 'mockIntroOwn' : 'mockIntro', { q: mock.count, min: mock.minutes, neg: mock.exam.neg, m: mock.exam.marksPerQuestion })}</p>
       <div className="table-wrap">
         <table className="pattern-table">
-          <thead><tr><th scope="col">{t('examSection')}</th><th scope="col">{t('examQuestions')}</th></tr></thead>
+          <thead><tr><th scope="col">{t('examSection')}</th><th scope="col">{t('examQuestions')}</th>{own && <th scope="col">{t('examMarks')}</th>}</tr></thead>
           <tbody>
-            {mock.sections.map((s) => <tr key={s.name}><td>{s.name}</td><td>{s.questions.length}</td></tr>)}
-            <tr className="total-row"><th scope="row">{t('examTotal')}</th><td>{mock.count}</td></tr>
+            {mock.sections.map((s) => <tr key={s.name}><td>{s.name}</td><td>{s.questions.length}</td>{own && <td>{ownMarks(s)}</td>}</tr>)}
+            <tr className="total-row"><th scope="row">{t('examTotal')}</th><td>{mock.count}</td>{own && <td>{round2(mock.sections.reduce((n, s) => n + ownMarks(s), 0))}</td>}</tr>
           </tbody>
         </table>
       </div>

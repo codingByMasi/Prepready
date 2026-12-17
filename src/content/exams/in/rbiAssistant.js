@@ -1,5 +1,6 @@
 // Exam pack: RBI Assistant preliminary exam, from the RBI Assistant Panel Year 2025 advertisement (February 2026).
 const notice = 'https://www.rbi.org.in/Scripts/BS_ViewContent.aspx?Id=4912';
+const handout = 'https://rbidocs.rbi.org.in/rdocs/content/pdfs/01HandoutEnglish02042026.pdf';
 
 export default {
   id: 'rbi-assistant',
@@ -49,6 +50,12 @@ export default {
       value: { en: 'You must qualify in each test of the objective exam separately. The LPT call is based on the aggregate marks of the main exam.', hi: 'वस्तुनिष्ठ परीक्षा के हर भाग में अलग-अलग पास होना ज़रूरी है। LPT के लिए बुलावा मुख्य परीक्षा के कुल अंकों पर होता है।' },
       ref: { en: '2025 panel notice, para 3, notes 2, 3 and 9', hi: 'पैनल वर्ष 2025 विज्ञप्ति, पैरा 3, नोट 2, 3 और 9' },
       url: notice,
+    },
+    {
+      label: { en: 'Information handout (April 2026)', hi: 'सूचना पुस्तिका (अप्रैल 2026)' },
+      value: { en: 'The RBI handout for the Panel Year 2025 prelims (on 11 and 13 April 2026) gives the same pattern: English Language 30, Numerical Ability 35 and Reasoning Ability 35 questions, 20 minutes each, five options per question, and 1/4th of the mark cut for each wrong answer.', hi: 'पैनल वर्ष 2025 की प्रारंभिक परीक्षा (11 और 13 अप्रैल 2026) की RBI सूचना पुस्तिका में यही पैटर्न है: अंग्रेज़ी भाषा 30, संख्यात्मक योग्यता 35 और तर्कशक्ति 35 प्रश्न, हर भाग 20 मिनट, हर प्रश्न के पाँच विकल्प, और हर गलत उत्तर पर अंक का 1/4 कटता है।' },
+      ref: { en: 'Prelims information handout (02.04.2026), pages 1 and 2', hi: 'प्रारंभिक परीक्षा सूचना पुस्तिका (02.04.2026), पेज 1 और 2' },
+      url: handout,
     },
   ],
   pay: [

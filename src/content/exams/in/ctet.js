@@ -8,7 +8,7 @@ export default {
   group: 'teaching',
   name: { en: 'CTET', hi: 'CTET' },
   fullName: { en: 'Central Teacher Eligibility Test (CTET) by CBSE, Paper I (classes I to V) and Paper II (classes VI to VIII)', hi: 'केंद्रीय शिक्षक पात्रता परीक्षा (CTET), CBSE द्वारा, पेपर I (कक्षा I से V) और पेपर II (कक्षा VI से VIII)' },
-  // The pattern is confirmed, but Child Development and Pedagogy and Environmental Studies have no practice bank, so there is no mock test.
+  // The pattern is confirmed. Child Development and Pedagogy now has two practice sets, but Environmental Studies and the two languages have no practice bank, so there is no mock test.
   mock: false,
   minutes: 150,
   marksPerQuestion: 1,
@@ -121,6 +121,34 @@ export default {
       topics: {
         en: ['Food', 'Materials', 'The World of the Living', 'Moving Things, People and Ideas', 'How things work', 'Natural Phenomena', 'Natural Resources'],
         hi: ['भोजन', 'पदार्थ', 'सजीवों का संसार', 'गतिशील वस्तुएँ, लोग और विचार', 'चीज़ें कैसे काम करती हैं', 'प्राकृतिक घटनाएँ', 'प्राकृतिक संसाधन'],
+      },
+    },
+    {
+      name: { en: 'Paper II: Social Studies/Social Science, History (40 content questions shared by History, Geography and Social and Political Life)', hi: 'पेपर II: सामाजिक अध्ययन/सामाजिक विज्ञान, इतिहास (इतिहास, भूगोल और सामाजिक व राजनीतिक जीवन के कुल 40 विषयवस्तु प्रश्न)' },
+      topics: {
+        en: ['When, Where and How', 'The Earliest Societies', 'The First Farmers and Herders', 'The First Cities', 'Early States', 'New Ideas', 'The First Empire', 'Contacts with Distant Lands', 'Political Developments', 'Culture and Science', 'New Kings and Kingdoms', 'Sultans of Delhi', 'Architecture', 'Creation of an Empire', 'Social Change', 'Regional Cultures', 'The Establishment of Company Power', 'Rural Life and Society', 'Colonialism and Tribal Societies', 'The Revolt of 1857-58', 'Women and Reform', 'Challenging the Caste System', 'The Nationalist Movement', 'India After Independence'],
+        hi: ['कब, कहाँ और कैसे', 'सबसे पुराने समाज', 'पहले किसान और पशुपालक', 'पहले नगर', 'आरंभिक राज्य', 'नए विचार', 'पहला साम्राज्य', 'दूर देशों से संपर्क', 'राजनीतिक घटनाक्रम', 'संस्कृति और विज्ञान', 'नए राजा और राज्य', 'दिल्ली के सुल्तान', 'स्थापत्य कला', 'एक साम्राज्य का निर्माण', 'सामाजिक परिवर्तन', 'क्षेत्रीय संस्कृतियाँ', 'कंपनी की सत्ता की स्थापना', 'ग्रामीण जीवन और समाज', 'उपनिवेशवाद और आदिवासी समाज', '1857-58 का विद्रोह', 'महिलाएँ और सुधार', 'जाति व्यवस्था को चुनौती', 'राष्ट्रीय आंदोलन', 'स्वतंत्रता के बाद का भारत'],
+      },
+    },
+    {
+      name: { en: 'Paper II: Social Studies/Social Science, Geography', hi: 'पेपर II: सामाजिक अध्ययन/सामाजिक विज्ञान, भूगोल' },
+      topics: {
+        en: ['Geography as a social study and as a science', 'Planet: Earth in the solar system', 'Globe', 'Environment in its totality: natural and human environment', 'Air', 'Water', 'Human Environment: settlement, transport and communication', 'Resources: Types (Natural and Human)', 'Agriculture'],
+        hi: ['सामाजिक अध्ययन और विज्ञान के रूप में भूगोल', 'ग्रह: सौरमंडल में पृथ्वी', 'ग्लोब', 'संपूर्ण पर्यावरण: प्राकृतिक और मानवीय पर्यावरण', 'वायु', 'जल', 'मानवीय पर्यावरण: बस्ती, परिवहन और संचार', 'संसाधन: प्रकार (प्राकृतिक और मानवीय)', 'कृषि'],
+      },
+    },
+    {
+      name: { en: 'Paper II: Social Studies/Social Science, Social and Political Life', hi: 'पेपर II: सामाजिक अध्ययन/सामाजिक विज्ञान, सामाजिक और राजनीतिक जीवन' },
+      topics: {
+        en: ['Diversity', 'Government', 'Local Government', 'Making a Living', 'Democracy', 'State Government', 'Understanding Media', 'Unpacking Gender', 'The Constitution', 'Parliamentary Government', 'The Judiciary', 'Social Justice and the Marginalised'],
+        hi: ['विविधता', 'सरकार', 'स्थानीय सरकार', 'आजीविका कमाना', 'लोकतंत्र', 'राज्य सरकार', 'मीडिया को समझना', 'जेंडर (लिंग) को समझना', 'संविधान', 'संसदीय सरकार', 'न्यायपालिका', 'सामाजिक न्याय और हाशिये के लोग'],
+      },
+    },
+    {
+      name: { en: 'Paper II: Social Studies/Social Science, Pedagogical issues (20 questions)', hi: 'पेपर II: सामाजिक अध्ययन/सामाजिक विज्ञान, शिक्षाशास्त्रीय मुद्दे (20 प्रश्न)' },
+      topics: {
+        en: ['Concept and Nature of Social Science/Social Studies', 'Class Room Processes, activities and discourse', 'Developing Critical thinking', 'Enquiry/Empirical Evidence', 'Problems of teaching Social Science/Social Studies', 'Sources: Primary and Secondary', 'Projects Work', 'Evaluation'],
+        hi: ['सामाजिक विज्ञान/सामाजिक अध्ययन की अवधारणा और प्रकृति', 'कक्षा की प्रक्रियाएँ, गतिविधियाँ और विमर्श', 'आलोचनात्मक सोच का विकास', 'जाँच-पड़ताल/अनुभवजन्य साक्ष्य', 'सामाजिक विज्ञान/सामाजिक अध्ययन पढ़ाने की समस्याएँ', 'स्रोत: प्राथमिक और द्वितीयक', 'परियोजना कार्य', 'मूल्यांकन'],
       },
     },
   ],

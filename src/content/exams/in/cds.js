@@ -1,5 +1,6 @@
 // Exam pack: UPSC Combined Defence Services (CDS) written exam, from the CDS (I) 2027 notice.
 const notice = 'https://www.upsc.gov.in/uploads/2026/09/Notif-CDSE-I-27-Engl-02122027.pdf';
+const papers = 'https://www.upsc.gov.in/exam-documents/question-papers/';
 
 export default {
   id: 'cds',
@@ -7,22 +8,28 @@ export default {
   group: 'upsc',
   name: { en: 'CDS', hi: 'CDS' },
   fullName: { en: 'UPSC Combined Defence Services Examination, written papers', hi: 'UPSC सम्मिलित रक्षा सेवा परीक्षा, लिखित प्रश्नपत्र' },
-  // The notice does not give the number of questions in each paper, so there is no mock test.
+  // Question counts come from UPSC's 2026 question booklets, but the marks per question are not stated (English and General Knowledge have 120 questions for 100 marks), and the three papers are separate, so there is no mock test.
   patternConfirmed: false,
   minutes: 120,
   marksPerQuestion: null,
   totalMarks: 300,
   negative: { value: null, label: { en: 'one third of the question\'s marks for a wrong answer', hi: 'गलत उत्तर पर उस प्रश्न के अंकों का एक-तिहाई' } },
   sections: [
-    { subject: 'english', name: { en: 'English (100 marks, 2 hours)', hi: 'अंग्रेज़ी (100 अंक, 2 घंटे)' }, questions: null },
-    { subject: 'awareness', bank: ['awareness', 'science'], name: { en: 'General Knowledge (100 marks, 2 hours)', hi: 'सामान्य ज्ञान (100 अंक, 2 घंटे)' }, questions: null },
-    { subject: 'maths', name: { en: 'Elementary Mathematics (100 marks, 2 hours; not for OTA)', hi: 'प्रारंभिक गणित (100 अंक, 2 घंटे; OTA के लिए नहीं)' }, questions: null },
+    { subject: 'english', name: { en: 'English (100 marks, 2 hours)', hi: 'अंग्रेज़ी (100 अंक, 2 घंटे)' }, questions: 120 },
+    { subject: 'awareness', bank: ['awareness', 'science'], name: { en: 'General Knowledge (100 marks, 2 hours)', hi: 'सामान्य ज्ञान (100 अंक, 2 घंटे)' }, questions: 120 },
+    { subject: 'maths', name: { en: 'Elementary Mathematics (100 marks, 2 hours; not for OTA)', hi: 'प्रारंभिक गणित (100 अंक, 2 घंटे; OTA के लिए नहीं)' }, questions: 100 },
   ],
   setsFrom: ['ssc-gd', 'rrb-ntpc'],
   source: { name: 'UPSC, CDS Examination (I) 2027 notice (Notice No. 04/2027), Appendix I and II', url: notice },
   official: { name: { en: 'Union Public Service Commission, upsc.gov.in', hi: 'संघ लोक सेवा आयोग, upsc.gov.in' }, url: 'https://upsc.gov.in/' },
   lastChecked: '2026-12-18',
   facts: [
+    {
+      label: { en: 'Questions per paper (2026 booklets)', hi: 'हर प्रश्नपत्र में प्रश्न (2026 की प्रश्न पुस्तिकाएँ)' },
+      value: { en: 'The CDS (II) 2026 question booklets on the UPSC website: English 120 items, General Knowledge 120 items and Elementary Mathematics 100 items, each paper 2 hours and 100 marks, with all items in a paper carrying equal marks.', hi: 'UPSC की वेबसाइट पर CDS (II) 2026 की प्रश्न पुस्तिकाएँ: अंग्रेज़ी 120 प्रश्न, सामान्य ज्ञान 120 प्रश्न और प्रारंभिक गणित 100 प्रश्न, हर प्रश्नपत्र 2 घंटे और 100 अंक का, और एक प्रश्नपत्र के सभी प्रश्नों के अंक बराबर।' },
+      ref: { en: 'UPSC question papers page, CDS (II) 2026 booklets, cover pages (uploaded 14.09.2026)', hi: 'UPSC प्रश्न पत्र पेज, CDS (II) 2026 की पुस्तिकाएँ, पहले पेज (14.09.2026 को अपलोड)' },
+      url: papers,
+    },
     {
       label: { en: 'Written exam (2027 notice)', hi: 'लिखित परीक्षा (2027 की सूचना)' },
       value: { en: 'For IMA, INA and AFA: English, General Knowledge and Elementary Mathematics, 100 marks and 2 hours each, 300 marks in all, then an SSB interview of 300 marks. For OTA: English and General Knowledge only, 200 marks, then an SSB interview of 200 marks.', hi: 'IMA, INA और AFA के लिए: अंग्रेज़ी, सामान्य ज्ञान और प्रारंभिक गणित, हर एक 100 अंक और 2 घंटे, कुल 300 अंक, फिर 300 अंकों का SSB इंटरव्यू। OTA के लिए: केवल अंग्रेज़ी और सामान्य ज्ञान, 200 अंक, फिर 200 अंकों का SSB इंटरव्यू।' },
@@ -97,22 +104,22 @@ export default {
   syllabusSource: { name: 'UPSC, CDS (I) 2027 notice, Appendix I, Part B', url: notice },
   notConfirmed: {
     en: [
-      'How many questions each paper has: the notice gives marks and time for each paper but not the number of questions.',
+      'The marks for each question: the notice gives 100 marks per paper and the booklets give the number of questions, but neither states the marks per question.',
       'Height and other physical standards: not checked for this guide.',
     ],
     hi: [
-      'हर प्रश्नपत्र में कितने प्रश्न होते हैं: सूचना में हर प्रश्नपत्र के अंक और समय दिए हैं, पर प्रश्नों की संख्या नहीं।',
+      'हर प्रश्न के अंक: सूचना में हर प्रश्नपत्र के 100 अंक और पुस्तिकाओं में प्रश्नों की संख्या दी है, पर किसी में भी प्रति प्रश्न अंक नहीं लिखे।',
       'लंबाई और दूसरे शारीरिक मानक: इस गाइड के लिए नहीं जाँचे गए।',
     ],
   },
   intro: {
     en: [
       'The CDS exam, held by UPSC, selects graduates for the Indian Military Academy (IMA), Indian Naval Academy (INA), Air Force Academy (AFA) and Officers\' Training Academy (OTA). The CDS (I) 2027 notice lists 451 vacancies, with the exam on 11 April 2027.',
-      'IMA, INA and AFA candidates write three objective papers (English, General Knowledge, Elementary Mathematics), 100 marks each. OTA candidates write only English and General Knowledge. A wrong answer costs one third of the question\'s marks.',
+      'IMA, INA and AFA candidates write three objective papers of 100 marks each: English (120 questions), General Knowledge (120) and Elementary Mathematics (100). OTA candidates write only English and General Knowledge. A wrong answer costs one third of the question\'s marks.',
     ],
     hi: [
       'CDS परीक्षा UPSC कराता है। इससे भारतीय सैन्य अकादमी (IMA), भारतीय नौसेना अकादमी (INA), वायु सेना अकादमी (AFA) और ऑफ़िसर्स ट्रेनिंग अकादमी (OTA) के लिए स्नातक चुने जाते हैं। CDS (I) 2027 की सूचना में 451 रिक्तियाँ हैं और परीक्षा 11 अप्रैल 2027 को है।',
-      'IMA, INA और AFA के उम्मीदवार तीन वस्तुनिष्ठ प्रश्नपत्र (अंग्रेज़ी, सामान्य ज्ञान, प्रारंभिक गणित) देते हैं, हर एक 100 अंक का। OTA के उम्मीदवार केवल अंग्रेज़ी और सामान्य ज्ञान देते हैं। गलत उत्तर पर प्रश्न के अंकों का एक-तिहाई कटता है।',
+      'IMA, INA और AFA के उम्मीदवार 100-100 अंक के तीन वस्तुनिष्ठ प्रश्नपत्र देते हैं: अंग्रेज़ी (120 प्रश्न), सामान्य ज्ञान (120) और प्रारंभिक गणित (100)। OTA के उम्मीदवार केवल अंग्रेज़ी और सामान्य ज्ञान देते हैं। गलत उत्तर पर प्रश्न के अंकों का एक-तिहाई कटता है।',
     ],
   },
   prepTips: {

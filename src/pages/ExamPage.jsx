@@ -11,6 +11,9 @@ export function ExamPage({ route, data, t }) {
   // A number the notice does not give shows as "not confirmed", never as 0.
   const known = (v) => (v == null ? t('examNotConfirmed') : v);
   const marks = (q) => (q == null || exam.marksPerQuestion == null ? t('examNotConfirmed') : q * exam.marksPerQuestion);
+  // A section with its own marks (IBPS PO: maths 35 questions for 30 marks) shows them; the total adds them up when the notice gives no total.
+  const sectionMarks = (s) => s.marks ?? marks(s.questions);
+  const ownSum = exam.sections.every((s) => s.marks != null) ? exam.sections.reduce((n, s) => n + s.marks, 0) : null;
   return (
     <>
       <nav className="crumbs" aria-label="Breadcrumb"><a href={`/${country}/${lang}/`}>{t('home')}</a></nav>
@@ -24,9 +27,9 @@ export function ExamPage({ route, data, t }) {
           <thead><tr><th scope="col">{t('examSection')}</th><th scope="col">{t('examQuestions')}</th><th scope="col">{t('examMarks')}</th></tr></thead>
           <tbody>
             {exam.sections.map((s) => (
-              <tr key={s.name}><td>{s.name}</td><td>{s.questions ?? t('examNotConfirmed')}</td><td>{marks(s.questions)}</td></tr>
+              <tr key={s.name}><td>{s.name}</td><td>{s.questions ?? t('examNotConfirmed')}</td><td>{sectionMarks(s)}</td></tr>
             ))}
-            <tr className="total-row"><th scope="row">{t('examTotal')}</th><td>{known(exam.questions)}</td><td>{exam.totalMarks ?? marks(exam.questions)}</td></tr>
+            <tr className="total-row"><th scope="row">{t('examTotal')}</th><td>{known(exam.questions)}</td><td>{exam.totalMarks ?? ownSum ?? marks(exam.questions)}</td></tr>
           </tbody>
         </table>
       </div>
@@ -43,11 +46,12 @@ export function ExamPage({ route, data, t }) {
       {data.science && <p><a href={`/${country}/${lang}/science/`}>{t('examSciLink', { exam: exam.name })}</a></p>}
       {(data.notes || data.gaNotes) && <p><a href={`/${country}/${lang}/notes/`}>{t('examNotesLink', { exam: exam.name })}</a></p>}
       {(data.gaOwn || []).map((g) => <p key={g.slug}><a href={`/${country}/${lang}/notes/${g.slug}/`}>{t('examGaOwnLink', { topic: g.name, exam: exam.name })}</a></p>)}
+      {data.pedNotes && <p><a href={`/${country}/${lang}/notes/#pedagogy-notes`}>{t(data.pedNotes === 'section' ? 'examPedLink' : 'examPedKvsLink', { exam: exam.name })}</a></p>}
       {data.langNotes && <p><a href={`/${country}/${lang}/notes/#english-notes`}>{t('examLangNotesLink', { exam: exam.name })}</a></p>}
       <p className="small">{t('examOfficial')}<a href={exam.official.url} rel="noopener">{exam.official.name}</a>. {t('examOfficialNote')}</p>
 
       <h2 id="mocks">{t('examMocksTitle')}</h2>
-      {!data.mocks.length && <p>{t('examNoMock')}</p>}
+      {!data.mocks.length && <p>{t(exam.mockLater ? 'examNoMockYet' : 'examNoMockUnconfirmed')}</p>}
       {data.mocks.length > 0 && <ul className="set-list">
         {data.mocks.map((n) => (
           <li key={n}>

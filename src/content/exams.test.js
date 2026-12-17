@@ -42,6 +42,19 @@ describe('exam packs', () => {
         for (const s of e.syllabus || []) { both(s.name, 'syllabus subject'); both(s.topics, 'syllabus topics'); }
         if (e.syllabus) { expect(e.syllabusSource.name.length).toBeGreaterThan(0); https(e.syllabusSource.url, 'syllabus source'); }
       });
+      it('gives section marks, when it has them, as numbers on every section that add up to the total', () => {
+        const own = e.sections.filter((s) => s.marks !== undefined);
+        if (e.negative.ofQuestion !== undefined) expect(e.negative.ofQuestion, 'negative.ofQuestion').toBe(true);
+        if (!own.length) return;
+        expect(own.length, 'marks on every section or none').toBe(e.sections.length);
+        for (const s of own) {
+          expect(typeof s.marks, `${s.subject} marks`).toBe('number');
+          expect(s.marks, `${s.subject} marks`).toBeGreaterThan(0);
+          expect(s.questions, `${s.subject} questions`).toBeGreaterThan(0);
+          if (e.marksPerQuestion != null) expect(s.marks, `${s.subject} marks agree with marksPerQuestion`).toBeCloseTo(s.questions * e.marksPerQuestion, 6);
+        }
+        if (e.totalMarks != null) expect(own.reduce((n, s) => n + s.marks, 0), 'section marks add up to totalMarks').toBeCloseTo(e.totalMarks, 6);
+      });
       if (e.patternConfirmed === false) {
         it('says what could not be confirmed', () => both(e.notConfirmed, 'notConfirmed'));
       } else {

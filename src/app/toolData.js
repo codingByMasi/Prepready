@@ -26,6 +26,8 @@ export function dailyData(country, lang) {
 const examBasics = (e, lang) => ({
   id: e.id, name: pick(e.name, lang), minutes: e.minutes, marksPerQuestion: e.marksPerQuestion,
   negValue: e.negative.value, neg: pick(e.negative.label, lang),
+  // Only exams whose cut is a share of each question's own marks (IBPS PO) carry this, so other pages keep the same data.
+  ...(e.negative.ofQuestion && { negOfQuestion: true }),
   questions: e.sections.reduce((n, s) => n + s.questions, 0),
 });
 
@@ -39,6 +41,9 @@ function block(exam, bank, seed, size, n, lang) {
   return Array.from({ length: Math.min(size, pool.length) }, (_, i) => pool[(start + i) % pool.length]);
 }
 
+// A section with its own marks (IBPS PO maths: 30 marks for 35 questions) tells the scorer so; others score at the exam's one rate.
+const ownMarks = (sec) => (sec.marks != null ? { sectionMarks: sec.marks, sectionQuestions: sec.questions } : {});
+
 // Mock test n. A section with choices (SSC GD: English or Hindi) carries one block per choice; the visitor picks one.
 export function pickMock(exam, n, lang) {
   const sections = [];
@@ -49,12 +54,12 @@ export function pickMock(exam, n, lang) {
       const choices = sec.choices
         .map((c) => ({ key: c.key, name: pick(c.name, lang), questions: block(exam, c.bank, `${exam.id}/${c.key}`, sec.questions, n, lang) }))
         .filter((c) => c.questions.length);
-      if (choices.length) sections.push({ name, questions: choices[0].questions, choices });
+      if (choices.length) sections.push({ name, questions: choices[0].questions, choices, ...ownMarks(sec) });
       else skipped.push({ name, questions: sec.questions });
       continue;
     }
     const questions = block(exam, sec.bank || [sec.subject], `${exam.id}/${sec.subject}`, sec.questions, n, lang);
-    if (questions.length) sections.push({ name, questions });
+    if (questions.length) sections.push({ name, questions, ...ownMarks(sec) });
     else skipped.push({ name, questions: sec.questions });
   }
   return { sections, skipped };

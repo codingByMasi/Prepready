@@ -1,28 +1,80 @@
 # Check later: facts and official sites we could not confirm
 
-Everything here was skipped or marked "not confirmed" on the site because the official source could not be read from our build machine (Dec 18, 2026). Many state and central sites refuse automated reading or publish scanned PDFs. Each line can be closed by reading the official notice (for example, the owner downloading the PDF in India) and updating the exam pack in src/content/exams/in/.
+Everything here is skipped or marked "not confirmed" on the site because the official source could not be read from our build machine. Updated 18 Dec 2026. Each line can be closed by reading the official notice (for example, the owner downloading the PDF in India) and updating the exam pack in src/content/exams/in/.
 
-## Official sites that could not be read
-- ssc.gov.in (all pages and notice PDFs). SSC CGL, CHSL, MTS, CPO, Stenographer and JE use SATHEE (IIT Kanpur) pages instead, which the site names.
-- ibps.in (all notice PDFs). IBPS Clerk and RRB exams use SATHEE.
-- joinindianarmy.nic.in, joinindiannavy.gov.in, agniveernavy.cdac.in, careerindianairforce.cdac.in, afcat.cdac.in, afcat.edcil.co.in.
-- nabard.org, opportunities.rbi.org.in (RBI pages ended at a human check).
-- upsssc.gov.in, uppsc.up.nic.in (links return the home page), upessc.up.gov.in.
-- bpsc.bihar.gov.in advertisements (empty or scanned), bssc.bihar.gov.in (scanned).
-- rssb.rajasthan.gov.in, police.rajasthan.gov.in, rajeduboard.rajasthan.gov.in.
-- mppsc.mp.gov.in, esb.mp.gov.in, mp.gov.in.
-- mpsc.gov.in (needs JavaScript), mahatet.in PDFs (scanned).
-- gpsc.gujarat.gov.in, gsssb.gujarat.gov.in, wbpsc.gov.in, psc.cg.gov.in, hpsc.gov.in, hppsc.hp.gov.in, sssb.punjab.gov.in, punjabpolice.gov.in, psc.uk.gov.in, jpsc.gov.in.
-- rrbcdg.gov.in English RPF notices and rrbmumbai.gov.in (Hindi copies used for RPF).
+## How we read official sites
+- Many Indian government sites refuse connections from servers outside India, so they time out for our tools. This hits ssc.gov.in, the defence recruitment sites and many state sites.
+- Some sites open in a real browser but not in our page reader: ibps.in, upsc.gov.in, the RBI sites (opportunities.rbi.org.in, rbidocs.rbi.org.in) and several state sites (uppbpb.gov.in, uppsc.up.nic.in, bpsc.bihar.gov.in, bssc.bihar.gov.in, csbc.bihar.gov.in, mpsc.gov.in, mahatet.in). Their notices were read there.
+- SSC notices that ssc.gov.in would not serve live were read from copies of the same notice on other official government sites (for example the India Meteorological Department and the National Test House) and on SSC regional office sites, or from the stored copy of the ssc.gov.in address itself. Each pack names the copy it used.
+- Scanned PDFs (no text inside) were read from page images, page by page, and the page numbers are cited.
+- sbi.bank.in shows "not found" for its pages in a browser; some of its notice PDFs were read from their official addresses through the page reader's stored copy.
+- We never use coaching, news or blog sites for a fact. They are used only to find the address of an official notice.
+
+## Official sites that still could not be read
+- ssc.gov.in live (timeout; only stored copies and copies on other official sites opened). SSC CHSL and CPO 2026 notices are only on ssc.gov.in.
+- sbi.bank.in pages and some PDFs: the English SBI PO 2026 advertisement and prelims handout, the SBI Clerk 2026 regular advertisement and main exam handouts.
+- joinindianarmy.nic.in, joinindiannavy.gov.in, agniveernavy.cdac.in, careerindianairforce.cdac.in, afcat.cdac.in, afcat.edcil.co.in, joinindiancoastguard.cdac.in.
+- nabard.org (timeout in a browser, blocked for the page reader).
+- ibps.in and rbidocs.rbi.org.in PDFs in the page reader (they open only in a browser).
+- upsssc.gov.in, upessc.up.gov.in; uppsc.up.nic.in notices open only by a click from its notice board (no direct address).
+- rssb.rajasthan.gov.in, police.rajasthan.gov.in, rajeduboard.rajasthan.gov.in, rpsc.rajasthan.gov.in notice PDFs.
+- mppsc.mp.gov.in, esb.mp.gov.in.
+- gpsc.gujarat.gov.in, gsssb.gujarat.gov.in, wbpsc.gov.in, kolkatapolice.gov.in.
+- bseh.org.in (showed "under maintenance"), bsebstet.org links (lead to a page that refuses access).
+- Not tried again this round: psc.cg.gov.in, hpsc.gov.in, hppsc.hp.gov.in, sssb.punjab.gov.in, punjabpolice.gov.in, psc.uk.gov.in, jpsc.gov.in; rrbcdg.gov.in English RPF notices and rrbmumbai.gov.in (Hindi copies used for RPF).
 
 ## Exams not built yet (no readable official notice)
-IBPS PO (2025 pattern changed), NABARD Grade A, Army Agniveer CEE, AFCAT, UPSSSC PET, UPPSC PCS, UP Police SI (scanned 2026 notice), BPSC CCE, BSSC Inter Level, Rajasthan Police Constable, RSSB CET and Patwari, MPPSC, MP Police Constable, MPSC State Services, GPSC, GSSSB, WBCS, Kolkata Police, UPTET, REET, MP TET, Bihar STET and TRE, HTET, MAHA TET, and the other states.
+NABARD Grade A, Army Agniveer CEE, AFCAT, UPSSSC PET, Rajasthan Police Constable, RSSB CET and Patwari, MPPSC, MP Police Constable, MPSC State Services and Group-C, GPSC, GSSSB, WBCS, Kolkata Police, UPTET, REET, MP TET, Bihar STET and TRE, Bihar Police Constable (Operator) Advt 02/2026, and the other states.
 
 ## Facts to re-check in the official notice
-- SSC (all from SATHEE): CGL Tier-II negative marking, education and pay levels; CHSL negative marking and 2025 pay; MTS education; CPO and JE are 2024 patterns (2025 notices exist); Stenographer education, pay and vacancies; Delhi Police Constable Hindi post name.
-- Railway: RRB ALP questions per subject (2026 notice gives only totals); RRB JE CEN 04/2026 and education annexure; RPF SI height and chest beyond UR; Section Controller 60/20/20 split ("indicative"); Paramedical CEN 05/2026; Isolated Categories professional syllabi.
-- Banking: IBPS Clerk newer CSA-XVI pattern; RRB Officer Scale I negative marking; SBI PO and Clerk 2025-26 notices (pattern shown is Dec 2024 and Nov 2023); RBI Grade B questions per test and negative marking.
-- Defence and UPSC: questions per paper for NDA, CDS, CSE Prelims and CAPF Paper I; CAPF AC pay level; Navy notices newer than 2024; Coast Guard CGEPT 2027 pattern (now through SSC); Agniveervayu questions per subject.
-- Teaching: KVS and NVS Tier-2 dates and revised NVS vacancies; CTET Paper II Social Studies syllabus.
-- States: Bihar Police Constable questions per subject and negative marking (old Hindi font); Bihar Police SI prelims topics; RPSC RAS exact negative marking ("1/3 mark"), age and education; Haryana CET questions per subject; Haryana Police knowledge test count and time; Maharashtra Police question count and negative marking; DSSSB MTS and WB Police question counts worked out from marks; WB Police notices after 2024.
-- UP Police Constable: questions per subject and negative marking (scanned notice), as before.
+
+### SSC
+- CHSL: the 2026 notice (Tier-I is running in December 2026); negative marking and 2026 changes. The pack shows the 2025 notice.
+- CPO: the 2025 and 2026 patterns were not read; the pack shows the 2024 pattern, and the 2026 exam is under way.
+- CGL: exact subject conditions for JSO and Statistical Investigator Gr-II; Tier-II dates; the 12,256 vacancies are tentative.
+- JE: whether Paper-I has a timer per section; education per post (pack points to the notice table); the syllabus is still from SATHEE (2024) and covers Parts A to C only.
+- Stenographer: pay level (not in the parts of the 2026 notice read).
+- GD: whether a GD 2027 notice is out; height and chest limits not added.
+- MTS: whether an MTS 2026 notice exists. Havaldar PET/PST and the stages fact still cite SATHEE.
+- Syllabus blocks for CGL, MTS, Stenographer and JE still cite SATHEE.
+- Delhi Police Constable: the Hindi post name (notice text garbled; it looks like कांस्टेबल (कार्यकारी), which the pack uses).
+
+### Railway
+- RRB ALP questions per subject (2026 notice gives only totals); RRB JE CEN 04/2026 and its education annexure; RPF SI height and chest beyond UR; Section Controller 60/20/20 split ("indicative"); Paramedical CEN 05/2026; Isolated Categories professional syllabi.
+
+### Banking
+- SBI PO 2026: marks per question and negative marking in the prelims (the pack shows the 2024 notice); age, education and pay for 2026 (read only from the Hindi advertisement, whose old font did not read reliably); how Phase II and Phase III marks are weighted; category-wise vacancies.
+- SBI Clerk 2026: posts and dates of the regular round CRPD/CR/2026-27/17; main exam date.
+- IBPS PO: vacancy count and pay scale not recorded from the notice.
+- RBI Grade A: pay and category age relaxations not recorded.
+- RBI Assistant: main exam pattern not re-read in the 2026 handout (pack keeps the notice's main exam facts).
+- LIC AAO: no newer AAO notice than the 2025 (32nd batch) one on licindia.in (page last updated 24.08.2026).
+- NABARD Grade A: everything (site blocked).
+
+### Defence and UPSC
+- NDA, CDS, CSE Prelims and CAPF Paper I: question counts are now from the 2026 UPSC booklets, but marks per question are not stated, so they stay guides only. The NDA GAT Part A / Part B split (50/100) is only arithmetic and is not on the site.
+- CDS: negative marking line and OTA papers not re-read this round. CAPF AC and CSE Prelims: negative marking lines not re-read. CAPF AC pay level not confirmed.
+- Navy notices newer than 2024; Coast Guard CGEPT 2027 pattern (now through SSC); Agniveervayu questions per subject (the Intake 01/2027 advertisement does not give them); Army Agniveer CEE: which categories take 50 or 100 questions, subject split and negative marking.
+
+### Teaching
+- KVS and NVS: interview dates; any 2026 recruitment notice.
+- HTET: any 2025 or 2026 bulletin; exam date; detailed subject syllabus not added.
+- MAHA TET: negative marking, pass mark and certificate validity (not stated in what we read); the new exam date after the postponement of 27.06.2026; the eligibility table (FAQ text garbled) left out. The 2026 advertisement gives the exam as 21.06.2026, but an earlier read recorded the postponed exam as 28 June 2026, so no original date is shown.
+- CTET Child Development and Pedagogy notes (read 17 Dec 2026): the 30-question section, its 15/5/10 split, one mark per question, no negative marking and every syllabus line used are confirmed in the CTET bulletin (section 7 and Appendix I). Not confirmed by the bulletin: whether KVS Tier-1 or Tier-2 has a pedagogy part. The KVS guide links these notes only because KVS PRT and TGT posts need a CTET pass (CBSE notification 01/2025, para 2).
+- CTET pedagogy facts checked only on Wikipedia, because no NCERT or government text we could open covered them: Kohlberg's six stage names, his scoring of reasoning and Gilligan's criticism; Vygotsky's zone of proximal development, the "more knowledgeable other" and scaffolding (Bruner, Wood and Ross); Piaget's assimilation, accommodation and equilibration; intrinsic and extrinsic motivation and rewards lowering interest; how identical and fraternal twins form. Replace with an NCERT or NCTE source when one can be read.
+- NEP 2020 full text on education.gov.in did not open; the pedagogy pages use the PIB release of 29 July 2020 for NEP facts (5+3+3+4 ages, mother tongue to at least Grade 5, Holistic Progress Card, PARAKH, Gender Inclusion Fund, SEDGs).
+- RTE Act: the pages use sections 3, 16, 17 and 29 as printed on India Code. Section 16 (no detention) was changed by the 2019 amendment; re-read before adding any question on detention.
+
+### States
+- UP Police SI and Constable 2026: negative marking is not stated in the exam rules we read (Constable pages 12 to 25 not read), so both stay guides only; exam dates; the full Annexure-1 syllabus is not transcribed. The Constable notice does not split its 150 questions by subject.
+- UPPSC PCS Prelims 2026: marks per question, time, negative marking, the GS-II qualifying rule, age, education and posts (advertisement A-1/E-1/2026 not reachable).
+- BSSC Inter Level 02/23(A): main exam pattern, exam dates, later date corrigenda.
+- BPSC 72nd CCE: prelims question count (so marks per question), exact Table I post total, application dates (in a separate "Important Notice"), the corrigendum removing 44 Sugarcane Officer posts.
+- Bihar Police Special Branch Constable (01/2026): written exam date; what the FFW category (2 posts) means.
+- Bihar Police Constable (01/2025): the advertisement gives no questions per subject and no negative marking. Bihar Police SI prelims topics.
+- MPSC: Group-C 2026 pattern, age and pay (only posts, 16,717, and cadre-choice dates were read); State Services prelims pattern.
+- Maharashtra Police Constable: question count and negative marking; education, height and chest; the NCC bonus amendment (scanned).
+- RPSC RAS exact negative marking ("1/3 mark"), age and education; Haryana CET questions per subject; Haryana Police knowledge test count and time; DSSSB MTS and WB Police question counts worked out from marks; WB Police notices after 2024.
+
+## Shared-file notes
+- HTET uses group 'state' (state 'haryana'), not 'teaching', because exams.test.js forbids a state on non-state groups. If HTET should also show under Teaching exams, the group model needs a change.

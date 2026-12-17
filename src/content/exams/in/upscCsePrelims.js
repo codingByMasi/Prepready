@@ -1,5 +1,6 @@
 // Exam pack: UPSC Civil Services (Preliminary) Examination, from the CSE 2026 notice.
 const notice = 'https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf';
+const papers = 'https://www.upsc.gov.in/exam-documents/question-papers/';
 
 export default {
   id: 'upsc-cse-prelims',
@@ -7,21 +8,27 @@ export default {
   group: 'upsc',
   name: { en: 'UPSC Civil Services Prelims', hi: 'UPSC सिविल सेवा प्रारंभिक' },
   fullName: { en: 'UPSC Civil Services (Preliminary) Examination (IAS, IFS, IPS and other services)', hi: 'UPSC सिविल सेवा (प्रारंभिक) परीक्षा (IAS, IFS, IPS और अन्य सेवाएँ)' },
-  // The notice does not give the number of questions in each paper, and Paper II is a reasoning and comprehension paper our banks do not fully cover, so there is no mock test.
+  // Question counts come from UPSC's 2026 question booklets, but the marks per question are not stated, and Paper II is a reasoning and comprehension paper our banks do not fully cover, so there is no mock test.
   patternConfirmed: false,
   minutes: 120,
   marksPerQuestion: null,
   totalMarks: 400,
   negative: { value: null, label: { en: 'one third of the question\'s marks for a wrong answer', hi: 'गलत उत्तर पर उस प्रश्न के अंकों का एक-तिहाई' } },
   sections: [
-    { subject: 'awareness', bank: ['awareness', 'science'], name: { en: 'Paper I: General Studies (200 marks, 2 hours)', hi: 'प्रश्नपत्र I: सामान्य अध्ययन (200 अंक, 2 घंटे)' }, questions: null },
-    { subject: 'reasoning', name: { en: 'Paper II: qualifying, 33% needed (200 marks, 2 hours)', hi: 'प्रश्नपत्र II: क्वालिफ़ाइंग, 33% ज़रूरी (200 अंक, 2 घंटे)' }, questions: null },
+    { subject: 'awareness', bank: ['awareness', 'science'], name: { en: 'Paper I: General Studies (200 marks, 2 hours)', hi: 'प्रश्नपत्र I: सामान्य अध्ययन (200 अंक, 2 घंटे)' }, questions: 100 },
+    { subject: 'reasoning', name: { en: 'Paper II: qualifying, 33% needed (200 marks, 2 hours)', hi: 'प्रश्नपत्र II: क्वालिफ़ाइंग, 33% ज़रूरी (200 अंक, 2 घंटे)' }, questions: 80 },
   ],
   setsFrom: ['ssc-gd', 'rrb-ntpc'],
   source: { name: 'UPSC, Civil Services Examination 2026 notice (Notice No. 05/2026-CSE, 04.02.2026), Appendix I', url: notice },
   official: { name: { en: 'Union Public Service Commission, upsc.gov.in', hi: 'संघ लोक सेवा आयोग, upsc.gov.in' }, url: 'https://upsc.gov.in/' },
   lastChecked: '2026-12-18',
   facts: [
+    {
+      label: { en: 'Questions per paper (2026 booklets)', hi: 'हर प्रश्नपत्र में प्रश्न (2026 की प्रश्न पुस्तिकाएँ)' },
+      value: { en: 'The CSE (Preliminary) 2026 booklets on the UPSC website: General Studies Paper I has 100 items and Paper II has 80 items, each 2 hours and 200 marks.', hi: 'UPSC की वेबसाइट पर CSE (प्रारंभिक) 2026 की पुस्तिकाएँ: सामान्य अध्ययन प्रश्नपत्र I में 100 प्रश्न और प्रश्नपत्र II में 80 प्रश्न, हर एक 2 घंटे और 200 अंक का।' },
+      ref: { en: 'UPSC question papers page, CSE (Preliminary) 2026 booklets, cover pages (uploaded 25.05.2026)', hi: 'UPSC प्रश्न पत्र पेज, CSE (प्रारंभिक) 2026 की पुस्तिकाएँ, पहले पेज (25.05.2026 को अपलोड)' },
+      url: papers,
+    },
     {
       label: { en: 'Prelims (2026 notice)', hi: 'प्रारंभिक परीक्षा (2026 की सूचना)' },
       value: { en: 'Two objective papers of 200 marks and 2 hours each. Paper II only needs 33% to qualify. Prelims is a screening test: its marks do not count in the final merit.', hi: 'दो वस्तुनिष्ठ प्रश्नपत्र, हर एक 200 अंक और 2 घंटे का। प्रश्नपत्र II में केवल 33% अंक लाकर पास होना है। प्रारंभिक परीक्षा केवल छँटनी के लिए है: इसके अंक अंतिम मेरिट में नहीं जुड़ते।' },
@@ -78,22 +85,22 @@ export default {
   syllabusSource: { name: 'UPSC, CSE 2026 notice, Appendix I, section III, Part A', url: notice },
   notConfirmed: {
     en: [
-      'How many questions each prelims paper has: the notice gives marks and time but not the number of questions.',
+      'The marks for each question: the notice gives 200 marks per paper and the booklets give the number of questions, but neither states the marks per question.',
       'The CSE 2027 notice: not yet on the UPSC active exams page when we checked.',
     ],
     hi: [
-      'प्रारंभिक परीक्षा के हर प्रश्नपत्र में कितने प्रश्न होते हैं: सूचना में अंक और समय दिए हैं, पर प्रश्नों की संख्या नहीं।',
+      'हर प्रश्न के अंक: सूचना में हर प्रश्नपत्र के 200 अंक और पुस्तिकाओं में प्रश्नों की संख्या दी है, पर किसी में भी प्रति प्रश्न अंक नहीं लिखे।',
       'CSE 2027 की सूचना: जाँच के समय UPSC के सक्रिय परीक्षा पेज पर नहीं थी।',
     ],
   },
   intro: {
     en: [
       'The Civil Services Examination, held by UPSC, recruits for the IAS, IFS, IPS and other central services. The 2026 notice listed about 933 vacancies in 23 services. The exam has three stages: prelims, mains and interview.',
-      'Prelims has two objective papers of 200 marks each. Paper I (General Studies) decides who goes to mains, while Paper II only needs 33% to qualify. A wrong answer costs one third of the question\'s marks.',
+      'Prelims has two objective papers of 200 marks each: Paper I with 100 questions and Paper II with 80. Paper I (General Studies) decides who goes to mains, while Paper II only needs 33% to qualify. A wrong answer costs one third of the question\'s marks.',
     ],
     hi: [
       'सिविल सेवा परीक्षा UPSC कराता है। इससे IAS, IFS, IPS और दूसरी केंद्रीय सेवाओं में भर्ती होती है। 2026 की सूचना में 23 सेवाओं में लगभग 933 रिक्तियाँ थीं। परीक्षा के तीन चरण हैं: प्रारंभिक, मुख्य और इंटरव्यू।',
-      'प्रारंभिक परीक्षा में 200-200 अंकों के दो वस्तुनिष्ठ प्रश्नपत्र होते हैं। प्रश्नपत्र I (सामान्य अध्ययन) से तय होता है कि मुख्य परीक्षा में कौन जाएगा, जबकि प्रश्नपत्र II में केवल 33% लाना है। गलत उत्तर पर प्रश्न के अंकों का एक-तिहाई कटता है।',
+      'प्रारंभिक परीक्षा में 200-200 अंकों के दो वस्तुनिष्ठ प्रश्नपत्र होते हैं: प्रश्नपत्र I में 100 प्रश्न और प्रश्नपत्र II में 80। प्रश्नपत्र I (सामान्य अध्ययन) से तय होता है कि मुख्य परीक्षा में कौन जाएगा, जबकि प्रश्नपत्र II में केवल 33% लाना है। गलत उत्तर पर प्रश्न के अंकों का एक-तिहाई कटता है।',
     ],
   },
   prepTips: {

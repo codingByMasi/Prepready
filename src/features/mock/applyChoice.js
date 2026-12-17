@@ -6,8 +6,9 @@ export function applyChoice(mock, key) {
     ...mock,
     sections: mock.sections.map((s) => {
       if (!s.choices) return s;
-      const c = s.choices.find((x) => x.key === key) || s.choices[0];
-      return { name: `${s.name}: ${c.name}`, questions: c.questions };
+      const { choices, ...rest } = s;
+      const c = choices.find((x) => x.key === key) || choices[0];
+      return { ...rest, name: `${s.name}: ${c.name}`, questions: c.questions };
     }),
   };
 }

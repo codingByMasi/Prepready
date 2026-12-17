@@ -19,7 +19,7 @@ export function MockTest({ mock: full, country, lang, t }) {
   const [before, setBefore] = useState(null);
   const id = `${country}/${mock.exam.id}/${mock.n}${keys.length ? `/${choice}` : ''}`;
   const flat = useMemo(() => mock.sections.flatMap((s, si) => s.questions.map((q) => ({ ...q, si }))), [mock]);
-  const score = useMemo(() => scoreMock(mock.sections, answers, mock.exam.marksPerQuestion, mock.exam.negValue), [mock, answers]);
+  const score = useMemo(() => scoreMock(mock.sections, answers, mock.exam.marksPerQuestion, mock.exam.negValue, mock.exam.negOfQuestion), [mock, answers]);
 
   useEffect(() => { setBefore(readMocks()[id] || null); }, [id]);
   // Warn before leaving the page in the middle of a test.

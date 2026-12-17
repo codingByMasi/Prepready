@@ -1,0 +1,869 @@
+{
+  "slug": "cdp-practice-set-1",
+  "subject": "pedagogy",
+  "topic": "child-development-and-pedagogy",
+  "level": "medium",
+  "exams": [
+    "ctet"
+  ],
+  "title": {
+    "en": "Child Development and Pedagogy set 1",
+    "hi": "बाल विकास एवं शिक्षाशास्त्र सेट 1"
+  },
+  "topicName": {
+    "en": "child development and pedagogy",
+    "hi": "बाल विकास एवं शिक्षाशास्त्र"
+  },
+  "intro": {
+    "en": [
+      "This set has 30 questions, the same number as the Child Development and Pedagogy section of CTET Paper I and Paper II. It leans on development, Piaget, Vygotsky, Kohlberg, Erikson, intelligence and inclusive education.",
+      "Every answer was checked by hand against the NCERT, law or other source named in its note. The questions are our own and differ from the 15-question quizzes on the notes pages."
+    ],
+    "hi": [
+      "इस सेट में 30 प्रश्न हैं, उतने ही जितने CTET पेपर I और पेपर II के बाल विकास एवं शिक्षाशास्त्र खंड में होते हैं। इसका ज़ोर विकास, पियाजे, वाइगोत्स्की, कोहलबर्ग, एरिक्सन, बुद्धि और समावेशी शिक्षा पर है।",
+      "हर उत्तर उसके नोट में लिखे NCERT, कानून या दूसरे स्रोत से हाथ से जाँचा गया है। प्रश्न हमारे अपने हैं और नोट्स पेजों के 15 प्रश्नों वाले क्विज़ से अलग हैं।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "cdp1-01",
+      "q": {
+        "en": "In Erikson's view, which stage does a child face in infancy?",
+        "hi": "एरिक्सन के अनुसार शैशवावस्था में बच्चा किस चरण से गुज़रता है?"
+      },
+      "options": {
+        "en": [
+          "Identity versus confusion",
+          "Industry versus inferiority",
+          "Trust versus mistrust",
+          "Initiative versus guilt"
+        ],
+        "hi": [
+          "पहचान बनाम भ्रम",
+          "परिश्रम बनाम हीनता",
+          "विश्वास बनाम अविश्वास",
+          "पहल बनाम अपराधबोध"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "NCERT describes infancy as the stage of developing trust or mistrust, depending on how well the baby's needs are met.",
+        "hi": "NCERT शैशवावस्था को विश्वास या अविश्वास विकसित होने का चरण बताता है, जो इस पर निर्भर है कि शिशु की ज़रूरतें कितनी अच्छी तरह पूरी होती हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 48, on infancy: \"It represents the stage of developing trust or mistrust.\""
+    },
+    {
+      "id": "cdp1-02",
+      "q": {
+        "en": "According to NCERT, what is the primary task of adolescence in Erikson's view?",
+        "hi": "NCERT के अनुसार एरिक्सन के मत में किशोरावस्था का मुख्य कार्य क्या है?"
+      },
+      "options": {
+        "en": [
+          "To develop basic trust",
+          "To learn to walk",
+          "To establish an identity separate from the parents",
+          "To learn toilet habits"
+        ],
+        "hi": [
+          "मूल विश्वास विकसित करना",
+          "चलना सीखना",
+          "माता-पिता से अलग अपनी पहचान बनाना",
+          "शौच की आदतें सीखना"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "NCERT says the primary task of adolescence is to establish an identity separate from the parents.",
+        "hi": "NCERT कहता है कि किशोरावस्था का मुख्य कार्य माता-पिता से अलग पहचान बनाना है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 54: \"The primary task of adolescence is to establish an identity separate from the parents.\""
+    },
+    {
+      "id": "cdp1-03",
+      "q": {
+        "en": "In early childhood, the way parents respond to a child's self-started activities leads to which sense, according to Erikson?",
+        "hi": "एरिक्सन के अनुसार प्रारंभिक बाल्यावस्था में बच्चे की अपनी शुरू की गई गतिविधियों पर माता-पिता की प्रतिक्रिया किस भावना की ओर ले जाती है?"
+      },
+      "options": {
+        "en": [
+          "A sense of trust or mistrust",
+          "A sense of identity or confusion",
+          "A sense of integrity or despair",
+          "A sense of initiative or a sense of guilt"
+        ],
+        "hi": [
+          "विश्वास या अविश्वास की भावना",
+          "पहचान या भ्रम की भावना",
+          "संपूर्णता या निराशा की भावना",
+          "पहल की भावना या अपराधबोध की भावना"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "NCERT says the way parents respond to self-initiated activities leads to a sense of initiative or a sense of guilt.",
+        "hi": "NCERT कहता है कि अपनी शुरू की गई गतिविधियों पर माता-पिता की प्रतिक्रिया पहल की भावना या अपराधबोध की भावना की ओर ले जाती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): pp. 50-51: \"According to Erikson, the way parents respond to their self-initiated activities leads to developing a sense of initiative or sense of guilt.\""
+    },
+    {
+      "id": "cdp1-04",
+      "q": {
+        "en": "In which Piaget stage does an infant explore the world by coordinating sensory experiences with physical actions?",
+        "hi": "पियाजे के किस चरण में शिशु संवेदी अनुभवों को शारीरिक क्रियाओं से जोड़कर संसार को खोजता है?"
+      },
+      "options": {
+        "en": [
+          "Concrete operational",
+          "Sensorimotor",
+          "Formal operational",
+          "Preoperational"
+        ],
+        "hi": [
+          "मूर्त संक्रियात्मक",
+          "संवेदी-गामक",
+          "औपचारिक संक्रियात्मक",
+          "पूर्व-संक्रियात्मक"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "NCERT's table describes the sensorimotor stage (0 to 2 years) this way.",
+        "hi": "NCERT की तालिका संवेदी-गामक चरण (0 से 2 वर्ष) को इसी तरह बताती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): Table 3.2, p. 48, sensorimotor: \"Infant explores the world by coordinating sensory experiences with physical actions.\""
+    },
+    {
+      "id": "cdp1-05",
+      "q": {
+        "en": "In which Piaget stage can a child reason logically about concrete events and sort objects into different sets?",
+        "hi": "पियाजे के किस चरण में बच्चा मूर्त घटनाओं पर तार्किक ढंग से सोच सकता है और वस्तुओं को अलग-अलग समूहों में बाँट सकता है?"
+      },
+      "options": {
+        "en": [
+          "Concrete operational",
+          "Preoperational",
+          "Formal operational",
+          "Sensorimotor"
+        ],
+        "hi": [
+          "मूर्त संक्रियात्मक",
+          "पूर्व-संक्रियात्मक",
+          "औपचारिक संक्रियात्मक",
+          "संवेदी-गामक"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "NCERT's table gives this for the concrete operational stage, about 7 to 11 years.",
+        "hi": "NCERT की तालिका यह मूर्त संक्रियात्मक चरण के लिए बताती है, लगभग 7 से 11 वर्ष।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): Table 3.2, p. 48, concrete operational: \"The child can reason logically about concrete events and classify objects into different sets.\""
+    },
+    {
+      "id": "cdp1-06",
+      "q": {
+        "en": "According to NCERT's account of Kohlberg, how does a young child before 9 years of age think about right and wrong?",
+        "hi": "कोहलबर्ग पर NCERT के विवरण के अनुसार 9 वर्ष से कम आयु का छोटा बच्चा सही और गलत के बारे में कैसे सोचता है?"
+      },
+      "options": {
+        "en": [
+          "In terms of social contracts",
+          "In terms of external authority",
+          "In terms of universal ethical principles",
+          "In terms of his or her own conscience only"
+        ],
+        "hi": [
+          "सामाजिक अनुबंध के आधार पर",
+          "बाहरी सत्ता के आधार पर",
+          "सार्वभौमिक नैतिक सिद्धांतों के आधार पर",
+          "केवल अपने अंतःकरण के आधार पर"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "NCERT says the young child, before 9 years of age, thinks in terms of external authority.",
+        "hi": "NCERT कहता है कि 9 वर्ष से पहले का छोटा बच्चा बाहरी सत्ता के आधार पर सोचता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 52: \"The young child, i.e. before 9 years of age, thinks in terms of external authority.\""
+    },
+    {
+      "id": "cdp1-07",
+      "q": {
+        "en": "A child says, \"I won't take my friend's pen, because I will be punished.\" Which Kohlberg stage fits this?",
+        "hi": "एक बच्चा कहता है, \"मैं दोस्त का पेन नहीं लूँगा, क्योंकि मुझे सज़ा मिलेगी।\" यह कोहलबर्ग के किस चरण से मेल खाता है?"
+      },
+      "options": {
+        "en": [
+          "Universal ethical principles",
+          "Interpersonal accord and conformity",
+          "Obedience and punishment orientation",
+          "Social contract orientation"
+        ],
+        "hi": [
+          "सार्वभौमिक नैतिक सिद्धांत",
+          "पारस्परिक सहमति और अनुरूपता",
+          "आज्ञापालन और दंड अभिमुखता",
+          "सामाजिक अनुबंध अभिमुखता"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The child judges the act only by whether it brings punishment. This is the first stage, in the pre-conventional level.",
+        "hi": "बच्चा काम को केवल इससे आँकता है कि उससे सज़ा मिलेगी या नहीं। यह पूर्व-परंपरागत स्तर का पहला चरण है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Lawrence Kohlberg's stages of moral development (https://en.wikipedia.org/wiki/Lawrence_Kohlberg%27s_stages_of_moral_development, read 17 Dec 2026): Level 1 (Pre-Conventional), stage 1: \"Obedience and punishment orientation\"."
+    },
+    {
+      "id": "cdp1-08",
+      "q": {
+        "en": "When Kohlberg studied answers to moral dilemmas such as the Heinz dilemma, what did he classify into stages?",
+        "hi": "हाइंज़ दुविधा जैसी नैतिक दुविधाओं के उत्तरों का अध्ययन करते समय कोहलबर्ग ने किसे चरणों में बाँटा?"
+      },
+      "options": {
+        "en": [
+          "The child's age alone",
+          "The child's marks in school",
+          "The reasoning behind the answer",
+          "Only the yes or no answer"
+        ],
+        "hi": [
+          "केवल बच्चे की आयु",
+          "स्कूल में बच्चे के अंक",
+          "उत्तर के पीछे का तर्क",
+          "केवल हाँ या नहीं वाला उत्तर"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Kohlberg analysed the form of moral reasoning, not the conclusion, and placed it in one of six stages.",
+        "hi": "कोहलबर्ग ने निष्कर्ष नहीं, बल्कि नैतिक तर्क के रूप का विश्लेषण किया और उसे छह में से एक चरण में रखा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Lawrence Kohlberg's stages of moral development (https://en.wikipedia.org/wiki/Lawrence_Kohlberg%27s_stages_of_moral_development, read 17 Dec 2026): Kohlberg \"analyzed the form of moral reasoning displayed, rather than its conclusion and classified it into one of six stages\"."
+    },
+    {
+      "id": "cdp1-09",
+      "q": {
+        "en": "Which two stages make up Kohlberg's post-conventional level?",
+        "hi": "कोहलबर्ग के उत्तर-परंपरागत स्तर में कौन-से दो चरण आते हैं?"
+      },
+      "options": {
+        "en": [
+          "Interpersonal accord and authority and social-order maintaining",
+          "Obedience and punishment orientation and self-interest orientation",
+          "Self-interest orientation and interpersonal accord",
+          "Social contract orientation and universal ethical principles"
+        ],
+        "hi": [
+          "पारस्परिक सहमति और सत्ता व सामाजिक व्यवस्था बनाए रखना",
+          "आज्ञापालन और दंड अभिमुखता और स्व-हित अभिमुखता",
+          "स्व-हित अभिमुखता और पारस्परिक सहमति",
+          "सामाजिक अनुबंध अभिमुखता और सार्वभौमिक नैतिक सिद्धांत"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Level 3, post-conventional, has stage 5 (social contract) and stage 6 (universal ethical principles).",
+        "hi": "स्तर 3, उत्तर-परंपरागत, में चरण 5 (सामाजिक अनुबंध) और चरण 6 (सार्वभौमिक नैतिक सिद्धांत) आते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Lawrence Kohlberg's stages of moral development (https://en.wikipedia.org/wiki/Lawrence_Kohlberg%27s_stages_of_moral_development, read 17 Dec 2026): Level 3 (Post-Conventional): \"Social contract orientation\" and \"Universal ethical principles\"."
+    },
+    {
+      "id": "cdp1-10",
+      "q": {
+        "en": "A student says, \"We must obey the law, or society will fall into disorder.\" Which Kohlberg stage fits this?",
+        "hi": "एक विद्यार्थी कहता है, \"हमें क़ानून मानना चाहिए, नहीं तो समाज में अव्यवस्था फैल जाएगी।\" यह कोहलबर्ग के किस चरण से मेल खाता है?"
+      },
+      "options": {
+        "en": [
+          "Self-interest orientation",
+          "Obedience and punishment orientation",
+          "Universal ethical principles",
+          "Authority and social-order maintaining orientation"
+        ],
+        "hi": [
+          "स्व-हित अभिमुखता",
+          "आज्ञापालन और दंड अभिमुखता",
+          "सार्वभौमिक नैतिक सिद्धांत",
+          "सत्ता और सामाजिक व्यवस्था बनाए रखने की अभिमुखता"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Obeying laws to keep society in order is stage 4, in the conventional level.",
+        "hi": "समाज में व्यवस्था बनाए रखने के लिए क़ानून मानना परंपरागत स्तर का चरण 4 है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Lawrence Kohlberg's stages of moral development (https://en.wikipedia.org/wiki/Lawrence_Kohlberg%27s_stages_of_moral_development, read 17 Dec 2026): Level 2 (Conventional), stage 4: \"Authority and social-order maintaining orientation\"."
+    },
+    {
+      "id": "cdp1-11",
+      "q": {
+        "en": "In Vygotsky's ideas, who can be the \"more knowledgeable other\"?",
+        "hi": "वाइगोत्स्की के विचारों में \"अधिक जानकार अन्य\" कौन हो सकता है?"
+      },
+      "options": {
+        "en": [
+          "Anyone with a better understanding of the task, such as a teacher or a classmate",
+          "Only the child's parents",
+          "Only the school principal",
+          "Only a person older than 60"
+        ],
+        "hi": [
+          "कोई भी जो उस काम को बेहतर समझता हो, जैसे शिक्षक या सहपाठी",
+          "केवल बच्चे के माता-पिता",
+          "केवल स्कूल का प्रधानाचार्य",
+          "केवल 60 वर्ष से अधिक आयु का व्यक्ति"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The more knowledgeable other is someone with a better understanding of the task than the learner. It can be a teacher, an adult or a peer.",
+        "hi": "अधिक जानकार अन्य वह है जो उस काम को सीखने वाले से बेहतर समझता हो। यह शिक्षक, कोई बड़ा या साथी हो सकता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Zone of proximal development (https://en.wikipedia.org/wiki/Zone_of_proximal_development, read 17 Dec 2026): \"The term more knowledgeable others (MKO) is used to describe someone who has a better understanding\" of the task than the learner."
+    },
+    {
+      "id": "cdp1-12",
+      "q": {
+        "en": "Who first developed the idea of scaffolding in learning?",
+        "hi": "सीखने में पाड़ (scaffolding) का विचार सबसे पहले किसने विकसित किया?"
+      },
+      "options": {
+        "en": [
+          "Ivan Pavlov and B. F. Skinner",
+          "Jerome Bruner, David Wood and Gail Ross",
+          "Howard Gardner and Robert Sternberg",
+          "Erik Erikson and Abraham Maslow"
+        ],
+        "hi": [
+          "इवान पावलोव और बी. एफ़. स्किनर",
+          "जेरोम ब्रूनर, डेविड वुड और गेल रॉस",
+          "हावर्ड गार्डनर और रॉबर्ट स्टर्नबर्ग",
+          "एरिक एरिक्सन और अब्राहम मैस्लो"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The term scaffolding was first developed by Bruner, Wood and Ross. Vygotsky himself did not use the word.",
+        "hi": "पाड़ शब्द सबसे पहले ब्रूनर, वुड और रॉस ने विकसित किया। वाइगोत्स्की ने ख़ुद यह शब्द इस्तेमाल नहीं किया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Zone of proximal development (https://en.wikipedia.org/wiki/Zone_of_proximal_development, read 17 Dec 2026): \"scaffolding was first developed by Jerome Bruner, David Wood, and Gail Ross\"."
+    },
+    {
+      "id": "cdp1-13",
+      "q": {
+        "en": "In Piaget's theory, what is equilibration?",
+        "hi": "पियाजे के सिद्धांत में साम्यधारण (equilibration) क्या है?"
+      },
+      "options": {
+        "en": [
+          "Copying the behaviour of adults",
+          "Growth in height and weight",
+          "Learning by reward and punishment",
+          "Keeping a balance between assimilation and accommodation"
+        ],
+        "hi": [
+          "बड़ों के व्यवहार की नकल करना",
+          "लंबाई और वज़न में बढ़ोतरी",
+          "इनाम और दंड से सीखना",
+          "आत्मसात्करण और समायोजन के बीच संतुलन बनाए रखना"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Equilibration is the attempt to keep one's mental schemes in balance, between fitting new things into old schemes and changing the schemes.",
+        "hi": "साम्यधारण अपनी मानसिक योजनाओं को संतुलन में रखने का प्रयास है, यानी नई चीज़ों को पुरानी योजनाओं में फिट करने और योजनाओं को बदलने के बीच संतुलन।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Piaget's theory of cognitive development (https://en.wikipedia.org/wiki/Piaget%27s_theory_of_cognitive_development, read 17 Dec 2026): \"Development increases the balance, or equilibration, between these two functions\" (assimilation and accommodation); equilibration \"refers to the organism's attempt to keep its cognitive schemes in balance.\""
+    },
+    {
+      "id": "cdp1-14",
+      "q": {
+        "en": "What does NCF 2005 say about all children?",
+        "hi": "NCF 2005 सभी बच्चों के बारे में क्या कहता है?"
+      },
+      "options": {
+        "en": [
+          "Children learn only when punished",
+          "Children must be kept silent to learn",
+          "Only some children can learn",
+          "They are naturally motivated to learn and are capable of learning"
+        ],
+        "hi": [
+          "बच्चे केवल दंड मिलने पर सीखते हैं",
+          "सीखने के लिए बच्चों को चुप रखना ज़रूरी है",
+          "केवल कुछ बच्चे सीख सकते हैं",
+          "वे स्वाभाविक रूप से सीखने को प्रेरित होते हैं और सीखने में सक्षम हैं"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "NCF 2005 says all children are naturally motivated to learn and are capable of learning.",
+        "hi": "NCF 2005 कहता है कि सभी बच्चे स्वाभाविक रूप से सीखने को प्रेरित होते हैं और सीखने में सक्षम हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, National Curriculum Framework 2005 (https://ncert.nic.in/pdf/nc-framework/nf2005-english.pdf, read 17 Dec 2026): section 2.3.2: \"All children are naturally motivated to learn and are capable of learning.\""
+    },
+    {
+      "id": "cdp1-15",
+      "q": {
+        "en": "How many types of intelligence did Howard Gardner describe, according to NCERT?",
+        "hi": "NCERT के अनुसार हावर्ड गार्डनर ने बुद्धि के कितने प्रकार बताए?"
+      },
+      "options": {
+        "en": [
+          "10",
+          "5",
+          "8",
+          "3"
+        ],
+        "hi": [
+          "10",
+          "5",
+          "8",
+          "3"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "NCERT says Gardner described eight types of intelligence, from linguistic to naturalistic.",
+        "hi": "NCERT कहता है कि गार्डनर ने बुद्धि के आठ प्रकार बताए, भाषाई से लेकर प्रकृतिवादी तक।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XII, Chapter 1: Variations in Psychological Attributes (https://ncert.nic.in/textbook/pdf/lepy101.pdf, read 17 Dec 2026): p. 7: Gardner \"described eight types of intelligence\": linguistic, logical-mathematical, spatial, musical, bodily-kinaesthetic, interpersonal, intrapersonal and naturalistic."
+    },
+    {
+      "id": "cdp1-16",
+      "q": {
+        "en": "A farmer can easily tell apart many plants, birds and insects. Which of Gardner's intelligences is this?",
+        "hi": "एक किसान कई पौधों, पक्षियों और कीड़ों को आसानी से पहचान लेता है। यह गार्डनर की कौन-सी बुद्धि है?"
+      },
+      "options": {
+        "en": [
+          "Bodily-kinaesthetic",
+          "Naturalistic",
+          "Linguistic",
+          "Musical"
+        ],
+        "hi": [
+          "शारीरिक-गतिसंवेदी",
+          "प्रकृतिवादी",
+          "भाषाई",
+          "संगीतात्मक"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Naturalistic intelligence is the ability to identify the features of the natural world. NCERT gives farmers as an example.",
+        "hi": "प्रकृतिवादी बुद्धि प्राकृतिक संसार की विशेषताओं को पहचानने की योग्यता है। NCERT किसानों का उदाहरण देता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XII, Chapter 1: Variations in Psychological Attributes (https://ncert.nic.in/textbook/pdf/lepy101.pdf, read 17 Dec 2026): p. 7, naturalistic intelligence: \"an ability to identify the features of the natural world\"; hunters, farmers and botanists are the examples."
+    },
+    {
+      "id": "cdp1-17",
+      "q": {
+        "en": "What are the three types of intelligence in Sternberg's triarchic theory?",
+        "hi": "स्टर्नबर्ग के त्रितंत्र सिद्धांत में बुद्धि के तीन प्रकार कौन-से हैं?"
+      },
+      "options": {
+        "en": [
+          "Linguistic, musical and spatial",
+          "Sensorimotor, concrete and formal",
+          "Componential, experiential and contextual",
+          "Verbal, numerical and memory"
+        ],
+        "hi": [
+          "भाषाई, संगीतात्मक और स्थानिक",
+          "संवेदी-गामक, मूर्त और औपचारिक",
+          "घटकीय, आनुभविक और सांदर्भिक",
+          "शाब्दिक, संख्यात्मक और स्मृति"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "NCERT says Sternberg proposed three basic types of intelligence: componential, experiential and contextual.",
+        "hi": "NCERT कहता है कि स्टर्नबर्ग ने बुद्धि के तीन मूल प्रकार बताए: घटकीय, आनुभविक और सांदर्भिक।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XII, Chapter 1: Variations in Psychological Attributes (https://ncert.nic.in/textbook/pdf/lepy101.pdf, read 17 Dec 2026): p. 8: \"there are three basic types of intelligence: Componential, Experiential, and Contextual.\""
+    },
+    {
+      "id": "cdp1-18",
+      "q": {
+        "en": "A child has a mental age of 10 years and a chronological age of 8 years. What is the IQ?",
+        "hi": "एक बच्चे की मानसिक आयु 10 वर्ष और वास्तविक आयु 8 वर्ष है। बुद्धि-लब्धि (IQ) कितनी है?"
+      },
+      "options": {
+        "en": [
+          "80",
+          "125",
+          "150",
+          "100"
+        ],
+        "hi": [
+          "80",
+          "125",
+          "150",
+          "100"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "IQ = mental age divided by chronological age, times 100. So IQ = 10 ÷ 8 × 100 = 125.",
+        "hi": "IQ = मानसिक आयु को वास्तविक आयु से भाग देकर 100 से गुणा। इसलिए IQ = 10 ÷ 8 × 100 = 125।"
+      },
+      "check": "10 / 8 * 100"
+    },
+    {
+      "id": "cdp1-19",
+      "q": {
+        "en": "Who devised the concept of Intelligence Quotient (IQ) in 1912?",
+        "hi": "सन् 1912 में बुद्धि-लब्धि (IQ) की अवधारणा किसने दी?"
+      },
+      "options": {
+        "en": [
+          "William Stern",
+          "Howard Gardner",
+          "Ivan Pavlov",
+          "Jean Piaget"
+        ],
+        "hi": [
+          "विलियम स्टर्न",
+          "हावर्ड गार्डनर",
+          "इवान पावलोव",
+          "ज्याँ पियाजे"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "NCERT says William Stern, a German psychologist, devised the concept of IQ in 1912.",
+        "hi": "NCERT कहता है कि जर्मन मनोवैज्ञानिक विलियम स्टर्न ने 1912 में IQ की अवधारणा दी।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XII, Chapter 1: Variations in Psychological Attributes (https://ncert.nic.in/textbook/pdf/lepy101.pdf, read 17 Dec 2026): p. 10: \"In 1912, William Stern, a German psychologist, devised the concept of Intelligence Quotient (IQ).\""
+    },
+    {
+      "id": "cdp1-20",
+      "q": {
+        "en": "According to NCERT, people with IQ scores in which range are judged to have sub-average intelligence?",
+        "hi": "NCERT के अनुसार किस IQ सीमा वाले लोगों की बुद्धि औसत से कम मानी जाती है?"
+      },
+      "options": {
+        "en": [
+          "Above 130",
+          "Exactly 100",
+          "Below 70",
+          "Between 90 and 110"
+        ],
+        "hi": [
+          "130 से अधिक",
+          "ठीक 100",
+          "70 से कम",
+          "90 और 110 के बीच"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "NCERT says persons with IQs below 70 are judged to have sub-average intelligence.",
+        "hi": "NCERT कहता है कि 70 से कम IQ वाले लोगों की बुद्धि औसत से कम मानी जाती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XII, Chapter 1: Variations in Psychological Attributes (https://ncert.nic.in/textbook/pdf/lepy101.pdf, read 17 Dec 2026): p. 12: \"Persons having IQs below 70 are judged to have sub-average intelligence.\""
+    },
+    {
+      "id": "cdp1-21",
+      "q": {
+        "en": "According to NCERT, development is influenced by an interplay of which processes?",
+        "hi": "NCERT के अनुसार विकास किन प्रक्रियाओं की परस्पर क्रिया से प्रभावित होता है?"
+      },
+      "options": {
+        "en": [
+          "Only cognitive",
+          "Only biological",
+          "Biological, cognitive and socio-emotional",
+          "Only economic"
+        ],
+        "hi": [
+          "केवल संज्ञानात्मक",
+          "केवल जैविक",
+          "जैविक, संज्ञानात्मक और सामाजिक-संवेगात्मक",
+          "केवल आर्थिक"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "NCERT says development is influenced by an interplay of biological, cognitive and socio-emotional processes.",
+        "hi": "NCERT कहता है कि विकास जैविक, संज्ञानात्मक और सामाजिक-संवेगात्मक प्रक्रियाओं की परस्पर क्रिया से प्रभावित होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 41: \"Development is influenced by an interplay of biological, cognitive, and socio-emotional processes.\""
+    },
+    {
+      "id": "cdp1-22",
+      "q": {
+        "en": "Which kind of education does the CTET Child Development syllabus name?",
+        "hi": "CTET बाल विकास सिलेबस किस तरह की शिक्षा का नाम लेता है?"
+      },
+      "options": {
+        "en": [
+          "Exam-centred and rote education",
+          "Teacher-only lecture education",
+          "Child-centred and progressive education",
+          "Punishment-based education"
+        ],
+        "hi": [
+          "परीक्षा-केंद्रित और रटंत शिक्षा",
+          "केवल शिक्षक के भाषण वाली शिक्षा",
+          "बाल-केंद्रित और प्रगतिशील शिक्षा",
+          "दंड पर आधारित शिक्षा"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Appendix I lists \"Concepts of child-centered and progressive education\".",
+        "hi": "परिशिष्ट I में \"बाल-केंद्रित और प्रगतिशील शिक्षा की अवधारणाएँ\" लिखा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CTET information bulletin (September 2026), section 7 and Appendix I (https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf, read 17 Dec 2026): Appendix I: \"Concepts of child-centered and progressive education\"."
+    },
+    {
+      "id": "cdp1-23",
+      "q": {
+        "en": "Under section 16 of the RPwD Act, 2016, what must schools do about specific learning disabilities?",
+        "hi": "RPwD अधिनियम 2016 की धारा 16 के अनुसार विशिष्ट अधिगम अक्षमताओं के बारे में स्कूलों को क्या करना चाहिए?"
+      },
+      "options": {
+        "en": [
+          "Detect them in children at the earliest and take suitable teaching steps",
+          "Wait until the child is an adult",
+          "Ignore them if the child is quiet",
+          "Send the child to another school"
+        ],
+        "hi": [
+          "बच्चों में इन्हें जल्द से जल्द पहचानें और उचित शिक्षण कदम उठाएँ",
+          "बच्चे के वयस्क होने तक रुकें",
+          "बच्चा शांत हो तो इन्हें अनदेखा करें",
+          "बच्चे को दूसरे स्कूल भेज दें"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Section 16(vi) asks schools to detect specific learning disabilities in children at the earliest and take suitable measures.",
+        "hi": "धारा 16(vi) स्कूलों से कहती है कि बच्चों में विशिष्ट अधिगम अक्षमताओं को जल्द से जल्द पहचानें और उचित कदम उठाएँ।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rights of Persons with Disabilities Act, 2016 (India Code) (https://indiacode.nic.in/bitstream/123456789/19406/1/rpwd_act_2016.pdf, read 17 Dec 2026): section 16(vi): \"detect specific learning disabilities in children at the earliest\" and take suitable pedagogical and other measures."
+    },
+    {
+      "id": "cdp1-24",
+      "q": {
+        "en": "Under section 17 of the RPwD Act, 2016, which teachers should the government train and employ?",
+        "hi": "RPwD अधिनियम 2016 की धारा 17 के अनुसार सरकार को किन शिक्षकों को प्रशिक्षित करके नियुक्त करना चाहिए?"
+      },
+      "options": {
+        "en": [
+          "Teachers, including teachers with disability, qualified in sign language and Braille",
+          "Only teachers who teach English",
+          "Only retired teachers",
+          "Only teachers without any disability"
+        ],
+        "hi": [
+          "शिक्षक, दिव्यांग शिक्षकों सहित, जो सांकेतिक भाषा और ब्रेल में योग्य हों",
+          "केवल अंग्रेज़ी पढ़ाने वाले शिक्षक",
+          "केवल सेवानिवृत्त शिक्षक",
+          "केवल बिना दिव्यांगता वाले शिक्षक"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Section 17(c) asks the government to train and employ teachers, including teachers with disability, who are qualified in sign language and Braille.",
+        "hi": "धारा 17(c) सरकार से कहती है कि सांकेतिक भाषा और ब्रेल में योग्य शिक्षकों को, दिव्यांग शिक्षकों सहित, प्रशिक्षित करके नियुक्त करे।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rights of Persons with Disabilities Act, 2016 (India Code) (https://indiacode.nic.in/bitstream/123456789/19406/1/rpwd_act_2016.pdf, read 17 Dec 2026): section 17(c): \"to train and employ teachers, including teachers with disability who are qualified in sign language and Braille\"."
+    },
+    {
+      "id": "cdp1-25",
+      "q": {
+        "en": "A child who uses a wheelchair joins a school. Which duty under section 16 of the RPwD Act applies most directly?",
+        "hi": "व्हीलचेयर इस्तेमाल करने वाला एक बच्चा स्कूल में आता है। RPwD अधिनियम की धारा 16 का कौन-सा कर्तव्य सबसे सीधे लागू होता है?"
+      },
+      "options": {
+        "en": [
+          "Keep the child out of the playground",
+          "Make the building, campus and facilities accessible",
+          "Teach the child in a separate building",
+          "Give the child less homework only"
+        ],
+        "hi": [
+          "बच्चे को खेल के मैदान से दूर रखना",
+          "भवन, परिसर और सुविधाओं को सुगम बनाना",
+          "बच्चे को अलग भवन में पढ़ाना",
+          "बच्चे को केवल कम गृहकार्य देना"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Section 16(ii) asks schools to make the building, campus and various facilities accessible.",
+        "hi": "धारा 16(ii) स्कूलों से भवन, परिसर और विभिन्न सुविधाओं को सुगम बनाने को कहती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rights of Persons with Disabilities Act, 2016 (India Code) (https://indiacode.nic.in/bitstream/123456789/19406/1/rpwd_act_2016.pdf, read 17 Dec 2026): section 16(ii): \"make building, campus and various facilities accessible;\""
+    },
+    {
+      "id": "cdp1-26",
+      "q": {
+        "en": "A child copies the way an older sister greets guests at home. What kind of learning is this?",
+        "hi": "एक बच्चा घर पर मेहमानों का स्वागत करने का ढंग अपनी बड़ी बहन से देखकर अपनाता है। यह किस तरह का अधिगम है?"
+      },
+      "options": {
+        "en": [
+          "Classical conditioning",
+          "Insight learning",
+          "Observational learning",
+          "Maturation"
+        ],
+        "hi": [
+          "शास्त्रीय अनुबंधन",
+          "अंतर्दृष्टि अधिगम",
+          "अवलोकनात्मक अधिगम",
+          "परिपक्वता"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "NCERT says children learn most social behaviours by observing and copying adults. This is observational learning.",
+        "hi": "NCERT कहता है कि बच्चे ज़्यादातर सामाजिक व्यवहार बड़ों को देखकर और उनकी नकल करके सीखते हैं। यह अवलोकनात्मक अधिगम है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 5: Learning (https://ncert.nic.in/textbook/pdf/kepy105.pdf, read 17 Dec 2026): p. 86: \"Children learn most of the social behaviours by observing and emulating adults.\""
+    },
+    {
+      "id": "cdp1-27",
+      "q": {
+        "en": "What does NCERT say about the effect of punishment?",
+        "hi": "दंड के असर के बारे में NCERT क्या कहता है?"
+      },
+      "options": {
+        "en": [
+          "Punishment is the same as negative reinforcement",
+          "Punishment is the best way to teach",
+          "No punishment suppresses a response permanently",
+          "Punishment removes a behaviour for ever"
+        ],
+        "hi": [
+          "दंड और नकारात्मक पुनर्बलन एक ही हैं",
+          "दंड पढ़ाने का सबसे अच्छा तरीका है",
+          "कोई भी दंड किसी अनुक्रिया को हमेशा के लिए नहीं दबाता",
+          "दंड किसी व्यवहार को हमेशा के लिए हटा देता है"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "NCERT says no punishment suppresses a response permanently.",
+        "hi": "NCERT कहता है कि कोई भी दंड किसी अनुक्रिया को हमेशा के लिए नहीं दबाता।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 5: Learning (https://ncert.nic.in/textbook/pdf/kepy105.pdf, read 17 Dec 2026): p. 82: \"It should be understood that no punishment suppresses a response permanently.\""
+    },
+    {
+      "id": "cdp1-28",
+      "q": {
+        "en": "According to NCERT, what changes in cognitive learning?",
+        "hi": "NCERT के अनुसार संज्ञानात्मक अधिगम में क्या बदलता है?"
+      },
+      "options": {
+        "en": [
+          "Only the learner's reflexes",
+          "Only the learner's height",
+          "What the learner knows, rather than what the learner does",
+          "Nothing at all"
+        ],
+        "hi": [
+          "केवल सीखने वाले की सहज क्रियाएँ",
+          "केवल सीखने वाले की लंबाई",
+          "सीखने वाला क्या जानता है, न कि वह क्या करता है",
+          "कुछ भी नहीं"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "NCERT says in cognitive learning there is a change in what the learner knows rather than what the learner does.",
+        "hi": "NCERT कहता है कि संज्ञानात्मक अधिगम में बदलाव इसमें होता है कि सीखने वाला क्या जानता है, न कि वह क्या करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 5: Learning (https://ncert.nic.in/textbook/pdf/kepy105.pdf, read 17 Dec 2026): p. 87: \"Thus, in cognitive learning, there is a change in what the learner knows rather than what s/he does.\""
+    },
+    {
+      "id": "cdp1-29",
+      "q": {
+        "en": "According to NCERT, what is a drive?",
+        "hi": "NCERT के अनुसार अंतर्नोद (drive) क्या है?"
+      },
+      "options": {
+        "en": [
+          "A reward given after learning",
+          "A test given at the end of a term",
+          "A stage of moral reasoning",
+          "A state of tension or arousal produced by a need"
+        ],
+        "hi": [
+          "सीखने के बाद मिलने वाला इनाम",
+          "सत्र के अंत में होने वाली परीक्षा",
+          "नैतिक तर्क का एक चरण",
+          "किसी आवश्यकता से पैदा तनाव या उत्तेजना की अवस्था"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "NCERT defines a drive as a state of tension or arousal produced by a need.",
+        "hi": "NCERT अंतर्नोद को किसी आवश्यकता से पैदा तनाव या उत्तेजना की अवस्था बताता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 8: Motivation and Emotion (https://ncert.nic.in/textbook/pdf/kepy108.pdf, read 17 Dec 2026): p. 128: \"A drive is a state of tension or arousal produced by a need.\""
+    },
+    {
+      "id": "cdp1-30",
+      "q": {
+        "en": "How does NCERT describe emotions?",
+        "hi": "NCERT संवेगों का वर्णन कैसे करता है?"
+      },
+      "options": {
+        "en": [
+          "A complex pattern of arousal, subjective feeling and cognitive interpretation",
+          "Only a thought with no feeling",
+          "Only a change in heartbeat",
+          "A fixed trait that never changes"
+        ],
+        "hi": [
+          "उत्तेजना, व्यक्तिगत अनुभूति और संज्ञानात्मक व्याख्या का एक जटिल पैटर्न",
+          "बिना किसी अनुभूति वाला केवल एक विचार",
+          "केवल दिल की धड़कन में बदलाव",
+          "कभी न बदलने वाला पक्का गुण"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "NCERT says emotions are a complex pattern of arousal, subjective feeling and cognitive interpretation.",
+        "hi": "NCERT कहता है कि संवेग उत्तेजना, व्यक्तिगत अनुभूति और संज्ञानात्मक व्याख्या का एक जटिल पैटर्न हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 8: Motivation and Emotion (https://ncert.nic.in/textbook/pdf/kepy108.pdf, read 17 Dec 2026): p. 131: \"Emotions are a complex pattern of arousal, subjective feeling, and cognitive interpretation.\""
+    }
+  ]
+}

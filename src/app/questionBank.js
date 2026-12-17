@@ -3,13 +3,14 @@ import { setsIn } from '../content/catalog.js';
 import { scienceIn } from '../content/science.js';
 import { awarenessIn } from '../content/awareness.js';
 import { languageIn } from '../content/language.js';
+import { pedagogyIn } from '../content/pedagogy.js';
 import { pick } from '../shared/i18n/i18n.js';
 
-// Where each kind of question lives on the site: practice sets, science quizzes, and the quiz notes pages (GA, English, Hindi).
+// Where each kind of question lives on the site: practice sets, science quizzes, and the quiz notes pages (GA, English, Hindi, pedagogy).
 const sources = (country, lang) => [
   ...setsIn(country).map((s) => ({ s, title: s.title, href: `/${country}/${lang}/practice/${s.slug}/` })),
   ...scienceIn(country).map((s) => ({ s, title: s.name, href: `/${country}/${lang}/science/${s.slug}/` })),
-  ...[...awarenessIn(country), ...languageIn(country)].map((s) => ({ s, title: s.name, href: `/${country}/${lang}/notes/${s.slug}/` })),
+  ...[...awarenessIn(country), ...languageIn(country), ...pedagogyIn(country)].map((s) => ({ s, title: s.name, href: `/${country}/${lang}/notes/${s.slug}/` })),
 ];
 
 // { [id]: { q, options, answer, explain, title, href } }. Two questions with one id would mix up answers, so the build stops.

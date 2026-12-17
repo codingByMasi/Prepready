@@ -27,7 +27,7 @@ export default {
     {
       label: { en: 'Online test (Intake 01/2027)', hi: 'ऑनलाइन परीक्षा (इनटेक 01/2027)' },
       value: { en: 'Science subjects: Physics, Mathematics and English, 60 minutes. Other than science: English and Reasoning and General Awareness (RAGA), 45 minutes. Both: Physics, Mathematics, English and RAGA, 85 minutes. +1 for a right answer, 0 for a blank, −0.25 for a wrong answer. All papers follow the 10+2 CBSE syllabus. Each paper must be passed on its own.', hi: 'विज्ञान विषय: भौतिकी, गणित और अंग्रेज़ी, 60 मिनट। विज्ञान के अलावा: अंग्रेज़ी और रीज़निंग व सामान्य जागरूकता (RAGA), 45 मिनट। दोनों: भौतिकी, गणित, अंग्रेज़ी और RAGA, 85 मिनट। सही उत्तर पर +1, खाली पर 0, गलत पर −0.25। सभी प्रश्नपत्र 10+2 CBSE पाठ्यक्रम पर हैं। हर प्रश्नपत्र अलग से पास करना होता है।' },
-      ref: { en: 'Intake 01/2027 advertisement, paras 26.1 to 26.4', hi: 'इनटेक 01/2027 का विज्ञापन, पैरा 26.1 से 26.4' },
+      ref: { en: 'Intake 01/2027 advertisement, paras 26 and 28', hi: 'इनटेक 01/2027 का विज्ञापन, पैरा 26 और 28' },
       url: advt,
     },
     {
@@ -77,11 +77,11 @@ export default {
   ],
   notConfirmed: {
     en: [
-      'How many questions each subject has: the advertisement gives subjects, time and marking, but not the number of questions.',
+      'How many questions each subject has: the Intake 01/2027 advertisement (para 26) gives subjects, time and marking, but not the number of questions.',
       'The Air Force recruitment portals (agnipathvayu.cdac.in and iafrecruitment.edcil.co.in) could not be read here, so we used copies of the official advertisements on state government websites.',
     ],
     hi: [
-      'हर विषय में कितने प्रश्न होते हैं: विज्ञापन में विषय, समय और अंक देने का तरीक़ा दिया है, पर प्रश्नों की संख्या नहीं।',
+      'हर विषय में कितने प्रश्न होते हैं: इनटेक 01/2027 के विज्ञापन (पैरा 26) में विषय, समय और अंक देने का तरीक़ा दिया है, पर प्रश्नों की संख्या नहीं।',
       'वायु सेना के भर्ती पोर्टल (agnipathvayu.cdac.in और iafrecruitment.edcil.co.in) यहाँ नहीं पढ़े जा सके, इसलिए हमने राज्य सरकार की वेबसाइटों पर रखी आधिकारिक विज्ञापन की प्रतियाँ इस्तेमाल कीं।',
     ],
   },

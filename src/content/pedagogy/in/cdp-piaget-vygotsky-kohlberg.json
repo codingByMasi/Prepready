@@ -1,0 +1,506 @@
+{
+  "slug": "cdp-piaget-vygotsky-kohlberg",
+  "order": 3,
+  "area": "pedagogy",
+  "syllabusItem": {
+    "en": "Piaget, Kohlberg and Vygotsky: constructs and critical perspectives",
+    "hi": "पियाजे, कोहलबर्ग और वाइगोत्स्की: संरचनाएँ और आलोचनात्मक दृष्टिकोण"
+  },
+  "exams": [
+    "ctet"
+  ],
+  "related": [
+    "cdp-practice-set-1"
+  ],
+  "name": {
+    "en": "Piaget, Vygotsky and Kohlberg",
+    "hi": "पियाजे, वाइगोत्स्की और कोहलबर्ग"
+  },
+  "summary": {
+    "en": "Piaget's 4 stages and schemas, Vygotsky's zone of proximal development and scaffolding, Kohlberg's 3 levels of moral reasoning and their critics, with 15 practice questions.",
+    "hi": "पियाजे की 4 अवस्थाएँ और स्कीमा, वाइगोत्स्की का समीपस्थ विकास का क्षेत्र और पाड़ (scaffolding), कोहलबर्ग के नैतिक तर्क के 3 स्तर और उनकी आलोचना, साथ में 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    {
+      "name": "CBSE, CTET information bulletin (September 2026), section 7 and Appendix I",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+    },
+    {
+      "name": "NCERT Psychology, Class XI, Chapter 3: Human Development",
+      "url": "https://ncert.nic.in/textbook/pdf/kepy103.pdf"
+    },
+    {
+      "name": "NCERT Psychology, Class XI, Chapter 7: Thinking",
+      "url": "https://ncert.nic.in/textbook/pdf/kepy107.pdf"
+    },
+    {
+      "name": "Wikipedia: Piaget's theory of cognitive development",
+      "url": "https://en.wikipedia.org/wiki/Piaget%27s_theory_of_cognitive_development"
+    },
+    {
+      "name": "Wikipedia: Zone of proximal development",
+      "url": "https://en.wikipedia.org/wiki/Zone_of_proximal_development"
+    },
+    {
+      "name": "Wikipedia: Lawrence Kohlberg's stages of moral development",
+      "url": "https://en.wikipedia.org/wiki/Lawrence_Kohlberg%27s_stages_of_moral_development"
+    }
+  ],
+  "notes": {
+    "en": [
+      "The CTET syllabus names three thinkers together: Piaget, Kohlberg and Vygotsky, with their constructs and critical perspectives. Constructs are the key ideas of each theory; critical perspectives are the limits and criticisms. Questions often ask which idea belongs to whom, so learn the names with their meanings.",
+      "Jean Piaget saw children as active thinkers who build their own understanding. A schema is a mental framework for organising knowledge. Assimilation is fitting new information into an existing schema, as when a child who knows horses calls a donkey a horse. Accommodation is changing a schema when it does not fit. Equilibration is the effort to keep schemas in balance. NCERT gives four stages with ages: sensorimotor (birth to 2 years), preoperational (2 to 7), concrete operational (7 to 11) and formal operational (11 to 15). Object permanence, knowing that things still exist when out of sight, is the key gain of infancy. Preoperational children are egocentric: they find it hard to see another person's point of view. Conservation, knowing that an amount stays the same when its shape changes, appears in the concrete operational stage. In the formal operational stage, thinking becomes abstract and hypothetical.",
+      "Lev Vygotsky stressed that children learn through social interaction and language. The zone of proximal development (ZPD) is the gap between what a learner can do alone and what the learner can do with help. Help comes from a more knowledgeable other, such as a teacher, a parent or a more able classmate. Vygotsky did not use the word scaffolding; Wood, Bruner and Ross later used it for support that is given within the ZPD and slowly taken away as the learner becomes able. On language, NCERT notes Vygotsky's view that thought and language develop separately until about two years of age and then merge.",
+      "Lawrence Kohlberg extended Piaget's work to moral reasoning. He told stories with a moral dilemma, the best known being the Heinz dilemma, and scored the reasons people gave, not the answer itself. He described three levels, each with two stages. Pre-conventional: obedience and punishment, then self-interest. Conventional: the good boy or good girl orientation, then authority and social order. Post-conventional: social contract, then universal ethical principles. Critical perspectives matter too. Carol Gilligan said Kohlberg's early research used only male participants and stressed justice over care, and she proposed an ethics of care. Piaget's ages are also now seen as rough guides, and culture and teaching can change them.",
+      "For the classroom, Piaget suggests matching tasks to the child's stage and using real objects with younger children. Vygotsky suggests group work, talk and timely help just beyond what a child can do alone. Kohlberg suggests discussing real moral questions and asking children why, not only what."
+    ],
+    "hi": [
+      "CTET सिलेबस तीन विचारकों का नाम साथ लेता है: पियाजे, कोहलबर्ग और वाइगोत्स्की, उनकी संरचनाओं और आलोचनात्मक दृष्टिकोणों के साथ। संरचनाएँ हर सिद्धांत के मुख्य विचार हैं; आलोचनात्मक दृष्टिकोण उनकी सीमाएँ और आलोचनाएँ हैं। प्रश्न अक्सर पूछते हैं कि कौन-सा विचार किसका है, इसलिए नामों को उनके अर्थ के साथ याद करें।",
+      "जीन पियाजे बच्चों को सक्रिय चिंतक मानते थे, जो अपनी समझ ख़ुद बनाते हैं। स्कीमा ज्ञान को व्यवस्थित करने का एक मानसिक ढाँचा है। आत्मसात्करण (assimilation) नई जानकारी को पहले से बने स्कीमा में फ़िट करना है, जैसे घोड़े को जानने वाला बच्चा गधे को भी घोड़ा कह देता है। समायोजन (accommodation) स्कीमा को तब बदलना है जब वह फ़िट न हो। साम्यधारण (equilibration) स्कीमा को संतुलन में रखने का प्रयास है। NCERT आयु के साथ चार अवस्थाएँ देता है: संवेदी-गामक (जन्म से 2 वर्ष), पूर्व-संक्रियात्मक (2 से 7), मूर्त संक्रियात्मक (7 से 11) और औपचारिक संक्रियात्मक (11 से 15)। वस्तु स्थायित्व, यानी यह जानना कि चीज़ें आँखों से ओझल होने पर भी बनी रहती हैं, शैशव की मुख्य उपलब्धि है। पूर्व-संक्रियात्मक बच्चे आत्मकेंद्रित होते हैं: उन्हें दूसरे का दृष्टिकोण समझने में कठिनाई होती है। संरक्षण (conservation), यानी यह समझ कि आकार बदलने पर भी मात्रा वही रहती है, मूर्त संक्रियात्मक अवस्था में आता है। औपचारिक संक्रियात्मक अवस्था में चिंतन अमूर्त और काल्पनिक हो जाता है।",
+      "लेव वाइगोत्स्की ने ज़ोर दिया कि बच्चे सामाजिक संपर्क और भाषा से सीखते हैं। समीपस्थ विकास का क्षेत्र (ZPD) वह अंतर है जो सीखने वाला अकेले कर सकता है और जो वह मदद से कर सकता है, उनके बीच है। मदद किसी अधिक जानकार व्यक्ति से आती है, जैसे शिक्षक, माता-पिता या ज़्यादा समर्थ सहपाठी। वाइगोत्स्की ने पाड़ (scaffolding) शब्द का प्रयोग नहीं किया; बाद में वुड, ब्रूनर और रॉस ने इसे उस सहारे के लिए प्रयोग किया जो ZPD के भीतर दिया जाता है और सीखने वाले के समर्थ होते जाने पर धीरे-धीरे हटा लिया जाता है। भाषा पर NCERT वाइगोत्स्की का यह मत बताता है कि चिंतन और भाषा लगभग दो वर्ष की आयु तक अलग-अलग विकसित होते हैं और फिर मिल जाते हैं।",
+      "लॉरेंस कोहलबर्ग ने पियाजे के काम को नैतिक तर्क तक बढ़ाया। वे नैतिक दुविधा वाली कहानियाँ सुनाते थे, जिनमें सबसे प्रसिद्ध हाइन्ज़ की दुविधा है, और वे लोगों के दिए कारणों को अंक देते थे, उत्तर को नहीं। उन्होंने तीन स्तर बताए, हर स्तर में दो अवस्थाएँ। पूर्व-परंपरागत: आज्ञा पालन और दंड, फिर स्व-हित। परंपरागत: अच्छा लड़का या अच्छी लड़की की सोच, फिर अधिकार और सामाजिक व्यवस्था। उत्तर-परंपरागत: सामाजिक अनुबंध, फिर सार्वभौमिक नैतिक सिद्धांत। आलोचनात्मक दृष्टिकोण भी ज़रूरी हैं। कैरोल गिलिगन ने कहा कि कोहलबर्ग के शुरुआती शोध में केवल पुरुष प्रतिभागी थे और उसमें देखभाल से ज़्यादा न्याय पर ज़ोर था, और उन्होंने देखभाल की नैतिकता का विचार दिया। पियाजे की आयु-सीमाओं को भी अब मोटा अनुमान माना जाता है, और संस्कृति व शिक्षण उन्हें बदल सकते हैं।",
+      "कक्षा के लिए पियाजे सुझाते हैं कि काम बच्चे की अवस्था के अनुसार हों और छोटे बच्चों के साथ असली वस्तुओं का प्रयोग हो। वाइगोत्स्की समूह कार्य, बातचीत और उस काम में सही समय पर मदद सुझाते हैं जो बच्चा अकेले कर सकने से थोड़ा आगे है। कोहलबर्ग सुझाते हैं कि असली नैतिक प्रश्नों पर चर्चा हो और बच्चों से केवल क्या नहीं, बल्कि क्यों भी पूछा जाए।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "Piaget (NCERT ages): sensorimotor birth to 2, preoperational 2 to 7, concrete operational 7 to 11, formal operational 11 to 15",
+      "Assimilation: fitting new information into a schema. Accommodation: changing the schema",
+      "Egocentrism: preoperational stage. Conservation: concrete operational stage",
+      "Vygotsky: ZPD is the gap between what a learner does alone and with help from a more knowledgeable other",
+      "Scaffolding: support within the ZPD, taken away step by step (term by Wood, Bruner and Ross)",
+      "Kohlberg: pre-conventional, conventional, post-conventional, with 2 stages each; Gilligan proposed an ethics of care"
+    ],
+    "hi": [
+      "पियाजे (NCERT की आयु): संवेदी-गामक जन्म से 2, पूर्व-संक्रियात्मक 2 से 7, मूर्त संक्रियात्मक 7 से 11, औपचारिक संक्रियात्मक 11 से 15",
+      "आत्मसात्करण: नई जानकारी को स्कीमा में फ़िट करना। समायोजन: स्कीमा को बदलना",
+      "आत्मकेंद्रितता: पूर्व-संक्रियात्मक अवस्था। संरक्षण: मूर्त संक्रियात्मक अवस्था",
+      "वाइगोत्स्की: ZPD वह अंतर है जो सीखने वाला अकेले करता है और जो अधिक जानकार व्यक्ति की मदद से करता है",
+      "पाड़ (scaffolding): ZPD के भीतर सहारा, जो धीरे-धीरे हटाया जाता है (शब्द वुड, ब्रूनर और रॉस का)",
+      "कोहलबर्ग: पूर्व-परंपरागत, परंपरागत, उत्तर-परंपरागत, हर एक में 2 अवस्थाएँ; गिलिगन ने देखभाल की नैतिकता दी"
+    ]
+  },
+  "questions": [
+    {
+      "id": "cdp-pvk-01",
+      "q": {
+        "en": "According to the NCERT table of Piaget's stages, which stage covers about 2 to 7 years?",
+        "hi": "पियाजे की अवस्थाओं की NCERT तालिका के अनुसार कौन-सी अवस्था लगभग 2 से 7 वर्ष की है?"
+      },
+      "options": {
+        "en": [
+          "Sensorimotor",
+          "Formal operational",
+          "Concrete operational",
+          "Preoperational"
+        ],
+        "hi": [
+          "संवेदी-गामक",
+          "औपचारिक संक्रियात्मक",
+          "मूर्त संक्रियात्मक",
+          "पूर्व-संक्रियात्मक"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "NCERT lists sensorimotor 0 to 2, preoperational 2 to 7, concrete operational 7 to 11 and formal operational 11 to 15 years.",
+        "hi": "NCERT संवेदी-गामक 0 से 2, पूर्व-संक्रियात्मक 2 से 7, मूर्त संक्रियात्मक 7 से 11 और औपचारिक संक्रियात्मक 11 से 15 वर्ष बताता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): Table 3.2, p. 48: sensorimotor 0-2, preoperational 2-7, concrete operational 7-11, formal operational 11-15 years."
+    },
+    {
+      "id": "cdp-pvk-02",
+      "q": {
+        "en": "What is object permanence?",
+        "hi": "वस्तु स्थायित्व क्या है?"
+      },
+      "options": {
+        "en": [
+          "Knowing that objects still exist when they cannot be seen",
+          "Thinking about hypothetical situations",
+          "Knowing that amount stays the same when shape changes",
+          "Seeing the world only from one's own point of view"
+        ],
+        "hi": [
+          "यह जानना कि चीज़ें दिखाई न देने पर भी मौजूद रहती हैं",
+          "काल्पनिक स्थितियों के बारे में सोचना",
+          "यह जानना कि आकार बदलने पर मात्रा वही रहती है",
+          "दुनिया को केवल अपने दृष्टिकोण से देखना"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Object permanence is the awareness that objects continue to exist when not perceived. The second option is conservation, the third egocentrism.",
+        "hi": "वस्तु स्थायित्व यह जागरूकता है कि वस्तुएँ दिखाई न देने पर भी बनी रहती हैं। दूसरा विकल्प संरक्षण है, तीसरा आत्मकेंद्रितता।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 47: object permanence is \"the awareness that the objects continue to exist when not perceived.\""
+    },
+    {
+      "id": "cdp-pvk-03",
+      "q": {
+        "en": "A ball of clay is rolled into a long shape, and a child says the amount of clay is still the same. In which Piaget stage does this understanding appear?",
+        "hi": "मिट्टी की गेंद को लंबा कर दिया जाता है, और बच्चा कहता है कि मिट्टी की मात्रा अब भी उतनी ही है। यह समझ पियाजे की किस अवस्था में आती है?"
+      },
+      "options": {
+        "en": [
+          "Concrete operational",
+          "It never appears",
+          "Sensorimotor",
+          "Preoperational"
+        ],
+        "hi": [
+          "मूर्त संक्रियात्मक",
+          "यह कभी नहीं आती",
+          "संवेदी-गामक",
+          "पूर्व-संक्रियात्मक"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "This is conservation. NCERT's clay test shows children of about 7 or 8 saying both have the same amount, in the concrete operational stage.",
+        "hi": "यह संरक्षण है। NCERT के मिट्टी वाले परीक्षण में लगभग 7 या 8 वर्ष के बच्चे कहते हैं कि दोनों में बराबर मिट्टी है, यानी मूर्त संक्रियात्मक अवस्था में।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 50: in the clay-ball test the child of 7 or 8 answers that \"both have the same amount of clay\", in the concrete operational stage (7-11 years)."
+    },
+    {
+      "id": "cdp-pvk-04",
+      "q": {
+        "en": "A child finds it hard to understand that another person, sitting on the other side, sees a different view. Which feature of the preoperational stage is this?",
+        "hi": "बच्चे को यह समझने में कठिनाई होती है कि दूसरी ओर बैठा व्यक्ति अलग दृश्य देखता है। यह पूर्व-संक्रियात्मक अवस्था की कौन-सी विशेषता है?"
+      },
+      "options": {
+        "en": [
+          "Conservation",
+          "Hypothetical reasoning",
+          "Egocentrism",
+          "Object permanence"
+        ],
+        "hi": [
+          "संरक्षण",
+          "काल्पनिक तर्क",
+          "आत्मकेंद्रितता",
+          "वस्तु स्थायित्व"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Egocentrism means seeing the world only in terms of one's own self and not appreciating others' point of view.",
+        "hi": "आत्मकेंद्रितता का अर्थ है दुनिया को केवल अपने नज़रिए से देखना और दूसरों के दृष्टिकोण को न समझ पाना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 49: \"children see the world only in terms of their own selves and are not able to appreciate others' point of view.\""
+    },
+    {
+      "id": "cdp-pvk-05",
+      "q": {
+        "en": "In which Piaget stage does abstract and hypothetical thinking develop?",
+        "hi": "पियाजे की किस अवस्था में अमूर्त और काल्पनिक चिंतन विकसित होता है?"
+      },
+      "options": {
+        "en": [
+          "Formal operational",
+          "Concrete operational",
+          "Sensorimotor",
+          "Preoperational"
+        ],
+        "hi": [
+          "औपचारिक संक्रियात्मक",
+          "मूर्त संक्रियात्मक",
+          "संवेदी-गामक",
+          "पूर्व-संक्रियात्मक"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "In the formal operational stage, from about 11 years, the adolescent can apply logic more abstractly, and hypothetical thinking develops.",
+        "hi": "औपचारिक संक्रियात्मक अवस्था में, लगभग 11 वर्ष से, किशोर तर्क का ज़्यादा अमूर्त प्रयोग कर पाता है और काल्पनिक चिंतन विकसित होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): Table 3.2, p. 48, formal operational (11-15): \"The adolescent can apply logic more abstractly; hypothetical thinking develops.\""
+    },
+    {
+      "id": "cdp-pvk-06",
+      "q": {
+        "en": "A child who knows cows sees a buffalo for the first time and calls it a cow. In Piaget's terms, what is the child doing?",
+        "hi": "गाय को जानने वाला बच्चा पहली बार भैंस देखता है और उसे गाय कहता है। पियाजे के शब्दों में बच्चा क्या कर रहा है?"
+      },
+      "options": {
+        "en": [
+          "Assimilation",
+          "Accommodation",
+          "Conservation",
+          "Scaffolding"
+        ],
+        "hi": [
+          "आत्मसात्करण",
+          "समायोजन",
+          "संरक्षण",
+          "पाड़ (scaffolding)"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The child fits the new animal into the existing \"cow\" schema. Fitting new information into an existing schema is assimilation.",
+        "hi": "बच्चा नए जानवर को पहले से बने \"गाय\" के स्कीमा में फ़िट कर रहा है। नई जानकारी को पहले के स्कीमा में फ़िट करना आत्मसात्करण है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Piaget's theory of cognitive development (https://en.wikipedia.org/wiki/Piaget%27s_theory_of_cognitive_development, read 17 Dec 2026): assimilation: \"It is the process of fitting new information into pre-existing cognitive schemas.\""
+    },
+    {
+      "id": "cdp-pvk-07",
+      "q": {
+        "en": "The same child later learns that a buffalo is a different animal and makes a new category for it. What is this called?",
+        "hi": "बाद में वही बच्चा सीखता है कि भैंस अलग जानवर है और उसके लिए नई श्रेणी बनाता है। इसे क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Egocentrism",
+          "Accommodation",
+          "Object permanence",
+          "Assimilation"
+        ],
+        "hi": [
+          "आत्मकेंद्रितता",
+          "समायोजन",
+          "वस्तु स्थायित्व",
+          "आत्मसात्करण"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Changing an existing schema, or making a new one, because the old one does not fit is accommodation.",
+        "hi": "पुराने स्कीमा के फ़िट न होने पर उसे बदलना या नया स्कीमा बनाना समायोजन है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Piaget's theory of cognitive development (https://en.wikipedia.org/wiki/Piaget%27s_theory_of_cognitive_development, read 17 Dec 2026): accommodation is changing an existing schema when it fails to fit a new object or situation."
+    },
+    {
+      "id": "cdp-pvk-08",
+      "q": {
+        "en": "Who gave the idea of the zone of proximal development?",
+        "hi": "समीपस्थ विकास के क्षेत्र (ZPD) का विचार किसने दिया?"
+      },
+      "options": {
+        "en": [
+          "Jean Piaget",
+          "Ivan Pavlov",
+          "Lawrence Kohlberg",
+          "Lev Vygotsky"
+        ],
+        "hi": [
+          "जीन पियाजे",
+          "इवान पावलोव",
+          "लॉरेंस कोहलबर्ग",
+          "लेव वाइगोत्स्की"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The zone of proximal development is Vygotsky's idea.",
+        "hi": "समीपस्थ विकास का क्षेत्र वाइगोत्स्की का विचार है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Zone of proximal development (https://en.wikipedia.org/wiki/Zone_of_proximal_development, read 17 Dec 2026): Lev Vygotsky introduced the concept of the zone of proximal development."
+    },
+    {
+      "id": "cdp-pvk-09",
+      "q": {
+        "en": "What is the zone of proximal development?",
+        "hi": "समीपस्थ विकास का क्षेत्र (ZPD) क्या है?"
+      },
+      "options": {
+        "en": [
+          "The age at which a child starts school",
+          "The list of topics in the syllabus",
+          "The part of the brain used for language",
+          "The gap between what a learner can do alone and what the learner can do with help"
+        ],
+        "hi": [
+          "वह आयु जब बच्चा स्कूल शुरू करता है",
+          "सिलेबस के विषयों की सूची",
+          "मस्तिष्क का भाषा वाला भाग",
+          "सीखने वाला अकेले जो कर सकता है और मदद से जो कर सकता है, उनके बीच का अंतर"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The ZPD lies between what a learner can do unsupported and what the learner cannot do even with support. Teaching works best inside it.",
+        "hi": "ZPD उसके बीच है जो सीखने वाला बिना सहारे कर सकता है और जो वह सहारे के साथ भी नहीं कर सकता। शिक्षण इसी के भीतर सबसे अच्छा काम करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Zone of proximal development (https://en.wikipedia.org/wiki/Zone_of_proximal_development, read 17 Dec 2026): the ZPD is \"the space between what a learner is capable of doing unsupported and what the learner cannot do even with support.\""
+    },
+    {
+      "id": "cdp-pvk-10",
+      "q": {
+        "en": "A teacher gives step-by-step hints while a child solves a new kind of sum, and gives fewer hints as the child improves. What is this support called?",
+        "hi": "बच्चा नए प्रकार का सवाल हल करता है तो शिक्षक कदम-दर-कदम संकेत देता है, और बच्चे के बेहतर होने पर संकेत कम करता जाता है। इस सहारे को क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Punishment",
+          "Scaffolding",
+          "Conservation",
+          "Egocentrism"
+        ],
+        "hi": [
+          "दंड",
+          "पाड़ (scaffolding)",
+          "संरक्षण",
+          "आत्मकेंद्रितता"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Scaffolding is support given within the ZPD and slowly taken away as the learner becomes able to work alone.",
+        "hi": "पाड़ ZPD के भीतर दिया गया सहारा है, जिसे सीखने वाले के अकेले काम कर सकने पर धीरे-धीरे हटा लिया जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Zone of proximal development (https://en.wikipedia.org/wiki/Zone_of_proximal_development, read 17 Dec 2026): scaffolding is support from a teacher or more competent peer within the ZPD, gradually withdrawn as the learner becomes capable."
+    },
+    {
+      "id": "cdp-pvk-11",
+      "q": {
+        "en": "According to NCERT, what was Vygotsky's view of thought and language?",
+        "hi": "NCERT के अनुसार चिंतन और भाषा पर वाइगोत्स्की का मत क्या था?"
+      },
+      "options": {
+        "en": [
+          "Thought always comes long before language and never merges with it",
+          "Language decides everything we can think",
+          "They develop separately until about 2 years of age and then merge",
+          "Neither develops before the age of 7"
+        ],
+        "hi": [
+          "चिंतन हमेशा भाषा से बहुत पहले आता है और उससे कभी नहीं मिलता",
+          "भाषा तय करती है कि हम क्या सोच सकते हैं",
+          "वे लगभग 2 वर्ष की आयु तक अलग-अलग विकसित होते हैं और फिर मिल जाते हैं",
+          "7 वर्ष से पहले दोनों में से कोई विकसित नहीं होता"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "NCERT says that for Vygotsky, thoughts and language develop separately until about two years of age, when they merge.",
+        "hi": "NCERT कहता है कि वाइगोत्स्की के अनुसार चिंतन और भाषा लगभग दो वर्ष की आयु तक अलग-अलग विकसित होते हैं, फिर मिल जाते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 7: Thinking (https://ncert.nic.in/textbook/pdf/kepy107.pdf, read 17 Dec 2026): p. 120: \"thoughts and language develop in a child separately until about two years of age, when they merge\"."
+    },
+    {
+      "id": "cdp-pvk-12",
+      "q": {
+        "en": "What are Kohlberg's three levels of moral reasoning, in order?",
+        "hi": "कोहलबर्ग के नैतिक तर्क के तीन स्तर, क्रम से, कौन-से हैं?"
+      },
+      "options": {
+        "en": [
+          "Sensorimotor, preoperational, concrete operational",
+          "Conventional, pre-conventional, post-conventional",
+          "Pre-conventional, conventional, post-conventional",
+          "Post-conventional, conventional, pre-conventional"
+        ],
+        "hi": [
+          "संवेदी-गामक, पूर्व-संक्रियात्मक, मूर्त संक्रियात्मक",
+          "परंपरागत, पूर्व-परंपरागत, उत्तर-परंपरागत",
+          "पूर्व-परंपरागत, परंपरागत, उत्तर-परंपरागत",
+          "उत्तर-परंपरागत, परंपरागत, पूर्व-परंपरागत"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Kohlberg's levels are pre-conventional, then conventional, then post-conventional. The last option lists Piaget's stages.",
+        "hi": "कोहलबर्ग के स्तर हैं पूर्व-परंपरागत, फिर परंपरागत, फिर उत्तर-परंपरागत। अंतिम विकल्प पियाजे की अवस्थाएँ हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Lawrence Kohlberg's stages of moral development (https://en.wikipedia.org/wiki/Lawrence_Kohlberg%27s_stages_of_moral_development, read 17 Dec 2026): Level 1 (Pre-Conventional), Level 2 (Conventional), Level 3 (Post-Conventional)."
+    },
+    {
+      "id": "cdp-pvk-13",
+      "q": {
+        "en": "A pupil says, \"I will help, because good children help and my teacher will be pleased.\" At which of Kohlberg's levels is this \"good boy or good girl\" reasoning?",
+        "hi": "एक विद्यार्थी कहता है, \"मैं मदद करूँगा, क्योंकि अच्छे बच्चे मदद करते हैं और मेरे शिक्षक ख़ुश होंगे।\" कोहलबर्ग के किस स्तर पर यह \"अच्छा लड़का या अच्छी लड़की\" वाला तर्क है?"
+      },
+      "options": {
+        "en": [
+          "Post-conventional",
+          "Pre-conventional",
+          "Sensorimotor",
+          "Conventional"
+        ],
+        "hi": [
+          "उत्तर-परंपरागत",
+          "पूर्व-परंपरागत",
+          "संवेदी-गामक",
+          "परंपरागत"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Stage 3, interpersonal accord and conformity, the \"good boy or good girl\" attitude, is part of the conventional level.",
+        "hi": "अवस्था 3, यानी आपसी सहमति और अनुरूपता, \"अच्छा लड़का या अच्छी लड़की\" वाली सोच, परंपरागत स्तर का हिस्सा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Lawrence Kohlberg's stages of moral development (https://en.wikipedia.org/wiki/Lawrence_Kohlberg%27s_stages_of_moral_development, read 17 Dec 2026): Level 2 (Conventional), Stage 3: Interpersonal accord and conformity (the \"good boy/good girl\" attitude)."
+    },
+    {
+      "id": "cdp-pvk-14",
+      "q": {
+        "en": "Kohlberg's theory of moral development extends whose work?",
+        "hi": "कोहलबर्ग का नैतिक विकास का सिद्धांत किसके काम को आगे बढ़ाता है?"
+      },
+      "options": {
+        "en": [
+          "Jean Piaget",
+          "Abraham Maslow",
+          "Ivan Pavlov",
+          "B. F. Skinner"
+        ],
+        "hi": [
+          "जीन पियाजे",
+          "अब्राहम मैस्लो",
+          "इवान पावलोव",
+          "बी. एफ़. स्किनर"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Kohlberg's theory is an adaptation of Piaget's view that logic and morality develop through stages.",
+        "hi": "कोहलबर्ग का सिद्धांत पियाजे के इस मत का विस्तार है कि तर्क और नैतिकता अवस्थाओं से होकर विकसित होते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Lawrence Kohlberg's stages of moral development (https://en.wikipedia.org/wiki/Lawrence_Kohlberg%27s_stages_of_moral_development, read 17 Dec 2026): Kohlberg's theory is an adaptation of Piaget's work; Piaget claimed that \"logic and morality develop through constructive stages\"."
+    },
+    {
+      "id": "cdp-pvk-15",
+      "q": {
+        "en": "Who criticised Kohlberg's theory for its all-male early research and its stress on justice, and proposed an ethics of care?",
+        "hi": "कोहलबर्ग के सिद्धांत की, उसके शुरुआती केवल-पुरुष शोध और न्याय पर ज़ोर के लिए, किसने आलोचना की और देखभाल की नैतिकता का विचार दिया?"
+      },
+      "options": {
+        "en": [
+          "Carol Gilligan",
+          "Lev Vygotsky",
+          "Urie Bronfenbrenner",
+          "Albert Bandura"
+        ],
+        "hi": [
+          "कैरोल गिलिगन",
+          "लेव वाइगोत्स्की",
+          "यूरी ब्रॉन्फ़ेनब्रेनर",
+          "अल्बर्ट बंडूरा"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Carol Gilligan argued that the theory was male-centred and left out care, and she developed an ethics of care.",
+        "hi": "कैरोल गिलिगन ने कहा कि सिद्धांत पुरुष-केंद्रित है और उसमें देखभाल छूट गई है, और उन्होंने देखभाल की नैतिकता का विचार दिया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Lawrence Kohlberg's stages of moral development (https://en.wikipedia.org/wiki/Lawrence_Kohlberg%27s_stages_of_moral_development, read 17 Dec 2026): Gilligan argued the theory is \"excessively androcentric\", its original research used only male participants, and she developed an ethics of caring."
+    }
+  ]
+}

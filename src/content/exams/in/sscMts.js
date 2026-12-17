@@ -1,8 +1,7 @@
 // Exam pack: SSC MTS (Multi-Tasking Non-Technical Staff) and Havaldar computer based exam, two sessions on the same day.
 const pattern = 'https://satheessc.iitk.ac.in/sathee-ssc/ssc-exams/ssc-mts/ssc-details/exam-pattern';
 const syllabusUrl = 'https://satheessc.iitk.ac.in/sathee-ssc/ssc-exams/ssc-mts/ssc-details/syllabus-of-exam';
-const eligibility = 'https://satheessc.iitk.ac.in/sathee-ssc/ssc-exams/ssc-mts/ssc-details/eligibility-criteria';
-const about = 'https://satheessc.iitk.ac.in/sathee-ssc/ssc-exams/ssc-mts/ssc-details/about-exam/';
+const notice = 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf';
 
 export default {
   id: 'ssc-mts',
@@ -22,15 +21,15 @@ export default {
     { subject: 'english', name: { en: 'Session II: English Language and Comprehension', hi: 'सत्र II: अंग्रेज़ी भाषा और बोध' }, questions: 25 },
   ],
   setsFrom: ['ssc-gd', 'rrb-ntpc'],
-  source: { name: 'SATHEE (IIT Kanpur), SSC MTS exam pattern, from the SSC MTS 2025 notice', url: pattern },
+  source: { name: 'SSC, Multi-Tasking (Non-Technical) Staff and Havaldar (CBIC and CBN) Examination, 2025 notice, para 14.5', url: notice },
   official: { name: { en: 'Staff Selection Commission, ssc.gov.in', hi: 'कर्मचारी चयन आयोग, ssc.gov.in' }, url: 'https://ssc.gov.in/' },
   lastChecked: '2026-12-18',
   facts: [
     {
       label: { en: 'Computer based exam (2025 notice)', hi: 'कंप्यूटर आधारित परीक्षा (2025 की अधिसूचना)' },
       value: { en: 'Two sessions on the same day, both compulsory. Session I: 40 questions, 120 marks, 45 minutes, no negative marking. Session II: 50 questions, 150 marks, 45 minutes, 1 mark cut for each wrong answer. Each question carries 3 marks.', hi: 'एक ही दिन दो सत्र, दोनों ज़रूरी। सत्र I: 40 प्रश्न, 120 अंक, 45 मिनट, कोई नेगेटिव मार्किंग नहीं। सत्र II: 50 प्रश्न, 150 अंक, 45 मिनट, हर गलत उत्तर पर 1 अंक कटता है। हर प्रश्न 3 अंक का है।' },
-      ref: { en: 'SATHEE MTS exam pattern page, session table and negative marking', hi: 'SATHEE MTS परीक्षा पैटर्न पेज, सत्र तालिका और नेगेटिव मार्किंग' },
-      url: pattern,
+      ref: { en: '2025 notice, para 14.5.1 and 14.5.5', hi: '2025 की अधिसूचना, पैरा 14.5.1 और 14.5.5' },
+      url: notice,
     },
     {
       label: { en: 'Selection stages', hi: 'चयन के चरण' },
@@ -53,26 +52,24 @@ export default {
     {
       label: { en: 'Age (2025 notice)', hi: 'आयु (2025 की अधिसूचना)' },
       value: { en: 'On 01-08-2025. MTS: 18 to 25 years (born 02-08-2000 to 01-08-2007). Havaldar in CBIC and CBN: 18 to 27 years (born 02-08-1998 to 01-08-2007).', hi: '01-08-2025 को। MTS: 18 से 25 वर्ष (जन्म 02-08-2000 से 01-08-2007)। CBIC और CBN में हवलदार: 18 से 27 वर्ष (जन्म 02-08-1998 से 01-08-2007)।' },
-      ref: { en: 'SATHEE MTS eligibility page', hi: 'SATHEE MTS पात्रता पेज' },
-      url: eligibility,
+      ref: { en: '2025 notice, para 6.1', hi: '2025 की अधिसूचना, पैरा 6.1' },
+      url: notice,
+    },
+    {
+      label: { en: 'Education (2025 notice)', hi: 'शिक्षा (2025 की अधिसूचना)' },
+      value: { en: 'Matriculation (10th) or equivalent passed from a recognized board on or before 01-08-2025.', hi: 'किसी मान्यता प्राप्त बोर्ड से मैट्रिक (10वीं) या समकक्ष पास, 01-08-2025 तक।' },
+      ref: { en: '2025 notice, para 9.1', hi: '2025 की अधिसूचना, पैरा 9.1' },
+      url: notice,
     },
   ],
   pay: [
     {
       label: { en: 'MTS and Havaldar', hi: 'MTS और हवलदार' },
       value: { en: 'Pay Level-1 of the 7th Pay Commission pay matrix', hi: '7वें वेतन आयोग के वेतन मैट्रिक्स का वेतन स्तर-1' },
-      ref: { en: 'SATHEE MTS about the exam page (2024 notice)', hi: 'SATHEE MTS परीक्षा परिचय पेज (2024 की अधिसूचना)' },
-      url: about,
+      ref: { en: '2025 notice, para 1', hi: '2025 की अधिसूचना, पैरा 1' },
+      url: notice,
     },
   ],
-  notConfirmed: {
-    en: [
-      'Education needed: the pages we could read do not state it, and the SSC website could not be reached to read the notice.',
-    ],
-    hi: [
-      'ज़रूरी शिक्षा: जो पेज हम पढ़ पाए उनमें यह नहीं लिखा, और विज्ञप्ति पढ़ने के लिए SSC की वेबसाइट नहीं खुल सकी।',
-    ],
-  },
   syllabus: [
     {
       name: { en: 'Numerical and Mathematical Ability', hi: 'संख्यात्मक और गणितीय क्षमता' },

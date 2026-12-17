@@ -33,7 +33,7 @@ describe('practice sets', () => {
         expect(slugs.has(set.slug)).toBe(false);
         slugs.add(set.slug);
         expect(set.slug).toMatch(/^[a-z0-9-]+$/);
-        expect(['maths', 'reasoning', 'science', 'awareness', 'english', 'hindi']).toContain(set.subject);
+        expect(['maths', 'reasoning', 'science', 'awareness', 'english', 'hindi', 'pedagogy']).toContain(set.subject);
         expect(['easy', 'medium', 'hard']).toContain(set.level);
         expect(set.lastChecked).toMatch(/^\d{4}-\d{2}-\d{2}$/);
         both(set.title, 'title');
@@ -41,8 +41,12 @@ describe('practice sets', () => {
         both(set.intro, 'intro');
         expect(set.intro.en.length).toBe(set.intro.hi.length);
         for (const e of set.exams) expect(exams.some((x) => x.id === e && x.country === set.country), e).toBe(true);
-        expect(set.questions.length).toBeGreaterThanOrEqual(10);
-        expect(set.questions.length).toBeLessThanOrEqual(20);
+        // A pedagogy set is one full CTET section of 30 questions (docs/09-decisions.md); every other set has 10 to 20.
+        if (set.subject === 'pedagogy') expect(set.questions.length).toBe(30);
+        else {
+          expect(set.questions.length).toBeGreaterThanOrEqual(10);
+          expect(set.questions.length).toBeLessThanOrEqual(20);
+        }
       });
       for (const q of set.questions) {
         it(`${q.id} is complete and correct`, () => {

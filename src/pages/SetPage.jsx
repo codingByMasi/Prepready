@@ -3,6 +3,9 @@ import { PracticeSet } from '../features/practice/PracticeSet.jsx';
 import { AdSlot } from '../shared/ui/AdSlot.jsx';
 import { showDate } from '../shared/lib/dates.js';
 
+// The words of the link back to the notes page, by kind of notes.
+const setNotesKey = (area) => ({ awareness: 'setGaNotesLink', english: 'setLangNotesLink', hindi: 'setLangNotesLink', pedagogy: 'setPedNotesLink' })[area] || 'setNotesLink';
+
 export function SetPage({ route, data, t }) {
   const { set, notes } = data;
   const { country, lang } = route;
@@ -17,7 +20,7 @@ export function SetPage({ route, data, t }) {
         <summary>{t('setAbout')}</summary>
         {set.intro.map((p) => <p key={p}>{p}</p>)}
       </details>
-      {notes && <p><a href={`/${country}/${lang}/notes/${notes.slug}/`}>{t(notes.area === 'awareness' ? 'setGaNotesLink' : notes.area === 'english' || notes.area === 'hindi' ? 'setLangNotesLink' : 'setNotesLink', { topic: notes.name })}</a></p>}
+      {notes && <p><a href={`/${country}/${lang}/notes/${notes.slug}/`}>{t(setNotesKey(notes.area), { topic: notes.name })}</a></p>}
       <p className="small">
         {t('setUsefulFor')}
         {set.exams.map((e, i) => <span key={e.id}>{i ? ', ' : ''}<a href={`/${country}/${lang}/${e.id}/`}>{e.name}</a></span>)}
