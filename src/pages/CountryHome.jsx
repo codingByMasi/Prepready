@@ -34,7 +34,7 @@ export function CountryHome({ route, data, t }) {
 
       <h2>{t('countryMocks')}</h2>
       <ul className="set-list">
-        {data.exams.flatMap((e) => data.mocks.map((n) => (
+        {data.exams.filter((e) => e.mock).flatMap((e) => data.mocks.map((n) => (
           <li key={`${e.id}-${n}`}>
             <a className="set-link" href={`/${country}/${lang}/${e.id}/mock-test-${n}/`}>
               <span className="set-link-title">{e.name}: {t('mockName', { n })}</span>
