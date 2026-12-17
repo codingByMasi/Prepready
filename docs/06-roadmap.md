@@ -45,6 +45,7 @@
 - [x] First state exams: Bihar, Rajasthan, Haryana, Delhi, Maharashtra, West Bengal (8 guides) and 4 state GK sets
 - [ ] More states (UP SSSC and PCS, MPPSC, MP Police, Rajasthan Police and RSSB, MPSC, Gujarat, WBCS, Punjab, Uttarakhand, Jharkhand, Chhattisgarh, Himachal) once their official notices can be read; see docs/08-check-later.md
 - [ ] State TETs (UPTET, REET, MP TET, Bihar STET, HTET, MAHA TET), once readable notices exist
-- [ ] Practice banks for computer, engineering, pedagogy and state languages, so confirmed exams without mocks can get them
+- [x] CTET Child Development and Pedagogy: 8 notes pages in English and Hindi (quick facts and 15 hand-checked questions each) and 2 practice sets of 30, linked from the CTET and KVS guides (180 questions)
+- [ ] Practice banks for computer, engineering, subject pedagogy (maths, EVS, languages) and state languages, so confirmed exams without mocks can get them
 - [ ] New checked sets daily
 - [ ] Later (not now, by the owner's choice): worldwide, starting with the US citizenship civics test

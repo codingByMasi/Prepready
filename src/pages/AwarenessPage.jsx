@@ -1,4 +1,4 @@
-// A quiz notes page (general awareness, English or Hindi): notes, a quick facts box, 15 practice questions, related sets and sources. No ads.
+// A quiz notes page (general awareness, English, Hindi or pedagogy): notes, a quick facts box, 15 practice questions, related sets and sources. No ads.
 import { PracticeSet } from '../features/practice/PracticeSet.jsx';
 import { SetList } from '../shared/ui/SetList.jsx';
 import { showDate } from '../shared/lib/dates.js';
@@ -8,7 +8,8 @@ export function AwarenessPage({ route, data, t }) {
   const { country, lang } = route;
   const base = `/${country}/${lang}`;
   const ga = topic.area === 'awareness';
-  const k = ga ? 'ga' : 'lang';
+  const k = { awareness: 'ga', pedagogy: 'ped' }[topic.area] || 'lang';
+  const allKey = { awareness: 'gaAllTopics', pedagogy: 'pedAllTopics' }[topic.area] || `langAllTopics_${topic.area}`;
   return (
     <>
       <nav className="crumbs" aria-label="Breadcrumb">
@@ -39,7 +40,7 @@ export function AwarenessPage({ route, data, t }) {
       )}
       <p>
         {nextTopic && <><a href={`${base}/notes/${nextTopic.slug}/`}>{t('notesNextTopic', { topic: nextTopic.name })}</a><br /></>}
-        <a href={`${base}/notes/#${topic.area}-notes`}>{t(ga ? 'gaAllTopics' : `langAllTopics_${topic.area}`)}</a><br />
+        <a href={`${base}/notes/#${topic.area}-notes`}>{t(allKey)}</a><br />
         <a href={`${base}/practice/`}>{t('gaAllSets')}</a>
       </p>
 
@@ -56,6 +57,7 @@ export function AwarenessPage({ route, data, t }) {
         ))}
       </ul>}
       {ga && <p className="small">{t('gaNtpcNote')}</p>}
+      {k === 'ped' && <p className="small">{t('pedKvsNote')}{' '}<a href={`${base}/kvs/`}>{t('pedKvsLink')}</a></p>}
       <p className="small">{t(`${k}Sources`)}</p>
       <ul className="small source-list">
         {topic.sources.map((s) => <li key={s.url + s.name}><a href={s.url} rel="noopener">{s.name}</a></li>)}

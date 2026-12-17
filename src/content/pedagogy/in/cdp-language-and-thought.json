@@ -1,0 +1,506 @@
+{
+  "slug": "cdp-language-and-thought",
+  "order": 8,
+  "area": "pedagogy",
+  "syllabusItem": {
+    "en": "Language & Thought; children's errors as significant steps in learning",
+    "hi": "भाषा और चिंतन; सीखने में बच्चों की त्रुटियाँ महत्वपूर्ण कदम के रूप में"
+  },
+  "exams": [
+    "ctet"
+  ],
+  "related": [
+    "cdp-practice-set-2"
+  ],
+  "name": {
+    "en": "Language and thought",
+    "hi": "भाषा और चिंतन"
+  },
+  "summary": {
+    "en": "Whorf, Piaget and Vygotsky on language and thought, convergent and divergent thinking, the mother tongue as medium of learning, and children's language errors, with 15 practice questions.",
+    "hi": "भाषा और चिंतन पर व्हॉर्फ, पियाजे और वाइगोत्स्की, अभिसारी और अपसारी चिंतन, सीखने के माध्यम के रूप में मातृभाषा, और बच्चों की भाषा की त्रुटियाँ, साथ में 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    {
+      "name": "CBSE, CTET information bulletin (September 2026), section 7 and Appendix I",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+    },
+    {
+      "name": "NCERT Psychology, Class XI, Chapter 7: Thinking",
+      "url": "https://ncert.nic.in/textbook/pdf/kepy107.pdf"
+    },
+    {
+      "name": "NCERT, National Curriculum Framework 2005",
+      "url": "https://ncert.nic.in/pdf/nc-framework/nf2005-english.pdf"
+    },
+    {
+      "name": "National Curriculum Framework for School Education 2023 (Ministry of Education)",
+      "url": "https://dsel.education.gov.in/sites/default/files/update/ncf_2023.pdf"
+    },
+    {
+      "name": "Right of Children to Free and Compulsory Education Act, 2009 (India Code)",
+      "url": "https://indiacode.nic.in/bitstream/123456789/2086/5/a2009-35.pdf"
+    },
+    {
+      "name": "PIB, Cabinet approves National Education Policy 2020 (29 July 2020)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1642049"
+    }
+  ],
+  "notes": {
+    "en": [
+      "\"Language & Thought\" is one line of the Child Development part of the CTET syllabus. The Learning and Pedagogy part adds that children's errors should be understood as significant steps in learning. This page explains how thinkers have linked language and thought, the two main kinds of thinking, and what this means for the language a child learns in. It draws on the NCERT Class XI Psychology chapter on thinking, NCF 2005, the National Curriculum Framework for School Education 2023 and two laws and policies.",
+      "Thinkers disagree about which comes first. Benjamin Lee Whorf held that language determines the contents of thought; this idea is called linguistic relativity. Jean Piaget held the opposite: thought not only determines language but also comes before it, so a child first forms a concept and then learns the word for it. Lev Vygotsky took a middle path. He said thought and language develop separately in a child until about 2 years of age and then merge. After that, children can handle thoughts using soundless speech, which is speech said inside the head. NCERT adds that the same level or quality of thought is possible in all languages, so no language makes its speakers better or worse thinkers.",
+      "NCERT describes two kinds of thinking. Convergent thinking solves problems that have only one correct answer, such as a sum or a spelling. Divergent thinking is open-ended: the person thinks of many different answers, such as all the uses of a paper cup. Divergent thinking has four abilities. Fluency is producing many ideas. Flexibility is variety in those ideas. Originality is producing rare or unusual ideas. Elaboration is working out the details of a new idea. Good classrooms ask both kinds of question.",
+      "Language of learning matters. NCF 2005 calls children's mother tongues, including tribal languages, the best medium of education, and says the multilingual character of Indian society should be seen as a resource. Section 29(2)(f) of the RTE Act 2009 says the medium of instruction shall, as far as practicable, be the child's mother tongue. NEP 2020 says teaching up to at least Grade 5 should be in the mother tongue or regional language. NCF-SE 2023 asks teachers to respect students' home languages when they differ from the school language.",
+      "Children's language errors often show learning in progress. A young child who says \"goed\" instead of \"went\" has found the rule that adds \"-ed\" for the past and is applying it too widely. Instead of scolding, a teacher can repeat the correct form naturally and give the child more chances to talk, read and listen. Let children use their home language to explain ideas, and build the school language on top of it."
+    ],
+    "hi": [
+      "\"भाषा और चिंतन\" CTET सिलेबस के बाल विकास भाग की एक पंक्ति है। अधिगम और शिक्षाशास्त्र भाग इसमें जोड़ता है कि बच्चों की त्रुटियों को सीखने के महत्वपूर्ण कदम के रूप में समझा जाए। यह पेज बताता है कि विचारकों ने भाषा और चिंतन को कैसे जोड़ा, चिंतन के दो मुख्य प्रकार, और इसका बच्चे के सीखने की भाषा पर क्या अर्थ है। इसके लिए NCERT की कक्षा XI मनोविज्ञान पुस्तक के चिंतन वाले अध्याय, NCF 2005, स्कूली शिक्षा के लिए राष्ट्रीय पाठ्यचर्या की रूपरेखा 2023 और दो कानूनों व नीतियों का सहारा लिया गया है।",
+      "विचारक इस पर एकमत नहीं हैं कि पहले क्या आता है। बेंजामिन ली व्हॉर्फ मानते थे कि भाषा विचार की विषय-वस्तु तय करती है; इस विचार को भाषाई सापेक्षता कहते हैं। ज्याँ पियाजे इसके उलट मानते थे: चिंतन न केवल भाषा को तय करता है बल्कि उससे पहले भी आता है, इसलिए बच्चा पहले अवधारणा बनाता है और फिर उसके लिए शब्द सीखता है। लेव वाइगोत्स्की ने बीच का रास्ता लिया। उनके अनुसार बच्चे में चिंतन और भाषा लगभग 2 वर्ष की आयु तक अलग-अलग विकसित होते हैं और फिर मिल जाते हैं। इसके बाद बच्चे ध्वनिरहित वाक् से, यानी मन के भीतर बोले गए शब्दों से, विचारों को सँभाल पाते हैं। NCERT यह भी कहता है कि सभी भाषाओं में चिंतन का समान स्तर या गुणवत्ता संभव है, इसलिए कोई भाषा अपने बोलने वालों को बेहतर या कमज़ोर चिंतक नहीं बनाती।",
+      "NCERT चिंतन के दो प्रकार बताता है। अभिसारी चिंतन उन समस्याओं को हल करता है जिनका केवल एक सही उत्तर होता है, जैसे कोई जोड़ या वर्तनी। अपसारी चिंतन खुला होता है: व्यक्ति कई अलग-अलग उत्तर सोचता है, जैसे काग़ज़ के कप के सारे उपयोग। अपसारी चिंतन की चार योग्यताएँ हैं। प्रवाह (fluency) कई विचार पैदा करना है। लचीलापन (flexibility) उन विचारों में विविधता है। मौलिकता (originality) दुर्लभ या असामान्य विचार पैदा करना है। विस्तारण (elaboration) किसी नए विचार के ब्योरे पर काम करना है। अच्छी कक्षाएँ दोनों तरह के प्रश्न पूछती हैं।",
+      "सीखने की भाषा मायने रखती है। NCF 2005 बच्चों की मातृभाषाओं को, जनजातीय भाषाओं सहित, शिक्षा का सबसे अच्छा माध्यम कहता है, और कहता है कि भारतीय समाज के बहुभाषी स्वरूप को एक संसाधन के रूप में देखा जाए। RTE अधिनियम 2009 की धारा 29(2)(f) कहती है कि शिक्षा का माध्यम, जहाँ तक व्यवहार्य हो, बच्चे की मातृभाषा होगा। NEP 2020 कहती है कि कम से कम कक्षा 5 तक पढ़ाई मातृभाषा या क्षेत्रीय भाषा में हो। NCF-SE 2023 शिक्षकों से कहती है कि जब विद्यार्थियों की घर की भाषा स्कूल की भाषा से अलग हो, तो उसका सम्मान करें।",
+      "बच्चों की भाषा की त्रुटियाँ अक्सर चल रहे सीखने को दिखाती हैं। अंग्रेज़ी सीखता एक छोटा बच्चा जो \"went\" के बजाय \"goed\" कहता है, उसने भूतकाल के लिए \"-ed\" जोड़ने का नियम खोज लिया है और उसे ज़रूरत से ज़्यादा लगा रहा है। डाँटने के बजाय शिक्षक सही रूप को सहज ढंग से दोहरा सकता है और बच्चे को बोलने, पढ़ने और सुनने के और मौके दे सकता है। बच्चों को विचार समझाने के लिए उनकी घर की भाषा इस्तेमाल करने दें, और स्कूल की भाषा उसी के ऊपर बनाएँ।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "Whorf: language determines the contents of thought (linguistic relativity)",
+      "Piaget: thought determines language and comes before it",
+      "Vygotsky: thought and language develop separately until about 2 years of age, then merge",
+      "Convergent thinking: one correct answer. Divergent thinking: many possible answers",
+      "Divergent abilities: fluency, flexibility, originality, elaboration",
+      "RTE Act 2009, section 29(2)(f): medium of instruction in the mother tongue as far as practicable"
+    ],
+    "hi": [
+      "व्हॉर्फ: भाषा विचार की विषय-वस्तु तय करती है (भाषाई सापेक्षता)",
+      "पियाजे: चिंतन भाषा को तय करता है और उससे पहले आता है",
+      "वाइगोत्स्की: चिंतन और भाषा लगभग 2 वर्ष की आयु तक अलग-अलग विकसित होते हैं, फिर मिल जाते हैं",
+      "अभिसारी चिंतन: एक सही उत्तर। अपसारी चिंतन: कई संभव उत्तर",
+      "अपसारी योग्यताएँ: प्रवाह, लचीलापन, मौलिकता, विस्तारण",
+      "RTE अधिनियम 2009, धारा 29(2)(f): जहाँ तक व्यवहार्य हो, शिक्षा का माध्यम मातृभाषा"
+    ]
+  },
+  "questions": [
+    {
+      "id": "cdp-lat-01",
+      "q": {
+        "en": "Who held that language determines the contents of thought?",
+        "hi": "किसका मत था कि भाषा विचार की विषय-वस्तु तय करती है?"
+      },
+      "options": {
+        "en": [
+          "Abraham Maslow",
+          "Jean Piaget",
+          "Benjamin Lee Whorf",
+          "Lawrence Kohlberg"
+        ],
+        "hi": [
+          "अब्राहम मास्लो",
+          "ज्याँ पियाजे",
+          "बेंजामिन ली व्हॉर्फ",
+          "लॉरेंस कोहलबर्ग"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Whorf's view, called linguistic relativity, is that language determines what we think.",
+        "hi": "व्हॉर्फ का मत, जिसे भाषाई सापेक्षता कहते हैं, यह है कि भाषा तय करती है कि हम क्या सोचते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 7: Thinking (https://ncert.nic.in/textbook/pdf/kepy107.pdf, read 17 Dec 2026): p. 120: \"Benjamin Lee Whorf was of the view that language determines the contents of thought.\""
+    },
+    {
+      "id": "cdp-lat-02",
+      "q": {
+        "en": "What was Piaget's view on thought and language?",
+        "hi": "चिंतन और भाषा पर पियाजे का क्या मत था?"
+      },
+      "options": {
+        "en": [
+          "Thought determines language and comes before it",
+          "Thought and language never meet",
+          "Language comes before thought in every child",
+          "Language determines thought"
+        ],
+        "hi": [
+          "चिंतन भाषा को तय करता है और उससे पहले आता है",
+          "चिंतन और भाषा कभी नहीं मिलते",
+          "हर बच्चे में भाषा चिंतन से पहले आती है",
+          "भाषा चिंतन को तय करती है"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Piaget believed thought not only determines language but also precedes it.",
+        "hi": "पियाजे मानते थे कि चिंतन न केवल भाषा को तय करता है बल्कि उससे पहले भी आता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 7: Thinking (https://ncert.nic.in/textbook/pdf/kepy107.pdf, read 17 Dec 2026): p. 120: Piaget \"believed that thought not only determines language, but also precedes it.\""
+    },
+    {
+      "id": "cdp-lat-03",
+      "q": {
+        "en": "In divergent thinking, what is the ability to go into the details of a new idea and work out what it means called?",
+        "hi": "अपसारी चिंतन में किसी नए विचार के ब्योरे में जाकर उसके अर्थ निकालने की योग्यता को क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Fluency",
+          "Elaboration",
+          "Memorisation",
+          "Originality"
+        ],
+        "hi": [
+          "प्रवाह (fluency)",
+          "विस्तारण (elaboration)",
+          "रटना (memorisation)",
+          "मौलिकता (originality)"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Elaboration is the ability to go into details and work out the implications of new ideas.",
+        "hi": "विस्तारण नए विचारों के ब्योरे में जाने और उनके परिणाम निकालने की योग्यता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 7: Thinking (https://ncert.nic.in/textbook/pdf/kepy107.pdf, read 17 Dec 2026): p. 118: \"Elaboration is the ability that enables a person to go into details and workout implications of new ideas.\""
+    },
+    {
+      "id": "cdp-lat-04",
+      "q": {
+        "en": "After thought and language merge, how can children handle thoughts, according to Vygotsky as described by NCERT?",
+        "hi": "NCERT में बताए वाइगोत्स्की के मत के अनुसार चिंतन और भाषा के मिलने के बाद बच्चे विचारों को कैसे सँभालते हैं?"
+      },
+      "options": {
+        "en": [
+          "Using soundless speech inside the head",
+          "Only by drawing pictures",
+          "Only by reading aloud",
+          "Only by copying adults"
+        ],
+        "hi": [
+          "मन के भीतर ध्वनिरहित वाक् से",
+          "केवल चित्र बनाकर",
+          "केवल ज़ोर से पढ़कर",
+          "केवल बड़ों की नकल करके"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "NCERT says that after the merging, children are able to manipulate thoughts using soundless speech.",
+        "hi": "NCERT कहता है कि मिलने के बाद बच्चे ध्वनिरहित वाक् से विचारों को सँभाल पाते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 7: Thinking (https://ncert.nic.in/textbook/pdf/kepy107.pdf, read 17 Dec 2026): p. 120: \"Now children are able to manipulate thoughts using soundless speech.\""
+    },
+    {
+      "id": "cdp-lat-05",
+      "q": {
+        "en": "What does NCERT say about the quality of thought in different languages?",
+        "hi": "अलग-अलग भाषाओं में चिंतन की गुणवत्ता के बारे में NCERT क्या कहता है?"
+      },
+      "options": {
+        "en": [
+          "The same level or quality of thought is possible in all languages",
+          "Only English allows deep thought",
+          "Children who speak two languages cannot think clearly",
+          "Only the school language allows deep thought"
+        ],
+        "hi": [
+          "सभी भाषाओं में चिंतन का समान स्तर या गुणवत्ता संभव है",
+          "केवल अंग्रेज़ी में गहरा चिंतन संभव है",
+          "दो भाषाएँ बोलने वाले बच्चे साफ़ नहीं सोच सकते",
+          "केवल स्कूल की भाषा में गहरा चिंतन संभव है"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "NCERT says it is possible to have the same level or quality of thoughts in all languages.",
+        "hi": "NCERT कहता है कि सभी भाषाओं में विचारों का समान स्तर या गुणवत्ता संभव है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 7: Thinking (https://ncert.nic.in/textbook/pdf/kepy107.pdf, read 17 Dec 2026): p. 120: \"it is possible to have the same level or quality of thoughts in all languages\"."
+    },
+    {
+      "id": "cdp-lat-06",
+      "q": {
+        "en": "How does NCF 2005 view the multilingual character of Indian society?",
+        "hi": "NCF 2005 भारतीय समाज के बहुभाषी स्वरूप को कैसे देखता है?"
+      },
+      "options": {
+        "en": [
+          "As a reason to teach only one language",
+          "As a problem to remove",
+          "As unimportant for schools",
+          "As a resource"
+        ],
+        "hi": [
+          "केवल एक भाषा पढ़ाने के कारण के रूप में",
+          "हटाने योग्य समस्या के रूप में",
+          "स्कूलों के लिए महत्वहीन के रूप में",
+          "एक संसाधन के रूप में"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "NCF 2005 says the multilingual character of Indian society should be seen as a resource.",
+        "hi": "NCF 2005 कहता है कि भारतीय समाज के बहुभाषी स्वरूप को एक संसाधन के रूप में देखा जाए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, National Curriculum Framework 2005 (https://ncert.nic.in/pdf/nc-framework/nf2005-english.pdf, read 17 Dec 2026): Executive summary, p. ix: \"The multilingual character of Indian society should be seen as a resource to promote multilingual proficiency in every child.\""
+    },
+    {
+      "id": "cdp-lat-07",
+      "q": {
+        "en": "What does NCF 2005 call the best medium of education?",
+        "hi": "NCF 2005 शिक्षा का सबसे अच्छा माध्यम किसे कहता है?"
+      },
+      "options": {
+        "en": [
+          "Only Sanskrit",
+          "Children's mother tongues, including tribal languages",
+          "Any language the teacher likes",
+          "Only English"
+        ],
+        "hi": [
+          "केवल संस्कृत",
+          "बच्चों की मातृभाषाएँ, जनजातीय भाषाओं सहित",
+          "शिक्षक को पसंद कोई भी भाषा",
+          "केवल अंग्रेज़ी"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "NCF 2005 recognises children's mother tongues, including tribal languages, as the best medium of education.",
+        "hi": "NCF 2005 बच्चों की मातृभाषाओं को, जनजातीय भाषाओं सहित, शिक्षा का सबसे अच्छा माध्यम मानता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, National Curriculum Framework 2005 (https://ncert.nic.in/pdf/nc-framework/nf2005-english.pdf, read 17 Dec 2026): Executive summary, p. ix: \"recognition of children's mother tongues, including tribal languages, as the best medium of education.\""
+    },
+    {
+      "id": "cdp-lat-08",
+      "q": {
+        "en": "Under section 29(2)(f) of the RTE Act 2009, what should the medium of instruction be, as far as practicable?",
+        "hi": "RTE अधिनियम 2009 की धारा 29(2)(f) के अनुसार, जहाँ तक व्यवहार्य हो, शिक्षा का माध्यम क्या होना चाहिए?"
+      },
+      "options": {
+        "en": [
+          "The child's mother tongue",
+          "English only",
+          "The language of the state capital",
+          "The language of the exam board"
+        ],
+        "hi": [
+          "बच्चे की मातृभाषा",
+          "केवल अंग्रेज़ी",
+          "राज्य की राजधानी की भाषा",
+          "परीक्षा बोर्ड की भाषा"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Section 29(2)(f) says the medium of instruction shall, as far as practicable, be in the child's mother tongue.",
+        "hi": "धारा 29(2)(f) कहती है कि शिक्षा का माध्यम, जहाँ तक व्यवहार्य हो, बच्चे की मातृभाषा होगा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Right of Children to Free and Compulsory Education Act, 2009 (India Code) (https://indiacode.nic.in/bitstream/123456789/2086/5/a2009-35.pdf, read 17 Dec 2026): Section 29(2)(f): \"medium of instructions shall, as far as practicable, be in child's mother tongue;\""
+    },
+    {
+      "id": "cdp-lat-09",
+      "q": {
+        "en": "Up to at least which grade does NEP 2020 say teaching should be in the mother tongue or regional language?",
+        "hi": "NEP 2020 के अनुसार कम से कम किस कक्षा तक पढ़ाई मातृभाषा या क्षेत्रीय भाषा में होनी चाहिए?"
+      },
+      "options": {
+        "en": [
+          "Grade 5",
+          "Grade 2",
+          "Grade 12",
+          "Grade 10"
+        ],
+        "hi": [
+          "कक्षा 5",
+          "कक्षा 2",
+          "कक्षा 12",
+          "कक्षा 10"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The PIB summary of NEP 2020 says teaching up to at least Grade 5 is to be in the mother tongue or regional language.",
+        "hi": "NEP 2020 के PIB सारांश के अनुसार कम से कम कक्षा 5 तक पढ़ाई मातृभाषा या क्षेत्रीय भाषा में होनी है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "PIB, Cabinet approves National Education Policy 2020 (29 July 2020) (https://pib.gov.in/PressReleasePage.aspx?PRID=1642049, read 17 Dec 2026): \"Teaching upto at least Grade 5 to be in mother tongue/ regional language\"."
+    },
+    {
+      "id": "cdp-lat-10",
+      "q": {
+        "en": "A teacher asks, \"What is 7 × 8?\" Which kind of thinking does this question mainly call for?",
+        "hi": "शिक्षक पूछता है, \"7 × 8 कितना है?\" यह प्रश्न मुख्य रूप से किस तरह का चिंतन माँगता है?"
+      },
+      "options": {
+        "en": [
+          "Divergent thinking",
+          "Egocentric thinking",
+          "Moral reasoning",
+          "Convergent thinking"
+        ],
+        "hi": [
+          "अपसारी चिंतन",
+          "आत्मकेंद्रित चिंतन",
+          "नैतिक तर्क",
+          "अभिसारी चिंतन"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The question has only one correct answer, so it calls for convergent thinking.",
+        "hi": "इस प्रश्न का केवल एक सही उत्तर है, इसलिए यह अभिसारी चिंतन माँगता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 7: Thinking (https://ncert.nic.in/textbook/pdf/kepy107.pdf, read 17 Dec 2026): p. 117: \"Convergent thinking refers to thinking that is required to solve problems which have only one correct answer.\""
+    },
+    {
+      "id": "cdp-lat-11",
+      "q": {
+        "en": "A teacher asks, \"List as many uses of an empty paper cup as you can.\" Which kind of thinking does this call for?",
+        "hi": "शिक्षक कहता है, \"ख़ाली काग़ज़ के कप के जितने उपयोग सोच सकते हो, लिखो।\" यह किस तरह का चिंतन माँगता है?"
+      },
+      "options": {
+        "en": [
+          "Rote memory",
+          "Convergent thinking",
+          "Divergent thinking",
+          "Conservation"
+        ],
+        "hi": [
+          "रटी हुई स्मृति",
+          "अभिसारी चिंतन",
+          "अपसारी चिंतन",
+          "संरक्षण"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "There are many possible answers, so the task calls for divergent, open-ended thinking.",
+        "hi": "इसके कई संभव उत्तर हैं, इसलिए यह कार्य अपसारी, खुला चिंतन माँगता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 7: Thinking (https://ncert.nic.in/textbook/pdf/kepy107.pdf, read 17 Dec 2026): p. 117: \"divergent thinking which is an open-ended thinking where the individual can think of different answers\"; the paper cup is NCERT's own example."
+    },
+    {
+      "id": "cdp-lat-12",
+      "q": {
+        "en": "In divergent thinking, what is the ability to produce many ideas for a task called?",
+        "hi": "अपसारी चिंतन में किसी कार्य के लिए कई विचार पैदा करने की योग्यता को क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Fluency",
+          "Conservation",
+          "Originality",
+          "Elaboration"
+        ],
+        "hi": [
+          "प्रवाह (fluency)",
+          "संरक्षण (conservation)",
+          "मौलिकता (originality)",
+          "विस्तारण (elaboration)"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Fluency is the ability to produce many ideas for a given task or problem.",
+        "hi": "प्रवाह किसी दिए गए कार्य या समस्या के लिए कई विचार पैदा करने की योग्यता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 7: Thinking (https://ncert.nic.in/textbook/pdf/kepy107.pdf, read 17 Dec 2026): p. 117: \"Fluency is the ability to produce many ideas for a given task or a problem.\""
+    },
+    {
+      "id": "cdp-lat-13",
+      "q": {
+        "en": "In divergent thinking, what is the ability to produce rare or unusual ideas called?",
+        "hi": "अपसारी चिंतन में दुर्लभ या असामान्य विचार पैदा करने की योग्यता को क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Originality",
+          "Elaboration",
+          "Fluency",
+          "Flexibility"
+        ],
+        "hi": [
+          "मौलिकता (originality)",
+          "विस्तारण (elaboration)",
+          "प्रवाह (fluency)",
+          "लचीलापन (flexibility)"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Originality is the ability to produce ideas that are rare or unusual.",
+        "hi": "मौलिकता दुर्लभ या असामान्य विचार पैदा करने की योग्यता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 7: Thinking (https://ncert.nic.in/textbook/pdf/kepy107.pdf, read 17 Dec 2026): p. 118: \"Originality is the ability to produce ideas that are rare or unusual\"."
+    },
+    {
+      "id": "cdp-lat-14",
+      "q": {
+        "en": "A young child learning English says, \"I goed to the park.\" What is the best way for the teacher to see this?",
+        "hi": "अंग्रेज़ी सीखता एक छोटा बच्चा कहता है, \"I goed to the park.\" शिक्षक को इसे कैसे देखना चाहिए?"
+      },
+      "options": {
+        "en": [
+          "As a reason to punish the child",
+          "As proof that the child cannot learn English",
+          "As a reason to stop the child from speaking in class",
+          "As a step in learning: the child is applying the \"-ed\" rule, so model \"went\" naturally"
+        ],
+        "hi": [
+          "बच्चे को दंड देने के कारण के रूप में",
+          "इस सबूत के रूप में कि बच्चा अंग्रेज़ी नहीं सीख सकता",
+          "बच्चे को कक्षा में बोलने से रोकने के कारण के रूप में",
+          "सीखने के एक कदम के रूप में: बच्चा \"-ed\" का नियम लगा रहा है, इसलिए सहज ढंग से \"went\" बोलकर दिखाएँ"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The CTET syllabus asks teachers to understand children's errors as significant steps in learning. \"Goed\" shows the child has found the past-tense rule.",
+        "hi": "CTET सिलेबस शिक्षकों से बच्चों की त्रुटियों को सीखने के महत्वपूर्ण कदम के रूप में समझने को कहता है। \"Goed\" दिखाता है कि बच्चे ने भूतकाल का नियम खोज लिया है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CTET information bulletin (September 2026), section 7 and Appendix I (https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf, read 17 Dec 2026): Appendix I, Learning and Pedagogy: \"understanding children's \"errors\" as significant steps\"."
+    },
+    {
+      "id": "cdp-lat-15",
+      "q": {
+        "en": "A child's home language is different from the school language. What does NCF-SE 2023 ask teachers to do?",
+        "hi": "एक बच्चे की घर की भाषा स्कूल की भाषा से अलग है। NCF-SE 2023 शिक्षकों से क्या करने को कहती है?"
+      },
+      "options": {
+        "en": [
+          "Move the child to a lower class",
+          "Fine the child for using it",
+          "Respect the child's home language",
+          "Forbid the home language in school"
+        ],
+        "hi": [
+          "बच्चे को निचली कक्षा में भेज दें",
+          "उसे बोलने पर बच्चे पर जुर्माना लगाएँ",
+          "बच्चे की घर की भाषा का सम्मान करें",
+          "स्कूल में घर की भाषा पर रोक लगाएँ"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "NCF-SE 2023 asks for respect for students' home languages where they differ from the main school languages.",
+        "hi": "NCF-SE 2023 कहती है कि जहाँ विद्यार्थियों की घर की भाषा स्कूल की मुख्य भाषाओं से अलग हो, वहाँ उसका सम्मान किया जाए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "National Curriculum Framework for School Education 2023 (Ministry of Education) (https://dsel.education.gov.in/sites/default/files/update/ncf_2023.pdf, read 17 Dec 2026): p. 18: respect for \"students' home languages in cases where they are different from the main school languages.\""
+    }
+  ]
+}

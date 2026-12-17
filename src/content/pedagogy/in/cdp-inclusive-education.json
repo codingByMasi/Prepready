@@ -1,0 +1,514 @@
+{
+  "slug": "cdp-inclusive-education",
+  "order": 4,
+  "area": "pedagogy",
+  "syllabusItem": {
+    "en": "Concept of Inclusive education and understanding children with special needs (5 questions)",
+    "hi": "समावेशी शिक्षा की अवधारणा और विशेष ज़रूरतों वाले बच्चों को समझना (5 प्रश्न)"
+  },
+  "exams": [
+    "ctet"
+  ],
+  "related": [
+    "cdp-practice-set-1"
+  ],
+  "name": {
+    "en": "Inclusive education",
+    "hi": "समावेशी शिक्षा"
+  },
+  "summary": {
+    "en": "What inclusive education means in the law, learners from disadvantaged groups, learning difficulties, and talented and creative learners, with 15 practice questions.",
+    "hi": "क़ानून में समावेशी शिक्षा का अर्थ, वंचित समूहों के बच्चे, सीखने में कठिनाइयाँ, और प्रतिभाशाली व सृजनशील बच्चे, साथ में 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    {
+      "name": "CBSE, CTET information bulletin (September 2026), section 7 and Appendix I",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+    },
+    {
+      "name": "Rights of Persons with Disabilities Act, 2016 (India Code)",
+      "url": "https://indiacode.nic.in/bitstream/123456789/19406/1/rpwd_act_2016.pdf"
+    },
+    {
+      "name": "Right of Children to Free and Compulsory Education Act, 2009 (India Code)",
+      "url": "https://indiacode.nic.in/bitstream/123456789/2086/5/a2009-35.pdf"
+    },
+    {
+      "name": "PIB, Cabinet approves National Education Policy 2020 (29 July 2020)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1642049"
+    },
+    {
+      "name": "NCERT, National Curriculum Framework 2005",
+      "url": "https://ncert.nic.in/pdf/nc-framework/nf2005-english.pdf"
+    },
+    {
+      "name": "NCERT Psychology, Class XI, Chapter 5: Learning",
+      "url": "https://ncert.nic.in/textbook/pdf/kepy105.pdf"
+    },
+    {
+      "name": "NCERT Psychology, Class XII, Chapter 1: Variations in Psychological Attributes",
+      "url": "https://ncert.nic.in/textbook/pdf/lepy101.pdf"
+    },
+    {
+      "name": "NCERT Psychology, Class XI, Chapter 7: Thinking",
+      "url": "https://ncert.nic.in/textbook/pdf/kepy107.pdf"
+    }
+  ],
+  "notes": {
+    "en": [
+      "In both CTET papers, 5 of the 30 Child Development and Pedagogy questions are on the concept of inclusive education and understanding children with special needs. The syllabus lists three kinds of learners: those from diverse backgrounds, including disadvantaged and deprived children; children with learning difficulties and impairments; and talented, creative and specially abled learners.",
+      "Indian law gives a clear meaning. The Rights of Persons with Disabilities Act, 2016 (RPwD Act) defines inclusive education as a system of education in which students with and without disability learn together. Section 16 of the Act asks schools funded or recognised by the government to admit children with disabilities without discrimination, to make buildings and facilities accessible, to provide reasonable accommodation according to each child's needs, and to detect specific learning disabilities early and take suitable teaching steps. Section 31 gives every child with a benchmark disability the right to free education from 6 to 18 years of age. The Right to Education Act, 2009 (RTE Act) gives every child of 6 to 14 years the right to free and compulsory education.",
+      "Inclusion is wider than disability. NEP 2020 speaks of Socially and Economically Disadvantaged Groups (SEDGs), which include gender, and says children with disabilities will be enabled to take full part in regular schooling. NCF 2005 asks teachers to see differences between students as resources for learning rather than as a problem. In practice this means using children's languages, experiences and festivals in lessons, mixing children in groups, and never seating or treating anyone differently because of caste, religion, gender or poverty.",
+      "Some children have learning difficulties. NCERT describes learning disability as a general term for a group of disorders that show up as difficulty in reading, writing, speaking or reasoning, and that are thought to come from the working of the nervous system, not from low effort. Many learning-disabled children have dyslexia: they may mix up b and d or p and q, or read \"was\" as \"saw\". Such children are not less intelligent. They need early help, more time, clear steps and other ways to show what they know.",
+      "Inclusion also covers gifted and talented children. NCERT calls giftedness exceptional general ability shown in many areas, and talent a remarkable ability in one field, such as music or sport. Creative learners show divergent thinking: fluency, flexibility, originality and elaboration. Such learners need open questions, harder tasks and room to explore, not just more of the same work. An inclusive teacher plans one lesson with several ways in, so that every child can take part and move ahead."
+    ],
+    "hi": [
+      "CTET के दोनों पेपरों में बाल विकास एवं शिक्षाशास्त्र के 30 में से 5 प्रश्न समावेशी शिक्षा की अवधारणा और विशेष ज़रूरतों वाले बच्चों को समझने पर होते हैं। सिलेबस तीन तरह के बच्चों का नाम लेता है: विविध पृष्ठभूमि के बच्चे, जिनमें वंचित और अभावग्रस्त बच्चे शामिल हैं; सीखने में कठिनाइयों और अक्षमताओं वाले बच्चे; और प्रतिभाशाली, सृजनशील और विशेष रूप से सक्षम बच्चे।",
+      "भारतीय क़ानून इसका साफ़ अर्थ देता है। दिव्यांगजन अधिकार अधिनियम, 2016 (RPwD अधिनियम) समावेशी शिक्षा को ऐसी शिक्षा व्यवस्था बताता है जिसमें दिव्यांगता वाले और बिना दिव्यांगता वाले विद्यार्थी साथ मिलकर सीखते हैं। अधिनियम की धारा 16 सरकार से सहायता या मान्यता पाने वाले स्कूलों से कहती है कि वे दिव्यांग बच्चों को बिना भेदभाव प्रवेश दें, भवन और सुविधाएँ सुगम बनाएँ, हर बच्चे की ज़रूरत के अनुसार उचित व्यवस्था (reasonable accommodation) करें, और विशिष्ट अधिगम अक्षमताओं को जल्दी पहचानकर पढ़ाने के उचित कदम उठाएँ। धारा 31 मानक दिव्यांगता वाले हर बच्चे को 6 से 18 वर्ष की आयु तक मुफ़्त शिक्षा का अधिकार देती है। निःशुल्क और अनिवार्य बाल शिक्षा का अधिकार अधिनियम, 2009 (RTE अधिनियम) 6 से 14 वर्ष के हर बच्चे को मुफ़्त और अनिवार्य शिक्षा का अधिकार देता है।",
+      "समावेश केवल दिव्यांगता तक सीमित नहीं है। NEP 2020 सामाजिक और आर्थिक रूप से वंचित समूहों (SEDGs) की बात करती है, जिनमें जेंडर भी शामिल है, और कहती है कि दिव्यांग बच्चों को नियमित स्कूली शिक्षा में पूरी तरह भाग लेने में सक्षम बनाया जाएगा। NCF 2005 शिक्षकों से कहता है कि विद्यार्थियों के बीच के अंतर को समस्या नहीं, बल्कि सीखने का संसाधन मानें। व्यवहार में इसका अर्थ है पाठों में बच्चों की भाषाओं, अनुभवों और त्योहारों का प्रयोग करना, समूहों में बच्चों को मिलाना, और जाति, धर्म, जेंडर या ग़रीबी के कारण किसी को अलग न बैठाना, न अलग व्यवहार करना।",
+      "कुछ बच्चों को सीखने में कठिनाई होती है। NCERT अधिगम अक्षमता को विकारों के एक समूह का सामान्य नाम बताता है, जो पढ़ने, लिखने, बोलने या तर्क करने में कठिनाई के रूप में दिखते हैं, और जिन्हें तंत्रिका तंत्र के कामकाज से जुड़ा माना जाता है, कम मेहनत से नहीं। अधिगम अक्षमता वाले कई बच्चों को डिस्लेक्सिया होता है: वे b और d या p और q में उलझ सकते हैं, या \"was\" को \"saw\" पढ़ सकते हैं। ऐसे बच्चे कम बुद्धिमान नहीं होते। उन्हें जल्दी मदद, ज़्यादा समय, साफ़ कदम और अपनी समझ दिखाने के दूसरे तरीक़े चाहिए।",
+      "समावेश में प्रतिभाशाली बच्चे भी आते हैं। NCERT प्रतिभाशालिता (giftedness) को कई क्षेत्रों में दिखने वाली असाधारण सामान्य योग्यता कहता है, और विशेष प्रतिभा (talent) को किसी एक क्षेत्र, जैसे संगीत या खेल, की असाधारण योग्यता। सृजनशील बच्चे अपसारी चिंतन दिखाते हैं: प्रवाह, लचीलापन, मौलिकता और विस्तारण। ऐसे बच्चों को खुले प्रश्न, कठिन काम और खोजबीन की जगह चाहिए, केवल वैसा ही और काम नहीं। समावेशी शिक्षक एक ही पाठ में प्रवेश के कई रास्ते रखता है, ताकि हर बच्चा भाग ले सके और आगे बढ़ सके।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "CTET: 5 of the 30 questions are on inclusive education and children with special needs",
+      "RPwD Act 2016: inclusive education means students with and without disability learn together",
+      "RPwD Act, section 31: free education for children with benchmark disabilities from 6 to 18 years",
+      "RTE Act 2009: free and compulsory education for every child of 6 to 14 years",
+      "NCF 2005: differences between students are resources for learning, not a problem",
+      "Giftedness: high general ability in many areas. Talent: remarkable ability in one field"
+    ],
+    "hi": [
+      "CTET: 30 में से 5 प्रश्न समावेशी शिक्षा और विशेष ज़रूरतों वाले बच्चों पर",
+      "RPwD अधिनियम 2016: समावेशी शिक्षा यानी दिव्यांगता वाले और बिना दिव्यांगता वाले विद्यार्थी साथ सीखें",
+      "RPwD अधिनियम, धारा 31: मानक दिव्यांगता वाले बच्चों को 6 से 18 वर्ष तक मुफ़्त शिक्षा",
+      "RTE अधिनियम 2009: 6 से 14 वर्ष के हर बच्चे को मुफ़्त और अनिवार्य शिक्षा",
+      "NCF 2005: विद्यार्थियों के बीच के अंतर सीखने के संसाधन हैं, समस्या नहीं",
+      "प्रतिभाशालिता: कई क्षेत्रों में ऊँची सामान्य योग्यता। विशेष प्रतिभा: एक क्षेत्र की असाधारण योग्यता"
+    ]
+  },
+  "questions": [
+    {
+      "id": "cdp-inc-01",
+      "q": {
+        "en": "How does the RPwD Act, 2016 define inclusive education?",
+        "hi": "RPwD अधिनियम, 2016 समावेशी शिक्षा को कैसे परिभाषित करता है?"
+      },
+      "options": {
+        "en": [
+          "Special classes held only on holidays",
+          "A system in which students with and without disability learn together",
+          "Education only at home for children with disabilities",
+          "Separate schools for every kind of disability"
+        ],
+        "hi": [
+          "केवल छुट्टियों में लगने वाली विशेष कक्षाएँ",
+          "ऐसी व्यवस्था जिसमें दिव्यांगता वाले और बिना दिव्यांगता वाले विद्यार्थी साथ सीखते हैं",
+          "दिव्यांग बच्चों के लिए केवल घर पर शिक्षा",
+          "हर प्रकार की दिव्यांगता के लिए अलग स्कूल"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Section 2(m) says inclusive education is a system of education in which students with and without disability learn together.",
+        "hi": "धारा 2(m) कहती है कि समावेशी शिक्षा ऐसी शिक्षा व्यवस्था है जिसमें दिव्यांगता वाले और बिना दिव्यांगता वाले विद्यार्थी साथ सीखते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rights of Persons with Disabilities Act, 2016 (India Code) (https://indiacode.nic.in/bitstream/123456789/19406/1/rpwd_act_2016.pdf, read 17 Dec 2026): section 2(m): \"inclusive education\" \"means a system of education wherein students with and without disability learn together\"."
+    },
+    {
+      "id": "cdp-inc-02",
+      "q": {
+        "en": "Under section 31 of the RPwD Act, children with benchmark disabilities have the right to free education between which ages?",
+        "hi": "RPwD अधिनियम की धारा 31 के तहत मानक दिव्यांगता वाले बच्चों को किस आयु के बीच मुफ़्त शिक्षा का अधिकार है?"
+      },
+      "options": {
+        "en": [
+          "14 to 21 years",
+          "3 to 8 years",
+          "6 to 18 years",
+          "6 to 14 years"
+        ],
+        "hi": [
+          "14 से 21 वर्ष",
+          "3 से 8 वर्ष",
+          "6 से 18 वर्ष",
+          "6 से 14 वर्ष"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Section 31 gives every child with a benchmark disability the right to free education from 6 to 18 years. The RTE Act covers 6 to 14 for all children.",
+        "hi": "धारा 31 मानक दिव्यांगता वाले हर बच्चे को 6 से 18 वर्ष तक मुफ़्त शिक्षा का अधिकार देती है। RTE अधिनियम सभी बच्चों के लिए 6 से 14 वर्ष की बात करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rights of Persons with Disabilities Act, 2016 (India Code) (https://indiacode.nic.in/bitstream/123456789/19406/1/rpwd_act_2016.pdf, read 17 Dec 2026): section 31(1): \"every child with benchmark disability between the age of six to eighteen years shall have the right to free education\"."
+    },
+    {
+      "id": "cdp-inc-03",
+      "q": {
+        "en": "The RTE Act, 2009 gives free and compulsory education to children of which age group?",
+        "hi": "RTE अधिनियम, 2009 किस आयु वर्ग के बच्चों को मुफ़्त और अनिवार्य शिक्षा देता है?"
+      },
+      "options": {
+        "en": [
+          "6 to 18 years",
+          "6 to 14 years",
+          "3 to 6 years",
+          "14 to 18 years"
+        ],
+        "hi": [
+          "6 से 18 वर्ष",
+          "6 से 14 वर्ष",
+          "3 से 6 वर्ष",
+          "14 से 18 वर्ष"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Section 3 of the RTE Act covers every child of the age of six to fourteen years.",
+        "hi": "RTE अधिनियम की धारा 3 छह से चौदह वर्ष के हर बच्चे पर लागू होती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Right of Children to Free and Compulsory Education Act, 2009 (India Code) (https://indiacode.nic.in/bitstream/123456789/2086/5/a2009-35.pdf, read 17 Dec 2026): section 3(1): \"Every child of the age of six to fourteen years\" has the right to free and compulsory education."
+    },
+    {
+      "id": "cdp-inc-04",
+      "q": {
+        "en": "How does NCF 2005 ask teachers to see the differences between students?",
+        "hi": "NCF 2005 शिक्षकों से विद्यार्थियों के बीच के अंतर को कैसे देखने को कहता है?"
+      },
+      "options": {
+        "en": [
+          "As something to ignore",
+          "As a problem to be removed",
+          "As resources for supporting learning",
+          "As a reason to make separate classes"
+        ],
+        "hi": [
+          "अनदेखी करने लायक़ चीज़ के रूप में",
+          "हटाई जाने वाली समस्या के रूप में",
+          "सीखने में मदद के संसाधन के रूप में",
+          "अलग कक्षाएँ बनाने के कारण के रूप में"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "NCF 2005 says differences between students must be viewed as resources for supporting learning rather than as a problem.",
+        "hi": "NCF 2005 कहता है कि विद्यार्थियों के बीच के अंतर को समस्या नहीं, बल्कि सीखने में मदद के संसाधन के रूप में देखा जाए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, National Curriculum Framework 2005 (https://ncert.nic.in/pdf/nc-framework/nf2005-english.pdf, read 17 Dec 2026): section 2.3.4: \"Differences between students must be viewed as resources for supporting learning rather than as a problem.\""
+    },
+    {
+      "id": "cdp-inc-05",
+      "q": {
+        "en": "What does NEP 2020 say about children with disabilities?",
+        "hi": "NEP 2020 दिव्यांग बच्चों के बारे में क्या कहती है?"
+      },
+      "options": {
+        "en": [
+          "They need no change in teaching",
+          "They will be enabled to take full part in regular schooling",
+          "They should start school only after age 10",
+          "They should study only in separate schools"
+        ],
+        "hi": [
+          "उनके लिए पढ़ाने में कोई बदलाव नहीं चाहिए",
+          "उन्हें नियमित स्कूली शिक्षा में पूरी तरह भाग लेने में सक्षम बनाया जाएगा",
+          "उन्हें 10 वर्ष की आयु के बाद ही स्कूल शुरू करना चाहिए",
+          "उन्हें केवल अलग स्कूलों में पढ़ना चाहिए"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Cabinet note on NEP 2020 says children with disabilities will be enabled to fully participate in the regular schooling process.",
+        "hi": "NEP 2020 पर कैबिनेट की सूचना कहती है कि दिव्यांग बच्चों को नियमित स्कूली प्रक्रिया में पूरी तरह भाग लेने में सक्षम बनाया जाएगा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "PIB, Cabinet approves National Education Policy 2020 (29 July 2020) (https://pib.gov.in/PressReleasePage.aspx?PRID=1642049, read 17 Dec 2026): \"Children with disabilities will be enabled to fully participate in the regular schooling process\"."
+    },
+    {
+      "id": "cdp-inc-06",
+      "q": {
+        "en": "In the CTET syllabus, how many of the 30 Child Development and Pedagogy questions are on inclusive education and children with special needs?",
+        "hi": "CTET सिलेबस में बाल विकास एवं शिक्षाशास्त्र के 30 प्रश्नों में से कितने समावेशी शिक्षा और विशेष ज़रूरतों वाले बच्चों पर हैं?"
+      },
+      "options": {
+        "en": [
+          "10",
+          "30",
+          "15",
+          "5"
+        ],
+        "hi": [
+          "10",
+          "30",
+          "15",
+          "5"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Appendix I gives 15 questions to child development, 5 to inclusive education and 10 to learning and pedagogy.",
+        "hi": "परिशिष्ट I में 15 प्रश्न बाल विकास के, 5 समावेशी शिक्षा के और 10 अधिगम और शिक्षाशास्त्र के हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CTET information bulletin (September 2026), section 7 and Appendix I (https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf, read 17 Dec 2026): Appendix I: \"Concept of Inclusive education and understanding children with special needs 5 Questions\" (Paper I and Paper II)."
+    },
+    {
+      "id": "cdp-inc-07",
+      "q": {
+        "en": "What does section 16 of the RPwD Act ask schools to do about admitting children with disabilities?",
+        "hi": "RPwD अधिनियम की धारा 16 स्कूलों से दिव्यांग बच्चों के प्रवेश के बारे में क्या करने को कहती है?"
+      },
+      "options": {
+        "en": [
+          "Send them to another school",
+          "Admit them only in special sections",
+          "Admit them only if they pass a test",
+          "Admit them without discrimination"
+        ],
+        "hi": [
+          "उन्हें दूसरे स्कूल भेज दें",
+          "उन्हें केवल विशेष सेक्शन में प्रवेश दें",
+          "उन्हें केवल परीक्षा पास करने पर प्रवेश दें",
+          "उन्हें बिना भेदभाव प्रवेश दें"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Section 16(i) asks institutions to admit children with disabilities without discrimination and to give them education, sports and recreation equally with others.",
+        "hi": "धारा 16(i) संस्थानों से कहती है कि दिव्यांग बच्चों को बिना भेदभाव प्रवेश दें और उन्हें दूसरों के बराबर शिक्षा, खेल और मनोरंजन दें।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rights of Persons with Disabilities Act, 2016 (India Code) (https://indiacode.nic.in/bitstream/123456789/19406/1/rpwd_act_2016.pdf, read 17 Dec 2026): section 16(i): \"admit them without discrimination\" and \"provide education and opportunities for sports and recreation activities equally with others\"."
+    },
+    {
+      "id": "cdp-inc-08",
+      "q": {
+        "en": "A child with low vision joins the class. Which step is a reasonable accommodation in the sense of the RPwD Act?",
+        "hi": "कम दृष्टि वाला एक बच्चा कक्षा में आता है। RPwD अधिनियम के अर्थ में कौन-सा कदम उचित व्यवस्था (reasonable accommodation) है?"
+      },
+      "options": {
+        "en": [
+          "Giving the child large-print sheets and a seat near the board",
+          "Seating the child at the very back",
+          "Asking the child to stay at home",
+          "Making no change at all"
+        ],
+        "hi": [
+          "बच्चे को बड़े अक्षरों वाली शीट और बोर्ड के पास सीट देना",
+          "बच्चे को सबसे पीछे बैठाना",
+          "बच्चे को घर पर रहने को कहना",
+          "कोई भी बदलाव न करना"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Reasonable accommodation means changes made according to the child's own needs so the child can learn with others. Large print and a front seat do this.",
+        "hi": "उचित व्यवस्था का अर्थ है बच्चे की अपनी ज़रूरत के अनुसार बदलाव, ताकि वह दूसरों के साथ सीख सके। बड़े अक्षर और आगे की सीट यही करते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rights of Persons with Disabilities Act, 2016 (India Code) (https://indiacode.nic.in/bitstream/123456789/19406/1/rpwd_act_2016.pdf, read 17 Dec 2026): section 16(iii): schools must \"provide reasonable accommodation according to the individual's requirements\"; the other options exclude or ignore the child."
+    },
+    {
+      "id": "cdp-inc-09",
+      "q": {
+        "en": "According to NCERT, which of these is a common sign of dyslexia?",
+        "hi": "NCERT के अनुसार इनमें से कौन-सा डिस्लेक्सिया का आम लक्षण है?"
+      },
+      "options": {
+        "en": [
+          "Mixing up letters like b and d, or reading \"was\" as \"saw\"",
+          "Very fast running",
+          "Being taller than classmates",
+          "Strong singing voice"
+        ],
+        "hi": [
+          "b और d जैसे अक्षरों में उलझना, या \"was\" को \"saw\" पढ़ना",
+          "बहुत तेज़ दौड़ना",
+          "सहपाठियों से लंबा होना",
+          "गाने की अच्छी आवाज़"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "NCERT says many learning-disabled children have dyslexia and fail to tell apart b and d, p and q, or was and saw.",
+        "hi": "NCERT कहता है कि अधिगम अक्षमता वाले कई बच्चों को डिस्लेक्सिया होता है और वे b और d, p और q, या was और saw में अंतर नहीं कर पाते।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 5: Learning (https://ncert.nic.in/textbook/pdf/kepy105.pdf, read 17 Dec 2026): p. 93: \"Fairly large number of learning-disabled children have dyslexia\"; they \"fail to distinguish between b and d, p and q, P and 9, was and saw\"."
+    },
+    {
+      "id": "cdp-inc-10",
+      "q": {
+        "en": "How does NCERT describe the cause of learning disabilities?",
+        "hi": "NCERT अधिगम अक्षमताओं का कारण कैसे बताता है?"
+      },
+      "options": {
+        "en": [
+          "They are thought to come from the working of the nervous system",
+          "They come from poor teaching only",
+          "They come from laziness",
+          "They come from too much play"
+        ],
+        "hi": [
+          "इन्हें तंत्रिका तंत्र के कामकाज से जुड़ा माना जाता है",
+          "ये केवल ख़राब पढ़ाई से आती हैं",
+          "ये आलस से आती हैं",
+          "ये ज़्यादा खेलने से आती हैं"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "NCERT says these difficulties are presumed to come from problems in the functioning of the central nervous system, so the child should not be blamed.",
+        "hi": "NCERT कहता है कि इन कठिनाइयों को केंद्रीय तंत्रिका तंत्र के कामकाज की समस्याओं से जुड़ा माना जाता है, इसलिए बच्चे को दोष नहीं देना चाहिए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 5: Learning (https://ncert.nic.in/textbook/pdf/kepy105.pdf, read 17 Dec 2026): p. 92: \"It is presumed that these difficulties originate from problems with the functioning of the central nervous system.\""
+    },
+    {
+      "id": "cdp-inc-11",
+      "q": {
+        "en": "According to NCERT, what is talent?",
+        "hi": "NCERT के अनुसार विशेष प्रतिभा (talent) क्या है?"
+      },
+      "options": {
+        "en": [
+          "A learning difficulty in reading",
+          "Exceptional ability in a wide variety of areas",
+          "Below-average general ability",
+          "A remarkable ability in a specific field"
+        ],
+        "hi": [
+          "पढ़ने में सीखने की कठिनाई",
+          "बहुत-से क्षेत्रों में असाधारण योग्यता",
+          "औसत से कम सामान्य योग्यता",
+          "किसी विशेष क्षेत्र में असाधारण योग्यता"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Talent is a narrower term than giftedness: a remarkable ability in a specific field. Giftedness is exceptional general ability across many areas.",
+        "hi": "विशेष प्रतिभा प्रतिभाशालिता से छोटा शब्द है: किसी एक क्षेत्र में असाधारण योग्यता। प्रतिभाशालिता कई क्षेत्रों में असाधारण सामान्य योग्यता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XII, Chapter 1: Variations in Psychological Attributes (https://ncert.nic.in/textbook/pdf/lepy101.pdf, read 17 Dec 2026): pp. 12-13: \"Talent is a narrower term and refers to remarkable ability in a specific field\"."
+    },
+    {
+      "id": "cdp-inc-12",
+      "q": {
+        "en": "According to NCERT, what is giftedness?",
+        "hi": "NCERT के अनुसार प्रतिभाशालिता (giftedness) क्या है?"
+      },
+      "options": {
+        "en": [
+          "Getting full marks once",
+          "A difficulty with attention",
+          "Exceptional general ability shown in many areas",
+          "Skill in only one sport"
+        ],
+        "hi": [
+          "एक बार पूरे अंक लाना",
+          "ध्यान लगाने में कठिनाई",
+          "कई क्षेत्रों में दिखने वाली असाधारण सामान्य योग्यता",
+          "केवल एक खेल में कौशल"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "NCERT calls giftedness exceptional general ability shown in superior performance in a wide variety of areas.",
+        "hi": "NCERT प्रतिभाशालिता को बहुत-से क्षेत्रों में श्रेष्ठ प्रदर्शन में दिखने वाली असाधारण सामान्य योग्यता कहता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XII, Chapter 1: Variations in Psychological Attributes (https://ncert.nic.in/textbook/pdf/lepy101.pdf, read 17 Dec 2026): p. 12: \"Giftedness is exceptional general ability shown in superior performance in a wide variety of areas.\""
+    },
+    {
+      "id": "cdp-inc-13",
+      "q": {
+        "en": "Which group does NEP 2020 call SEDGs?",
+        "hi": "NEP 2020 किस समूह को SEDGs कहती है?"
+      },
+      "options": {
+        "en": [
+          "State Education Department Guidelines",
+          "Schools for Early Development and Growth",
+          "Students Eligible for Degree Grants",
+          "Socially and Economically Disadvantaged Groups"
+        ],
+        "hi": [
+          "राज्य शिक्षा विभाग के दिशानिर्देश",
+          "प्रारंभिक विकास और वृद्धि के स्कूल",
+          "डिग्री अनुदान के पात्र विद्यार्थी",
+          "सामाजिक और आर्थिक रूप से वंचित समूह"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "SEDGs are Socially and Economically Disadvantaged Groups, which, the policy says, include gender.",
+        "hi": "SEDGs सामाजिक और आर्थिक रूप से वंचित समूह हैं, जिनमें नीति के अनुसार जेंडर भी शामिल है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "PIB, Cabinet approves National Education Policy 2020 (29 July 2020) (https://pib.gov.in/PressReleasePage.aspx?PRID=1642049, read 17 Dec 2026): \"Socially and Economically Disadvantaged Groups(SEDGs) which include gender\"."
+    },
+    {
+      "id": "cdp-inc-14",
+      "q": {
+        "en": "Which classroom practice fits inclusive education best?",
+        "hi": "कौन-सा कक्षा अभ्यास समावेशी शिक्षा से सबसे अच्छा मेल खाता है?"
+      },
+      "options": {
+        "en": [
+          "All children learn in the same class, with support where a child needs it",
+          "Children with a disability sit apart in a corner",
+          "Children from poor families are given easier tests and lower aims",
+          "Only the fastest learners answer questions"
+        ],
+        "hi": [
+          "सभी बच्चे एक ही कक्षा में सीखें, और जिसे ज़रूरत हो उसे सहारा मिले",
+          "दिव्यांग बच्चे एक कोने में अलग बैठें",
+          "ग़रीब परिवारों के बच्चों को आसान परीक्षा और कम लक्ष्य दिए जाएँ",
+          "केवल सबसे तेज़ बच्चे प्रश्नों के उत्तर दें"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Inclusive education means students learn together, with support matched to each child's needs. The other options separate children or lower what is expected of them.",
+        "hi": "समावेशी शिक्षा का अर्थ है विद्यार्थी साथ सीखें, और हर बच्चे की ज़रूरत के अनुसार सहारा मिले। बाकी विकल्प बच्चों को अलग करते हैं या उनसे उम्मीद घटाते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rights of Persons with Disabilities Act, 2016 (India Code) (https://indiacode.nic.in/bitstream/123456789/19406/1/rpwd_act_2016.pdf, read 17 Dec 2026): section 2(m) (\"students with and without disability learn together\") and section 16(iv): \"provide necessary support individualised or otherwise\"."
+    },
+    {
+      "id": "cdp-inc-15",
+      "q": {
+        "en": "A creative child gives many different, original answers to an open question. What kind of thinking is this?",
+        "hi": "एक सृजनशील बच्चा खुले प्रश्न के कई अलग और मौलिक उत्तर देता है। यह किस प्रकार का चिंतन है?"
+      },
+      "options": {
+        "en": [
+          "Divergent thinking",
+          "Convergent thinking",
+          "Egocentric thinking",
+          "Rote learning"
+        ],
+        "hi": [
+          "अपसारी चिंतन",
+          "अभिसारी चिंतन",
+          "आत्मकेंद्रित चिंतन",
+          "रटकर सीखना"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Divergent thinking is open-ended thinking with many possible answers, and it includes fluency, flexibility, originality and elaboration.",
+        "hi": "अपसारी चिंतन खुला चिंतन है जिसमें कई संभावित उत्तर होते हैं, और इसमें प्रवाह, लचीलापन, मौलिकता और विस्तारण आते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 7: Thinking (https://ncert.nic.in/textbook/pdf/kepy107.pdf, read 17 Dec 2026): p. 117: \"divergent thinking which is an open-ended thinking where the individual can think of different answers\"."
+    }
+  ]
+}

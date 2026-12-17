@@ -1,0 +1,870 @@
+{
+  "slug": "cdp-practice-set-2",
+  "subject": "pedagogy",
+  "topic": "child-development-and-pedagogy",
+  "level": "medium",
+  "exams": [
+    "ctet"
+  ],
+  "title": {
+    "en": "Child Development and Pedagogy set 2",
+    "hi": "बाल विकास एवं शिक्षाशास्त्र सेट 2"
+  },
+  "topicName": {
+    "en": "child development and pedagogy",
+    "hi": "बाल विकास एवं शिक्षाशास्त्र"
+  },
+  "intro": {
+    "en": [
+      "This set has 30 questions, the same number as the Child Development and Pedagogy section of CTET Paper I and Paper II. It leans on the exam pattern, learning and motivation, assessment, gender and language.",
+      "Every answer was checked by hand against the CTET bulletin, NCERT, law or other source named in its note. The questions are our own and differ from the 15-question quizzes on the notes pages."
+    ],
+    "hi": [
+      "इस सेट में 30 प्रश्न हैं, उतने ही जितने CTET पेपर I और पेपर II के बाल विकास एवं शिक्षाशास्त्र खंड में होते हैं। इसका ज़ोर परीक्षा के ढाँचे, अधिगम और अभिप्रेरणा, आकलन, जेंडर और भाषा पर है।",
+      "हर उत्तर उसके नोट में लिखे CTET बुलेटिन, NCERT, कानून या दूसरे स्रोत से हाथ से जाँचा गया है। प्रश्न हमारे अपने हैं और नोट्स पेजों के 15 प्रश्नों वाले क्विज़ से अलग हैं।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "cdp2-01",
+      "q": {
+        "en": "In CTET, how is each question marked?",
+        "hi": "CTET में हर प्रश्न के अंक कैसे दिए जाते हैं?"
+      },
+      "options": {
+        "en": [
+          "1 mark each, with no negative marking",
+          "1 mark each, with 0.25 cut for a wrong answer",
+          "2 marks each, with no negative marking",
+          "2 marks each, with 1 mark cut for a wrong answer"
+        ],
+        "hi": [
+          "हर प्रश्न 1 अंक, कोई ऋणात्मक अंकन नहीं",
+          "हर प्रश्न 1 अंक, गलत उत्तर पर 0.25 कटेगा",
+          "हर प्रश्न 2 अंक, कोई ऋणात्मक अंकन नहीं",
+          "हर प्रश्न 2 अंक, गलत उत्तर पर 1 अंक कटेगा"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The bulletin says each question carries one mark and there will be no negative marking.",
+        "hi": "बुलेटिन कहता है कि हर प्रश्न एक अंक का है और कोई ऋणात्मक अंकन नहीं होगा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CTET information bulletin (September 2026), section 7 and Appendix I (https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf, read 17 Dec 2026): section 7: \"Each carrying one mark and there will be no negative marking.\""
+    },
+    {
+      "id": "cdp2-02",
+      "q": {
+        "en": "How many questions are there in total in CTET Paper I?",
+        "hi": "CTET पेपर I में कुल कितने प्रश्न होते हैं?"
+      },
+      "options": {
+        "en": [
+          "180",
+          "120",
+          "150",
+          "200"
+        ],
+        "hi": [
+          "180",
+          "120",
+          "150",
+          "200"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Paper I has five sections of 30 questions each, so 150 questions for 150 marks.",
+        "hi": "पेपर I में पाँच खंड हैं, हर खंड में 30 प्रश्न, इसलिए 150 अंकों के 150 प्रश्न।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CTET information bulletin (September 2026), section 7 and Appendix I (https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf, read 17 Dec 2026): section 7, Paper I: \"Total 150 MCQs 150 Marks\"."
+    },
+    {
+      "id": "cdp2-03",
+      "q": {
+        "en": "How long is the CTET Paper I exam?",
+        "hi": "CTET पेपर I की परीक्षा कितने समय की होती है?"
+      },
+      "options": {
+        "en": [
+          "Three hours",
+          "Two and a half hours",
+          "One and a half hours",
+          "Two hours"
+        ],
+        "hi": [
+          "तीन घंटे",
+          "ढाई घंटे",
+          "डेढ़ घंटे",
+          "दो घंटे"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The bulletin gives the duration of Paper I as two and a half hours.",
+        "hi": "बुलेटिन पेपर I की अवधि ढाई घंटे बताता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CTET information bulletin (September 2026), section 7 and Appendix I (https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf, read 17 Dec 2026): section 7: \"Paper I (for Classes I to V) Primary Stage; Duration of examination-Two-and-a-half hours\"."
+    },
+    {
+      "id": "cdp2-04",
+      "q": {
+        "en": "Of the 30 Child Development and Pedagogy questions, how many are on Learning and Pedagogy?",
+        "hi": "बाल विकास एवं शिक्षाशास्त्र के 30 प्रश्नों में से कितने अधिगम और शिक्षाशास्त्र पर होते हैं?"
+      },
+      "options": {
+        "en": [
+          "15",
+          "20",
+          "10",
+          "5"
+        ],
+        "hi": [
+          "15",
+          "20",
+          "10",
+          "5"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The split is 15 on Child Development, 5 on inclusive education and 10 on Learning and Pedagogy.",
+        "hi": "बँटवारा है: 15 बाल विकास पर, 5 समावेशी शिक्षा पर और 10 अधिगम और शिक्षाशास्त्र पर।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CTET information bulletin (September 2026), section 7 and Appendix I (https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf, read 17 Dec 2026): Appendix I: Child Development 15 questions; inclusive education 5 questions; \"Learning and Pedagogy 10 Questions\"."
+    },
+    {
+      "id": "cdp2-05",
+      "q": {
+        "en": "The CTET syllabus describes the child as a problem solver and as what else?",
+        "hi": "CTET सिलेबस बच्चे को समस्या समाधानकर्ता के साथ और क्या बताता है?"
+      },
+      "options": {
+        "en": [
+          "A scientific investigator",
+          "A copy of the parents",
+          "A passive listener",
+          "An empty vessel"
+        ],
+        "hi": [
+          "एक वैज्ञानिक अन्वेषक",
+          "माता-पिता की प्रति",
+          "एक निष्क्रिय श्रोता",
+          "एक ख़ाली बर्तन"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Appendix I lists \"Child as a problem solver and a scientific investigator\".",
+        "hi": "परिशिष्ट I में \"समस्या समाधानकर्ता और वैज्ञानिक अन्वेषक के रूप में बच्चा\" लिखा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CTET information bulletin (September 2026), section 7 and Appendix I (https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf, read 17 Dec 2026): Appendix I, Learning and Pedagogy: \"Child as a problem solver and a scientific investigator\"."
+    },
+    {
+      "id": "cdp2-06",
+      "q": {
+        "en": "Which of these is one of the guiding principles of NCF 2005?",
+        "hi": "इनमें से कौन-सा NCF 2005 के मार्गदर्शक सिद्धांतों में से एक है?"
+      },
+      "options": {
+        "en": [
+          "Testing children every day",
+          "Teaching only from one textbook",
+          "Keeping school knowledge apart from daily life",
+          "Connecting knowledge to life outside the school"
+        ],
+        "hi": [
+          "बच्चों की रोज़ परीक्षा लेना",
+          "केवल एक पाठ्यपुस्तक से पढ़ाना",
+          "स्कूली ज्ञान को रोज़ के जीवन से अलग रखना",
+          "ज्ञान को स्कूल के बाहर के जीवन से जोड़ना"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "NCF 2005 lists connecting knowledge to life outside the school as a guiding principle.",
+        "hi": "NCF 2005 ज्ञान को स्कूल के बाहर के जीवन से जोड़ने को एक मार्गदर्शक सिद्धांत बताता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, National Curriculum Framework 2005 (https://ncert.nic.in/pdf/nc-framework/nf2005-english.pdf, read 17 Dec 2026): Executive summary, guiding principles: \"connecting knowledge to life outside the school\"."
+    },
+    {
+      "id": "cdp2-07",
+      "q": {
+        "en": "NCF 2005 asks that the curriculum be enriched so that it goes beyond what?",
+        "hi": "NCF 2005 कहता है कि पाठ्यचर्या को समृद्ध किया जाए ताकि वह किससे आगे जाए?"
+      },
+      "options": {
+        "en": [
+          "Group work",
+          "Play",
+          "Mother tongue",
+          "Textbooks"
+        ],
+        "hi": [
+          "समूह कार्य",
+          "खेल",
+          "मातृभाषा",
+          "पाठ्यपुस्तकों"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "One guiding principle of NCF 2005 is enriching the curriculum so that it goes beyond textbooks.",
+        "hi": "NCF 2005 का एक मार्गदर्शक सिद्धांत है पाठ्यचर्या को समृद्ध करना ताकि वह पाठ्यपुस्तकों से आगे जाए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, National Curriculum Framework 2005 (https://ncert.nic.in/pdf/nc-framework/nf2005-english.pdf, read 17 Dec 2026): Executive summary, guiding principles: \"enriching the curriculum so that it goes beyond textbooks\"."
+    },
+    {
+      "id": "cdp2-08",
+      "q": {
+        "en": "Who chaired the National Steering Committee for NCF 2005?",
+        "hi": "NCF 2005 की राष्ट्रीय संचालन समिति की अध्यक्षता किसने की?"
+      },
+      "options": {
+        "en": [
+          "Prof. Yash Pal",
+          "Prof. Lev Vygotsky",
+          "Prof. Howard Gardner",
+          "Prof. Jean Piaget"
+        ],
+        "hi": [
+          "प्रो. यशपाल",
+          "प्रो. लेव वाइगोत्स्की",
+          "प्रो. हावर्ड गार्डनर",
+          "प्रो. ज्याँ पियाजे"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "NCF 2005 was prepared by a National Steering Committee chaired by Prof. Yash Pal.",
+        "hi": "NCF 2005 प्रो. यशपाल की अध्यक्षता वाली राष्ट्रीय संचालन समिति ने तैयार किया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, National Curriculum Framework 2005 (https://ncert.nic.in/pdf/nc-framework/nf2005-english.pdf, read 17 Dec 2026): Executive summary: the National Steering Committee was \"chaired by Prof. Yash Pal\"."
+    },
+    {
+      "id": "cdp2-09",
+      "q": {
+        "en": "Section 29(2)(g) of the RTE Act, 2009 asks that the curriculum make the child free of what?",
+        "hi": "RTE अधिनियम 2009 की धारा 29(2)(g) कहती है कि पाठ्यचर्या बच्चे को किससे मुक्त करे?"
+      },
+      "options": {
+        "en": [
+          "Play and games",
+          "Questions and doubts",
+          "Fear, trauma and anxiety",
+          "Friends and peers"
+        ],
+        "hi": [
+          "खेल-कूद",
+          "प्रश्न और शंकाएँ",
+          "भय, आघात और चिंता",
+          "दोस्त और साथी"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Section 29(2)(g) asks for making the child free of fear, trauma and anxiety and helping the child to express views freely.",
+        "hi": "धारा 29(2)(g) बच्चे को भय, आघात और चिंता से मुक्त करने और अपने विचार खुलकर रखने में मदद करने को कहती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Right of Children to Free and Compulsory Education Act, 2009 (India Code) (https://indiacode.nic.in/bitstream/123456789/2086/5/a2009-35.pdf, read 17 Dec 2026): section 29(2)(g): \"making the child free of fear, trauma and anxiety and helping the child to express views freely;\""
+    },
+    {
+      "id": "cdp2-10",
+      "q": {
+        "en": "In the 5+3+3+4 structure of NEP 2020, which ages does the last stage cover?",
+        "hi": "NEP 2020 के 5+3+3+4 ढाँचे में अंतिम चरण किन आयु का है?"
+      },
+      "options": {
+        "en": [
+          "14 to 18 years",
+          "3 to 8 years",
+          "8 to 11 years",
+          "11 to 14 years"
+        ],
+        "hi": [
+          "14 से 18 वर्ष",
+          "3 से 8 वर्ष",
+          "8 से 11 वर्ष",
+          "11 से 14 वर्ष"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The four stages cover ages 3-8, 8-11, 11-14 and 14-18, so the last stage is 14 to 18 years.",
+        "hi": "चार चरण 3-8, 8-11, 11-14 और 14-18 वर्ष के हैं, इसलिए अंतिम चरण 14 से 18 वर्ष का है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "PIB, Cabinet approves National Education Policy 2020 (29 July 2020) (https://pib.gov.in/PressReleasePage.aspx?PRID=1642049, read 17 Dec 2026): \"a 5+3+3+4 curricular structure corresponding to ages 3-8, 8-11, 11-14, and 14-18 years respectively.\""
+    },
+    {
+      "id": "cdp2-11",
+      "q": {
+        "en": "In the 5+3+3+4 structure of NEP 2020, which ages does the first stage cover?",
+        "hi": "NEP 2020 के 5+3+3+4 ढाँचे में पहला चरण किन आयु का है?"
+      },
+      "options": {
+        "en": [
+          "6 to 14 years",
+          "8 to 11 years",
+          "3 to 8 years",
+          "0 to 3 years"
+        ],
+        "hi": [
+          "6 से 14 वर्ष",
+          "8 से 11 वर्ष",
+          "3 से 8 वर्ष",
+          "0 से 3 वर्ष"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The first stage, the \"5\", covers ages 3 to 8.",
+        "hi": "पहला चरण, यानी \"5\", 3 से 8 वर्ष की आयु का है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "PIB, Cabinet approves National Education Policy 2020 (29 July 2020) (https://pib.gov.in/PressReleasePage.aspx?PRID=1642049, read 17 Dec 2026): \"a 5+3+3+4 curricular structure corresponding to ages 3-8, 8-11, 11-14, and 14-18 years respectively.\""
+    },
+    {
+      "id": "cdp2-12",
+      "q": {
+        "en": "Which kind of assessment certifies the level of achievement at a given point of time?",
+        "hi": "कौन-सा आकलन किसी एक समय पर उपलब्धि के स्तर को प्रमाणित करता है?"
+      },
+      "options": {
+        "en": [
+          "Diagnostic observation",
+          "Summative assessment",
+          "Peer feedback",
+          "Formative assessment"
+        ],
+        "hi": [
+          "नैदानिक अवलोकन",
+          "योगात्मक आकलन",
+          "साथियों की प्रतिक्रिया",
+          "रचनात्मक आकलन"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The CBSE CCE manual says summative assessment certifies the level of achievement only at a given point of time.",
+        "hi": "CBSE CCE मैनुअल कहता है कि योगात्मक आकलन केवल किसी एक समय पर उपलब्धि के स्तर को प्रमाणित करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CCE Manual for Teachers, Chapter 1 (https://www.cbse.gov.in/cce/cce-manual/chapter_1.pdf, read 17 Dec 2026): p. 10: summative assessment \"certifies the level of achievement only at a given point of time\"."
+    },
+    {
+      "id": "cdp2-13",
+      "q": {
+        "en": "What is assessment for learning mainly meant to do?",
+        "hi": "सीखने के लिए आकलन (assessment for learning) का मुख्य उद्देश्य क्या है?"
+      },
+      "options": {
+        "en": [
+          "Rank children at the end of the year",
+          "Fill the report card only",
+          "Decide which children to fail",
+          "Give feedback during teaching so that learning improves"
+        ],
+        "hi": [
+          "वर्ष के अंत में बच्चों को क्रम देना",
+          "केवल रिपोर्ट कार्ड भरना",
+          "तय करना कि किन बच्चों को फ़ेल करें",
+          "पढ़ाई के दौरान प्रतिक्रिया देना ताकि सीखना बेहतर हो"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Assessment for learning is formative: it is done during teaching and gives continuous feedback. The CTET syllabus asks for the difference between assessment for and of learning.",
+        "hi": "सीखने के लिए आकलन रचनात्मक होता है: यह पढ़ाई के दौरान होता है और लगातार प्रतिक्रिया देता है। CTET सिलेबस सीखने के लिए और सीखने के आकलन का अंतर पूछता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CCE Manual for Teachers, Chapter 1 (https://www.cbse.gov.in/cce/cce-manual/chapter_1.pdf, read 17 Dec 2026): p. 10: \"Formative assessment is thus carried out during a course of instruction for providing continuous feedback\"; CTET Appendix I: \"Distinction between Assessment for learning and assessment of learning\"."
+    },
+    {
+      "id": "cdp2-14",
+      "q": {
+        "en": "A child looks at a puzzle for a while, then suddenly sees how to solve it. Which kind of learning is this?",
+        "hi": "एक बच्चा कुछ देर पहेली को देखता है, फिर अचानक उसे हल करने का तरीका सूझ जाता है। यह किस तरह का अधिगम है?"
+      },
+      "options": {
+        "en": [
+          "Insight learning",
+          "Rote learning",
+          "Classical conditioning",
+          "Observational learning"
+        ],
+        "hi": [
+          "अंतर्दृष्टि अधिगम",
+          "रटकर सीखना",
+          "शास्त्रीय अनुबंधन",
+          "अवलोकनात्मक अधिगम"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "In insight learning the solution comes suddenly once the learner sees how the parts fit.",
+        "hi": "अंतर्दृष्टि अधिगम में हल अचानक सूझता है, जब सीखने वाला देख लेता है कि हिस्से कैसे जुड़ते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 5: Learning (https://ncert.nic.in/textbook/pdf/kepy105.pdf, read 17 Dec 2026): p. 87: \"In insight learning, sudden solution is the rule.\""
+    },
+    {
+      "id": "cdp2-15",
+      "q": {
+        "en": "A child starts finishing homework on time so that a parent stops nagging. The homework habit grows. What is this?",
+        "hi": "एक बच्चा समय पर गृहकार्य पूरा करने लगता है ताकि माता-पिता टोकना बंद करें। गृहकार्य की आदत बढ़ती है। यह क्या है?"
+      },
+      "options": {
+        "en": [
+          "Punishment",
+          "Positive reinforcement",
+          "Negative reinforcement",
+          "Insight learning"
+        ],
+        "hi": [
+          "दंड",
+          "सकारात्मक पुनर्बलन",
+          "नकारात्मक पुनर्बलन",
+          "अंतर्दृष्टि अधिगम"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The behaviour increases because something unpleasant, the nagging, is removed. That is negative reinforcement, not punishment.",
+        "hi": "व्यवहार इसलिए बढ़ता है कि कुछ अप्रिय, यानी टोकना, हट जाता है। यह नकारात्मक पुनर्बलन है, दंड नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 5: Learning (https://ncert.nic.in/textbook/pdf/kepy105.pdf, read 17 Dec 2026): p. 84: \"Negative reinforcers increase the rate of the response that precedes their removal or termination.\"; p. 82: \"negative reinforcement is not punishment.\""
+    },
+    {
+      "id": "cdp2-16",
+      "q": {
+        "en": "A child who once had a painful injection now cries when seeing a doctor's white coat. What kind of learning is this?",
+        "hi": "एक बच्चे को एक बार दर्द वाला इंजेक्शन लगा था, अब वह डॉक्टर का सफ़ेद कोट देखकर ही रोने लगता है। यह किस तरह का अधिगम है?"
+      },
+      "options": {
+        "en": [
+          "Insight learning",
+          "Cognitive learning",
+          "Classical conditioning",
+          "Observational learning"
+        ],
+        "hi": [
+          "अंतर्दृष्टि अधिगम",
+          "संज्ञानात्मक अधिगम",
+          "शास्त्रीय अनुबंधन",
+          "अवलोकनात्मक अधिगम"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The white coat was paired with pain, so it alone now brings fear. This is classical conditioning, as in Pavlov's bell.",
+        "hi": "सफ़ेद कोट दर्द के साथ जुड़ गया, इसलिए अब अकेला वही डर पैदा करता है। यह पावलोव की घंटी जैसा शास्त्रीय अनुबंधन है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 5: Learning (https://ncert.nic.in/textbook/pdf/kepy105.pdf, read 17 Dec 2026): p. 80: \"The bell becomes a Conditioned Stimulus (CS) and saliva secretion a Conditioned Response (CR).\""
+    },
+    {
+      "id": "cdp2-17",
+      "q": {
+        "en": "In Maslow's hierarchy, which needs come just after physiological needs?",
+        "hi": "मैस्लो के पदानुक्रम में शारीरिक आवश्यकताओं के ठीक बाद कौन-सी आवश्यकताएँ आती हैं?"
+      },
+      "options": {
+        "en": [
+          "Love and belongingness needs",
+          "Safety needs",
+          "Esteem needs",
+          "Self-actualisation"
+        ],
+        "hi": [
+          "प्रेम और अपनापन की आवश्यकताएँ",
+          "सुरक्षा की आवश्यकताएँ",
+          "सम्मान की आवश्यकताएँ",
+          "आत्मसिद्धि"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The order is physiological, safety, love and belongingness, esteem, and self-actualisation.",
+        "hi": "क्रम है: शारीरिक, सुरक्षा, प्रेम और अपनापन, सम्मान, और आत्मसिद्धि।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 8: Motivation and Emotion (https://ncert.nic.in/textbook/pdf/kepy108.pdf, read 17 Dec 2026): p. 136: \"beginning with the most basic physiological needs,\" then \"safety needs, love and belongingness needs, esteem needs\" and \"the need for self-actualisation\"."
+    },
+    {
+      "id": "cdp2-18",
+      "q": {
+        "en": "Which is an example of extrinsic motivation?",
+        "hi": "बाह्य अभिप्रेरणा का उदाहरण कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "A child reads because the story is fun",
+          "A child reads only to win a prize from the teacher",
+          "A child builds a model because she is curious",
+          "A child sings because he enjoys singing"
+        ],
+        "hi": [
+          "बच्चा इसलिए पढ़ता है कि कहानी मज़ेदार है",
+          "बच्चा केवल शिक्षक से इनाम जीतने के लिए पढ़ता है",
+          "बच्ची जिज्ञासा के कारण मॉडल बनाती है",
+          "बच्चा इसलिए गाता है कि उसे गाना अच्छा लगता है"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Extrinsic motivation comes from outside, such as a reward. The other three come from enjoyment or curiosity, which are intrinsic.",
+        "hi": "बाह्य अभिप्रेरणा बाहर से आती है, जैसे इनाम। बाकी तीन आनंद या जिज्ञासा से आती हैं, जो आंतरिक हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Motivation (https://en.wikipedia.org/wiki/Motivation, read 17 Dec 2026): \"Extrinsic motivation arises from external factors, such as rewards, punishments, or recognition from others.\""
+    },
+    {
+      "id": "cdp2-19",
+      "q": {
+        "en": "What can a strong outside reward sometimes do to a child's own interest in a task?",
+        "hi": "बाहर से मिलने वाला बड़ा इनाम कभी-कभी किसी काम में बच्चे की अपनी रुचि पर क्या असर डाल सकता है?"
+      },
+      "options": {
+        "en": [
+          "Make it permanent",
+          "Always double it",
+          "Turn it into a reflex",
+          "Reduce it"
+        ],
+        "hi": [
+          "उसे स्थायी बना देता है",
+          "उसे हमेशा दुगुना कर देता है",
+          "उसे सहज क्रिया बना देता है",
+          "उसे घटा सकता है"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "A strong extrinsic motivation, like a large reward, can decrease intrinsic motivation.",
+        "hi": "बड़ा बाहरी इनाम जैसी तेज़ बाह्य अभिप्रेरणा आंतरिक अभिप्रेरणा को घटा सकती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Motivation (https://en.wikipedia.org/wiki/Motivation, read 17 Dec 2026): \"the presence of a strong extrinsic motivation, like a high monetary reward, can decrease intrinsic motivation.\""
+    },
+    {
+      "id": "cdp2-20",
+      "q": {
+        "en": "According to NCERT, where does the main motive of curiosity lie?",
+        "hi": "NCERT के अनुसार जिज्ञासा का मुख्य प्रेरक कहाँ होता है?"
+      },
+      "options": {
+        "en": [
+          "In fear of punishment",
+          "In marks on a report card",
+          "In a prize at the end",
+          "In the activity itself"
+        ],
+        "hi": [
+          "दंड के डर में",
+          "रिपोर्ट कार्ड के अंकों में",
+          "अंत में मिलने वाले इनाम में",
+          "ख़ुद गतिविधि में"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "NCERT says curiosity describes behaviour whose primary motive seems to lie in the activity itself.",
+        "hi": "NCERT कहता है कि जिज्ञासा ऐसे व्यवहार को बताती है जिसका मुख्य प्रेरक ख़ुद गतिविधि में होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 8: Motivation and Emotion (https://ncert.nic.in/textbook/pdf/kepy108.pdf, read 17 Dec 2026): p. 130: \"curiosity describes behaviour whose primary motive appears to remain in the activities themselves.\""
+    },
+    {
+      "id": "cdp2-21",
+      "q": {
+        "en": "What does NCF 2005 note about many girls?",
+        "hi": "NCF 2005 कई लड़कियों के बारे में क्या बताता है?"
+      },
+      "options": {
+        "en": [
+          "They need no schooling",
+          "They cannot learn science",
+          "Social customs often keep them indoors",
+          "They learn only by punishment"
+        ],
+        "hi": [
+          "उन्हें स्कूल की ज़रूरत नहीं",
+          "वे विज्ञान नहीं सीख सकतीं",
+          "सामाजिक रीतियाँ अक्सर उन्हें घर के भीतर रखती हैं",
+          "वे केवल दंड से सीखती हैं"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "NCF 2005 says girls are often constrained by social conventions to stay indoors, which limits their experience of the world outside.",
+        "hi": "NCF 2005 कहता है कि सामाजिक रीतियाँ अक्सर लड़कियों को घर के भीतर रहने पर मजबूर करती हैं, जिससे बाहर के संसार का उनका अनुभव सीमित होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, National Curriculum Framework 2005 (https://ncert.nic.in/pdf/nc-framework/nf2005-english.pdf, read 17 Dec 2026): section 2.3.3: \"girls, who are often constrained by social conventions to stay indoors\"."
+    },
+    {
+      "id": "cdp2-22",
+      "q": {
+        "en": "According to NCERT's position paper on gender, girls are often socialised from infancy to do what?",
+        "hi": "जेंडर पर NCERT के आधार पत्र के अनुसार लड़कियों को अक्सर शैशव से क्या करने के लिए पाला जाता है?"
+      },
+      "options": {
+        "en": [
+          "To avoid all housework",
+          "To study science only",
+          "To lead and to compete",
+          "To help and to be submissive"
+        ],
+        "hi": [
+          "घर के सारे काम से बचने के लिए",
+          "केवल विज्ञान पढ़ने के लिए",
+          "नेतृत्व करने और मुक़ाबला करने के लिए",
+          "मदद करने और दबकर रहने के लिए"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The position paper says that from infancy girls are socialised to help, to be submissive and to see the home as central.",
+        "hi": "आधार पत्र कहता है कि शैशव से ही लड़कियों को मदद करने, दबकर रहने और घर को ही केंद्र मानने के लिए पाला जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, Position Paper of the National Focus Group on Gender Issues in Education (https://ncert.nic.in/pdf/publication/otherpublications/Gender_Issues_in_Education.pdf, read 17 Dec 2026): \"Thus, from infancy girls are socialised to help, to be submissive and to learn the centrality of their domestic realm.\""
+    },
+    {
+      "id": "cdp2-23",
+      "q": {
+        "en": "A teacher always picks boys to lead the science club and says girls are not good at science. What does this show?",
+        "hi": "एक शिक्षक विज्ञान क्लब का नेतृत्व हमेशा लड़कों को देता है और कहता है कि लड़कियाँ विज्ञान में अच्छी नहीं होतीं। यह क्या दिखाता है?"
+      },
+      "options": {
+        "en": [
+          "Fair rotation of duties",
+          "Inclusive practice",
+          "Formative assessment",
+          "Gender bias based on a stereotype"
+        ],
+        "hi": [
+          "कामों का निष्पक्ष बँटवारा",
+          "समावेशी व्यवहार",
+          "रचनात्मक आकलन",
+          "रूढ़िवादी धारणा पर आधारित जेंडर पूर्वाग्रह"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Judging girls as a group and giving roles by gender is gender bias, which the CTET syllabus asks teachers to recognise.",
+        "hi": "लड़कियों को एक समूह के रूप में आँकना और जेंडर के आधार पर भूमिकाएँ देना जेंडर पूर्वाग्रह है, जिसे पहचानने को CTET सिलेबस कहता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CTET information bulletin (September 2026), section 7 and Appendix I (https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf, read 17 Dec 2026): Appendix I: \"Gender as a social construct; gender roles, gender-bias and educational practice.\"; NCERT's gender position paper reports \"glaring sexist bias\" in school texts."
+    },
+    {
+      "id": "cdp2-24",
+      "q": {
+        "en": "In divergent thinking, what does flexibility mean?",
+        "hi": "अपसारी चिंतन में लचीलेपन (flexibility) का क्या अर्थ है?"
+      },
+      "options": {
+        "en": [
+          "Variety in thinking",
+          "Thinking very slowly",
+          "Remembering facts exactly",
+          "Giving one fixed answer"
+        ],
+        "hi": [
+          "चिंतन में विविधता",
+          "बहुत धीरे सोचना",
+          "तथ्यों को ठीक-ठीक याद रखना",
+          "एक तय उत्तर देना"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "NCERT says flexibility indicates variety in thinking.",
+        "hi": "NCERT कहता है कि लचीलापन चिंतन में विविधता को दिखाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 7: Thinking (https://ncert.nic.in/textbook/pdf/kepy107.pdf, read 17 Dec 2026): p. 117: \"Flexibility indicates variety in thinking.\""
+    },
+    {
+      "id": "cdp2-25",
+      "q": {
+        "en": "Which language formula does NCF 2005 suggest a renewed attempt to put in place?",
+        "hi": "NCF 2005 किस भाषा सूत्र को फिर से लागू करने का प्रयास सुझाता है?"
+      },
+      "options": {
+        "en": [
+          "An English-only formula",
+          "A no-language formula",
+          "The three-language formula",
+          "A one-language formula"
+        ],
+        "hi": [
+          "केवल अंग्रेज़ी का सूत्र",
+          "बिना भाषा का सूत्र",
+          "त्रिभाषा सूत्र",
+          "एक भाषा का सूत्र"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "NCF 2005 suggests a renewed attempt to implement the three-language formula.",
+        "hi": "NCF 2005 त्रिभाषा सूत्र को लागू करने का फिर से प्रयास सुझाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, National Curriculum Framework 2005 (https://ncert.nic.in/pdf/nc-framework/nf2005-english.pdf, read 17 Dec 2026): Executive summary: \"a renewed attempt to implement the three-language formula is suggested.\""
+    },
+    {
+      "id": "cdp2-26",
+      "q": {
+        "en": "According to NCF 2005, multilingual proficiency is possible only if learning builds on what?",
+        "hi": "NCF 2005 के अनुसार बहुभाषी दक्षता तभी संभव है जब सीखना किस पर आधारित हो?"
+      },
+      "options": {
+        "en": [
+          "Sound language teaching in the mother tongue",
+          "Dropping the home language",
+          "Learning only one language",
+          "Memorising grammar rules in English"
+        ],
+        "hi": [
+          "मातृभाषा में अच्छे भाषा-शिक्षण पर",
+          "घर की भाषा छोड़ देने पर",
+          "केवल एक भाषा सीखने पर",
+          "अंग्रेज़ी में व्याकरण के नियम रटने पर"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "NCF 2005 says this is possible only if learning builds on a sound language pedagogy in the mother tongue.",
+        "hi": "NCF 2005 कहता है कि यह तभी संभव है जब सीखना मातृभाषा में अच्छे भाषा-शिक्षण पर आधारित हो।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, National Curriculum Framework 2005 (https://ncert.nic.in/pdf/nc-framework/nf2005-english.pdf, read 17 Dec 2026): Executive summary: it \"is possible only if learning builds on a sound language pedagogy in the mother tongue.\""
+    },
+    {
+      "id": "cdp2-27",
+      "q": {
+        "en": "According to NCF-SE 2023, what should R1, the language in which a child first learns to read, usually be?",
+        "hi": "NCF-SE 2023 के अनुसार R1, यानी वह भाषा जिसमें बच्चा पहली बार पढ़ना सीखता है, आमतौर पर क्या होनी चाहिए?"
+      },
+      "options": {
+        "en": [
+          "Any language the child has never heard",
+          "The child's mother tongue or the language widely used in the neighbourhood",
+          "A foreign language",
+          "The language of the exam board only"
+        ],
+        "hi": [
+          "कोई भी भाषा जो बच्चे ने कभी न सुनी हो",
+          "बच्चे की मातृभाषा या आसपास बोली जाने वाली प्रमुख भाषा",
+          "कोई विदेशी भाषा",
+          "केवल परीक्षा बोर्ड की भाषा"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "NCF-SE 2023 says R1 should be the mother tongue of the student or the language prevalently used in the neighbourhood.",
+        "hi": "NCF-SE 2023 कहती है कि R1 विद्यार्थी की मातृभाषा या आसपास प्रचलित भाषा होनी चाहिए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "National Curriculum Framework for School Education 2023 (Ministry of Education) (https://dsel.education.gov.in/sites/default/files/update/ncf_2023.pdf, read 17 Dec 2026): p. 36: R1 is \"the mother tongue of the student or the language that is prevalently used in the neighbourhood\"."
+    },
+    {
+      "id": "cdp2-28",
+      "q": {
+        "en": "What does the CTET Learning and Pedagogy syllabus ask teachers to understand about school failure?",
+        "hi": "CTET अधिगम और शिक्षाशास्त्र सिलेबस स्कूल में असफलता के बारे में शिक्षकों से क्या समझने को कहता है?"
+      },
+      "options": {
+        "en": [
+          "Which children to remove from school",
+          "How to make papers harder",
+          "How and why children \"fail\" to achieve success in school",
+          "How to rank children by marks"
+        ],
+        "hi": [
+          "किन बच्चों को स्कूल से निकालें",
+          "प्रश्नपत्र कैसे कठिन बनाएँ",
+          "बच्चे स्कूल में सफल होने में कैसे और क्यों \"असफल\" होते हैं",
+          "अंकों के आधार पर बच्चों को क्रम कैसे दें"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Appendix I lists how children think and learn, and how and why children \"fail\" to achieve success in school performance.",
+        "hi": "परिशिष्ट I में लिखा है कि बच्चे कैसे सोचते और सीखते हैं, और स्कूली प्रदर्शन में सफल होने में बच्चे कैसे और क्यों \"असफल\" होते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CTET information bulletin (September 2026), section 7 and Appendix I (https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf, read 17 Dec 2026): Appendix I: \"How children think and learn; how and why children \"fail\" to achieve success in school performance.\""
+    },
+    {
+      "id": "cdp2-29",
+      "q": {
+        "en": "Under section 16 of the RPwD Act, 2016, how should education be given to children who are blind or deaf or both?",
+        "hi": "RPwD अधिनियम 2016 की धारा 16 के अनुसार दृष्टिबाधित, श्रवणबाधित या दोनों तरह के बच्चों को शिक्षा कैसे दी जानी चाहिए?"
+      },
+      "options": {
+        "en": [
+          "Only through lectures they cannot follow",
+          "In the most appropriate languages and modes of communication",
+          "Only after they finish other schooling",
+          "Only at home, never in school"
+        ],
+        "hi": [
+          "केवल ऐसे भाषणों से जिन्हें वे समझ न सकें",
+          "सबसे उपयुक्त भाषाओं और संचार के तरीकों में",
+          "केवल दूसरी पढ़ाई पूरी होने के बाद",
+          "केवल घर पर, स्कूल में कभी नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Section 16(v) asks that education for persons who are blind or deaf or both be given in the most appropriate languages and modes.",
+        "hi": "धारा 16(v) कहती है कि दृष्टिबाधित, श्रवणबाधित या दोनों तरह के व्यक्तियों को शिक्षा सबसे उपयुक्त भाषाओं और तरीकों में दी जाए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rights of Persons with Disabilities Act, 2016 (India Code) (https://indiacode.nic.in/bitstream/123456789/19406/1/rpwd_act_2016.pdf, read 17 Dec 2026): section 16(v): \"ensure that the education to persons who are blind or deaf or both is imparted in the most appropriate languages\" and modes and means of communication."
+    },
+    {
+      "id": "cdp2-30",
+      "q": {
+        "en": "Under section 17 of the RPwD Act, 2016, which means of communication should be promoted for learners who need them?",
+        "hi": "RPwD अधिनियम 2016 की धारा 17 के अनुसार ज़रूरतमंद विद्यार्थियों के लिए संचार के किन साधनों को बढ़ावा दिया जाए?"
+      },
+      "options": {
+        "en": [
+          "Only spoken lectures",
+          "Only printed exam papers",
+          "Only written English",
+          "Braille and sign language, among other alternative modes"
+        ],
+        "hi": [
+          "केवल बोले गए भाषण",
+          "केवल छपे हुए प्रश्नपत्र",
+          "केवल लिखित अंग्रेज़ी",
+          "अन्य वैकल्पिक तरीकों के साथ ब्रेल और सांकेतिक भाषा"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Section 17(f) asks the government to promote appropriate augmentative and alternative modes of communication, including Braille and sign language.",
+        "hi": "धारा 17(f) सरकार से कहती है कि ब्रेल और सांकेतिक भाषा सहित उपयुक्त संवर्धी और वैकल्पिक संचार तरीकों को बढ़ावा दे।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rights of Persons with Disabilities Act, 2016 (India Code) (https://indiacode.nic.in/bitstream/123456789/19406/1/rpwd_act_2016.pdf, read 17 Dec 2026): section 17(f): \"to promote the use of appropriate augmentative and alternative modes including means and formats of communication\", naming \"Braille and sign language\"."
+    }
+  ]
+}

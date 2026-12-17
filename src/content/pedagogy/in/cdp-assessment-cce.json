@@ -1,0 +1,506 @@
+{
+  "slug": "cdp-assessment-cce",
+  "order": 6,
+  "area": "pedagogy",
+  "syllabusItem": {
+    "en": "Distinction between Assessment for learning and assessment of learning; School-Based Assessment, Continuous & Comprehensive Evaluation: perspective and practice",
+    "hi": "सीखने के लिए आकलन और सीखने का आकलन में अंतर; विद्यालय-आधारित आकलन, सतत और व्यापक मूल्यांकन: दृष्टिकोण और व्यवहार"
+  },
+  "exams": [
+    "ctet"
+  ],
+  "related": [
+    "cdp-practice-set-2"
+  ],
+  "name": {
+    "en": "Assessment and CCE",
+    "hi": "आकलन और सतत व व्यापक मूल्यांकन (CCE)"
+  },
+  "summary": {
+    "en": "Continuous and comprehensive evaluation, formative and summative assessment, assessment for and of learning, diagnosis and remedial teaching, and what NEP 2020 adds, with 15 practice questions.",
+    "hi": "सतत और व्यापक मूल्यांकन, रचनात्मक और योगात्मक आकलन, सीखने के लिए और सीखने का आकलन, निदान और उपचारात्मक शिक्षण, और NEP 2020 क्या जोड़ती है, साथ में 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    {
+      "name": "CBSE, CTET information bulletin (September 2026), section 7 and Appendix I",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+    },
+    {
+      "name": "CBSE, CCE Manual for Teachers, Chapter 1",
+      "url": "https://www.cbse.gov.in/cce/cce-manual/chapter_1.pdf"
+    },
+    {
+      "name": "Right of Children to Free and Compulsory Education Act, 2009 (India Code)",
+      "url": "https://indiacode.nic.in/bitstream/123456789/2086/5/a2009-35.pdf"
+    },
+    {
+      "name": "PIB, Cabinet approves National Education Policy 2020 (29 July 2020)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1642049"
+    },
+    {
+      "name": "National Curriculum Framework for School Education 2023 (Ministry of Education)",
+      "url": "https://dsel.education.gov.in/sites/default/files/update/ncf_2023.pdf"
+    },
+    {
+      "name": "NCERT, National Curriculum Framework 2005",
+      "url": "https://ncert.nic.in/pdf/nc-framework/nf2005-english.pdf"
+    }
+  ],
+  "notes": {
+    "en": [
+      "The CTET syllabus asks about the difference between assessment for learning and assessment of learning, school-based assessment, and Continuous and Comprehensive Evaluation (CCE). It also asks how to frame good questions: to check how ready learners are, to build learning and critical thinking in class, and to judge what learners have achieved. The RTE Act, 2009 itself asks for comprehensive and continuous evaluation of a child's understanding and of the child's ability to apply it, in section 29.",
+      "CBSE's CCE manual explains the two words. Continuous means that evaluation is a process rather than a single event, built into the whole of teaching and learning. Comprehensive means that it covers both the scholastic areas, such as languages, mathematics and science, and the co-scholastic areas, such as life skills, attitudes, values and co-curricular activities. CCE is school-based: the school and its teachers assess the child through the year, using many tools such as observation, oral questions, projects, assignments and portfolios, not only written tests.",
+      "Formative assessment happens during teaching. The teacher uses it to keep track of each child's progress, to give feedback and to change the teaching in time; the manual calls it diagnostic and remedial. Summative assessment comes at the end of a course or term and sums up how much a learner has learned, usually to report or certify it. In simple words, assessment for learning is used to improve learning while it is still going on, while assessment of learning measures what has been learned at the end. Newer documents add assessment as learning, where learners check their own work and think about how they learn.",
+      "Assessment should lead to help. A diagnostic test finds the exact parts a child finds hard, for example carrying in addition, and the teacher then gives remedial teaching and checks again. Good questions ask children to explain, give reasons, apply an idea to a new case, or find more than one way, instead of only recalling a fact. NCF 2005 asked for question papers in which reasoning and creative abilities replace memorisation. Children should be compared with their own earlier work and with clear learning goals, not only ranked against each other, and assessment should never make a child afraid.",
+      "NEP 2020 keeps this direction. It promises assessment reforms with a 360-degree Holistic Progress Card that tracks a student's progress towards learning outcomes, and it sets up PARAKH (Performance Assessment, Review, and Analysis of Knowledge for Holistic Development) as a national assessment centre. The National Curriculum Framework for School Education 2023 says assessment should increasingly be done as learning and for learning, with regular formative assessment and with periodic summative assessment used to supplement it."
+    ],
+    "hi": [
+      "CTET सिलेबस सीखने के लिए आकलन और सीखने का आकलन के अंतर, विद्यालय-आधारित आकलन, और सतत और व्यापक मूल्यांकन (CCE) के बारे में पूछता है। यह यह भी पूछता है कि अच्छे प्रश्न कैसे बनाएँ: सीखने वालों की तत्परता जाँचने के लिए, कक्षा में अधिगम और आलोचनात्मक चिंतन बढ़ाने के लिए, और उनकी उपलब्धि आँकने के लिए। RTE अधिनियम, 2009 ख़ुद अपनी धारा 29 में बच्चे की समझ और उसे लागू करने की क्षमता के व्यापक और सतत मूल्यांकन की बात करता है।",
+      "CBSE की CCE पुस्तिका दोनों शब्दों को समझाती है। सतत का अर्थ है कि मूल्यांकन एक घटना नहीं, बल्कि प्रक्रिया है, जो पूरे शिक्षण-अधिगम में घुली रहती है। व्यापक का अर्थ है कि यह शैक्षिक क्षेत्रों, जैसे भाषा, गणित और विज्ञान, और सह-शैक्षिक क्षेत्रों, जैसे जीवन कौशल, अभिवृत्तियाँ, मूल्य और सह-पाठ्य गतिविधियाँ, दोनों को शामिल करता है। CCE विद्यालय-आधारित है: स्कूल और उसके शिक्षक साल भर बच्चे का आकलन करते हैं, केवल लिखित परीक्षा से नहीं, बल्कि अवलोकन, मौखिक प्रश्न, परियोजना, असाइनमेंट और पोर्टफ़ोलियो जैसे कई साधनों से।",
+      "रचनात्मक (formative) आकलन पढ़ाते समय होता है। शिक्षक इससे हर बच्चे की प्रगति पर नज़र रखता है, प्रतिपुष्टि देता है और समय रहते पढ़ाने का तरीक़ा बदलता है; पुस्तिका इसे नैदानिक और उपचारात्मक कहती है। योगात्मक (summative) आकलन किसी कोर्स या सत्र के अंत में होता है और बताता है कि सीखने वाले ने कुल कितना सीखा, आम तौर पर रिपोर्ट या प्रमाणित करने के लिए। सरल शब्दों में, सीखने के लिए आकलन सीखना चलते-चलते उसे सुधारने के लिए होता है, जबकि सीखने का आकलन अंत में मापता है कि क्या सीखा गया। नए दस्तावेज़ सीखने के रूप में आकलन (assessment as learning) भी जोड़ते हैं, जिसमें सीखने वाले अपना काम ख़ुद जाँचते हैं और सोचते हैं कि वे कैसे सीखते हैं।",
+      "आकलन से मदद निकलनी चाहिए। नैदानिक परीक्षण ठीक वे हिस्से ढूँढता है जो बच्चे को कठिन लगते हैं, जैसे जोड़ में हासिल, और फिर शिक्षक उपचारात्मक शिक्षण देता है और दोबारा जाँचता है। अच्छे प्रश्न बच्चों से केवल तथ्य याद करवाने के बजाय समझाने, कारण देने, किसी विचार को नई स्थिति में लगाने, या एक से ज़्यादा तरीक़े खोजने को कहते हैं। NCF 2005 ने ऐसे प्रश्न-पत्र माँगे जिनमें रटने की जगह तर्क और सृजन की क्षमताएँ लें। बच्चों की तुलना उनके अपने पिछले काम और साफ़ अधिगम लक्ष्यों से होनी चाहिए, केवल एक-दूसरे से क्रम बनाकर नहीं, और आकलन से बच्चे को कभी डर नहीं लगना चाहिए।",
+      "NEP 2020 इसी दिशा में आगे बढ़ती है। यह 360-डिग्री समग्र प्रगति कार्ड (Holistic Progress Card) के साथ आकलन सुधार का वादा करती है, जो अधिगम परिणामों की ओर विद्यार्थी की प्रगति पर नज़र रखता है, और राष्ट्रीय आकलन केंद्र के रूप में PARAKH (Performance Assessment, Review, and Analysis of Knowledge for Holistic Development) बनाती है। स्कूली शिक्षा के लिए राष्ट्रीय पाठ्यचर्या की रूपरेखा 2023 कहती है कि आकलन ज़्यादा से ज़्यादा सीखने के रूप में और सीखने के लिए होना चाहिए, नियमित रचनात्मक आकलन के साथ, और समय-समय के योगात्मक आकलन को उसके पूरक के रूप में प्रयोग किया जाए।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "Continuous: built into teaching and learning all year. Comprehensive: covers scholastic and co-scholastic areas",
+      "Formative assessment: during teaching, for feedback, diagnosis and remedial help",
+      "Summative assessment: at the end of a course or term, sums up and certifies what was learned",
+      "Assessment for learning improves learning as it happens; assessment of learning measures it at the end",
+      "RTE Act 2009, section 29: comprehensive and continuous evaluation of the child's understanding",
+      "NEP 2020: 360-degree Holistic Progress Card, and PARAKH as a national assessment centre"
+    ],
+    "hi": [
+      "सतत: साल भर शिक्षण-अधिगम में घुला हुआ। व्यापक: शैक्षिक और सह-शैक्षिक दोनों क्षेत्र",
+      "रचनात्मक आकलन: पढ़ाते समय, प्रतिपुष्टि, निदान और उपचारात्मक मदद के लिए",
+      "योगात्मक आकलन: कोर्स या सत्र के अंत में, सीखे हुए का योग और प्रमाण",
+      "सीखने के लिए आकलन सीखना चलते समय सुधारता है; सीखने का आकलन अंत में उसे मापता है",
+      "RTE अधिनियम 2009, धारा 29: बच्चे की समझ का व्यापक और सतत मूल्यांकन",
+      "NEP 2020: 360-डिग्री समग्र प्रगति कार्ड, और राष्ट्रीय आकलन केंद्र के रूप में PARAKH"
+    ]
+  },
+  "questions": [
+    {
+      "id": "cdp-cce-01",
+      "q": {
+        "en": "In CCE, what does \"continuous\" mean?",
+        "hi": "CCE में \"सतत\" का क्या अर्थ है?"
+      },
+      "options": {
+        "en": [
+          "Evaluation is a process built into teaching and learning, not a single event",
+          "Marks are never given",
+          "Tests are held every day without a break",
+          "Only one exam is held at the end of the year"
+        ],
+        "hi": [
+          "मूल्यांकन शिक्षण-अधिगम में घुली प्रक्रिया है, एक अकेली घटना नहीं",
+          "अंक कभी नहीं दिए जाते",
+          "हर दिन बिना रुके परीक्षा होती है",
+          "साल के अंत में केवल एक परीक्षा होती है"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Continuous evaluation is a process rather than an event, built into the whole teaching-learning process.",
+        "hi": "सतत मूल्यांकन एक घटना नहीं, बल्कि पूरी शिक्षण-अधिगम प्रक्रिया में घुली प्रक्रिया है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CCE Manual for Teachers, Chapter 1 (https://www.cbse.gov.in/cce/cce-manual/chapter_1.pdf, read 17 Dec 2026): p. 6: evaluation \"is a continuous process rather than an event, built into the total teaching-learning process\"."
+    },
+    {
+      "id": "cdp-cce-02",
+      "q": {
+        "en": "In CCE, what does \"comprehensive\" mean?",
+        "hi": "CCE में \"व्यापक\" का क्या अर्थ है?"
+      },
+      "options": {
+        "en": [
+          "It is done only by the board",
+          "It uses only written tests",
+          "It covers only mathematics and science",
+          "It covers both scholastic and co-scholastic areas"
+        ],
+        "hi": [
+          "यह केवल बोर्ड करता है",
+          "यह केवल लिखित परीक्षा का प्रयोग करता है",
+          "यह केवल गणित और विज्ञान को शामिल करता है",
+          "यह शैक्षिक और सह-शैक्षिक दोनों क्षेत्रों को शामिल करता है"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Comprehensive evaluation covers both the scholastic and the co-scholastic aspects of a student's growth and development.",
+        "hi": "व्यापक मूल्यांकन विद्यार्थी की वृद्धि और विकास के शैक्षिक और सह-शैक्षिक दोनों पहलुओं को शामिल करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CCE Manual for Teachers, Chapter 1 (https://www.cbse.gov.in/cce/cce-manual/chapter_1.pdf, read 17 Dec 2026): p. 6: it \"attempts to cover both the scholastic and the coscholastic aspects of students' growth and development\"."
+    },
+    {
+      "id": "cdp-cce-03",
+      "q": {
+        "en": "Which of these is a co-scholastic area in CCE?",
+        "hi": "CCE में इनमें से कौन-सा सह-शैक्षिक क्षेत्र है?"
+      },
+      "options": {
+        "en": [
+          "Social science",
+          "Life skills, attitudes and values",
+          "Science",
+          "Mathematics"
+        ],
+        "hi": [
+          "सामाजिक विज्ञान",
+          "जीवन कौशल, अभिवृत्तियाँ और मूल्य",
+          "विज्ञान",
+          "गणित"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The CCE manual lists life skills, co-curricular activities, attitudes and values as co-scholastic. School subjects are scholastic.",
+        "hi": "CCE पुस्तिका जीवन कौशल, सह-पाठ्य गतिविधियाँ, अभिवृत्तियाँ और मूल्य को सह-शैक्षिक बताती है। स्कूली विषय शैक्षिक हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CCE Manual for Teachers, Chapter 1 (https://www.cbse.gov.in/cce/cce-manual/chapter_1.pdf, read 17 Dec 2026): p. 10: \"co-scholastic aspects include Life Skills, Co-Curricular, attitudes, and values\"."
+    },
+    {
+      "id": "cdp-cce-04",
+      "q": {
+        "en": "When is formative assessment done?",
+        "hi": "रचनात्मक आकलन कब किया जाता है?"
+      },
+      "options": {
+        "en": [
+          "Only at the end of the year",
+          "During teaching, to give feedback and improve learning",
+          "Only after a child leaves school",
+          "Only for admission to a school"
+        ],
+        "hi": [
+          "केवल साल के अंत में",
+          "पढ़ाते समय, प्रतिपुष्टि देने और सीखना सुधारने के लिए",
+          "केवल बच्चे के स्कूल छोड़ने के बाद",
+          "केवल स्कूल में प्रवेश के लिए"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Formative assessment is carried out during a course of instruction to give continuous feedback, so that teaching can be adjusted.",
+        "hi": "रचनात्मक आकलन पढ़ाई के दौरान लगातार प्रतिपुष्टि देने के लिए किया जाता है, ताकि पढ़ाने का तरीक़ा बदला जा सके।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CCE Manual for Teachers, Chapter 1 (https://www.cbse.gov.in/cce/cce-manual/chapter_1.pdf, read 17 Dec 2026): p. 10: \"Formative assessment is thus carried out during a course of instruction for providing continuous feedback\"."
+    },
+    {
+      "id": "cdp-cce-05",
+      "q": {
+        "en": "What is summative assessment?",
+        "hi": "योगात्मक आकलन क्या है?"
+      },
+      "options": {
+        "en": [
+          "Watching children during group work to help them",
+          "Assessment at the end of a course that sums up how much was learned",
+          "A check of readiness before a new topic",
+          "Daily oral questions to guide teaching"
+        ],
+        "hi": [
+          "मदद के लिए समूह कार्य में बच्चों को देखना",
+          "कोर्स के अंत का आकलन जो बताता है कि कुल कितना सीखा गया",
+          "नए विषय से पहले तत्परता की जाँच",
+          "पढ़ाने की दिशा तय करने के लिए रोज़ के मौखिक प्रश्न"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Summative assessment is carried out at the end of a course of learning and measures or sums up how much a student has learned.",
+        "hi": "योगात्मक आकलन सीखने के कोर्स के अंत में होता है और मापता है कि विद्यार्थी ने कुल कितना सीखा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CCE Manual for Teachers, Chapter 1 (https://www.cbse.gov.in/cce/cce-manual/chapter_1.pdf, read 17 Dec 2026): p. 10: \"Summative assessment is carried out at the end of a course of learning.\" \"It measures or 'sums-up' how much a student has learned from the course.\""
+    },
+    {
+      "id": "cdp-cce-06",
+      "q": {
+        "en": "Which of these is an example of assessment of learning?",
+        "hi": "इनमें से कौन-सा सीखने का आकलन (assessment of learning) का उदाहरण है?"
+      },
+      "options": {
+        "en": [
+          "A short check of what children know before a new chapter",
+          "A teacher's notes while watching group work",
+          "A term-end exam whose marks go on the report card",
+          "Quick questions during a lesson to see who needs help"
+        ],
+        "hi": [
+          "नए अध्याय से पहले बच्चे क्या जानते हैं, इसकी छोटी जाँच",
+          "समूह कार्य देखते समय शिक्षक के नोट्स",
+          "सत्रांत परीक्षा जिसके अंक रिपोर्ट कार्ड पर जाते हैं",
+          "पाठ के दौरान छोटे प्रश्न, यह देखने के लिए कि किसे मदद चाहिए"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Assessment of learning measures and reports what has been learned at the end, as a term-end exam does. The other three are used during learning to guide it.",
+        "hi": "सीखने का आकलन अंत में मापता और बताता है कि क्या सीखा गया, जैसे सत्रांत परीक्षा। बाकी तीन सीखने के दौरान उसकी दिशा तय करने के लिए हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CCE Manual for Teachers, Chapter 1 (https://www.cbse.gov.in/cce/cce-manual/chapter_1.pdf, read 17 Dec 2026): p. 10: summative assessment \"certifies the level of achievement only at a given point of time\", while formative assessment gives \"continuous feedback\" during instruction; the CTET bulletin (Appendix I) asks for this distinction."
+    },
+    {
+      "id": "cdp-cce-07",
+      "q": {
+        "en": "What is the purpose of a diagnostic test?",
+        "hi": "नैदानिक परीक्षण का उद्देश्य क्या है?"
+      },
+      "options": {
+        "en": [
+          "To rank children for a prize",
+          "To decide a child's caste category",
+          "To fill the report card at the end of the year",
+          "To find the causes of a child's difficulty in particular units"
+        ],
+        "hi": [
+          "इनाम के लिए बच्चों का क्रम बनाना",
+          "बच्चे की जाति श्रेणी तय करना",
+          "साल के अंत में रिपोर्ट कार्ड भरना",
+          "यह पता लगाना कि बच्चे को किन इकाइयों में और क्यों कठिनाई है"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Diagnostic tests find the causes of poor performance in some units, so that the teacher can give the right remedial help.",
+        "hi": "नैदानिक परीक्षण कुछ इकाइयों में कमज़ोर प्रदर्शन के कारण ढूँढते हैं, ताकि शिक्षक सही उपचारात्मक मदद दे सके।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CCE Manual for Teachers, Chapter 1 (https://www.cbse.gov.in/cce/cce-manual/chapter_1.pdf, read 17 Dec 2026): p. 11: \"The causes of poor performance in some units are diagnosed using diagnostic tests.\""
+    },
+    {
+      "id": "cdp-cce-08",
+      "q": {
+        "en": "After a diagnostic test shows where a child is weak, what should follow?",
+        "hi": "नैदानिक परीक्षण से पता चलने के बाद कि बच्चा कहाँ कमज़ोर है, आगे क्या होना चाहिए?"
+      },
+      "options": {
+        "en": [
+          "Telling the class the child's marks",
+          "Remedial teaching, then checking again",
+          "Moving the child to the last bench",
+          "A lower mark with no further help"
+        ],
+        "hi": [
+          "कक्षा को बच्चे के अंक बताना",
+          "उपचारात्मक शिक्षण, फिर दोबारा जाँच",
+          "बच्चे को आख़िरी बेंच पर भेजना",
+          "बिना किसी और मदद के कम अंक"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The CCE manual says weak areas should be followed by suitable interventions and then by retesting.",
+        "hi": "CCE पुस्तिका कहती है कि कमज़ोर हिस्सों के बाद उचित मदद और फिर दोबारा परीक्षण होना चाहिए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CCE Manual for Teachers, Chapter 1 (https://www.cbse.gov.in/cce/cce-manual/chapter_1.pdf, read 17 Dec 2026): p. 11: \"If a child is weak in some area, diagnostic evaluation and remedial measures should be adopted.\"; \"These are followed up with appropriate interventions followed by retesting.\""
+    },
+    {
+      "id": "cdp-cce-09",
+      "q": {
+        "en": "Which law asks for comprehensive and continuous evaluation of a child's understanding?",
+        "hi": "कौन-सा क़ानून बच्चे की समझ के व्यापक और सतत मूल्यांकन की बात करता है?"
+      },
+      "options": {
+        "en": [
+          "The Consumer Protection Act",
+          "The Motor Vehicles Act",
+          "The Indian Forest Act",
+          "The Right of Children to Free and Compulsory Education Act, 2009"
+        ],
+        "hi": [
+          "उपभोक्ता संरक्षण अधिनियम",
+          "मोटर वाहन अधिनियम",
+          "भारतीय वन अधिनियम",
+          "निःशुल्क और अनिवार्य बाल शिक्षा का अधिकार अधिनियम, 2009"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Section 29(2)(h) of the RTE Act asks for comprehensive and continuous evaluation of the child's understanding and ability to apply it.",
+        "hi": "RTE अधिनियम की धारा 29(2)(h) बच्चे की समझ और उसे लागू करने की क्षमता के व्यापक और सतत मूल्यांकन की बात करती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Right of Children to Free and Compulsory Education Act, 2009 (India Code) (https://indiacode.nic.in/bitstream/123456789/2086/5/a2009-35.pdf, read 17 Dec 2026): section 29(2)(h): \"comprehensive and continuous evaluation of child's understanding of knowledge\"."
+    },
+    {
+      "id": "cdp-cce-10",
+      "q": {
+        "en": "What kind of report card does NEP 2020 bring in to track students' progress?",
+        "hi": "विद्यार्थियों की प्रगति पर नज़र रखने के लिए NEP 2020 किस प्रकार का रिपोर्ट कार्ड लाती है?"
+      },
+      "options": {
+        "en": [
+          "A card with only the marks in one final exam",
+          "A 360-degree Holistic Progress Card",
+          "No report card at all",
+          "A card with only the rank in class"
+        ],
+        "hi": [
+          "केवल एक अंतिम परीक्षा के अंकों वाला कार्ड",
+          "360-डिग्री समग्र प्रगति कार्ड",
+          "कोई रिपोर्ट कार्ड नहीं",
+          "केवल कक्षा में क्रम वाला कार्ड"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "NEP 2020 brings assessment reforms with a 360-degree Holistic Progress Card that tracks progress towards learning outcomes.",
+        "hi": "NEP 2020 360-डिग्री समग्र प्रगति कार्ड के साथ आकलन सुधार लाती है, जो अधिगम परिणामों की ओर प्रगति पर नज़र रखता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "PIB, Cabinet approves National Education Policy 2020 (29 July 2020) (https://pib.gov.in/PressReleasePage.aspx?PRID=1642049, read 17 Dec 2026): \"Assessment reforms with 360 degree Holistic Progress Card, tracking Student Progress for achieving Learning Outcomes\"."
+    },
+    {
+      "id": "cdp-cce-11",
+      "q": {
+        "en": "What does PARAKH stand for?",
+        "hi": "PARAKH का पूरा नाम क्या है?"
+      },
+      "options": {
+        "en": [
+          "Performance Assessment, Review, and Analysis of Knowledge for Holistic Development",
+          "Programme for Annual Results and Key Hurdles",
+          "Primary Assessment and Ranking of All Knowledge Holders",
+          "Pupil Attendance Register and Knowledge Handbook"
+        ],
+        "hi": [
+          "Performance Assessment, Review, and Analysis of Knowledge for Holistic Development",
+          "Programme for Annual Results and Key Hurdles",
+          "Primary Assessment and Ranking of All Knowledge Holders",
+          "Pupil Attendance Register and Knowledge Handbook"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "PARAKH is the national assessment centre named in NEP 2020: Performance Assessment, Review, and Analysis of Knowledge for Holistic Development.",
+        "hi": "PARAKH NEP 2020 में बताया गया राष्ट्रीय आकलन केंद्र है: Performance Assessment, Review, and Analysis of Knowledge for Holistic Development।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "PIB, Cabinet approves National Education Policy 2020 (29 July 2020) (https://pib.gov.in/PressReleasePage.aspx?PRID=1642049, read 17 Dec 2026): \"PARAKH (Performance Assessment, Review, and Analysis of Knowledge for Holistic Development)\"."
+    },
+    {
+      "id": "cdp-cce-12",
+      "q": {
+        "en": "According to NCF-SE 2023, how should assessment increasingly be conducted?",
+        "hi": "NCF-SE 2023 के अनुसार आकलन ज़्यादा से ज़्यादा कैसे होना चाहिए?"
+      },
+      "options": {
+        "en": [
+          "Only as a final board exam",
+          "As learning and for learning",
+          "As a way to punish mistakes",
+          "Only for ranking students"
+        ],
+        "hi": [
+          "केवल अंतिम बोर्ड परीक्षा के रूप में",
+          "सीखने के रूप में और सीखने के लिए",
+          "ग़लतियों पर दंड देने के तरीक़े के रूप में",
+          "केवल विद्यार्थियों का क्रम बनाने के लिए"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "NCF-SE 2023 says the assessment culture must change so that assessment is conducted increasingly as learning and for learning.",
+        "hi": "NCF-SE 2023 कहती है कि आकलन की संस्कृति बदलनी चाहिए, ताकि आकलन ज़्यादा से ज़्यादा सीखने के रूप में और सीखने के लिए हो।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "National Curriculum Framework for School Education 2023 (Ministry of Education) (https://dsel.education.gov.in/sites/default/files/update/ncf_2023.pdf, read 17 Dec 2026): p. 17: \"The 'assessment culture' must change too, so that assessment is conducted increasingly as learning and for learning.\""
+    },
+    {
+      "id": "cdp-cce-13",
+      "q": {
+        "en": "NCF 2005 asked for question papers in which reasoning and creative abilities replace what?",
+        "hi": "NCF 2005 ने ऐसे प्रश्न-पत्र माँगे जिनमें तर्क और सृजन की क्षमताएँ किसकी जगह लें?"
+      },
+      "options": {
+        "en": [
+          "Reading",
+          "Memorisation",
+          "Drawing",
+          "Writing"
+        ],
+        "hi": [
+          "पढ़ना",
+          "रटना",
+          "चित्र बनाना",
+          "लिखना"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "NCF 2005 recommends changing the type of question paper so that reasoning and creative abilities replace memorisation.",
+        "hi": "NCF 2005 सुझाता है कि प्रश्न-पत्र का प्रकार बदला जाए, ताकि रटने की जगह तर्क और सृजन की क्षमताएँ लें।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, National Curriculum Framework 2005 (https://ncert.nic.in/pdf/nc-framework/nf2005-english.pdf, read 17 Dec 2026): Executive Summary: \"changing the typology of the question paper so that reasoning and creative abilities replace memorisation\"."
+    },
+    {
+      "id": "cdp-cce-14",
+      "q": {
+        "en": "Which of these is a formative assessment tool?",
+        "hi": "इनमें से कौन-सा रचनात्मक आकलन का साधन है?"
+      },
+      "options": {
+        "en": [
+          "A final term exam for certificates",
+          "The annual board examination",
+          "A competitive entrance exam",
+          "Observing children and asking short oral questions during a lesson"
+        ],
+        "hi": [
+          "प्रमाणपत्र के लिए अंतिम सत्र परीक्षा",
+          "वार्षिक बोर्ड परीक्षा",
+          "प्रतियोगी प्रवेश परीक्षा",
+          "पाठ के दौरान बच्चों को देखना और छोटे मौखिक प्रश्न पूछना"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Formative tools are used during teaching to monitor progress and adjust teaching, such as observation and oral questions. The others are end-point exams.",
+        "hi": "रचनात्मक साधन पढ़ाते समय प्रगति देखने और पढ़ाना बदलने के लिए होते हैं, जैसे अवलोकन और मौखिक प्रश्न। बाकी अंत की परीक्षाएँ हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CCE Manual for Teachers, Chapter 1 (https://www.cbse.gov.in/cce/cce-manual/chapter_1.pdf, read 17 Dec 2026): p. 9: \"Formative assessment is a tool used by the teacher to continuously monitor student progress\"."
+    },
+    {
+      "id": "cdp-cce-15",
+      "q": {
+        "en": "When are questions that check the readiness of learners most useful?",
+        "hi": "सीखने वालों की तत्परता जाँचने वाले प्रश्न कब सबसे उपयोगी होते हैं?"
+      },
+      "options": {
+        "en": [
+          "After the final result is declared",
+          "Before starting a new topic",
+          "Only during the summer holidays",
+          "Only after the child has left the school"
+        ],
+        "hi": [
+          "अंतिम परिणाम घोषित होने के बाद",
+          "नया विषय शुरू करने से पहले",
+          "केवल गर्मी की छुट्टियों में",
+          "केवल बच्चे के स्कूल छोड़ने के बाद"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Readiness questions find out what learners already know before new teaching starts, so the teacher can begin at the right level.",
+        "hi": "तत्परता वाले प्रश्न नया पढ़ाना शुरू होने से पहले पता लगाते हैं कि बच्चे पहले से क्या जानते हैं, ताकि शिक्षक सही स्तर से शुरू कर सके।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CTET information bulletin (September 2026), section 7 and Appendix I (https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf, read 17 Dec 2026): Appendix I: \"Formulating appropriate questions for assessing readiness levels of learners; for enhancing learning and critical thinking in the classroom and for assessing learner achievement.\""
+    }
+  ]
+}

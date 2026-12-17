@@ -8,7 +8,7 @@ export default {
   group: 'teaching',
   name: { en: 'CTET', hi: 'CTET' },
   fullName: { en: 'Central Teacher Eligibility Test (CTET) by CBSE, Paper I (classes I to V) and Paper II (classes VI to VIII)', hi: 'केंद्रीय शिक्षक पात्रता परीक्षा (CTET), CBSE द्वारा, पेपर I (कक्षा I से V) और पेपर II (कक्षा VI से VIII)' },
-  // The pattern is confirmed, but Child Development and Pedagogy and Environmental Studies have no practice bank, so there is no mock test.
+  // The pattern is confirmed. Child Development and Pedagogy now has two practice sets, but Environmental Studies and the two languages have no practice bank, so there is no mock test.
   mock: false,
   minutes: 150,
   marksPerQuestion: 1,

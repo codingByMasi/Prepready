@@ -45,7 +45,7 @@ Wrong answers destroy trust, and copied or thin pages fail AdSense. These rules 
 The test in `src/content/sets.test.js` runs every check on every `npm test`.
 
 ## Writing well
-- 10 to 20 questions per set, easy to hard.
+- 10 to 20 questions per set, easy to hard. Child Development and Pedagogy sets are the one exception: 30 questions, one full CTET section (docs/09-decisions.md).
 - Hindi is written, not machine-translated: simple everyday Hindi, standard exam words (प्रतिशत, साधारण ब्याज, औसत).
 - Numbers stay the same in both languages; options in the same order.
 - Each explanation shows the working in short steps, ending with the answer.

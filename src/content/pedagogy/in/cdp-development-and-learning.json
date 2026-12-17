@@ -1,0 +1,494 @@
+{
+  "slug": "cdp-development-and-learning",
+  "order": 1,
+  "area": "pedagogy",
+  "syllabusItem": {
+    "en": "Concept of development and its relationship with learning; Principles of the development of children",
+    "hi": "विकास की अवधारणा और अधिगम से इसका संबंध; बच्चों के विकास के सिद्धांत"
+  },
+  "exams": [
+    "ctet"
+  ],
+  "related": [
+    "cdp-practice-set-1"
+  ],
+  "name": {
+    "en": "Development and learning",
+    "hi": "विकास और अधिगम"
+  },
+  "summary": {
+    "en": "Growth and development, maturation, the principles of development and how development and learning support each other, with 15 practice questions.",
+    "hi": "वृद्धि और विकास, परिपक्वता, विकास के सिद्धांत और विकास व अधिगम एक-दूसरे को कैसे सहारा देते हैं, साथ में 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    {
+      "name": "CBSE, CTET information bulletin (September 2026), section 7 and Appendix I",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+    },
+    {
+      "name": "NCERT Psychology, Class XI, Chapter 3: Human Development",
+      "url": "https://ncert.nic.in/textbook/pdf/kepy103.pdf"
+    },
+    {
+      "name": "NCERT, National Curriculum Framework 2005",
+      "url": "https://ncert.nic.in/pdf/nc-framework/nf2005-english.pdf"
+    }
+  ],
+  "notes": {
+    "en": [
+      "Child Development and Pedagogy is a compulsory part of both CTET papers, with 30 questions for 30 marks. In Appendix I of the CTET bulletin, the first two syllabus lines are the concept of development and its relationship with learning, and the principles of the development of children. This page explains both lines in simple words, using the NCERT Class XI Psychology chapter on human development and the National Curriculum Framework 2005 (NCF 2005).",
+      "NCERT describes development as a pattern of progressive, orderly and predictable changes that begins at conception and goes on throughout life. Growth is a narrower idea: it is an increase in the size of body parts or of the whole body, so it can be measured, as with height or weight. Development also covers changes in quality, such as a child learning to reason, to share or to speak in sentences. Maturation is the part of change that unfolds from within, on an inner timetable set by genes, such as a baby sitting before standing. Learning is change that comes from experience and practice.",
+      "Development follows some general principles. It is continuous and lifelong, and it moves in an orderly sequence: a child crawls before walking and babbles before speaking. Motor development is cephalocaudal, which means it moves from the head region downwards, and proximodistal, which means it moves from the centre of the body out to the hands and fingers. Development usually moves from general to specific responses: a baby first waves the whole arm, and only later picks up a small object with two fingers. All children pass through the same broad sequence, but the rate differs from child to child. Development is also multidimensional, because physical, mental, social and emotional changes happen together and affect each other. NCERT calls development plastic, which means it can be changed by experience.",
+      "Development and learning support each other. A child can learn well only what the child is ready for, and new learning in turn pushes development forward. NCF 2005 says that learning is active and social in its character, and that in the constructivist view learning is a process of the construction of knowledge. Children are not empty vessels: they come to school with ideas from home and play, and they build new ideas on top of these. So readiness matters. Teaching that is far above a child's level, or far below it, wastes time and can make the child lose interest.",
+      "For a teacher these principles have plain meanings. Start from what children already know and can do. Use real objects and activities with younger children, and give older children more chances to reason and discuss. Give enough time and practice, because skills grow step by step. Watch each child, compare a child's progress with that child's own earlier work, and do not label a slow starter as weak. In CTET, Paper I asks about the primary school child and Paper II about the elementary school child, but these principles are the same for both."
+    ],
+    "hi": [
+      "बाल विकास एवं शिक्षाशास्त्र CTET के दोनों पेपरों का अनिवार्य भाग है, जिसमें 30 अंकों के 30 प्रश्न होते हैं। CTET बुलेटिन के परिशिष्ट I में सिलेबस की पहली दो पंक्तियाँ हैं: विकास की अवधारणा और अधिगम से इसका संबंध, और बच्चों के विकास के सिद्धांत। यह पेज इन दोनों को आसान भाषा में समझाता है। इसके लिए NCERT की कक्षा XI मनोविज्ञान पुस्तक के मानव विकास वाले अध्याय और राष्ट्रीय पाठ्यचर्या की रूपरेखा 2005 (NCF 2005) का सहारा लिया गया है।",
+      "NCERT के अनुसार विकास प्रगतिशील, क्रमबद्ध और पूर्वानुमान योग्य बदलावों का ढाँचा है, जो गर्भधारण से शुरू होकर जीवन भर चलता है। वृद्धि इससे छोटा विचार है: यह शरीर के अंगों या पूरे शरीर के आकार में बढ़ोतरी है, इसलिए इसे मापा जा सकता है, जैसे लंबाई या वज़न। विकास में गुणात्मक बदलाव भी आते हैं, जैसे बच्चे का तर्क करना, चीज़ें बाँटना या वाक्यों में बोलना सीखना। परिपक्वता बदलाव का वह भाग है जो भीतर से, जीन द्वारा तय समय-सारणी के अनुसार होता है, जैसे बच्चा खड़ा होने से पहले बैठता है। अधिगम वह बदलाव है जो अनुभव और अभ्यास से आता है।",
+      "विकास कुछ सामान्य सिद्धांतों पर चलता है। यह निरंतर और जीवन भर चलने वाला है, और एक क्रम में आगे बढ़ता है: बच्चा चलने से पहले घुटनों के बल चलता है और बोलने से पहले बलबलाता है। गामक (मोटर) विकास सिर से पैर की ओर (cephalocaudal) होता है, और शरीर के केंद्र से बाहर हाथों और उँगलियों की ओर (proximodistal) होता है। विकास आम तौर पर सामान्य से विशिष्ट प्रतिक्रियाओं की ओर जाता है: शिशु पहले पूरा हाथ हिलाता है, और बाद में दो उँगलियों से छोटी चीज़ उठाता है। सभी बच्चे मोटे तौर पर एक ही क्रम से गुज़रते हैं, पर गति हर बच्चे में अलग होती है। विकास बहुआयामी भी है, क्योंकि शारीरिक, मानसिक, सामाजिक और भावनात्मक बदलाव साथ-साथ होते हैं और एक-दूसरे पर असर डालते हैं। NCERT विकास को लचीला (plastic) कहता है, यानी अनुभव से इसे बदला जा सकता है।",
+      "विकास और अधिगम एक-दूसरे को सहारा देते हैं। बच्चा वही अच्छी तरह सीख सकता है जिसके लिए वह तैयार है, और नया अधिगम आगे विकास को बढ़ाता है। NCF 2005 कहता है कि अधिगम अपने स्वभाव में सक्रिय और सामाजिक है, और रचनावादी दृष्टि में अधिगम ज्ञान के निर्माण की प्रक्रिया है। बच्चे खाली बर्तन नहीं हैं: वे घर और खेल से विचार लेकर स्कूल आते हैं और उन्हीं पर नए विचार बनाते हैं। इसलिए तत्परता (readiness) मायने रखती है। जो पढ़ाई बच्चे के स्तर से बहुत ऊपर या बहुत नीचे हो, उसमें समय बर्बाद होता है और बच्चे की रुचि घट सकती है।",
+      "शिक्षक के लिए इन सिद्धांतों का सीधा अर्थ है। बच्चे जो पहले से जानते और कर सकते हैं, वहीं से शुरू करें। छोटे बच्चों के साथ असली वस्तुओं और गतिविधियों का प्रयोग करें, और बड़े बच्चों को तर्क और चर्चा के ज़्यादा मौके दें। पर्याप्त समय और अभ्यास दें, क्योंकि कौशल धीरे-धीरे बढ़ते हैं। हर बच्चे को देखें, बच्चे की प्रगति की तुलना उसी के पिछले काम से करें, और धीरे शुरू करने वाले बच्चे को कमज़ोर न कहें। CTET में पेपर I प्राथमिक विद्यालय के बच्चे और पेपर II प्रारंभिक विद्यालय के बच्चे के बारे में पूछता है, पर ये सिद्धांत दोनों के लिए एक जैसे हैं।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "CTET: Child Development and Pedagogy has 30 questions for 30 marks in Paper I and in Paper II",
+      "Growth: increase in size, which can be measured. Development: growth plus changes in quality, all through life",
+      "Maturation: change that unfolds from within on a timetable set by genes. Learning: change that comes from experience",
+      "Cephalocaudal: from the head downwards. Proximodistal: from the centre of the body outwards",
+      "Development is orderly, continuous, goes from general to specific, and its rate differs from child to child",
+      "NCF 2005: learning is active and social; the learner constructs knowledge"
+    ],
+    "hi": [
+      "CTET: बाल विकास एवं शिक्षाशास्त्र में पेपर I और पेपर II, दोनों में 30 अंकों के 30 प्रश्न",
+      "वृद्धि: आकार में बढ़ोतरी, जिसे मापा जा सकता है। विकास: वृद्धि और गुणात्मक बदलाव, जीवन भर",
+      "परिपक्वता: जीन द्वारा तय समय पर भीतर से होने वाला बदलाव। अधिगम: अनुभव से आने वाला बदलाव",
+      "सिर से पैर की ओर (cephalocaudal)। शरीर के केंद्र से बाहर की ओर (proximodistal)",
+      "विकास क्रमबद्ध और निरंतर है, सामान्य से विशिष्ट की ओर जाता है, और इसकी गति हर बच्चे में अलग होती है",
+      "NCF 2005: अधिगम सक्रिय और सामाजिक है; सीखने वाला ज्ञान का निर्माण करता है"
+    ]
+  },
+  "questions": [
+    {
+      "id": "cdp-dev-01",
+      "q": {
+        "en": "Which of these is an example of growth rather than a change in quality?",
+        "hi": "इनमें से कौन-सा गुणात्मक बदलाव नहीं, बल्कि वृद्धि का उदाहरण है?"
+      },
+      "options": {
+        "en": [
+          "An increase in height",
+          "Learning to share toys",
+          "Learning to speak in sentences",
+          "Learning to reason"
+        ],
+        "hi": [
+          "लंबाई में बढ़ोतरी",
+          "खिलौने बाँटना सीखना",
+          "वाक्यों में बोलना सीखना",
+          "तर्क करना सीखना"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Growth is an increase in the size of the body or its parts, so height is growth. The other three are changes in quality, which are part of development.",
+        "hi": "वृद्धि शरीर या उसके अंगों के आकार में बढ़ोतरी है, इसलिए लंबाई बढ़ना वृद्धि है। बाकी तीन गुणात्मक बदलाव हैं, जो विकास का हिस्सा हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 42: \"Growth refers to an increase in the size of body parts or of the organism as a whole.\""
+    },
+    {
+      "id": "cdp-dev-02",
+      "q": {
+        "en": "How does NCERT describe the changes that make up development?",
+        "hi": "NCERT विकास बनाने वाले बदलावों का वर्णन कैसे करता है?"
+      },
+      "options": {
+        "en": [
+          "Progressive, orderly and predictable",
+          "Only physical",
+          "Ending at the end of adolescence",
+          "Sudden and random"
+        ],
+        "hi": [
+          "प्रगतिशील, क्रमबद्ध और पूर्वानुमान योग्य",
+          "केवल शारीरिक",
+          "किशोरावस्था के अंत में ख़त्म होने वाले",
+          "अचानक और बेतरतीब"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "NCERT calls development a pattern of progressive, orderly and predictable changes that goes on throughout life.",
+        "hi": "NCERT विकास को प्रगतिशील, क्रमबद्ध और पूर्वानुमान योग्य बदलावों का ढाँचा कहता है, जो जीवन भर चलता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 41: \"Development is the pattern of progressive, orderly, and predictable changes\"."
+    },
+    {
+      "id": "cdp-dev-03",
+      "q": {
+        "en": "A baby controls the head and neck well before controlling the legs. Which trend of development is this?",
+        "hi": "शिशु पैरों से बहुत पहले सिर और गर्दन पर नियंत्रण कर लेता है। यह विकास की कौन-सी प्रवृत्ति है?"
+      },
+      "options": {
+        "en": [
+          "Proximodistal (centre outwards)",
+          "Cephalocaudal (head downwards)",
+          "Egocentrism",
+          "Conservation"
+        ],
+        "hi": [
+          "केंद्र से बाहर की ओर (proximodistal)",
+          "सिर से पैर की ओर (cephalocaudal)",
+          "आत्मकेंद्रितता",
+          "संरक्षण"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Cephalocaudal development moves from the head region downwards, so the head is controlled before the legs.",
+        "hi": "Cephalocaudal विकास सिर से नीचे की ओर चलता है, इसलिए सिर पर नियंत्रण पैरों से पहले आता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 49: \"development proceeds cephalocaudally, i.e. from the cephalic or head region to the caudal or tail region.\""
+    },
+    {
+      "id": "cdp-dev-04",
+      "q": {
+        "en": "A child controls the movement of the whole arm before the movement of the fingers. Which trend of development is this?",
+        "hi": "बच्चा उँगलियों से पहले पूरे हाथ की गति पर नियंत्रण करता है। यह विकास की कौन-सी प्रवृत्ति है?"
+      },
+      "options": {
+        "en": [
+          "Accommodation",
+          "Cephalocaudal (head downwards)",
+          "Assimilation",
+          "Proximodistal (centre outwards)"
+        ],
+        "hi": [
+          "समायोजन",
+          "सिर से पैर की ओर (cephalocaudal)",
+          "आत्मसात्करण",
+          "केंद्र से बाहर की ओर (proximodistal)"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Proximodistal development moves from the centre of the body outwards, so the arm comes before the fingers.",
+        "hi": "Proximodistal विकास शरीर के केंद्र से बाहर की ओर चलता है, इसलिए हाथ पर नियंत्रण उँगलियों से पहले आता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 49: \"growth proceeds from the centre of body and moves towards the extremities or more distal regions\"."
+    },
+    {
+      "id": "cdp-dev-05",
+      "q": {
+        "en": "What does maturation mean?",
+        "hi": "परिपक्वता का क्या अर्थ है?"
+      },
+      "options": {
+        "en": [
+          "A rise in school marks",
+          "Changes that unfold from within on a timetable set by genes",
+          "Changes that come only from practice",
+          "Changes that come from punishment"
+        ],
+        "hi": [
+          "स्कूल के अंकों में बढ़ोतरी",
+          "जीन द्वारा तय समय पर भीतर से होने वाले बदलाव",
+          "केवल अभ्यास से आने वाले बदलाव",
+          "दंड से आने वाले बदलाव"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Maturation is change that follows an orderly sequence and unfolds from within, following an inner, genetically set timetable.",
+        "hi": "परिपक्वता वह बदलाव है जो एक क्रम में, भीतर से, जीन द्वारा तय आंतरिक समय-सारणी के अनुसार होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): Box 3.1: \"Maturation refers to the changes that follow an orderly sequence\"; \"following an inner, genetically determined timetable\"."
+    },
+    {
+      "id": "cdp-dev-06",
+      "q": {
+        "en": "Which statement about development is correct?",
+        "hi": "विकास के बारे में कौन-सा कथन सही है?"
+      },
+      "options": {
+        "en": [
+          "It goes on throughout life",
+          "It stops at the age of 18",
+          "It happens at the same speed in every child",
+          "It is only about the body"
+        ],
+        "hi": [
+          "यह जीवन भर चलता है",
+          "यह 18 वर्ष की आयु पर रुक जाता है",
+          "यह हर बच्चे में एक ही गति से होता है",
+          "यह केवल शरीर से जुड़ा है"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "NCERT says development is lifelong: it takes place across all age groups. Its rate differs between children, and it covers mind and feelings too.",
+        "hi": "NCERT कहता है कि विकास जीवन भर चलता है: यह हर आयु वर्ग में होता है। इसकी गति बच्चों में अलग होती है, और इसमें मन और भावनाएँ भी आती हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 41: \"Development is lifelong, i.e. it takes place across all age groups\"."
+    },
+    {
+      "id": "cdp-dev-07",
+      "q": {
+        "en": "Children of the same age in a class become ready to read at different times. Which principle of development does this show?",
+        "hi": "एक कक्षा में एक ही उम्र के बच्चे अलग-अलग समय पर पढ़ने के लिए तैयार होते हैं। यह विकास का कौन-सा सिद्धांत दिखाता है?"
+      },
+      "options": {
+        "en": [
+          "Development goes backwards",
+          "Development stops at school age",
+          "The rate of development differs from child to child",
+          "Development is random"
+        ],
+        "hi": [
+          "विकास उल्टा चलता है",
+          "स्कूल की उम्र में विकास रुक जाता है",
+          "विकास की गति हर बच्चे में अलग होती है",
+          "विकास बेतरतीब होता है"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Children go through the same broad sequence, but each child moves at an own pace. So children of one age can be at different points.",
+        "hi": "बच्चे मोटे तौर पर एक ही क्रम से गुज़रते हैं, पर हर बच्चा अपनी गति से बढ़ता है। इसलिए एक ही उम्र के बच्चे अलग-अलग स्तर पर हो सकते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): the chapter describes development as orderly and predictable in sequence while individuals differ; the CTET bulletin (Appendix I) also lists \"Individual differences among learners\"."
+    },
+    {
+      "id": "cdp-dev-08",
+      "q": {
+        "en": "NCERT calls development \"plastic\". What does this mean?",
+        "hi": "NCERT विकास को \"लचीला\" (plastic) कहता है। इसका क्या अर्थ है?"
+      },
+      "options": {
+        "en": [
+          "It happens only in childhood",
+          "It can be changed by experience",
+          "It depends only on genes",
+          "It is fixed at birth"
+        ],
+        "hi": [
+          "यह केवल बचपन में होता है",
+          "अनुभव से इसे बदला जा सकता है",
+          "यह केवल जीन पर निर्भर है",
+          "यह जन्म के समय तय हो जाता है"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Plastic means open to change. Experience can change the course of development, which is why a good environment and teaching matter.",
+        "hi": "लचीले का अर्थ है बदलाव के लिए खुला। अनुभव विकास की दिशा बदल सकता है, इसीलिए अच्छा वातावरण और शिक्षण मायने रखते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 42: \"Development is highly plastic\"."
+    },
+    {
+      "id": "cdp-dev-09",
+      "q": {
+        "en": "A baby first waves the whole arm at a toy, and months later picks it up with two fingers. Which principle is this?",
+        "hi": "शिशु पहले खिलौने की ओर पूरा हाथ हिलाता है, और कुछ महीनों बाद उसे दो उँगलियों से उठाता है। यह कौन-सा सिद्धांत है?"
+      },
+      "options": {
+        "en": [
+          "Development happens only at school",
+          "Development has no order",
+          "Development goes from general to specific",
+          "Development goes from specific to general"
+        ],
+        "hi": [
+          "विकास केवल स्कूल में होता है",
+          "विकास का कोई क्रम नहीं होता",
+          "विकास सामान्य से विशिष्ट की ओर जाता है",
+          "विकास विशिष्ट से सामान्य की ओर जाता है"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Large, general movements come first and fine, specific movements come later. This is the general-to-specific principle.",
+        "hi": "पहले बड़ी, सामान्य गतियाँ आती हैं और बाद में बारीक, विशिष्ट गतियाँ। यही सामान्य से विशिष्ट का सिद्धांत है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 49 describes motor control moving from the centre of the body to the extremities (\"growth proceeds from the centre of body and moves towards the extremities\"); general-to-specific is the usual name for the whole-arm-then-fingers pattern, and the other three options are plainly wrong."
+    },
+    {
+      "id": "cdp-dev-10",
+      "q": {
+        "en": "According to NCF 2005, what is the character of learning?",
+        "hi": "NCF 2005 के अनुसार अधिगम का स्वभाव कैसा है?"
+      },
+      "options": {
+        "en": [
+          "Active and social",
+          "Passive memorising",
+          "Something that happens only in exams",
+          "Only individual and silent"
+        ],
+        "hi": [
+          "सक्रिय और सामाजिक",
+          "निष्क्रिय रटना",
+          "ऐसी चीज़ जो केवल परीक्षा में होती है",
+          "केवल अकेले और चुपचाप"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "NCF 2005 says that learning is active and social in its character.",
+        "hi": "NCF 2005 कहता है कि अधिगम अपने स्वभाव में सक्रिय और सामाजिक है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, National Curriculum Framework 2005 (https://ncert.nic.in/pdf/nc-framework/nf2005-english.pdf, read 17 Dec 2026): section 2.1: \"Learning is active and social in its character.\""
+    },
+    {
+      "id": "cdp-dev-11",
+      "q": {
+        "en": "In the constructivist view described in NCF 2005, what is learning?",
+        "hi": "NCF 2005 में बताई गई रचनावादी दृष्टि में अधिगम क्या है?"
+      },
+      "options": {
+        "en": [
+          "Repeating answers until they are memorised",
+          "Pouring facts into empty minds",
+          "Copying from the blackboard",
+          "A process of constructing knowledge"
+        ],
+        "hi": [
+          "उत्तर रटने तक दोहराना",
+          "खाली दिमाग़ में तथ्य भरना",
+          "ब्लैकबोर्ड से नक़ल करना",
+          "ज्ञान के निर्माण की प्रक्रिया"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "In the constructivist view, the learner builds knowledge by linking new experience to what is already known.",
+        "hi": "रचनावादी दृष्टि में सीखने वाला नए अनुभव को पहले से ज्ञात बातों से जोड़कर ज्ञान बनाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, National Curriculum Framework 2005 (https://ncert.nic.in/pdf/nc-framework/nf2005-english.pdf, read 17 Dec 2026): section 2.4.1: \"In the constructivist perspective, learning is a process of the construction of knowledge.\""
+    },
+    {
+      "id": "cdp-dev-12",
+      "q": {
+        "en": "Development is called multidimensional. What does this mean?",
+        "hi": "विकास को बहुआयामी कहा जाता है। इसका क्या अर्थ है?"
+      },
+      "options": {
+        "en": [
+          "Physical, mental, social and emotional changes happen together",
+          "Only the body develops",
+          "Only school marks change",
+          "Only one area develops at a time"
+        ],
+        "hi": [
+          "शारीरिक, मानसिक, सामाजिक और भावनात्मक बदलाव साथ-साथ होते हैं",
+          "केवल शरीर विकसित होता है",
+          "केवल स्कूल के अंक बदलते हैं",
+          "एक समय में केवल एक क्षेत्र विकसित होता है"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Development has many dimensions at once, and changes in one area affect the others.",
+        "hi": "विकास के एक साथ कई आयाम होते हैं, और एक क्षेत्र का बदलाव दूसरे क्षेत्रों पर असर डालता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): the chapter treats physical, cognitive and socio-emotional development side by side across each stage of life (pp. 41-58); the other three options each limit development to one area."
+    },
+    {
+      "id": "cdp-dev-13",
+      "q": {
+        "en": "Which of these is a change in quality rather than in size?",
+        "hi": "इनमें से कौन-सा बदलाव आकार में नहीं, बल्कि गुणवत्ता में है?"
+      },
+      "options": {
+        "en": [
+          "A gain in weight",
+          "Better ability to solve problems",
+          "An increase in height",
+          "Bigger shoe size"
+        ],
+        "hi": [
+          "वज़न में बढ़ोतरी",
+          "समस्याएँ हल करने की बेहतर क्षमता",
+          "लंबाई में बढ़ोतरी",
+          "जूते का बड़ा नाप"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Weight, height and shoe size are growth, which can be measured. A better ability to solve problems is a change in quality, so it is part of development.",
+        "hi": "वज़न, लंबाई और जूते का नाप वृद्धि हैं, जिसे मापा जा सकता है। समस्याएँ हल करने की बेहतर क्षमता गुणात्मक बदलाव है, इसलिए यह विकास का हिस्सा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 42: \"Growth refers to an increase in the size of body parts or of the organism as a whole.\""
+    },
+    {
+      "id": "cdp-dev-14",
+      "q": {
+        "en": "Which change comes from learning, and not from maturation alone?",
+        "hi": "कौन-सा बदलाव केवल परिपक्वता से नहीं, बल्कि अधिगम से आता है?"
+      },
+      "options": {
+        "en": [
+          "Reading a story book after lessons and practice",
+          "Teeth coming out in infancy",
+          "Getting taller during childhood",
+          "A baby sitting up before standing"
+        ],
+        "hi": [
+          "पाठ और अभ्यास के बाद कहानी की किताब पढ़ना",
+          "शैशव में दाँत निकलना",
+          "बचपन में लंबा होना",
+          "शिशु का खड़ा होने से पहले बैठना"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Reading needs teaching and practice, so it is learning. The other three follow the body's own timetable.",
+        "hi": "पढ़ना सिखाने और अभ्यास से आता है, इसलिए यह अधिगम है। बाकी तीन शरीर की अपनी समय-सारणी से होते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 5: Learning (https://ncert.nic.in/textbook/pdf/kepy105.pdf, read 17 Dec 2026): p. 78: learning is \"any relatively permanent change in behaviour or behavioural potential produced by experience\"."
+    },
+    {
+      "id": "cdp-dev-15",
+      "q": {
+        "en": "In the CTET Paper I syllabus, the Child Development part is about which child?",
+        "hi": "CTET पेपर I के सिलेबस में बाल विकास वाला भाग किस बच्चे के बारे में है?"
+      },
+      "options": {
+        "en": [
+          "The primary school child",
+          "The secondary school child",
+          "The pre-school child only",
+          "The college student"
+        ],
+        "hi": [
+          "प्राथमिक विद्यालय का बच्चा",
+          "माध्यमिक विद्यालय का बच्चा",
+          "केवल पूर्व-प्राथमिक बच्चा",
+          "कॉलेज का विद्यार्थी"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Appendix I names Paper I's part \"Child Development (Primary School Child)\". Paper II names the elementary school child.",
+        "hi": "परिशिष्ट I में पेपर I के भाग का नाम \"बाल विकास (प्राथमिक विद्यालय का बच्चा)\" है। पेपर II में प्रारंभिक विद्यालय के बच्चे का नाम है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CTET information bulletin (September 2026), section 7 and Appendix I (https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf, read 17 Dec 2026): Appendix I, Paper I: \"Child Development (Primary School Child) 15 Questions\"; Paper II: \"Child Development (Elementary School Child)\"."
+    }
+  ]
+}

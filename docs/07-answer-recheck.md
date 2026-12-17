@@ -131,3 +131,33 @@ Before AdSense the plan asks for a hand re-check of 10% of all answers. This pag
 - `age1-15` (problems-on-ages-set-1)
 - `mo1-13` (mathematical-operations-set-1)
 - `ds1-11` (direction-sense-set-1)
+
+## 17 December 2026: CTET Child Development and Pedagogy
+
+- **Bank checked:** the 180 new Child Development and Pedagogy questions (8 notes pages of 15, and cdp-practice-set-1 and cdp-practice-set-2 of 30 each). 179 are checked by hand (`checkedBy: "hand"`, each note names the page read and quotes it); 1 (`cdp1-18`, an IQ sum) is worked out again by the test (`check`).
+- **Sample:** 20 of 180 (11%), picked at random with a fixed seed (Python `random.Random(20261217).sample`, over the questions in file order).
+- **How:** each answer was worked out again from the question alone, before looking at the marked option, then compared with the CTET bulletin, the NCERT chapter, NCF, the Act or the PIB release named in the question's checkNote. Options were shuffled after writing, so the marked option was also checked to be the same text as the intended answer. The Hindi question and the Hindi correct option were read against the English.
+- **Result:** 20 of 20 answers correct. Two Hindi spellings were made the same across pages (कोहलबर्ग, आत्मकेंद्रित), with no change to any answer.
+- **What this does not cover:** the other 160 answers were not re-checked in this pass. Facts that only Wikipedia confirms (see docs/08-check-later.md) were checked against Wikipedia, not an official text.
+
+### Questions in the sample (20)
+- `cdp-dev-07` (cdp-development-and-learning)
+- `cdp1-25` (cdp-practice-set-1)
+- `cdp-lat-10` (cdp-language-and-thought)
+- `cdp-lrm-11` (cdp-learning-and-motivation)
+- `cdp-cce-14` (cdp-assessment-cce)
+- `cdp-inc-14` (cdp-inclusive-education)
+- `cdp-lrm-07` (cdp-learning-and-motivation)
+- `cdp-her-01` (cdp-heredity-and-environment)
+- `cdp-cce-09` (cdp-assessment-cce)
+- `cdp-lat-08` (cdp-language-and-thought)
+- `cdp-cce-11` (cdp-assessment-cce)
+- `cdp-dev-03` (cdp-development-and-learning)
+- `cdp-lrm-05` (cdp-learning-and-motivation)
+- `cdp1-07` (cdp-practice-set-1)
+- `cdp-lrm-10` (cdp-learning-and-motivation)
+- `cdp1-10` (cdp-practice-set-1)
+- `cdp1-18` (cdp-practice-set-1)
+- `cdp-inc-10` (cdp-inclusive-education)
+- `cdp1-09` (cdp-practice-set-1)
+- `cdp-inc-01` (cdp-inclusive-education)
