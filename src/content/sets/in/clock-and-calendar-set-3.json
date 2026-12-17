@@ -218,29 +218,29 @@
     {
       "id": "cc3-08",
       "q": {
-        "en": "What day of the week was 15 August 1947?",
-        "hi": "15 अगस्त 1947 को सप्ताह का कौन सा दिन था?"
+        "en": "What day of the week was 26 November 1949?",
+        "hi": "26 नवंबर 1949 को सप्ताह का कौन सा दिन था?"
       },
       "options": {
         "en": [
-          "Thursday",
-          "Saturday",
           "Friday",
-          "Monday"
+          "Saturday",
+          "Sunday",
+          "Thursday"
         ],
         "hi": [
-          "गुरुवार",
-          "शनिवार",
           "शुक्रवार",
-          "सोमवार"
+          "शनिवार",
+          "रविवार",
+          "गुरुवार"
         ]
       },
-      "answer": 2,
+      "answer": 1,
       "explain": {
-        "en": "Count odd days: 1600 years give 0, the next 300 years give 1, and 46 years (11 leap) give 46 + 11 = 57, which is 1.\nJanuary to 15 August 1947 is 227 days, which is 3 odd days. Total = 0 + 1 + 1 + 3 = 5, and 5 odd days means Friday.",
-        "hi": "विषम दिन गिनें: 1600 वर्षों के 0, अगले 300 वर्षों का 1, और 46 वर्षों (11 लीप) के 46 + 11 = 57, यानी 1।\n1 जनवरी से 15 अगस्त 1947 तक 227 दिन, यानी 3 विषम दिन। कुल = 0 + 1 + 1 + 3 = 5, और 5 विषम दिन का अर्थ शुक्रवार है।"
+        "en": "Count odd days: 1600 years give 0, the next 300 years give 1, and 48 years (12 leap) give 48 + 12 = 60, which is 4.\n1 January to 26 November 1949 is 330 days, which is 1 odd day. Total = 0 + 1 + 4 + 1 = 6, and 6 odd days means Saturday.",
+        "hi": "विषम दिन गिनें: 1600 वर्षों के 0, अगले 300 वर्षों का 1, और 48 वर्षों (12 लीप) के 48 + 12 = 60, यानी 4।\n1 जनवरी से 26 नवंबर 1949 तक 330 दिन, यानी 1 विषम दिन। कुल = 0 + 1 + 4 + 1 = 6, और 6 विषम दिन का अर्थ शनिवार है।"
       },
-      "check": "['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][new Date(Date.UTC(1947,7,15)).getUTCDay()]"
+      "check": "['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][new Date(Date.UTC(1949,10,26)).getUTCDay()]"
     },
     {
       "id": "cc3-09",
