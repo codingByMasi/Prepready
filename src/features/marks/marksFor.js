@@ -1,18 +1,27 @@
-// Raw marks with negative marking: right × marks per question − wrong × marks cut per wrong answer.
+// Raw marks from an answer key count: right × marks − wrong × (num/den), with accuracy and the marks lost to wrong answers.
 import { round2 } from '../../shared/lib/timeText.js';
 
-const count = (v) => (v === '' || v === null || v === undefined ? 0 : Number(v));
+const count = (v) => (v === '' || v === null || v === undefined ? null : Number(v));
+const whole = (n) => n === null || (Number.isInteger(n) && n >= 0);
 
-// Returns { error } for bad input, or { plus, minus, total, max, left } in marks.
-export function marksFor(exam, rightIn, wrongIn) {
-  const right = count(rightIn);
-  const wrong = count(wrongIn);
-  if (![right, wrong].every((n) => Number.isInteger(n) && n >= 0)) return { error: 'marksErrWhole' };
-  if (right + wrong > exam.questions) return { error: 'marksErrTooMany' };
-  const plus = right * exam.marksPerQuestion;
-  const minus = wrong * exam.negValue;
+// rule: { questions, marksPerQuestion, negative: { num, den } }. blank is optional; when given, the three must add up to the paper.
+// Returns { error, sum? } or { plus, minus, total, max, left, attempted, accuracy } (accuracy null when nothing was attempted).
+export function marksFor(rule, rightIn, wrongIn, blankIn = '') {
+  const [r, w, b] = [count(rightIn), count(wrongIn), count(blankIn)];
+  if (![r, w, b].every(whole)) return { error: 'marksErrWhole' };
+  const right = r ?? 0;
+  const wrong = w ?? 0;
+  if (right + wrong > rule.questions) return { error: 'marksErrTooMany' };
+  if (b !== null && right + wrong + b !== rule.questions) return { error: 'marksErrSum', sum: right + wrong + b };
+  const plus = right * rule.marksPerQuestion;
+  const minus = (wrong * rule.negative.num) / rule.negative.den;
+  const attempted = right + wrong;
   return {
     plus: round2(plus), minus: round2(minus), total: round2(plus - minus),
-    max: exam.questions * exam.marksPerQuestion, left: exam.questions - right - wrong,
+    max: rule.questions * rule.marksPerQuestion, left: rule.questions - attempted, attempted,
+    accuracy: attempted ? Math.round((right / attempted) * 1000) / 10 : null,
   };
 }
+
+// The marks a qualifying percentage stands for on this paper.
+export const qualifyingMarks = (rule, percent) => round2((rule.questions * rule.marksPerQuestion * percent) / 100);

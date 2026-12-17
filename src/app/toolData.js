@@ -1,4 +1,4 @@
-// Build time: the data for the daily quiz, marks calculator, typing test and mock test pages.
+// Build time: the data for the daily quiz, typing test and mock test pages.
 import { examById, examsIn, setsIn } from '../content/catalog.js';
 import { typingPassages } from '../content/typing/passages.js';
 import { pick } from '../shared/i18n/i18n.js';
@@ -26,8 +26,6 @@ const examBasics = (e, lang) => ({
   negValue: e.negative.value, neg: pick(e.negative.label, lang),
   questions: e.sections.reduce((n, s) => n + s.questions, 0),
 });
-
-export const marksData = (country, lang) => ({ exams: examsIn(country).map((e) => examBasics(e, lang)) });
 
 export const typingData = () => ({ passages: typingPassages });
 
