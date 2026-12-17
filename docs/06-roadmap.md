@@ -43,8 +43,12 @@
 - [x] Third mock test for each exam with a confirmed pattern
 - [x] India central exams: 33 guides (SSC, railway, banking, defence, UPSC, teaching), from official notices or SATHEE
 - [x] First state exams: Bihar, Rajasthan, Haryana, Delhi, Maharashtra, West Bengal (8 guides) and 4 state GK sets
-- [ ] More states (UP SSSC and PCS, MPPSC, MP Police, Rajasthan Police and RSSB, MPSC, Gujarat, WBCS, Punjab, Uttarakhand, Jharkhand, Chhattisgarh, Himachal) once their official notices can be read; see docs/08-check-later.md
-- [ ] State TETs (UPTET, REET, MP TET, Bihar STET, HTET, MAHA TET), once readable notices exist
+- [x] Central guides refreshed from official 2026 notices (SSC CGL, GD, MTS, JE, Stenographer, IBPS Clerk and RRBs, RBI Grade B and Assistant, SBI PO and Clerk, UPSC question counts, KVS, NVS, CTET) and new IBPS PO and RBI Grade A guides
+- [x] Per-section marks in the pattern table and mock scoring; IBPS PO, IBPS RRB Officer Scale I and Bihar Police Special Branch Constable mocks (15 exams with mocks)
+- [x] More state exams: UP Police SI, UPPSC PCS Prelims, BSSC Inter Level, BPSC 72nd CCE Prelims, Bihar Police Special Branch Constable (54 exam guides in all)
+- [ ] More states (UPSSSC, MPPSC, MP Police, Rajasthan Police and RSSB, MPSC, Gujarat, WBCS, Punjab, Uttarakhand, Jharkhand, Chhattisgarh, Himachal) once their official notices can be read; see docs/08-check-later.md
+- [x] State TETs: HTET and MAHA TET guides
+- [ ] State TETs (UPTET, REET, MP TET, Bihar STET), once readable notices exist
 - [x] CTET Child Development and Pedagogy: 8 notes pages in English and Hindi (quick facts and 15 hand-checked questions each) and 2 practice sets of 30, linked from the CTET and KVS guides (180 questions)
 - [ ] Practice banks for computer, engineering, subject pedagogy (maths, EVS, languages) and state languages, so confirmed exams without mocks can get them
 - [ ] New checked sets daily
