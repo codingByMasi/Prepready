@@ -1,0 +1,590 @@
+{
+  "slug": "biology-basics-set-3",
+  "subject": "science",
+  "topic": "biology",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "General science: biology set 3",
+    "hi": "सामान्य विज्ञान: जीव विज्ञान सेट 3"
+  },
+  "topicName": {
+    "en": "biology",
+    "hi": "जीव विज्ञान"
+  },
+  "intro": {
+    "en": [
+      "These questions follow the NCERT Class 9 Science chapters on the cell and on tissues, and the Class 10 chapter on heredity. Each answer was checked against the NCERT chapter."
+    ],
+    "hi": [
+      "ये प्रश्न NCERT कक्षा 9 विज्ञान के कोशिका और ऊतक वाले अध्यायों तथा कक्षा 10 के आनुवंशिकता वाले अध्याय पर आधारित हैं। हर उत्तर NCERT अध्याय से जाँचा गया है।"
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "questions": [
+    {
+      "id": "bio3-01",
+      "q": {
+        "en": "Who first observed and named cells, in 1665?",
+        "hi": "1665 में सबसे पहले कोशिका को किसने देखा और उसे नाम दिया?"
+      },
+      "options": {
+        "en": [
+          "Robert Brown",
+          "Robert Hooke",
+          "Theodor Schwann",
+          "Gregor Mendel"
+        ],
+        "hi": [
+          "रॉबर्ट ब्राउन",
+          "रॉबर्ट हुक",
+          "थियोडोर श्वान",
+          "ग्रेगर मेंडल"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Robert Hooke saw small box-like compartments in a thin slice of cork with his own microscope and called them 'cells'.",
+        "hi": "रॉबर्ट हुक ने अपने बनाए सूक्ष्मदर्शी से कॉर्क की पतली परत में छोटे डिब्बे जैसे खाने देखे और उन्हें 'कोशिका' कहा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 2 Cell: The Building Block of Life (ncert.nic.in/textbook/pdf/iesc102.pdf, read 18 Dec 2026): 'Robert Hooke was the first person to observe a cell in 1665'"
+    },
+    {
+      "id": "bio3-02",
+      "q": {
+        "en": "Robert Hooke first saw cells in a thin slice of:",
+        "hi": "रॉबर्ट हुक ने पहली बार कोशिकाएँ किसकी पतली परत में देखीं?"
+      },
+      "options": {
+        "en": [
+          "Onion peel",
+          "A leaf",
+          "Human skin",
+          "Cork"
+        ],
+        "hi": [
+          "प्याज़ की झिल्ली",
+          "पत्ती",
+          "मनुष्य की त्वचा",
+          "कॉर्क"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Hooke examined a thin slice of cork and saw small box-like compartments.",
+        "hi": "हुक ने कॉर्क की पतली परत देखी और उसमें छोटे डिब्बे जैसे खाने पाए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 2 Cell: The Building Block of Life (ncert.nic.in/textbook/pdf/iesc102.pdf, read 18 Dec 2026): 'While examining a thin slice of cork, he observed small box-like compartments'"
+    },
+    {
+      "id": "bio3-03",
+      "q": {
+        "en": "In 1839, which zoologist found that all animals are made up of cells?",
+        "hi": "1839 में किस प्राणी-विज्ञानी ने पाया कि सभी जंतु कोशिकाओं से बने हैं?"
+      },
+      "options": {
+        "en": [
+          "Theodor Schwann",
+          "Robert Hooke",
+          "Matthias Schleiden",
+          "Charles Darwin"
+        ],
+        "hi": [
+          "थियोडोर श्वान",
+          "रॉबर्ट हुक",
+          "मैथियास श्लाइडेन",
+          "चार्ल्स डार्विन"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Schleiden (1838) said all plants are made of cells; Schwann (1839) found the same for animals.",
+        "hi": "श्लाइडेन (1838) ने कहा कि सभी पौधे कोशिकाओं से बने हैं; श्वान (1839) ने जंतुओं के लिए यही पाया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 2 Cell: The Building Block of Life (ncert.nic.in/textbook/pdf/iesc102.pdf, read 18 Dec 2026): 'German zoologist Theodor Schwann, found that all animals are also made up of cells.'"
+    },
+    {
+      "id": "bio3-04",
+      "q": {
+        "en": "Which organelle is called the 'powerhouse of the cell'?",
+        "hi": "किस कोशिकांग को 'कोशिका का पावरहाउस (ऊर्जा घर)' कहा जाता है?"
+      },
+      "options": {
+        "en": [
+          "Ribosome",
+          "Golgi apparatus",
+          "Mitochondria",
+          "Vacuole"
+        ],
+        "hi": [
+          "राइबोसोम",
+          "गॉल्जी उपकरण",
+          "माइटोकॉन्ड्रिया",
+          "रिक्तिका"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Mitochondria release energy for the cell, so they are called its powerhouses.",
+        "hi": "माइटोकॉन्ड्रिया कोशिका के लिए ऊर्जा मुक्त करते हैं, इसलिए उन्हें कोशिका का पावरहाउस कहते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 2 Cell: The Building Block of Life (ncert.nic.in/textbook/pdf/iesc102.pdf, read 18 Dec 2026): 'Mitochondria are often called the 'powerhouses of the cell''"
+    },
+    {
+      "id": "bio3-05",
+      "q": {
+        "en": "Where are proteins made in a cell?",
+        "hi": "कोशिका में प्रोटीन कहाँ बनते हैं?"
+      },
+      "options": {
+        "en": [
+          "Vacuoles",
+          "Lysosomes",
+          "Ribosomes",
+          "Cell wall"
+        ],
+        "hi": [
+          "रिक्तिकाएँ",
+          "लाइसोसोम",
+          "राइबोसोम",
+          "कोशिका भित्ति"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Ribosomes are the sites of protein synthesis.",
+        "hi": "राइबोसोम प्रोटीन संश्लेषण के स्थान हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 2 Cell: The Building Block of Life (ncert.nic.in/textbook/pdf/iesc102.pdf, read 18 Dec 2026): 'Ribosomes are the sites of protein synthesis.'"
+    },
+    {
+      "id": "bio3-06",
+      "q": {
+        "en": "The plant cell wall is mainly made of:",
+        "hi": "पादप कोशिका की कोशिका भित्ति मुख्य रूप से किससे बनी होती है?"
+      },
+      "options": {
+        "en": [
+          "Cellulose",
+          "Protein",
+          "Fat",
+          "Chitin"
+        ],
+        "hi": [
+          "सेल्युलोज़",
+          "प्रोटीन",
+          "वसा",
+          "काइटिन"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The plant cell wall is mostly cellulose, a carbohydrate made of many glucose units joined together.",
+        "hi": "पादप कोशिका भित्ति अधिकतर सेल्युलोज़ की होती है, जो बहुत सी ग्लूकोज़ इकाइयों से जुड़कर बना कार्बोहाइड्रेट है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 2 Cell: The Building Block of Life (ncert.nic.in/textbook/pdf/iesc102.pdf, read 18 Dec 2026): 'The plant cell wall is primarily made of cellulose'"
+    },
+    {
+      "id": "bio3-07",
+      "q": {
+        "en": "The movement of water through a selectively permeable membrane is called:",
+        "hi": "चयनात्मक पारगम्य झिल्ली से होकर पानी की गति क्या कहलाती है?"
+      },
+      "options": {
+        "en": [
+          "Diffusion",
+          "Photosynthesis",
+          "Transpiration",
+          "Osmosis"
+        ],
+        "hi": [
+          "विसरण",
+          "प्रकाश संश्लेषण",
+          "वाष्पोत्सर्जन",
+          "परासरण"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Osmosis is the movement of water through a selectively permeable membrane. Diffusion is the movement of particles from higher to lower concentration.",
+        "hi": "चयनात्मक पारगम्य झिल्ली से पानी की गति परासरण है। अधिक सांद्रता से कम सांद्रता की ओर कणों की गति विसरण है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 2 Cell: The Building Block of Life (ncert.nic.in/textbook/pdf/iesc102.pdf, read 18 Dec 2026): 'This movement of water through a selectively permeable membrane is called osmosis.'"
+    },
+    {
+      "id": "bio3-08",
+      "q": {
+        "en": "Which organelle acts like the cell's 'post office'?",
+        "hi": "कौन सा कोशिकांग कोशिका के 'डाकघर' की तरह काम करता है?"
+      },
+      "options": {
+        "en": [
+          "Nucleus",
+          "Golgi apparatus",
+          "Mitochondria",
+          "Chloroplast"
+        ],
+        "hi": [
+          "केंद्रक",
+          "गॉल्जी उपकरण",
+          "माइटोकॉन्ड्रिया",
+          "हरितलवक"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Golgi apparatus packs materials and sends them to where they are needed, like a post office.",
+        "hi": "गॉल्जी उपकरण पदार्थों को पैक करके उन्हें ज़रूरत की जगह भेजता है, डाकघर की तरह।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 2 Cell: The Building Block of Life (ncert.nic.in/textbook/pdf/iesc102.pdf, read 18 Dec 2026): 'The Golgi apparatus acts like the cell's post office.'"
+    },
+    {
+      "id": "bio3-09",
+      "q": {
+        "en": "In meiosis, one parent cell divides to form how many daughter cells?",
+        "hi": "अर्धसूत्री विभाजन (मियोसिस) में एक जनक कोशिका से कितनी संतति कोशिकाएँ बनती हैं?"
+      },
+      "options": {
+        "en": [
+          "2",
+          "4",
+          "8",
+          "1"
+        ],
+        "hi": [
+          "2",
+          "4",
+          "8",
+          "1"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "In meiosis the cell divides twice, one after the other, giving four daughter cells. Mitosis gives two identical daughter cells.",
+        "hi": "अर्धसूत्री विभाजन में कोशिका एक के बाद एक दो बार बँटती है और चार संतति कोशिकाएँ बनती हैं। समसूत्री विभाजन में दो एक जैसी संतति कोशिकाएँ बनती हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 2 Cell: The Building Block of Life (ncert.nic.in/textbook/pdf/iesc102.pdf, read 18 Dec 2026): 'the parent cell divides twice, one after the other, to form four daughter cells'"
+    },
+    {
+      "id": "bio3-10",
+      "q": {
+        "en": "Which of these cells lacks a well-defined nucleus?",
+        "hi": "इनमें से किस कोशिका में सुस्पष्ट केंद्रक नहीं होता?"
+      },
+      "options": {
+        "en": [
+          "Nerve cell",
+          "Human cheek cell",
+          "Onion peel cell",
+          "Bacterial cell"
+        ],
+        "hi": [
+          "तंत्रिका कोशिका",
+          "मनुष्य के गाल की कोशिका",
+          "प्याज़ की झिल्ली की कोशिका",
+          "जीवाणु कोशिका"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "A bacterial cell (prokaryote) has no well-defined nucleus and no membrane-bound organelles.",
+        "hi": "जीवाणु कोशिका (प्रोकैरियोट) में सुस्पष्ट केंद्रक और झिल्ली से घिरे कोशिकांग नहीं होते।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 2 Cell: The Building Block of Life (ncert.nic.in/textbook/pdf/iesc102.pdf, read 18 Dec 2026): 'A bacterial cell lacks a well-defined nucleus and membrane-bound organelles'"
+    },
+    {
+      "id": "bio3-11",
+      "q": {
+        "en": "Which tissue at the root and shoot tips makes a plant grow longer?",
+        "hi": "जड़ और तने के सिरों पर कौन सा ऊतक पौधे की लंबाई बढ़ाता है?"
+      },
+      "options": {
+        "en": [
+          "Apical meristem",
+          "Lateral meristem",
+          "Cork",
+          "Phloem"
+        ],
+        "hi": [
+          "शीर्षस्थ विभज्योतक",
+          "पार्श्व विभज्योतक",
+          "कॉर्क",
+          "फ्लोएम"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The apical meristem at root and shoot tips increases length. The lateral meristem increases girth.",
+        "hi": "जड़ और तने के सिरों पर स्थित शीर्षस्थ विभज्योतक लंबाई बढ़ाता है। पार्श्व विभज्योतक मोटाई बढ़ाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 3 Tissues in Action (ncert.nic.in/textbook/pdf/iesc103.pdf, read 18 Dec 2026): 'The apical meristem, located at the root and shoot tips, increases its length.'"
+    },
+    {
+      "id": "bio3-12",
+      "q": {
+        "en": "In which plant tissue are the cell walls made hard and strong by lignin?",
+        "hi": "किस पादप ऊतक में लिग्निन के कारण कोशिका भित्तियाँ कठोर और मज़बूत होती हैं?"
+      },
+      "options": {
+        "en": [
+          "Parenchyma",
+          "Collenchyma",
+          "Sclerenchyma",
+          "Meristem"
+        ],
+        "hi": [
+          "मृदूतक (पैरेन्काइमा)",
+          "स्थूलकोण ऊतक (कॉलेन्काइमा)",
+          "दृढ़ ऊतक (स्क्लेरेन्काइमा)",
+          "विभज्योतक"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Sclerenchyma cells are hard and strong because of lignin. It forms hard coverings such as coconut husk.",
+        "hi": "दृढ़ ऊतक की कोशिकाएँ लिग्निन के कारण कठोर और मज़बूत होती हैं। यह नारियल के रेशेदार छिलके जैसे कठोर आवरण बनाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 3 Tissues in Action (ncert.nic.in/textbook/pdf/iesc103.pdf, read 18 Dec 2026): 'due to deposition of lignin, making them hard and strong'"
+    },
+    {
+      "id": "bio3-13",
+      "q": {
+        "en": "Which part of the phloem carries food from the leaves to other parts of the plant?",
+        "hi": "फ्लोएम का कौन सा भाग पत्तियों से भोजन पौधे के दूसरे भागों तक ले जाता है?"
+      },
+      "options": {
+        "en": [
+          "Root hairs",
+          "Stomata",
+          "Sieve tubes",
+          "Cork cells"
+        ],
+        "hi": [
+          "मूल रोम",
+          "रंध्र",
+          "चालनी नलिकाएँ",
+          "कॉर्क कोशिकाएँ"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Sieve tubes of the phloem carry food from the leaves. Xylem carries water and minerals from the roots.",
+        "hi": "फ्लोएम की चालनी नलिकाएँ पत्तियों से भोजन ले जाती हैं। जाइलम जड़ों से पानी और खनिज ले जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 3 Tissues in Action (ncert.nic.in/textbook/pdf/iesc103.pdf, read 18 Dec 2026): 'Sieve tubes transport food from leaves to other parts of the plant.'"
+    },
+    {
+      "id": "bio3-14",
+      "q": {
+        "en": "What connects one bone to another bone?",
+        "hi": "एक हड्डी को दूसरी हड्डी से क्या जोड़ता है?"
+      },
+      "options": {
+        "en": [
+          "Ligament",
+          "Tendon",
+          "Cartilage",
+          "Nerve"
+        ],
+        "hi": [
+          "स्नायुबंधन (लिगामेंट)",
+          "कंडरा (टेंडन)",
+          "उपास्थि",
+          "तंत्रिका"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Ligaments connect bones to bones. Tendons connect muscles to bones.",
+        "hi": "स्नायुबंधन हड्डियों को हड्डियों से जोड़ते हैं। कंडरा पेशियों को हड्डियों से जोड़ती हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 3 Tissues in Action (ncert.nic.in/textbook/pdf/iesc103.pdf, read 18 Dec 2026): 'Tendons connect muscles to bones, while ligaments connect bones to bones'"
+    },
+    {
+      "id": "bio3-15",
+      "q": {
+        "en": "Cardiac muscles are found only in the:",
+        "hi": "हृदय पेशियाँ केवल कहाँ पाई जाती हैं?"
+      },
+      "options": {
+        "en": [
+          "Stomach",
+          "Lungs",
+          "Arms and legs",
+          "Heart"
+        ],
+        "hi": [
+          "आमाशय",
+          "फेफड़े",
+          "हाथ और पैर",
+          "हृदय"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Cardiac muscle is a special muscle found only in the heart.",
+        "hi": "हृदय पेशी एक विशेष पेशी है जो केवल हृदय में पाई जाती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 3 Tissues in Action (ncert.nic.in/textbook/pdf/iesc103.pdf, read 18 Dec 2026): 'The cardiac muscles (Fig. 3.13) are found only in the heart.'"
+    },
+    {
+      "id": "bio3-16",
+      "q": {
+        "en": "What are the cells of nervous tissue called?",
+        "hi": "तंत्रिका ऊतक की कोशिकाएँ क्या कहलाती हैं?"
+      },
+      "options": {
+        "en": [
+          "Nephrons",
+          "Neurons",
+          "Platelets",
+          "Stomata"
+        ],
+        "hi": [
+          "नेफ्रॉन",
+          "न्यूरॉन",
+          "प्लेटलेट्स",
+          "रंध्र"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Nervous tissue is made of neurons. Nephrons are the filtering units of the kidney.",
+        "hi": "तंत्रिका ऊतक न्यूरॉन से बना होता है। नेफ्रॉन वृक्क की छनन इकाइयाँ हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 3 Tissues in Action (ncert.nic.in/textbook/pdf/iesc103.pdf, read 18 Dec 2026): 'The cells of nervous tissue are called neurons'"
+    },
+    {
+      "id": "bio3-17",
+      "q": {
+        "en": "Which part of the blood helps it clot at the site of an injury?",
+        "hi": "चोट की जगह पर रक्त को जमाने (थक्का बनाने) में रक्त का कौन सा भाग मदद करता है?"
+      },
+      "options": {
+        "en": [
+          "Red blood cells",
+          "Platelets",
+          "Plasma",
+          "White blood cells"
+        ],
+        "hi": [
+          "लाल रक्त कोशिकाएँ",
+          "प्लेटलेट्स",
+          "प्लाज़्मा",
+          "श्वेत रक्त कोशिकाएँ"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Platelets help blood to clot where there is an injury.",
+        "hi": "प्लेटलेट्स चोट की जगह पर रक्त का थक्का बनाने में मदद करते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 3 Tissues in Action (ncert.nic.in/textbook/pdf/iesc103.pdf, read 18 Dec 2026): 'Platelets help in blood clotting at the site of the injury.'"
+    },
+    {
+      "id": "bio3-18",
+      "q": {
+        "en": "Mendel did his experiments on heredity with which plant?",
+        "hi": "मेंडल ने आनुवंशिकता के प्रयोग किस पौधे पर किए?"
+      },
+      "options": {
+        "en": [
+          "Wheat",
+          "Mustard",
+          "Rice",
+          "Garden pea"
+        ],
+        "hi": [
+          "गेहूँ",
+          "सरसों",
+          "धान",
+          "मटर (उद्यान मटर)"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Mendel used contrasting visible characters of garden peas, such as tall and short plants.",
+        "hi": "मेंडल ने उद्यान मटर के विपरीत दिखने वाले लक्षणों का उपयोग किया, जैसे लंबे और बौने पौधे।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 8 Heredity (ncert.nic.in/textbook/pdf/jesc108.pdf, read 18 Dec 2026): 'Mendel used a number of contrasting visible characters of garden peas'"
+    },
+    {
+      "id": "bio3-19",
+      "q": {
+        "en": "Women have which pair of sex chromosomes?",
+        "hi": "महिलाओं में लिंग गुणसूत्रों का कौन सा जोड़ा होता है?"
+      },
+      "options": {
+        "en": [
+          "XX",
+          "XY",
+          "YY",
+          "XO"
+        ],
+        "hi": [
+          "XX",
+          "XY",
+          "YY",
+          "XO"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Women have two X chromosomes (XX). Men have one X and one Y (XY).",
+        "hi": "महिलाओं में दो X गुणसूत्र (XX) होते हैं। पुरुषों में एक X और एक Y (XY) होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 8 Heredity (ncert.nic.in/textbook/pdf/jesc108.pdf, read 18 Dec 2026): 'Women have a perfect pair of sex chromosomes, both called X.'"
+    },
+    {
+      "id": "bio3-20",
+      "q": {
+        "en": "In humans, the sex of a child is decided by what it inherits from:",
+        "hi": "मनुष्यों में बच्चे का लिंग इस बात से तय होता है कि उसे किससे क्या मिलता है?"
+      },
+      "options": {
+        "en": [
+          "The mother",
+          "Both grandmothers",
+          "The father",
+          "The food the mother eats"
+        ],
+        "hi": [
+          "माँ",
+          "दोनों दादी-नानी",
+          "पिता",
+          "माँ का भोजन"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Women have XX and men have XY. So whether a child is a girl or a boy depends on whether it gets an X or a Y from the father.",
+        "hi": "महिलाओं में XX और पुरुषों में XY होता है। इसलिए बच्चा लड़की होगा या लड़का, यह इस पर निर्भर है कि उसे पिता से X मिलता है या Y।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 8 Heredity (ncert.nic.in/textbook/pdf/jesc108.pdf, read 18 Dec 2026): 'sex of the children will be determined by what they inherit from their father'"
+    }
+  ]
+}

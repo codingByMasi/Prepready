@@ -1,0 +1,590 @@
+{
+  "slug": "chemistry-basics-set-3",
+  "subject": "science",
+  "topic": "chemistry",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "General science: chemistry set 3",
+    "hi": "सामान्य विज्ञान: रसायन विज्ञान सेट 3"
+  },
+  "topicName": {
+    "en": "chemistry",
+    "hi": "रसायन विज्ञान"
+  },
+  "intro": {
+    "en": [
+      "These questions follow the NCERT Class 9 Science book: the structure of the atom, the laws of chemical combination, and mixtures and how to separate them. Each answer was checked against the NCERT chapter."
+    ],
+    "hi": [
+      "ये प्रश्न NCERT कक्षा 9 विज्ञान की पुस्तक पर आधारित हैं: परमाणु की संरचना, रासायनिक संयोजन के नियम, तथा मिश्रण और उन्हें अलग करने के तरीके। हर उत्तर NCERT अध्याय से जाँचा गया है।"
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "questions": [
+    {
+      "id": "chem3-01",
+      "q": {
+        "en": "Who discovered the electron?",
+        "hi": "इलेक्ट्रॉन की खोज किसने की?"
+      },
+      "options": {
+        "en": [
+          "J. J. Thomson",
+          "Ernest Rutherford",
+          "James Chadwick",
+          "Niels Bohr"
+        ],
+        "hi": [
+          "जे. जे. टॉमसन",
+          "अर्नेस्ट रदरफ़ोर्ड",
+          "जेम्स चैडविक",
+          "नील्स बोर"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "J. J. Thomson discovered the tiny negatively charged particles called electrons.",
+        "hi": "जे. जे. टॉमसन ने ऋणावेशित सूक्ष्म कणों की खोज की, जिन्हें इलेक्ट्रॉन कहते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 8 Journey Inside the Atom (ncert.nic.in/textbook/pdf/iesc108.pdf, read 18 Dec 2026): 'When J. J. Thomson discovered tiny negatively charged particles called electrons'"
+    },
+    {
+      "id": "chem3-02",
+      "q": {
+        "en": "Who discovered the neutron in 1932?",
+        "hi": "1932 में न्यूट्रॉन की खोज किसने की?"
+      },
+      "options": {
+        "en": [
+          "J. J. Thomson",
+          "Niels Bohr",
+          "James Chadwick",
+          "John Dalton"
+        ],
+        "hi": [
+          "जे. जे. टॉमसन",
+          "नील्स बोर",
+          "जेम्स चैडविक",
+          "जॉन डाल्टन"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "In 1932 James Chadwick, a student of Rutherford, found the neutron: a particle with about the mass of a proton but no charge.",
+        "hi": "1932 में रदरफ़ोर्ड के छात्र जेम्स चैडविक ने न्यूट्रॉन खोजा: लगभग प्रोटॉन जितने द्रव्यमान वाला, पर बिना आवेश का कण।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 8 Journey Inside the Atom (ncert.nic.in/textbook/pdf/iesc108.pdf, read 18 Dec 2026): 'In 1932, this problem was solved by James Chadwick'"
+    },
+    {
+      "id": "chem3-03",
+      "q": {
+        "en": "What electric charge does a neutron carry?",
+        "hi": "न्यूट्रॉन पर कौन सा विद्युत आवेश होता है?"
+      },
+      "options": {
+        "en": [
+          "Positive",
+          "Negative",
+          "No charge",
+          "Double positive"
+        ],
+        "hi": [
+          "धनात्मक",
+          "ऋणात्मक",
+          "कोई आवेश नहीं",
+          "दोगुना धनात्मक"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "A neutron has almost the same mass as a proton but no electric charge.",
+        "hi": "न्यूट्रॉन का द्रव्यमान लगभग प्रोटॉन जितना होता है, पर उस पर कोई विद्युत आवेश नहीं होता।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 8 Journey Inside the Atom (ncert.nic.in/textbook/pdf/iesc108.pdf, read 18 Dec 2026): 'a mass nearly equal to that of a proton but no electrical charge.'"
+    },
+    {
+      "id": "chem3-04",
+      "q": {
+        "en": "Whose model pictured the atom as a sphere of positive charge with electrons spread through it, like plums in a pudding?",
+        "hi": "किसके मॉडल में परमाणु को धनावेश का एक गोला माना गया, जिसमें इलेक्ट्रॉन पुडिंग में बेर की तरह फैले हों?"
+      },
+      "options": {
+        "en": [
+          "Thomson",
+          "Bohr",
+          "Dalton",
+          "Rutherford"
+        ],
+        "hi": [
+          "टॉमसन",
+          "बोर",
+          "डाल्टन",
+          "रदरफ़ोर्ड"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Thomson proposed the 'plum pudding' model: a sphere of positive charge with electrons spread inside it.",
+        "hi": "टॉमसन ने 'प्लम पुडिंग' मॉडल दिया: धनावेश का गोला, जिसके अंदर इलेक्ट्रॉन फैले हों।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 8 Journey Inside the Atom (ncert.nic.in/textbook/pdf/iesc108.pdf, read 18 Dec 2026): 'Thomson proposed the atom to be a sphere of positive charge'"
+    },
+    {
+      "id": "chem3-05",
+      "q": {
+        "en": "In the gold foil experiment done under Rutherford, what happened to most of the alpha particles?",
+        "hi": "रदरफ़ोर्ड के निर्देशन में हुए सोने की पन्नी के प्रयोग में अधिकांश अल्फ़ा कणों का क्या हुआ?"
+      },
+      "options": {
+        "en": [
+          "They bounced straight back",
+          "They turned into electrons",
+          "They were absorbed by the foil",
+          "They passed through without any deflection"
+        ],
+        "hi": [
+          "वे सीधे वापस लौट आए",
+          "वे इलेक्ट्रॉन बन गए",
+          "पन्नी ने उन्हें सोख लिया",
+          "वे बिना मुड़े पन्नी के पार निकल गए"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Most alpha particles passed straight through, which showed that most of the atom is empty space. The positive charge and most of the mass sit in a small, dense nucleus.",
+        "hi": "अधिकांश अल्फ़ा कण सीधे पार निकल गए, जिससे पता चला कि परमाणु का अधिकांश भाग खाली है। धनावेश और अधिकांश द्रव्यमान एक छोटे, सघन नाभिक में होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 8 Journey Inside the Atom (ncert.nic.in/textbook/pdf/iesc108.pdf, read 18 Dec 2026): 'most α-particles passed through the gold foil without any deflection.'"
+    },
+    {
+      "id": "chem3-06",
+      "q": {
+        "en": "Who proposed in 1913 a model in which electrons move in fixed shells around the nucleus?",
+        "hi": "1913 में किसने ऐसा मॉडल दिया जिसमें इलेक्ट्रॉन नाभिक के चारों ओर निश्चित कोशों में घूमते हैं?"
+      },
+      "options": {
+        "en": [
+          "J. J. Thomson",
+          "Niels Bohr",
+          "James Chadwick",
+          "Antoine Lavoisier"
+        ],
+        "hi": [
+          "जे. जे. टॉमसन",
+          "नील्स बोर",
+          "जेम्स चैडविक",
+          "एंटोनी लवोज़िए"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Niels Bohr's model (1913) says electrons move in fixed shells and do not lose energy while in a shell.",
+        "hi": "नील्स बोर के मॉडल (1913) के अनुसार इलेक्ट्रॉन निश्चित कोशों में घूमते हैं और किसी कोश में रहते हुए ऊर्जा नहीं खोते।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 8 Journey Inside the Atom (ncert.nic.in/textbook/pdf/iesc108.pdf, read 18 Dec 2026): 'Niels Bohr proposed a new model of the atom in 1913.'"
+    },
+    {
+      "id": "chem3-07",
+      "q": {
+        "en": "The atomic number of an element is the number of:",
+        "hi": "किसी तत्व की परमाणु संख्या किसकी संख्या होती है?"
+      },
+      "options": {
+        "en": [
+          "Neutrons in the nucleus",
+          "Protons in the nucleus",
+          "Protons and neutrons together",
+          "Shells in the atom"
+        ],
+        "hi": [
+          "नाभिक में न्यूट्रॉन",
+          "नाभिक में प्रोटॉन",
+          "प्रोटॉन और न्यूट्रॉन मिलाकर",
+          "परमाणु में कोश"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Atomic number = number of protons in the nucleus.",
+        "hi": "परमाणु संख्या = नाभिक में प्रोटॉनों की संख्या।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 8 Journey Inside the Atom (ncert.nic.in/textbook/pdf/iesc108.pdf, read 18 Dec 2026): 'The number of protons in the nucleus ... is known as its atomic number.'"
+    },
+    {
+      "id": "chem3-08",
+      "q": {
+        "en": "The mass number of an atom is equal to:",
+        "hi": "किसी परमाणु की द्रव्यमान संख्या किसके बराबर होती है?"
+      },
+      "options": {
+        "en": [
+          "Number of protons only",
+          "Number of electrons only",
+          "Number of neutrons − number of protons",
+          "Number of protons + number of neutrons"
+        ],
+        "hi": [
+          "केवल प्रोटॉनों की संख्या",
+          "केवल इलेक्ट्रॉनों की संख्या",
+          "न्यूट्रॉनों की संख्या − प्रोटॉनों की संख्या",
+          "प्रोटॉनों की संख्या + न्यूट्रॉनों की संख्या"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Mass number (A) is the total number of protons and neutrons in the nucleus.",
+        "hi": "द्रव्यमान संख्या (A) नाभिक में प्रोटॉनों और न्यूट्रॉनों की कुल संख्या है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 8 Journey Inside the Atom (ncert.nic.in/textbook/pdf/iesc108.pdf, read 18 Dec 2026): 'The total number of protons and neutrons ... is called its mass number'"
+    },
+    {
+      "id": "chem3-09",
+      "q": {
+        "en": "Atoms of the same element with the same atomic number but different mass numbers are called:",
+        "hi": "एक ही तत्व के वे परमाणु जिनकी परमाणु संख्या समान पर द्रव्यमान संख्या अलग हो, क्या कहलाते हैं?"
+      },
+      "options": {
+        "en": [
+          "Isotopes",
+          "Isobars",
+          "Ions",
+          "Alloys"
+        ],
+        "hi": [
+          "समस्थानिक",
+          "समभारिक",
+          "आयन",
+          "मिश्रधातु"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "These are isotopes. Isobars are atoms of different elements with the same mass number.",
+        "hi": "ये समस्थानिक हैं। समभारिक अलग-अलग तत्वों के वे परमाणु हैं जिनकी द्रव्यमान संख्या समान होती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 8 Journey Inside the Atom (ncert.nic.in/textbook/pdf/iesc108.pdf, read 18 Dec 2026): 'Isotopes are atoms of same element ... same atomic number but different mass numbers.'"
+    },
+    {
+      "id": "chem3-10",
+      "q": {
+        "en": "Atoms of different elements that have the same mass number but different atomic numbers are called:",
+        "hi": "अलग-अलग तत्वों के वे परमाणु जिनकी द्रव्यमान संख्या समान पर परमाणु संख्या अलग हो, क्या कहलाते हैं?"
+      },
+      "options": {
+        "en": [
+          "Isotopes",
+          "Molecules",
+          "Isobars",
+          "Mixtures"
+        ],
+        "hi": [
+          "समस्थानिक",
+          "अणु",
+          "समभारिक",
+          "मिश्रण"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Same mass number, different atomic numbers (different elements): isobars.",
+        "hi": "समान द्रव्यमान संख्या, अलग परमाणु संख्या (अलग तत्व): समभारिक।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 8 Journey Inside the Atom (ncert.nic.in/textbook/pdf/iesc108.pdf, read 18 Dec 2026): 'same mass number, but different atomic numbers, they are called isobars.'"
+    },
+    {
+      "id": "chem3-11",
+      "q": {
+        "en": "Protium, deuterium and tritium are isotopes of which element?",
+        "hi": "प्रोटियम, ड्यूटेरियम और ट्राइटियम किस तत्व के समस्थानिक हैं?"
+      },
+      "options": {
+        "en": [
+          "Helium",
+          "Carbon",
+          "Hydrogen",
+          "Oxygen"
+        ],
+        "hi": [
+          "हीलियम",
+          "कार्बन",
+          "हाइड्रोजन",
+          "ऑक्सीजन"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Natural hydrogen is a mixture of three isotopes: protium (most of it), deuterium and tritium (in traces).",
+        "hi": "प्राकृतिक हाइड्रोजन तीन समस्थानिकों का मिश्रण है: प्रोटियम (अधिकांश), ड्यूटेरियम और ट्राइटियम (बहुत थोड़ा)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 8 Journey Inside the Atom (ncert.nic.in/textbook/pdf/iesc108.pdf, read 18 Dec 2026): 'Naturally occurring hydrogen is a mixture of three different isotopes'"
+    },
+    {
+      "id": "chem3-12",
+      "q": {
+        "en": "Which isotope is used to find the age of ancient fossils and artefacts?",
+        "hi": "प्राचीन जीवाश्मों और कलाकृतियों की आयु जानने के लिए किस समस्थानिक का उपयोग होता है?"
+      },
+      "options": {
+        "en": [
+          "Carbon-14",
+          "Iodine-131",
+          "Cobalt-60",
+          "Uranium-235"
+        ],
+        "hi": [
+          "कार्बन-14",
+          "आयोडीन-131",
+          "कोबाल्ट-60",
+          "यूरेनियम-235"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Carbon-14 is used in archaeology and geology to find the age of fossils and artefacts.",
+        "hi": "पुरातत्व और भूविज्ञान में जीवाश्मों और कलाकृतियों की आयु जानने के लिए कार्बन-14 का उपयोग होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 8 Journey Inside the Atom (ncert.nic.in/textbook/pdf/iesc108.pdf, read 18 Dec 2026): 'is used in archaeology and geology to determine the age of ancient fossils'"
+    },
+    {
+      "id": "chem3-13",
+      "q": {
+        "en": "Cobalt-60, a radioactive isotope, is used for:",
+        "hi": "रेडियोधर्मी समस्थानिक कोबाल्ट-60 का उपयोग किसके लिए होता है?"
+      },
+      "options": {
+        "en": [
+          "Finding the age of fossils",
+          "Purifying drinking water",
+          "Making steel rust-free",
+          "Radiation treatment of cancer"
+        ],
+        "hi": [
+          "जीवाश्मों की आयु जानने के लिए",
+          "पीने का पानी साफ़ करने के लिए",
+          "स्टील को जंगरोधी बनाने के लिए",
+          "कैंसर के विकिरण उपचार के लिए"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Cobalt-60 is used in radiation treatment for cancer. Iodine-131 is used to treat goitre and thyroid cancer.",
+        "hi": "कोबाल्ट-60 का उपयोग कैंसर के विकिरण उपचार में होता है। आयोडीन-131 का उपयोग घेंघा और थायरॉइड कैंसर के उपचार में होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 8 Journey Inside the Atom (ncert.nic.in/textbook/pdf/iesc108.pdf, read 18 Dec 2026): 'a radioactive isotope of cobalt, is used in radiation treatment for cancer.'"
+    },
+    {
+      "id": "chem3-14",
+      "q": {
+        "en": "Using the formula 2n², at most how many electrons can the second shell (L shell) hold?",
+        "hi": "सूत्र 2n² के अनुसार दूसरा कोश (L कोश) अधिकतम कितने इलेक्ट्रॉन रख सकता है?"
+      },
+      "options": {
+        "en": [
+          "2",
+          "8",
+          "4",
+          "18"
+        ],
+        "hi": [
+          "2",
+          "8",
+          "4",
+          "18"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "For the second shell n = 2, so 2 × 2² = 8 electrons.",
+        "hi": "दूसरे कोश के लिए n = 2, इसलिए 2 × 2² = 8 इलेक्ट्रॉन।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 8 Journey Inside the Atom (ncert.nic.in/textbook/pdf/iesc108.pdf, read 18 Dec 2026): 'maximum number of electrons present in a shell is given by the formula 2n²'"
+    },
+    {
+      "id": "chem3-15",
+      "q": {
+        "en": "Who proposed the Law of Conservation of Mass in 1789?",
+        "hi": "1789 में द्रव्यमान संरक्षण का नियम किसने दिया?"
+      },
+      "options": {
+        "en": [
+          "Joseph Proust",
+          "Antoine Lavoisier",
+          "John Dalton",
+          "Ernest Rutherford"
+        ],
+        "hi": [
+          "जोसेफ़ प्राउस्ट",
+          "एंटोनी लवोज़िए",
+          "जॉन डाल्टन",
+          "अर्नेस्ट रदरफ़ोर्ड"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Lavoisier's law says matter can neither be created nor destroyed in a chemical reaction.",
+        "hi": "लवोज़िए के नियम के अनुसार रासायनिक अभिक्रिया में द्रव्य न तो बनाया जा सकता है, न नष्ट किया जा सकता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 9 Atomic Foundations of Matter (ncert.nic.in/textbook/pdf/iesc109.pdf, read 18 Dec 2026): 'Law of Conservation of Mass, proposed by Antoine Lavoisier in 1789.'"
+    },
+    {
+      "id": "chem3-16",
+      "q": {
+        "en": "The Law of Constant (Definite) Proportions is also called whose law?",
+        "hi": "स्थिर (निश्चित) अनुपात का नियम किसके नियम के नाम से भी जाना जाता है?"
+      },
+      "options": {
+        "en": [
+          "Ohm's Law",
+          "Newton's Law",
+          "Dalton's Law",
+          "Proust's Law"
+        ],
+        "hi": [
+          "ओम का नियम",
+          "न्यूटन का नियम",
+          "डाल्टन का नियम",
+          "प्राउस्ट का नियम"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "This law says the elements in a compound are always in fixed proportions, whatever its source. It is also called Proust's Law.",
+        "hi": "यह नियम कहता है कि किसी यौगिक में तत्व हमेशा निश्चित अनुपात में होते हैं, उसका स्रोत चाहे जो हो। इसे प्राउस्ट का नियम भी कहते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 9 Atomic Foundations of Matter (ncert.nic.in/textbook/pdf/iesc109.pdf, read 18 Dec 2026): 'the Law of Definite Proportions, or sometimes as Proust’s Law.'"
+    },
+    {
+      "id": "chem3-17",
+      "q": {
+        "en": "Bronze is a mixture (alloy) of about 80% copper and 20% of which metal?",
+        "hi": "कांसा लगभग 80% तांबे और 20% किस धातु का मिश्रण (मिश्रधातु) है?"
+      },
+      "options": {
+        "en": [
+          "Tin",
+          "Zinc",
+          "Iron",
+          "Aluminium"
+        ],
+        "hi": [
+          "टिन",
+          "जस्ता",
+          "लोहा",
+          "एल्युमिनियम"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Bronze is about 80% copper and 20% tin. Brass is copper with zinc.",
+        "hi": "कांसा लगभग 80% तांबा और 20% टिन है। पीतल तांबे और जस्ते से बनता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 5 Exploring Mixtures and their Separation (ncert.nic.in/textbook/pdf/iesc105.pdf, read 18 Dec 2026): 'bronze — a mixture of approximately 80% copper and 20% tin'"
+    },
+    {
+      "id": "chem3-18",
+      "q": {
+        "en": "The scattering of light by particles in a colloid is called the:",
+        "hi": "कोलॉइड में कणों द्वारा प्रकाश का प्रकीर्णन क्या कहलाता है?"
+      },
+      "options": {
+        "en": [
+          "Raman effect",
+          "Doppler effect",
+          "Tyndall effect",
+          "Greenhouse effect"
+        ],
+        "hi": [
+          "रमन प्रभाव",
+          "डॉप्लर प्रभाव",
+          "टिंडल प्रभाव",
+          "ग्रीनहाउस प्रभाव"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "When light passes through a colloid, its particles scatter the light and the beam becomes visible. This is the Tyndall effect.",
+        "hi": "जब प्रकाश कोलॉइड से गुज़रता है, तो उसके कण प्रकाश को बिखेर देते हैं और किरण-पुंज दिखने लगता है। यह टिंडल प्रभाव है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 5 Exploring Mixtures and their Separation (ncert.nic.in/textbook/pdf/iesc105.pdf, read 18 Dec 2026): 'The scattering of light by particles is known as the Tyndall effect.'"
+    },
+    {
+      "id": "chem3-19",
+      "q": {
+        "en": "A separating funnel is used to separate:",
+        "hi": "पृथक्कारी कीप (सेपरेटिंग फ़नल) का उपयोग किसे अलग करने के लिए होता है?"
+      },
+      "options": {
+        "en": [
+          "Colours in ink",
+          "Salt from salt water",
+          "Two liquids that do not mix, such as oil and water",
+          "Sand from iron filings"
+        ],
+        "hi": [
+          "स्याही के रंग",
+          "नमक के घोल से नमक",
+          "दो न मिलने वाले द्रव, जैसे तेल और पानी",
+          "लोहे के बुरादे से रेत"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Oil and water form separate layers, and the funnel lets the lower layer run out first. Colours in ink are separated by chromatography.",
+        "hi": "तेल और पानी अलग-अलग परतें बनाते हैं, और कीप से नीचे वाली परत पहले निकाल दी जाती है। स्याही के रंग क्रोमैटोग्राफ़ी से अलग होते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 5 Exploring Mixtures and their Separation (ncert.nic.in/textbook/pdf/iesc105.pdf, read 18 Dec 2026): 'A separating funnel is used to separate two immiscible liquids'"
+    },
+    {
+      "id": "chem3-20",
+      "q": {
+        "en": "When camphor changes directly from solid to vapour without becoming a liquid, the process is called:",
+        "hi": "जब कपूर द्रव बने बिना सीधे ठोस से वाष्प में बदलता है, तो इस प्रक्रिया को क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Sublimation",
+          "Condensation",
+          "Crystallisation",
+          "Evaporation"
+        ],
+        "hi": [
+          "ऊर्ध्वपातन",
+          "संघनन",
+          "क्रिस्टलीकरण",
+          "वाष्पन"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Going straight from solid to vapour is sublimation. Camphor and naphthalene sublime.",
+        "hi": "ठोस से सीधे वाष्प बनना ऊर्ध्वपातन है। कपूर और नेफ़्थलीन का ऊर्ध्वपातन होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 5 Exploring Mixtures and their Separation (ncert.nic.in/textbook/pdf/iesc105.pdf, read 18 Dec 2026): 'changes directly from the solid state to the vapour state'"
+    }
+  ]
+}

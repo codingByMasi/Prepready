@@ -1,0 +1,590 @@
+{
+  "slug": "indian-polity-set-3",
+  "subject": "awareness",
+  "topic": "polity",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "General awareness: Indian polity set 3",
+    "hi": "सामान्य जागरूकता: भारतीय राजव्यवस्था सेट 3"
+  },
+  "topicName": {
+    "en": "Indian polity",
+    "hi": "भारतीय राजव्यवस्था"
+  },
+  "intro": {
+    "en": [
+      "These questions cover more Articles of the Constitution (rights, Directive Principles, the President, Vice-President and Parliament), local government and amendments. Each answer was checked against the official text of the Constitution on legislative.gov.in or the NCERT Class 11 book Indian Constitution at Work."
+    ],
+    "hi": [
+      "ये प्रश्न संविधान के और अनुच्छेदों (अधिकार, नीति निदेशक तत्व, राष्ट्रपति, उपराष्ट्रपति और संसद), स्थानीय शासन और संशोधनों पर हैं। हर उत्तर legislative.gov.in पर संविधान के आधिकारिक पाठ या NCERT कक्षा 11 की पुस्तक भारत का संविधान: सिद्धांत और व्यवहार से जाँचा गया है।"
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "questions": [
+    {
+      "id": "pol3-01",
+      "q": {
+        "en": "According to Article 1 of the Constitution, 'India, that is Bharat, shall be a ...':",
+        "hi": "संविधान के अनुच्छेद 1 के अनुसार, 'भारत, अर्थात् इंडिया, ... होगा':"
+      },
+      "options": {
+        "en": [
+          "Federation of Provinces",
+          "Union of States",
+          "Confederation of States",
+          "Republic of Regions"
+        ],
+        "hi": [
+          "प्रांतों का संघ (फ़ेडरेशन)",
+          "राज्यों का संघ (यूनियन)",
+          "राज्यों का परिसंघ",
+          "क्षेत्रों का गणराज्य"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Article 1(1) says: India, that is Bharat, shall be a Union of States.",
+        "hi": "अनुच्छेद 1(1) कहता है: भारत, अर्थात् इंडिया, राज्यों का संघ होगा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Constitution of India as on 1 May 2026, art. 1 (legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf, read 18 Dec 2026): 'India, that is Bharat, shall be a Union of States.'"
+    },
+    {
+      "id": "pol3-02",
+      "q": {
+        "en": "Which Article of the Constitution says the State shall not deny to any person equality before the law?",
+        "hi": "संविधान का कौन सा अनुच्छेद कहता है कि राज्य किसी व्यक्ति को विधि के समक्ष समता से वंचित नहीं करेगा?"
+      },
+      "options": {
+        "en": [
+          "Article 17",
+          "Article 14",
+          "Article 21",
+          "Article 32"
+        ],
+        "hi": [
+          "अनुच्छेद 17",
+          "अनुच्छेद 14",
+          "अनुच्छेद 21",
+          "अनुच्छेद 32"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Article 14 gives equality before the law and equal protection of the laws.",
+        "hi": "अनुच्छेद 14 विधि के समक्ष समता और विधियों का समान संरक्षण देता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Constitution of India as on 1 May 2026, art. 14 (legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf, read 18 Dec 2026): 'The State shall not deny to any person equality before the law'"
+    },
+    {
+      "id": "pol3-03",
+      "q": {
+        "en": "Article 19(1)(a) gives all citizens the right to:",
+        "hi": "अनुच्छेद 19(1)(क) सभी नागरिकों को किसका अधिकार देता है?"
+      },
+      "options": {
+        "en": [
+          "Vote at 18 years",
+          "Free legal aid",
+          "Education up to 14 years",
+          "Freedom of speech and expression"
+        ],
+        "hi": [
+          "18 वर्ष पर मतदान",
+          "निःशुल्क विधिक सहायता",
+          "14 वर्ष तक शिक्षा",
+          "वाक्-स्वातंत्र्य और अभिव्यक्ति-स्वातंत्र्य"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Article 19(1)(a) is the right to freedom of speech and expression.",
+        "hi": "अनुच्छेद 19(1)(क) वाक्-स्वातंत्र्य और अभिव्यक्ति-स्वातंत्र्य का अधिकार है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Constitution of India as on 1 May 2026, art. 19 (legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf, read 18 Dec 2026): 'All citizens shall have the right— (a) to freedom of speech and expression;'"
+    },
+    {
+      "id": "pol3-04",
+      "q": {
+        "en": "Which Article asks the State to organise village panchayats?",
+        "hi": "कौन सा अनुच्छेद राज्य से ग्राम पंचायतों का गठन करने को कहता है?"
+      },
+      "options": {
+        "en": [
+          "Article 40",
+          "Article 44",
+          "Article 48A",
+          "Article 51A"
+        ],
+        "hi": [
+          "अनुच्छेद 40",
+          "अनुच्छेद 44",
+          "अनुच्छेद 48क",
+          "अनुच्छेद 51क"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Article 40, a Directive Principle, asks the State to organise village panchayats and give them powers.",
+        "hi": "अनुच्छेद 40, एक नीति निदेशक तत्व, राज्य से ग्राम पंचायतों का गठन करने और उन्हें शक्तियाँ देने को कहता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Constitution of India as on 1 May 2026, art. 40 (legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf, read 18 Dec 2026): 'The State shall take steps to organise village panchayats'"
+    },
+    {
+      "id": "pol3-05",
+      "q": {
+        "en": "Which Article says the State shall try to secure a uniform civil code for citizens?",
+        "hi": "कौन सा अनुच्छेद कहता है कि राज्य नागरिकों के लिए समान नागरिक संहिता का प्रयास करेगा?"
+      },
+      "options": {
+        "en": [
+          "Article 40",
+          "Article 50",
+          "Article 44",
+          "Article 39A"
+        ],
+        "hi": [
+          "अनुच्छेद 40",
+          "अनुच्छेद 50",
+          "अनुच्छेद 44",
+          "अनुच्छेद 39क"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Article 44 (Directive Principles) speaks of a uniform civil code throughout the territory of India.",
+        "hi": "अनुच्छेद 44 (नीति निदेशक तत्व) पूरे भारत में समान नागरिक संहिता की बात करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Constitution of India as on 1 May 2026, art. 44 (legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf, read 18 Dec 2026): 'endeavour to secure for the citizens a uniform civil code'"
+    },
+    {
+      "id": "pol3-06",
+      "q": {
+        "en": "Which Article asks the State to protect and improve the environment and safeguard forests and wildlife?",
+        "hi": "कौन सा अनुच्छेद राज्य से पर्यावरण की रक्षा और सुधार तथा वनों और वन्यजीवों की रक्षा करने को कहता है?"
+      },
+      "options": {
+        "en": [
+          "Article 21A",
+          "Article 44",
+          "Article 48A",
+          "Article 50"
+        ],
+        "hi": [
+          "अनुच्छेद 21क",
+          "अनुच्छेद 44",
+          "अनुच्छेद 48क",
+          "अनुच्छेद 50"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Article 48A is about protecting the environment, forests and wildlife.",
+        "hi": "अनुच्छेद 48क पर्यावरण, वनों और वन्यजीवों की रक्षा के बारे में है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Constitution of India as on 1 May 2026, art. 48A (legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf, read 18 Dec 2026): 'protect and improve the environment and to safeguard the forests and wild life'"
+    },
+    {
+      "id": "pol3-07",
+      "q": {
+        "en": "Which Article asks the State to separate the judiciary from the executive?",
+        "hi": "कौन सा अनुच्छेद राज्य से न्यायपालिका को कार्यपालिका से अलग करने को कहता है?"
+      },
+      "options": {
+        "en": [
+          "Article 50",
+          "Article 32",
+          "Article 124",
+          "Article 40"
+        ],
+        "hi": [
+          "अनुच्छेद 50",
+          "अनुच्छेद 32",
+          "अनुच्छेद 124",
+          "अनुच्छेद 40"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Article 50 asks the State to separate the judiciary from the executive in the public services.",
+        "hi": "अनुच्छेद 50 राज्य से लोक सेवाओं में न्यायपालिका को कार्यपालिका से अलग करने को कहता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Constitution of India as on 1 May 2026, art. 50 (legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf, read 18 Dec 2026): 'The State shall take steps to separate the judiciary from the executive'"
+    },
+    {
+      "id": "pol3-08",
+      "q": {
+        "en": "Who elects the Vice-President of India?",
+        "hi": "भारत के उपराष्ट्रपति का चुनाव कौन करता है?"
+      },
+      "options": {
+        "en": [
+          "The people directly",
+          "Elected members of Parliament and State Assemblies",
+          "Members of the Lok Sabha only",
+          "Members of both Houses of Parliament"
+        ],
+        "hi": [
+          "जनता सीधे",
+          "संसद और राज्य विधानसभाओं के निर्वाचित सदस्य",
+          "केवल लोकसभा के सदस्य",
+          "संसद के दोनों सदनों के सदस्य"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Under Article 66, an electoral college of the members of both Houses of Parliament elects the Vice-President, by secret ballot. State MLAs take part in electing the President, not the Vice-President.",
+        "hi": "अनुच्छेद 66 के अनुसार संसद के दोनों सदनों के सदस्यों का निर्वाचक मंडल गुप्त मतदान से उपराष्ट्रपति चुनता है। राज्य विधायक राष्ट्रपति के चुनाव में भाग लेते हैं, उपराष्ट्रपति के नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Constitution of India as on 1 May 2026, art. 66 (legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf, read 18 Dec 2026): 'an electoral college consisting of the members of both Houses of Parliament'"
+    },
+    {
+      "id": "pol3-09",
+      "q": {
+        "en": "Under Article 72, who has the power to grant pardons and to suspend, remit or commute sentences?",
+        "hi": "अनुच्छेद 72 के अंतर्गत क्षमा देने और दंड को निलंबित करने, घटाने या बदलने की शक्ति किसके पास है?"
+      },
+      "options": {
+        "en": [
+          "The Prime Minister",
+          "The President",
+          "The Chief Justice of India",
+          "The Speaker of the Lok Sabha"
+        ],
+        "hi": [
+          "प्रधानमंत्री",
+          "राष्ट्रपति",
+          "भारत के मुख्य न्यायाधीश",
+          "लोकसभा अध्यक्ष"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Article 72 gives the President the power to grant pardons, reprieves, respites or remissions of punishment.",
+        "hi": "अनुच्छेद 72 राष्ट्रपति को क्षमा, प्रविलंबन, विराम या दंड में छूट देने की शक्ति देता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Constitution of India as on 1 May 2026, art. 72 (legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf, read 18 Dec 2026): 'The President shall have the power to grant pardons'"
+    },
+    {
+      "id": "pol3-10",
+      "q": {
+        "en": "Under Article 74, the Council of Ministers that aids and advises the President is headed by:",
+        "hi": "अनुच्छेद 74 के अनुसार राष्ट्रपति को सहायता और सलाह देने वाली मंत्रिपरिषद का प्रमुख कौन होता है?"
+      },
+      "options": {
+        "en": [
+          "The Vice-President",
+          "The Prime Minister",
+          "The Speaker",
+          "The Chief Justice"
+        ],
+        "hi": [
+          "उपराष्ट्रपति",
+          "प्रधानमंत्री",
+          "लोकसभा अध्यक्ष",
+          "मुख्य न्यायाधीश"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Article 74: there shall be a Council of Ministers with the Prime Minister at the head to aid and advise the President.",
+        "hi": "अनुच्छेद 74: राष्ट्रपति को सहायता और सलाह देने के लिए एक मंत्रिपरिषद होगी जिसका प्रधान प्रधानमंत्री होगा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Constitution of India as on 1 May 2026, art. 74 (legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf, read 18 Dec 2026): 'Council of Ministers with the Prime Minister at the head to aid and advise'"
+    },
+    {
+      "id": "pol3-11",
+      "q": {
+        "en": "To be appointed Attorney-General for India, a person must be qualified to be appointed as a:",
+        "hi": "भारत का महान्यायवादी (अटॉर्नी जनरल) नियुक्त होने के लिए व्यक्ति में किस पद के लिए योग्यता होनी चाहिए?"
+      },
+      "options": {
+        "en": [
+          "Member of Parliament",
+          "Chief Election Commissioner",
+          "Judge of a District Court",
+          "Judge of the Supreme Court"
+        ],
+        "hi": [
+          "संसद सदस्य",
+          "मुख्य निर्वाचन आयुक्त",
+          "ज़िला न्यायालय का न्यायाधीश",
+          "सर्वोच्च न्यायालय का न्यायाधीश"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Under Article 76 the President appoints a person qualified to be a Judge of the Supreme Court as Attorney-General for India.",
+        "hi": "अनुच्छेद 76 के अनुसार राष्ट्रपति सर्वोच्च न्यायालय का न्यायाधीश बनने की योग्यता वाले व्यक्ति को भारत का महान्यायवादी नियुक्त करते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Constitution of India as on 1 May 2026, art. 76 (legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf, read 18 Dec 2026): 'qualified to be appointed a Judge of the Supreme Court to be Attorney-General'"
+    },
+    {
+      "id": "pol3-12",
+      "q": {
+        "en": "Under Article 79, the Parliament of India consists of:",
+        "hi": "अनुच्छेद 79 के अनुसार भारत की संसद किससे मिलकर बनती है?"
+      },
+      "options": {
+        "en": [
+          "The President, the Rajya Sabha and the Lok Sabha",
+          "The Lok Sabha and the Rajya Sabha only",
+          "The Prime Minister and the Lok Sabha",
+          "The President and the Lok Sabha only"
+        ],
+        "hi": [
+          "राष्ट्रपति, राज्यसभा और लोकसभा",
+          "केवल लोकसभा और राज्यसभा",
+          "प्रधानमंत्री और लोकसभा",
+          "केवल राष्ट्रपति और लोकसभा"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Parliament is the President and two Houses: the Council of States (Rajya Sabha) and the House of the People (Lok Sabha).",
+        "hi": "संसद राष्ट्रपति और दो सदनों से बनती है: राज्य सभा और लोक सभा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Constitution of India as on 1 May 2026, art. 79 (legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf, read 18 Dec 2026): 'shall consist of the President and two Houses'"
+    },
+    {
+      "id": "pol3-13",
+      "q": {
+        "en": "In which year were the 73rd and 74th constitutional amendments on local government passed by Parliament?",
+        "hi": "स्थानीय शासन से जुड़े 73वें और 74वें संविधान संशोधन संसद ने किस वर्ष पारित किए?"
+      },
+      "options": {
+        "en": [
+          "1985",
+          "1989",
+          "1992",
+          "1996"
+        ],
+        "hi": [
+          "1985",
+          "1989",
+          "1992",
+          "1996"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The 73rd (rural) and 74th (urban) amendments were passed in 1992 and came into force in 1993.",
+        "hi": "73वाँ (ग्रामीण) और 74वाँ (शहरी) संशोधन 1992 में पारित हुए और 1993 में लागू हुए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Indian Constitution at Work, ch. 8 Local Governments (ncert.nic.in/textbook/pdf/keps208.pdf, read 18 Dec 2026): 'in 1992, the 73rd and 74th constitutional amendments were passed by the Parliament.'"
+    },
+    {
+      "id": "pol3-14",
+      "q": {
+        "en": "What share of the positions in all panchayat institutions are reserved for women?",
+        "hi": "सभी पंचायत संस्थाओं में कितने पद महिलाओं के लिए आरक्षित हैं?"
+      },
+      "options": {
+        "en": [
+          "One-fourth",
+          "One-half",
+          "One-third",
+          "Two-thirds"
+        ],
+        "hi": [
+          "एक-चौथाई",
+          "आधे",
+          "एक-तिहाई",
+          "दो-तिहाई"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Under the 73rd amendment, one-third of the positions in all panchayat bodies are reserved for women.",
+        "hi": "73वें संशोधन के अनुसार सभी पंचायत निकायों में एक-तिहाई पद महिलाओं के लिए आरक्षित हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Indian Constitution at Work, ch. 8 Local Governments (ncert.nic.in/textbook/pdf/keps208.pdf, read 18 Dec 2026): 'One third of the positions in all panchayat institutions are reserved for women.'"
+    },
+    {
+      "id": "pol3-15",
+      "q": {
+        "en": "What is the term of each Panchayat body?",
+        "hi": "प्रत्येक पंचायत निकाय का कार्यकाल कितना होता है?"
+      },
+      "options": {
+        "en": [
+          "Five years",
+          "Four years",
+          "Three years",
+          "Six years"
+        ],
+        "hi": [
+          "पाँच वर्ष",
+          "चार वर्ष",
+          "तीन वर्ष",
+          "छह वर्ष"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Each Panchayat body has a term of five years.",
+        "hi": "हर पंचायत निकाय का कार्यकाल पाँच वर्ष है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Indian Constitution at Work, ch. 8 Local Governments (ncert.nic.in/textbook/pdf/keps208.pdf, read 18 Dec 2026): 'The term of each Panchayat body is five years.'"
+    },
+    {
+      "id": "pol3-16",
+      "q": {
+        "en": "Who are the members of the Gram Sabha?",
+        "hi": "ग्राम सभा के सदस्य कौन होते हैं?"
+      },
+      "options": {
+        "en": [
+          "Only the elected panch members",
+          "Officers appointed by the State",
+          "Only the heads of families",
+          "All adult members registered as voters in the Panchayat area"
+        ],
+        "hi": [
+          "केवल चुने गए पंच",
+          "राज्य द्वारा नियुक्त अधिकारी",
+          "केवल परिवारों के मुखिया",
+          "पंचायत क्षेत्र में मतदाता के रूप में दर्ज सभी वयस्क सदस्य"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The 73rd amendment made the Gram Sabha compulsory. It has all adult members registered as voters in the Panchayat area.",
+        "hi": "73वें संशोधन ने ग्राम सभा को अनिवार्य बनाया। इसमें पंचायत क्षेत्र में मतदाता के रूप में दर्ज सभी वयस्क सदस्य होते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Indian Constitution at Work, ch. 8 Local Governments (ncert.nic.in/textbook/pdf/keps208.pdf, read 18 Dec 2026): 'all the adult members registered as voters in the Panchayat area.'"
+    },
+    {
+      "id": "pol3-17",
+      "q": {
+        "en": "In which year did the Supreme Court give the Kesavananda Bharati ruling on the 'basic structure' of the Constitution?",
+        "hi": "सर्वोच्च न्यायालय ने संविधान के 'मूल ढाँचे' पर केशवानंद भारती निर्णय किस वर्ष दिया?"
+      },
+      "options": {
+        "en": [
+          "1967",
+          "1973",
+          "1976",
+          "1980"
+        ],
+        "hi": [
+          "1967",
+          "1973",
+          "1976",
+          "1980"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "In the Kesavananda ruling of 1973, the Court held that no amendment can violate the basic structure of the Constitution.",
+        "hi": "1973 के केशवानंद निर्णय में न्यायालय ने कहा कि कोई भी संशोधन संविधान के मूल ढाँचे का उल्लंघन नहीं कर सकता।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Indian Constitution at Work, ch. 9 Constitution as a Living Document (ncert.nic.in/textbook/pdf/keps209.pdf, read 18 Dec 2026): 'The Supreme Court gave the Kesavananda ruling in 1973.'"
+    },
+    {
+      "id": "pol3-18",
+      "q": {
+        "en": "Which constitutional amendment added the Fundamental Duties to the Constitution?",
+        "hi": "किस संविधान संशोधन ने मौलिक कर्तव्यों को संविधान में जोड़ा?"
+      },
+      "options": {
+        "en": [
+          "44th amendment",
+          "42nd amendment",
+          "52nd amendment",
+          "61st amendment"
+        ],
+        "hi": [
+          "44वाँ संशोधन",
+          "42वाँ संशोधन",
+          "52वाँ संशोधन",
+          "61वाँ संशोधन"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The 42nd amendment (1976) included the Fundamental Duties. It also changed the Preamble and many Articles.",
+        "hi": "42वें संशोधन (1976) ने मौलिक कर्तव्य जोड़े। इसने प्रस्तावना और कई अनुच्छेदों में भी बदलाव किए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Indian Constitution at Work, ch. 9 Constitution as a Living Document (ncert.nic.in/textbook/pdf/keps209.pdf, read 18 Dec 2026): 'They were included in the Constitution by this amendment act.'"
+    },
+    {
+      "id": "pol3-19",
+      "q": {
+        "en": "Which amendment brought the minimum voting age down from 21 to 18 years?",
+        "hi": "किस संशोधन ने न्यूनतम मतदान आयु 21 से घटाकर 18 वर्ष की?"
+      },
+      "options": {
+        "en": [
+          "42nd amendment",
+          "52nd amendment",
+          "73rd amendment",
+          "61st amendment"
+        ],
+        "hi": [
+          "42वाँ संशोधन",
+          "52वाँ संशोधन",
+          "73वाँ संशोधन",
+          "61वाँ संशोधन"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The 61st amendment lowered the minimum voting age from 21 to 18 years.",
+        "hi": "61वें संशोधन ने न्यूनतम मतदान आयु 21 से घटाकर 18 वर्ष की।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Indian Constitution at Work, ch. 9 Constitution as a Living Document (ncert.nic.in/textbook/pdf/keps209.pdf, read 18 Dec 2026): 'the 61st amendment bringing down the minimum age for voting from 21 to 18'"
+    },
+    {
+      "id": "pol3-20",
+      "q": {
+        "en": "For some amendments, besides Parliament, the legislatures of how many States must pass the amendment bill?",
+        "hi": "कुछ संशोधनों के लिए संसद के अलावा कितने राज्यों के विधानमंडलों को संशोधन विधेयक पारित करना होता है?"
+      },
+      "options": {
+        "en": [
+          "Half of the States",
+          "One-third of the States",
+          "Two-thirds of the States",
+          "All the States"
+        ],
+        "hi": [
+          "आधे राज्य",
+          "एक-तिहाई राज्य",
+          "दो-तिहाई राज्य",
+          "सभी राज्य"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "For some provisions, after Parliament passes the bill by special majority, the legislatures of half the States must also pass it.",
+        "hi": "कुछ प्रावधानों के लिए संसद द्वारा विशेष बहुमत से पारित होने के बाद आधे राज्यों के विधानमंडलों को भी इसे पारित करना होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Indian Constitution at Work, ch. 9 Constitution as a Living Document (ncert.nic.in/textbook/pdf/keps209.pdf, read 18 Dec 2026): 'legislatures of half the States have to pass the amendment bill'"
+    }
+  ]
+}
