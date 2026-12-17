@@ -1,0 +1,591 @@
+{
+  "slug": "hindi-vilom-set-3",
+  "subject": "hindi",
+  "topic": "vilom",
+  "level": "easy",
+  "exams": [
+    "ssc-gd",
+    "up-police-constable"
+  ],
+  "title": {
+    "en": "Hindi language: antonyms (विलोम) set 3",
+    "hi": "हिंदी भाषा: विलोम शब्द सेट 3"
+  },
+  "topicName": {
+    "en": "Hindi antonyms",
+    "hi": "विलोम शब्द"
+  },
+  "intro": {
+    "en": [
+      "Twenty more antonym pairs. Many opposites only add a short start to the word, as in उचित and अनुचित, गुण and अवगुण, आशा and निराशा, ईमानदार and बेईमान. Three of the four options are often synonyms, so pick the one with the opposite meaning.",
+      "Every pair here comes from the Hindi course material of the government's Rajbhasha teaching scheme."
+    ],
+    "hi": [
+      "बीस और विलोम जोड़े। कई विलोम शब्द के आगे छोटा अंश जोड़कर बनते हैं, जैसे उचित और अनुचित, गुण और अवगुण, आशा और निराशा, ईमानदार और बेईमान। चार में से तीन विकल्प अक्सर समानार्थी होते हैं, इसलिए उल्टे अर्थ वाला चुनें।",
+      "यहाँ हर जोड़ा सरकार की राजभाषा हिंदी शिक्षण योजना की पाठ्य सामग्री से लिया गया है।"
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "questions": [
+    {
+      "id": "hin8-01",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"आयात\".",
+        "hi": "\"आयात\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "व्यापार",
+          "निर्यात",
+          "आवक",
+          "बाज़ार"
+        ],
+        "hi": [
+          "व्यापार",
+          "निर्यात",
+          "आवक",
+          "बाज़ार"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"निर्यात\" is the opposite of \"आयात\" (import / export). The other options are synonyms or unrelated words.",
+        "hi": "\"आयात\" का उल्टा अर्थ \"निर्यात\" है (माल बाहर से लाना / माल बाहर भेजना)। बाकी विकल्प समानार्थी हैं या उल्टे नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): विलोम list entry 68 gives आयात × निर्यात; the other options are not its opposites"
+    },
+    {
+      "id": "hin8-02",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"मेहनती\".",
+        "hi": "\"मेहनती\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "परिश्रमी",
+          "लगनशील",
+          "आलसी",
+          "कर्मठ"
+        ],
+        "hi": [
+          "परिश्रमी",
+          "लगनशील",
+          "आलसी",
+          "कर्मठ"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"आलसी\" is the opposite of \"मेहनती\" (hard-working / lazy). The other options are synonyms or unrelated words.",
+        "hi": "\"मेहनती\" का उल्टा अर्थ \"आलसी\" है (मेहनत करने वाला / काम से बचने वाला)। बाकी विकल्प समानार्थी हैं या उल्टे नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): विलोम list entry 73 gives मेहनती × आलसी; the other options are not its opposites"
+    },
+    {
+      "id": "hin8-03",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"डरपोक\".",
+        "hi": "\"डरपोक\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "कायर",
+          "भीरु",
+          "डरा हुआ",
+          "निडर"
+        ],
+        "hi": [
+          "कायर",
+          "भीरु",
+          "डरा हुआ",
+          "निडर"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"निडर\" is the opposite of \"डरपोक\" (timid / fearless). The other options are synonyms or unrelated words.",
+        "hi": "\"डरपोक\" का उल्टा अर्थ \"निडर\" है (डरने वाला / जो न डरे)। बाकी विकल्प समानार्थी हैं या उल्टे नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): विलोम list entry 75 gives डरपोक × निडर; the other options are not its opposites"
+    },
+    {
+      "id": "hin8-04",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"जन्म\".",
+        "hi": "\"जन्म\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "मरण",
+          "उत्पत्ति",
+          "पैदाइश",
+          "बचपन"
+        ],
+        "hi": [
+          "मरण",
+          "उत्पत्ति",
+          "पैदाइश",
+          "बचपन"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"मरण\" is the opposite of \"जन्म\" (birth / death). The other options are synonyms or unrelated words.",
+        "hi": "\"जन्म\" का उल्टा अर्थ \"मरण\" है (पैदा होना / मरना)। बाकी विकल्प समानार्थी हैं या उल्टे नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): विलोम list entry 78 gives जन्म × मरण; the other options are not its opposites"
+    },
+    {
+      "id": "hin8-05",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"सुख\".",
+        "hi": "\"सुख\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "आनंद",
+          "दुख",
+          "चैन",
+          "खुशी"
+        ],
+        "hi": [
+          "आनंद",
+          "दुख",
+          "चैन",
+          "खुशी"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"दुख\" is the opposite of \"सुख\" (happiness / sorrow). The other options are synonyms or unrelated words.",
+        "hi": "\"सुख\" का उल्टा अर्थ \"दुख\" है (खुशी / दुख)। बाकी विकल्प समानार्थी हैं या उल्टे नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): विलोम list entry 80 gives सुख × दुख; the other options are not its opposites"
+    },
+    {
+      "id": "hin8-06",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"उपस्थित\".",
+        "hi": "\"उपस्थित\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "मौजूद",
+          "हाज़िर",
+          "अनुपस्थित",
+          "विद्यमान"
+        ],
+        "hi": [
+          "मौजूद",
+          "हाज़िर",
+          "अनुपस्थित",
+          "विद्यमान"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"अनुपस्थित\" is the opposite of \"उपस्थित\" (present / absent). The other options are synonyms or unrelated words.",
+        "hi": "\"उपस्थित\" का उल्टा अर्थ \"अनुपस्थित\" है (मौजूद / गैरहाज़िर)। बाकी विकल्प समानार्थी हैं या उल्टे नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): विलोम list entry 96 gives उपस्थित × अनुपस्थित; the other options are not its opposites"
+    },
+    {
+      "id": "hin8-07",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"आशा\".",
+        "hi": "\"आशा\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "उम्मीद",
+          "इच्छा",
+          "भरोसा",
+          "निराशा"
+        ],
+        "hi": [
+          "उम्मीद",
+          "इच्छा",
+          "भरोसा",
+          "निराशा"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"निराशा\" is the opposite of \"आशा\" (hope / despair). The other options are synonyms or unrelated words.",
+        "hi": "\"आशा\" का उल्टा अर्थ \"निराशा\" है (उम्मीद / उम्मीद न रहना)। बाकी विकल्प समानार्थी हैं या उल्टे नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): विलोम list entry 102 gives आशा × निराशा; the other options are not its opposites"
+    },
+    {
+      "id": "hin8-08",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"प्रवेश\".",
+        "hi": "\"प्रवेश\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "निकास",
+          "दाखिला",
+          "आगमन",
+          "द्वार"
+        ],
+        "hi": [
+          "निकास",
+          "दाखिला",
+          "आगमन",
+          "द्वार"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"निकास\" is the opposite of \"प्रवेश\" (entry / exit). The other options are synonyms or unrelated words.",
+        "hi": "\"प्रवेश\" का उल्टा अर्थ \"निकास\" है (अंदर जाना / बाहर निकलना)। बाकी विकल्प समानार्थी हैं या उल्टे नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): विलोम list entry 103 gives प्रवेश × निकास; the other options are not its opposites"
+    },
+    {
+      "id": "hin8-09",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"प्रतिकूल\".",
+        "hi": "\"प्रतिकूल\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "विरुद्ध",
+          "अनुकूल",
+          "उल्टा",
+          "विपरीत"
+        ],
+        "hi": [
+          "विरुद्ध",
+          "अनुकूल",
+          "उल्टा",
+          "विपरीत"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"अनुकूल\" is the opposite of \"प्रतिकूल\" (unfavourable / favourable). The other options are synonyms or unrelated words.",
+        "hi": "\"प्रतिकूल\" का उल्टा अर्थ \"अनुकूल\" है (विरोध में / पक्ष में)। बाकी विकल्प समानार्थी हैं या उल्टे नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): विलोम list entry 106 gives प्रतिकूल × अनुकूल; the other options are not its opposites"
+    },
+    {
+      "id": "hin8-10",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"प्रत्यक्ष\".",
+        "hi": "\"प्रत्यक्ष\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "सामने",
+          "साक्षात",
+          "परोक्ष",
+          "स्पष्ट"
+        ],
+        "hi": [
+          "सामने",
+          "साक्षात",
+          "परोक्ष",
+          "स्पष्ट"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"परोक्ष\" is the opposite of \"प्रत्यक्ष\" (direct / indirect). The other options are synonyms or unrelated words.",
+        "hi": "\"प्रत्यक्ष\" का उल्टा अर्थ \"परोक्ष\" है (आँखों के सामने / आँखों से ओझल)। बाकी विकल्प समानार्थी हैं या उल्टे नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): विलोम list entry 109 gives प्रत्यक्ष × परोक्ष; the other options are not its opposites"
+    },
+    {
+      "id": "hin8-11",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"उत्थान\".",
+        "hi": "\"उत्थान\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "उन्नति",
+          "विकास",
+          "प्रगति",
+          "पतन"
+        ],
+        "hi": [
+          "उन्नति",
+          "विकास",
+          "प्रगति",
+          "पतन"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"पतन\" is the opposite of \"उत्थान\" (rise / fall). The other options are synonyms or unrelated words.",
+        "hi": "\"उत्थान\" का उल्टा अर्थ \"पतन\" है (ऊपर उठना / नीचे गिरना)। बाकी विकल्प समानार्थी हैं या उल्टे नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): विलोम list entry 123 gives उत्थान × पतन; the other options are not its opposites"
+    },
+    {
+      "id": "hin8-12",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"गहरा\".",
+        "hi": "\"गहरा\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "उथला",
+          "गंभीर",
+          "अथाह",
+          "गहन"
+        ],
+        "hi": [
+          "उथला",
+          "गंभीर",
+          "अथाह",
+          "गहन"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"उथला\" is the opposite of \"गहरा\" (deep / shallow). The other options are synonyms or unrelated words.",
+        "hi": "\"गहरा\" का उल्टा अर्थ \"उथला\" है (जिसकी गहराई ज़्यादा हो / जिसकी गहराई कम हो)। बाकी विकल्प समानार्थी हैं या उल्टे नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): विलोम list entry 112 gives गहरा × उथला; the other options are not its opposites"
+    },
+    {
+      "id": "hin8-13",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"बहादुर\".",
+        "hi": "\"बहादुर\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "वीर",
+          "कायर",
+          "साहसी",
+          "निडर"
+        ],
+        "hi": [
+          "वीर",
+          "कायर",
+          "साहसी",
+          "निडर"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"कायर\" is the opposite of \"बहादुर\" (brave / coward). The other options are synonyms or unrelated words.",
+        "hi": "\"बहादुर\" का उल्टा अर्थ \"कायर\" है (हिम्मत वाला / डरपोक)। बाकी विकल्प समानार्थी हैं या उल्टे नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): विलोम list entry 116 gives बहादुर × कायर; the other options are not its opposites"
+    },
+    {
+      "id": "hin8-14",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"उचित\".",
+        "hi": "\"उचित\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "ठीक",
+          "सही",
+          "अनुचित",
+          "योग्य"
+        ],
+        "hi": [
+          "ठीक",
+          "सही",
+          "अनुचित",
+          "योग्य"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"अनुचित\" is the opposite of \"उचित\" (proper / improper). The other options are synonyms or unrelated words.",
+        "hi": "\"उचित\" का उल्टा अर्थ \"अनुचित\" है (ठीक / गलत)। बाकी विकल्प समानार्थी हैं या उल्टे नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): विलोम list entry 119 gives उचित × अनुचित; the other options are not its opposites"
+    },
+    {
+      "id": "hin8-15",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"विस्तृत\".",
+        "hi": "\"विस्तृत\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "विशाल",
+          "लंबा",
+          "फैला हुआ",
+          "संक्षिप्त"
+        ],
+        "hi": [
+          "विशाल",
+          "लंबा",
+          "फैला हुआ",
+          "संक्षिप्त"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"संक्षिप्त\" is the opposite of \"विस्तृत\" (detailed, wide / brief). The other options are synonyms or unrelated words.",
+        "hi": "\"विस्तृत\" का उल्टा अर्थ \"संक्षिप्त\" है (फैला हुआ / छोटा किया हुआ)। बाकी विकल्प समानार्थी हैं या उल्टे नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): विलोम list entry 133 gives विस्तृत × संक्षिप्त; the other options are not its opposites"
+    },
+    {
+      "id": "hin8-16",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"श्रोता\".",
+        "hi": "\"श्रोता\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "वक्ता",
+          "सुनने वाला",
+          "दर्शक",
+          "पाठक"
+        ],
+        "hi": [
+          "वक्ता",
+          "सुनने वाला",
+          "दर्शक",
+          "पाठक"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"वक्ता\" is the opposite of \"श्रोता\" (listener / speaker). The other options are synonyms or unrelated words.",
+        "hi": "\"श्रोता\" का उल्टा अर्थ \"वक्ता\" है (सुनने वाला / बोलने वाला)। बाकी विकल्प समानार्थी हैं या उल्टे नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): विलोम list entry 134 gives श्रोता × वक्ता; the other options are not its opposites"
+    },
+    {
+      "id": "hin8-17",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"गुण\".",
+        "hi": "\"गुण\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "विशेषता",
+          "अवगुण",
+          "खूबी",
+          "योग्यता"
+        ],
+        "hi": [
+          "विशेषता",
+          "अवगुण",
+          "खूबी",
+          "योग्यता"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"अवगुण\" is the opposite of \"गुण\" (virtue / fault). The other options are synonyms or unrelated words.",
+        "hi": "\"गुण\" का उल्टा अर्थ \"अवगुण\" है (अच्छाई / बुराई)। बाकी विकल्प समानार्थी हैं या उल्टे नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): विलोम list entry 137 gives गुण × अवगुण; the other options are not its opposites"
+    },
+    {
+      "id": "hin8-18",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"दयालु\".",
+        "hi": "\"दयालु\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "कृपालु",
+          "करुणामय",
+          "निर्दयी",
+          "उदार"
+        ],
+        "hi": [
+          "कृपालु",
+          "करुणामय",
+          "निर्दयी",
+          "उदार"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"निर्दयी\" is the opposite of \"दयालु\" (kind / cruel). The other options are synonyms or unrelated words.",
+        "hi": "\"दयालु\" का उल्टा अर्थ \"निर्दयी\" है (दया करने वाला / दया न करने वाला)। बाकी विकल्प समानार्थी हैं या उल्टे नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): विलोम list entry 138 gives दयालु × निर्दयी; the other options are not its opposites"
+    },
+    {
+      "id": "hin8-19",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"प्रशंसा\".",
+        "hi": "\"प्रशंसा\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "तारीफ़",
+          "सराहना",
+          "बड़ाई",
+          "निंदा"
+        ],
+        "hi": [
+          "तारीफ़",
+          "सराहना",
+          "बड़ाई",
+          "निंदा"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"निंदा\" is the opposite of \"प्रशंसा\" (praise / blame). The other options are synonyms or unrelated words.",
+        "hi": "\"प्रशंसा\" का उल्टा अर्थ \"निंदा\" है (तारीफ़ / बुराई करना)। बाकी विकल्प समानार्थी हैं या उल्टे नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): विलोम list entry 155 gives प्रशंसा × निंदा; the other options are not its opposites"
+    },
+    {
+      "id": "hin8-20",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"ईमानदार\".",
+        "hi": "\"ईमानदार\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "बेईमान",
+          "सच्चा",
+          "सत्यनिष्ठ",
+          "नेक"
+        ],
+        "hi": [
+          "बेईमान",
+          "सच्चा",
+          "सत्यनिष्ठ",
+          "नेक"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"बेईमान\" is the opposite of \"ईमानदार\" (honest / dishonest). The other options are synonyms or unrelated words.",
+        "hi": "\"ईमानदार\" का उल्टा अर्थ \"बेईमान\" है (सच्चा / धोखा देने वाला)। बाकी विकल्प समानार्थी हैं या उल्टे नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): विलोम list entry 156 gives ईमानदार × बेईमान; the other options are not its opposites"
+    }
+  ]
+}

@@ -1,0 +1,590 @@
+{
+  "slug": "english-error-spotting-set-3",
+  "subject": "english",
+  "topic": "error-spotting",
+  "level": "medium",
+  "exams": [
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "English language: error spotting set 3",
+    "hi": "अंग्रेज़ी भाषा: त्रुटि पहचान सेट 3"
+  },
+  "topicName": {
+    "en": "English error spotting",
+    "hi": "अंग्रेज़ी त्रुटि पहचान"
+  },
+  "intro": {
+    "en": [
+      "Read the whole sentence first, then check each part for the passive, reported speech, -ed and -ing adjectives, the tense of the earlier past action, question tags, prepositions with times, and words that look alike such as advice and advise.",
+      "Each answer names the rule it uses. Passive, reported speech and advice items follow the NCERT Class 10 English workbook Words and Expressions 2; the others were checked against the British Council LearnEnglish grammar reference or the Merriam-Webster dictionary."
+    ],
+    "hi": [
+      "पहले पूरा वाक्य पढ़ें, फिर हर भाग में देखें: passive, reported speech, -ed और -ing वाले विशेषण, पहले हुए बीते काम का tense, question tags, समय के साथ preposition, और advice व advise जैसे मिलते-जुलते शब्द।",
+      "हर उत्तर में उसका नियम दिया है। passive, reported speech और advice वाले प्रश्न NCERT कक्षा 10 की अंग्रेज़ी workbook Words and Expressions 2 पर आधारित हैं; बाकी British Council LearnEnglish के व्याकरण पेज या Merriam-Webster शब्दकोश से जाँचे गए हैं।"
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "questions": [
+    {
+      "id": "eng8-01",
+      "q": {
+        "en": "Find the part of the sentence that has an error: The documents / have signed / by the principal.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: The documents / have signed / by the principal."
+      },
+      "options": {
+        "en": [
+          "The documents",
+          "have signed",
+          "by the principal.",
+          "No error"
+        ],
+        "hi": [
+          "The documents",
+          "have signed",
+          "by the principal.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The documents did not sign anything; they were signed. The passive needs \"have been signed\".",
+        "hi": "documents ने हस्ताक्षर नहीं किए, उन पर हस्ताक्षर हुए। passive में \"have been signed\" चाहिए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Words and Expressions 2 (Class 10), Unit 3, Grammar B The Passive (ncert.nic.in/textbook/pdf/jewe203.pdf, read 17 Dec 2026): 'The documents have been signed by the principal.'"
+    },
+    {
+      "id": "eng8-02",
+      "q": {
+        "en": "Find the part of the sentence that has an error: I was very / interesting in / the cricket match.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: I was very / interesting in / the cricket match."
+      },
+      "options": {
+        "en": [
+          "I was very",
+          "interesting in",
+          "the cricket match.",
+          "No error"
+        ],
+        "hi": [
+          "I was very",
+          "interesting in",
+          "the cricket match.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "To say how a person feels we use the -ed adjective: \"interested in\".",
+        "hi": "व्यक्ति कैसा महसूस करता है, यह -ed वाले विशेषण से बताते हैं: \"interested in\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/adjectives-ending-ed-ing (read 17 Dec 2026): '-ed generally describe emotions – they tell us how people feel'"
+    },
+    {
+      "id": "eng8-03",
+      "q": {
+        "en": "Find the part of the sentence that has an error: The film / was so bored / that I left early.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: The film / was so bored / that I left early."
+      },
+      "options": {
+        "en": [
+          "The film",
+          "was so bored",
+          "that I left early.",
+          "No error"
+        ],
+        "hi": [
+          "The film",
+          "was so bored",
+          "that I left early.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The film causes the feeling, so it is \"boring\". The people watching it feel \"bored\".",
+        "hi": "भाव फ़िल्म से पैदा होता है, इसलिए फ़िल्म \"boring\" है। देखने वाले लोग \"bored\" होते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/adjectives-ending-ed-ing (read 17 Dec 2026): 'a boring lesson makes you feel bored'"
+    },
+    {
+      "id": "eng8-04",
+      "q": {
+        "en": "Find the part of the sentence that has an error: Meena asked me / that I had / finished the work.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: Meena asked me / that I had / finished the work."
+      },
+      "options": {
+        "en": [
+          "Meena asked me",
+          "that I had",
+          "finished the work.",
+          "No error"
+        ],
+        "hi": [
+          "Meena asked me",
+          "that I had",
+          "finished the work.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "A reported yes/no question uses \"if\" (or \"whether\"): asked me if I had finished.",
+        "hi": "हाँ/ना वाले प्रश्न को reported speech में \"if\" (या \"whether\") से जोड़ते हैं: asked me if I had finished।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Words and Expressions 2 (Class 10), Unit 8, Reported Speech (ncert.nic.in/textbook/pdf/jewe208.pdf, read 17 Dec 2026): 'Alexa asked Meena if she had visited her home town Puducherry.'"
+    },
+    {
+      "id": "eng8-05",
+      "q": {
+        "en": "Find the part of the sentence that has an error: The doctor told / me drink / more water.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: The doctor told / me drink / more water."
+      },
+      "options": {
+        "en": [
+          "The doctor told",
+          "me drink",
+          "more water.",
+          "No error"
+        ],
+        "hi": [
+          "The doctor told",
+          "me drink",
+          "more water.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "After \"told me\" an instruction takes the to-infinitive: \"told me to drink\".",
+        "hi": "\"told me\" के बाद निर्देश to-infinitive से आता है: \"told me to drink\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Words and Expressions 2 (Class 10), Unit 8, Reported Speech (ncert.nic.in/textbook/pdf/jewe208.pdf, read 17 Dec 2026): 'The doctor told me to drink eight glasses of water to avoid acidity.'"
+    },
+    {
+      "id": "eng8-06",
+      "q": {
+        "en": "Find the part of the sentence that has an error: I need / your advise / on this matter.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: I need / your advise / on this matter."
+      },
+      "options": {
+        "en": [
+          "I need",
+          "your advise",
+          "on this matter.",
+          "No error"
+        ],
+        "hi": [
+          "I need",
+          "your advise",
+          "on this matter.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Advice\" is the noun and \"advise\" is the verb. After \"your\" we need the noun: \"your advice\".",
+        "hi": "\"advice\" संज्ञा है और \"advise\" क्रिया। \"your\" के बाद संज्ञा चाहिए: \"your advice\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Words and Expressions 2 (Class 10), Unit 5 Glimpses of India, Fun Facts (ncert.nic.in/textbook/pdf/jewe205.pdf, read 17 Dec 2026): 'Advice — noun', 'Advise — verb'"
+    },
+    {
+      "id": "eng8-07",
+      "q": {
+        "en": "Find the part of the sentence that has an error: Moon / is shining / brightly tonight.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: Moon / is shining / brightly tonight."
+      },
+      "options": {
+        "en": [
+          "Moon",
+          "is shining",
+          "brightly tonight.",
+          "No error"
+        ],
+        "hi": [
+          "Moon",
+          "is shining",
+          "brightly tonight.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "There is only one moon, so it needs \"the\": \"The moon\".",
+        "hi": "चाँद एक ही है, इसलिए \"the\" चाहिए: \"The moon\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/definite-article (read 17 Dec 2026): 'because there is only one'; 'The moon is very bright tonight.'"
+    },
+    {
+      "id": "eng8-08",
+      "q": {
+        "en": "Find the part of the sentence that has an error: When I reached / the station, the train / has already left.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: When I reached / the station, the train / has already left."
+      },
+      "options": {
+        "en": [
+          "When I reached",
+          "the station, the train",
+          "has already left.",
+          "No error"
+        ],
+        "hi": [
+          "When I reached",
+          "the station, the train",
+          "has already left.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The train left before I reached, both in the past. The earlier action takes the past perfect: \"had already left\".",
+        "hi": "ट्रेन मेरे पहुँचने से पहले जा चुकी थी, दोनों काम बीते समय के हैं। पहले वाले काम में past perfect लगेगा: \"had already left\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/past-perfect (read 17 Dec 2026): past perfect 'shows the earlier action and the past simple shows the later action'"
+    },
+    {
+      "id": "eng8-09",
+      "q": {
+        "en": "Find the part of the sentence that has an error: If you had / worked harder, you / will have passed.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: If you had / worked harder, you / will have passed."
+      },
+      "options": {
+        "en": [
+          "If you had",
+          "worked harder, you",
+          "will have passed.",
+          "No error"
+        ],
+        "hi": [
+          "If you had",
+          "worked harder, you",
+          "will have passed.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "In the third conditional the result part uses \"would have\" + past participle: \"would have passed\".",
+        "hi": "third conditional में परिणाम वाले भाग में \"would have\" + past participle आता है: \"would have passed\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed (read 17 Dec 2026): 'If + past perfect >> would have + past participle'"
+    },
+    {
+      "id": "eng8-10",
+      "q": {
+        "en": "Find the part of the sentence that has an error: She is coming / to the party, / isn't it?",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: She is coming / to the party, / isn't it?"
+      },
+      "options": {
+        "en": [
+          "She is coming",
+          "to the party,",
+          "isn't it?",
+          "No error"
+        ],
+        "hi": [
+          "She is coming",
+          "to the party,",
+          "isn't it?",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The question tag uses the subject's pronoun: the subject is \"she\", so the tag is \"isn't she?\".",
+        "hi": "question tag में कर्ता का सर्वनाम आता है: कर्ता \"she\" है, इसलिए tag \"isn't she?\" होगा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/question-tags (read 17 Dec 2026): 'James is working on that, isn't he?'; tag repeats the auxiliary with the subject pronoun"
+    },
+    {
+      "id": "eng8-11",
+      "q": {
+        "en": "Find the part of the sentence that has an error: How much / books / do you have?",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: How much / books / do you have?"
+      },
+      "options": {
+        "en": [
+          "How much",
+          "books",
+          "do you have?",
+          "No error"
+        ],
+        "hi": [
+          "How much",
+          "books",
+          "do you have?",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"Books\" can be counted, so it should be \"How many\". \"Much\" is for uncountable nouns.",
+        "hi": "\"books\" गिनी जा सकती हैं, इसलिए \"How many\" होना चाहिए। \"much\" न गिने जाने वाले शब्दों के साथ लगता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/quantifiers (read 17 Dec 2026): '(not) many' only with count nouns; '(not) much' only with uncount nouns"
+    },
+    {
+      "id": "eng8-12",
+      "q": {
+        "en": "Find the part of the sentence that has an error: We will go / to Shimla / on May.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: We will go / to Shimla / on May."
+      },
+      "options": {
+        "en": [
+          "We will go",
+          "to Shimla",
+          "on May.",
+          "No error"
+        ],
+        "hi": [
+          "We will go",
+          "to Shimla",
+          "on May.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "With months we use \"in\": \"in May\". \"On\" is for days and dates.",
+        "hi": "महीनों के साथ \"in\" लगता है: \"in May\"। \"on\" दिनों और तारीख़ों के लिए है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/prepositions-of-time-at-in-on (read 17 Dec 2026): 'in with ... months, seasons and years'"
+    },
+    {
+      "id": "eng8-13",
+      "q": {
+        "en": "Find the part of the sentence that has an error: The exam / starts on / 9 o'clock.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: The exam / starts on / 9 o'clock."
+      },
+      "options": {
+        "en": [
+          "The exam",
+          "starts on",
+          "9 o'clock.",
+          "No error"
+        ],
+        "hi": [
+          "The exam",
+          "starts on",
+          "9 o'clock.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "With clock times we use \"at\": \"starts at 9 o'clock\".",
+        "hi": "घड़ी के समय के साथ \"at\" लगता है: \"starts at 9 o'clock\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/prepositions-of-time-at-in-on (read 17 Dec 2026): 'We usually use at with clock times and mealtimes.'"
+    },
+    {
+      "id": "eng8-14",
+      "q": {
+        "en": "Find the part of the sentence that has an error: Mathematics / are / my favourite subject.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: Mathematics / are / my favourite subject."
+      },
+      "options": {
+        "en": [
+          "Mathematics",
+          "are",
+          "my favourite subject.",
+          "No error"
+        ],
+        "hi": [
+          "Mathematics",
+          "are",
+          "my favourite subject.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Mathematics\" looks plural but, as the name of a subject, it takes a singular verb: \"is\".",
+        "hi": "\"Mathematics\" बहुवचन जैसा दिखता है, पर विषय के नाम के रूप में इसके साथ एकवचन क्रिया \"is\" लगती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/mathematics (read 17 Dec 2026): 'plural in form but usually singular in construction'"
+    },
+    {
+      "id": "eng8-15",
+      "q": {
+        "en": "Find the part of the sentence that has an error: Heavy rain / had an averse effect / on the crops.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: Heavy rain / had an averse effect / on the crops."
+      },
+      "options": {
+        "en": [
+          "Heavy rain",
+          "had an averse effect",
+          "on the crops.",
+          "No error"
+        ],
+        "hi": [
+          "Heavy rain",
+          "had an averse effect",
+          "on the crops.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Adverse\" means harmful and describes effects. \"Averse\" means having a dislike and describes feelings.",
+        "hi": "\"adverse\" का अर्थ है हानिकारक, यह असर के लिए आता है। \"averse\" का अर्थ है नापसंद करना, यह भावना के लिए आता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/adverse (read 17 Dec 2026): 'adverse tends to be used to describe effects, conditions, and results'"
+    },
+    {
+      "id": "eng8-16",
+      "q": {
+        "en": "Find the part of the sentence that has an error: You look tired, / so you should / taking some rest.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: You look tired, / so you should / taking some rest."
+      },
+      "options": {
+        "en": [
+          "You look tired,",
+          "so you should",
+          "taking some rest.",
+          "No error"
+        ],
+        "hi": [
+          "You look tired,",
+          "so you should",
+          "taking some rest.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "After \"should\" we use the base form of the verb: \"should take\".",
+        "hi": "\"should\" के बाद क्रिया का मूल रूप आता है: \"should take\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/suggestions-obligations (read 17 Dec 2026): examples 'You should send an email.' (should + base verb)"
+    },
+    {
+      "id": "eng8-17",
+      "q": {
+        "en": "Find the part of the sentence that has an error: A dictionary is / a book who / gives the meanings of words.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: A dictionary is / a book who / gives the meanings of words."
+      },
+      "options": {
+        "en": [
+          "A dictionary is",
+          "a book who",
+          "gives the meanings of words.",
+          "No error"
+        ],
+        "hi": [
+          "A dictionary is",
+          "a book who",
+          "gives the meanings of words.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Who\" is for people. For a thing like a book we use \"which\".",
+        "hi": "\"who\" लोगों के लिए है। किताब जैसी चीज़ के लिए \"which\" लगता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses (read 17 Dec 2026): 'who and whom for people', 'which for things'"
+    },
+    {
+      "id": "eng8-18",
+      "q": {
+        "en": "Find the part of the sentence that has an error: The new bridge / was opened / by the minister.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: The new bridge / was opened / by the minister."
+      },
+      "options": {
+        "en": [
+          "The new bridge",
+          "was opened",
+          "by the minister.",
+          "No error"
+        ],
+        "hi": [
+          "The new bridge",
+          "was opened",
+          "by the minister.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The sentence is correct: the passive \"was opened\" with \"by\" + the doer.",
+        "hi": "वाक्य सही है: passive \"was opened\" और करने वाले के लिए \"by\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Words and Expressions 2 (Class 10), Unit 3, Grammar B The Passive (ncert.nic.in/textbook/pdf/jewe203.pdf, read 17 Dec 2026): 'In the passive sentence we use by+agent to add important information'"
+    },
+    {
+      "id": "eng8-19",
+      "q": {
+        "en": "Find the part of the sentence that has an error: The boy said / that he / was hungry.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: The boy said / that he / was hungry."
+      },
+      "options": {
+        "en": [
+          "The boy said",
+          "that he",
+          "was hungry.",
+          "No error"
+        ],
+        "hi": [
+          "The boy said",
+          "that he",
+          "was hungry.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The sentence is correct reported speech: \"I am hungry\" becomes \"he was hungry\".",
+        "hi": "यह सही reported speech है: \"I am hungry\" बदलकर \"he was hungry\" हो जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Words and Expressions 2 (Class 10), Unit 8, Reported Speech (ncert.nic.in/textbook/pdf/jewe208.pdf, read 17 Dec 2026): direct 'I'm hungry.' reported as 'Riki said that he was hungry.'"
+    },
+    {
+      "id": "eng8-20",
+      "q": {
+        "en": "Find the part of the sentence that has an error: He isn't / at home today, / is he?",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: He isn't / at home today, / is he?"
+      },
+      "options": {
+        "en": [
+          "He isn't",
+          "at home today,",
+          "is he?",
+          "No error"
+        ],
+        "hi": [
+          "He isn't",
+          "at home today,",
+          "is he?",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The sentence is correct: a negative sentence takes a positive tag, \"is he?\".",
+        "hi": "वाक्य सही है: नकारात्मक वाक्य के बाद positive tag \"is he?\" आता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/question-tags (read 17 Dec 2026): 'If the statement is negative, we use a positive question tag'"
+    }
+  ]
+}
