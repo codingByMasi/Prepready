@@ -13,10 +13,11 @@ import { DailyPage } from '../pages/DailyPage.jsx';
 import { MarksPage } from '../pages/MarksPage.jsx';
 import { TypingPage } from '../pages/TypingPage.jsx';
 import { MockPage } from '../pages/MockPage.jsx';
+import { DatesPage } from '../pages/DatesPage.jsx';
 
 const pages = {
   world: WorldHome, country: CountryHome, exam: ExamPage, practiceIndex: PracticeIndex, set: SetPage, info: InfoPage,
-  daily: DailyPage, marks: MarksPage, typing: TypingPage, mock: MockPage,
+  daily: DailyPage, marks: MarksPage, typing: TypingPage, mock: MockPage, dates: DatesPage,
 };
 
 export function App({ route, data }) {

@@ -16,6 +16,7 @@ export function pathFor(r) {
     case 'daily': return `/${r.country}/${r.lang}/daily-quiz/`;
     case 'marks': return `/${r.country}/${r.lang}/marks-calculator/`;
     case 'typing': return `/${r.country}/${r.lang}/typing-test/`;
+    case 'dates': return `/${r.country}/${r.lang}/exam-dates/`;
     case 'mock': return `/${r.country}/${r.lang}/${r.exam}/mock-test-${r.mock}/`;
     case 'info': return `/${r.lang}/${r.page}/`;
     default: return '/404';

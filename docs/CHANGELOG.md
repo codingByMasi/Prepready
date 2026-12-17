@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0 (not released)
+- Exam dates and notices page at /<country>/<lang>/exam-dates/, linked from the home page and each exam guide. One row per stage (notice, form, CBT, admit card, answer key, result) for the current and last cycle of RRB Group D, RRB NTPC and SSC GD. Every row links to the official notice it came from, with the date it was last checked.
+- A row shows a date only when an official notice on ssc.gov.in or an RRB site confirms it. Otherwise it says the date is not confirmed and links to the official site. Data lives in src/content/dates/in.json; a test rejects links outside official hosts.
+
 ## 0.3.0 (not released)
 - SSC GD language section: three English sets (grammar, error spotting, vocabulary) and three Hindi sets (पर्यायवाची, विलोम, लिंग और वचन). The SSC GD mock now asks the visitor to pick English or Hindi for this section, as in the real exam.
 - Typing test: built-in Remington GAIL and Inscript Hindi layouts, so a computer keyboard set to English types Hindi. Key data from the MIT-licensed Keyman keyboards (licence in public/licences.txt).

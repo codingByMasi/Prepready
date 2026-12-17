@@ -4,6 +4,7 @@ import { makeT, pick } from '../shared/i18n/i18n.js';
 import { infoPages, mockNumbers } from './routes.js';
 import { dailyData, marksData, mockData, typingData } from './toolData.js';
 import { siteLangs } from '../content/countries.js';
+import { datesData } from './datesData.js';
 
 export function allRoutes() {
   const list = [{ kind: 'world' }];
@@ -14,6 +15,7 @@ export function allRoutes() {
       list.push({ kind: 'daily', country: c.id, lang });
       list.push({ kind: 'marks', country: c.id, lang });
       list.push({ kind: 'typing', country: c.id, lang });
+      if (datesData(c.id, lang)) list.push({ kind: 'dates', country: c.id, lang });
       for (const e of examsIn(c.id)) {
         list.push({ kind: 'exam', country: c.id, lang, exam: e.id });
         for (const mock of mockNumbers) list.push({ kind: 'mock', country: c.id, lang, exam: e.id, mock });
@@ -82,6 +84,10 @@ export function dataFor(r) {
       return { seo: { title: t('marksSeoTitle'), description: t('marksSeoDesc') }, ...marksData(r.country, lang) };
     case 'typing':
       return { seo: { title: t('typingSeoTitle'), description: t('typingSeoDesc') }, ...typingData() };
+    case 'dates': {
+      const d = datesData(r.country, lang);
+      return d ? { seo: { title: t('datesSeoTitle'), description: t('datesSeoDesc') }, ...d } : null;
+    }
     case 'mock': {
       const m = mockNumbers.includes(r.mock) ? mockData(r.country, r.exam, r.mock, lang) : null;
       if (!m) return null;
