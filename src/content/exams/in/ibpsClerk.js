@@ -16,8 +16,6 @@ export default {
     { subject: 'maths', name: { en: 'Numerical Ability', hi: 'संख्यात्मक योग्यता (Numerical Ability)' }, questions: 35 },
     { subject: 'reasoning', name: { en: 'Reasoning Ability', hi: 'तर्कशक्ति (Reasoning Ability)' }, questions: 35 },
   ],
-  // The English practice pool (77 questions) is too small for three mocks of this exam without many repeats.
-  mock: false,
   setsFrom: ['ssc-gd', 'rrb-ntpc'],
   source: { name: 'SATHEE (IIT Kanpur), IBPS Clerk exam pattern, based on the IBPS CSA notice of 2025', url: pattern },
   official: { name: { en: 'Institute of Banking Personnel Selection, ibps.in', hi: 'बैंकिंग कार्मिक चयन संस्थान (IBPS), ibps.in' }, url: 'https://www.ibps.in/' },

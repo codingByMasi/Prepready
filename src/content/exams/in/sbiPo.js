@@ -15,8 +15,6 @@ export default {
     { subject: 'maths', name: { en: 'Quantitative Aptitude', hi: 'संख्यात्मक अभियोग्यता (Quantitative Aptitude)' }, questions: 30 },
     { subject: 'reasoning', name: { en: 'Reasoning Ability', hi: 'तर्कशक्ति (Reasoning Ability)' }, questions: 30 },
   ],
-  // The English practice pool (77 questions) is too small for three mocks of this exam without many repeats.
-  mock: false,
   setsFrom: ['ssc-gd', 'rrb-ntpc'],
   source: { name: 'SBI advertisement CRPD/PO/2024-25/22 (December 2024), selection procedure', url: advt },
   official: { name: { en: 'State Bank of India careers, sbi.bank.in', hi: 'भारतीय स्टेट बैंक करियर, sbi.bank.in' }, url: 'https://sbi.bank.in/web/careers/current-openings' },

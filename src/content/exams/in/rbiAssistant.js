@@ -15,8 +15,6 @@ export default {
     { subject: 'maths', name: { en: 'Numerical Ability', hi: 'संख्यात्मक योग्यता (Numerical Ability)' }, questions: 35 },
     { subject: 'reasoning', name: { en: 'Reasoning Ability', hi: 'तर्कशक्ति (Reasoning Ability)' }, questions: 35 },
   ],
-  // The English practice pool (77 questions) is too small for three mocks of this exam without many repeats.
-  mock: false,
   setsFrom: ['ssc-gd', 'rrb-ntpc'],
   source: { name: 'RBI, Recruitment for the post of Assistant, Panel Year 2025 (advertisement of 16.02.2026), para 3', url: notice },
   official: { name: { en: 'Reserve Bank of India, rbi.org.in', hi: 'भारतीय रिज़र्व बैंक, rbi.org.in' }, url: 'https://www.rbi.org.in/' },

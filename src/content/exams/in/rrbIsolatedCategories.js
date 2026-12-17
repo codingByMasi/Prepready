@@ -8,7 +8,7 @@ export default {
   country: 'in',
   group: 'railway',
   setsFrom: ['rrb-group-d', 'rrb-ntpc'],
-  name: { en: 'RRB Ministerial and Isolated Categories', hi: 'RRB मिनिस्टीरियल और आइसोलेटेड श्रेणियाँ' },
+  name: { en: 'RRB Isolated Categories', hi: 'RRB आइसोलेटेड श्रेणियाँ' },
   fullName: { en: 'RRB Isolated Categories (CEN 08/2025), computer based test', hi: 'RRB आइसोलेटेड श्रेणियाँ (CEN 08/2025), कंप्यूटर आधारित टेस्ट' },
   // Half the paper tests the post's own professional subject (law, translation, chemistry and so on), which this site has no practice for, so there is no mock test.
   mock: false,

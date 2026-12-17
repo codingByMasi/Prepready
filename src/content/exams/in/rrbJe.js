@@ -10,8 +10,6 @@ export default {
   setsFrom: ['rrb-group-d', 'rrb-ntpc'],
   name: { en: 'RRB JE', hi: 'RRB JE' },
   fullName: { en: 'RRB Junior Engineer (JE, DMS, CMA), first stage (CBT 1)', hi: 'RRB जूनियर इंजीनियर (JE, DMS, CMA), पहला चरण (CBT 1)' },
-  // Three mocks need 90 General Science questions and the science pool has 75 today, so mocks stay off until the pool grows.
-  mock: false,
   minutes: 90,
   marksPerQuestion: 1,
   negative: { value: 1 / 3, label: { en: '−1/3 mark', hi: '−1/3 अंक' } },

@@ -16,8 +16,6 @@ export default {
     { subject: 'maths', name: { en: 'Numerical Ability', hi: 'संख्यात्मक योग्यता (Numerical Ability)' }, questions: 35 },
     { subject: 'reasoning', name: { en: 'Reasoning Ability', hi: 'तर्कशक्ति (Reasoning Ability)' }, questions: 35 },
   ],
-  // The English practice pool (77 questions) is too small for three mocks of this exam without many repeats.
-  mock: false,
   setsFrom: ['ssc-gd', 'rrb-ntpc'],
   source: { name: 'SBI Junior Associates advertisement CRPD/CR/2023-24/27 (November 2023), Phase I table; same table in CRPD/CR-SPLDRIVE/2024-25/23 (December 2024)', url: advt2023 },
   official: { name: { en: 'State Bank of India careers, sbi.bank.in', hi: 'भारतीय स्टेट बैंक करियर, sbi.bank.in' }, url: 'https://sbi.bank.in/web/careers/current-openings' },
