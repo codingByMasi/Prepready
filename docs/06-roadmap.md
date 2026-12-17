@@ -29,5 +29,6 @@
 - [ ] Review on real phones, re-check 10% of answers by hand, then AdSense
 
 ## From week 9
+- [x] Second set for the six English and Hindi language topics (SSC GD part D): 64 sets, 805 questions in all
 - [ ] New checked sets daily; UP Police, SSC CGL/CHSL
 - [ ] Worldwide: US citizenship civics test first, then US driving permit tests, Canada and Australia citizenship
