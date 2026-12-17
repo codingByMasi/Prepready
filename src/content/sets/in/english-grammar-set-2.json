@@ -1,0 +1,310 @@
+{
+  "slug": "english-grammar-set-2",
+  "subject": "english",
+  "topic": "grammar",
+  "level": "easy",
+  "exams": [
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "English language: grammar set 2",
+    "hi": "अंग्रेज़ी भाषा: व्याकरण सेट 2"
+  },
+  "topicName": {
+    "en": "English grammar",
+    "hi": "अंग्रेज़ी व्याकरण"
+  },
+  "intro": {
+    "en": [
+      "This set covers yet and just with the present perfect, the past continuous for an action that was going on, who, which and whose, at with clock times, used to, \"If I were you\" and verbs like finish that take -ing.",
+      "Every answer was checked against the British Council LearnEnglish grammar reference. Read the rule in each solution, not just the answer."
+    ],
+    "hi": [
+      "इस सेट में present perfect के साथ yet और just, चल रहे काम के लिए past continuous, who, which और whose, घड़ी के समय के साथ at, used to, \"If I were you\" और finish जैसे verb हैं जिनके बाद -ing आता है।",
+      "हर उत्तर British Council LearnEnglish के व्याकरण पेज से जाँचा गया है। हर हल में सिर्फ़ उत्तर नहीं, नियम भी पढ़ें।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "eng4-01",
+      "q": {
+        "en": "Fill in the blank: Has the bus come ___?",
+        "hi": "रिक्त स्थान भरें: Has the bus come ___?"
+      },
+      "options": {
+        "en": [
+          "since",
+          "ago",
+          "yet",
+          "for"
+        ],
+        "hi": [
+          "since",
+          "ago",
+          "yet",
+          "for"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "In questions and negatives with the present perfect, \"yet\" means \"up to now\". \"Since\" and \"for\" need a time after them (since Monday, for an hour).",
+        "hi": "present perfect वाले प्रश्न और नकारात्मक वाक्य में \"yet\" का अर्थ है \"अब तक\"। \"since\" और \"for\" के बाद समय आना चाहिए (since Monday, for an hour)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect: lists \"yet (in questions and negatives)\" among adverbials used with the present perfect, example \"Have you finished your homework yet?\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng4-02",
+      "q": {
+        "en": "Fill in the blank: Mohan has ___ left. You can still catch him at the gate.",
+        "hi": "रिक्त स्थान भरें: Mohan has ___ left. You can still catch him at the gate."
+      },
+      "options": {
+        "en": [
+          "ago",
+          "just",
+          "yet",
+          "since"
+        ],
+        "hi": [
+          "ago",
+          "just",
+          "yet",
+          "since"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Just\" with the present perfect means \"a very short time ago\". \"Yet\" is used in questions and negatives, not in a positive sentence like this.",
+        "hi": "present perfect के साथ \"just\" का अर्थ है \"अभी-अभी\"। \"yet\" प्रश्न और नकारात्मक वाक्य में आता है, ऐसे सकारात्मक वाक्य में नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect: lists \"recently | just | only just\" among adverbials used with the present perfect, example \"We have just got back from our holidays.\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng4-03",
+      "q": {
+        "en": "Fill in the blank: I ___ a bath when the doorbell rang.",
+        "hi": "रिक्त स्थान भरें: I ___ a bath when the doorbell rang."
+      },
+      "options": {
+        "en": [
+          "have taken",
+          "take",
+          "am taking",
+          "was taking"
+        ],
+        "hi": [
+          "have taken",
+          "take",
+          "am taking",
+          "was taking"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The bath was going on when the bell rang, so we use the past continuous \"was taking\". \"Have taken\" and \"am taking\" do not fit a story in the past.",
+        "hi": "घंटी बजते समय नहाना चल रहा था, इसलिए past continuous \"was taking\" आएगा। \"have taken\" और \"am taking\" बीती घटना में नहीं बैठते।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-continuous: used \"for something which happened before and after another action\", example \"The children were doing their homework when I got home.\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng4-04",
+      "q": {
+        "en": "Fill in the blank: The woman ___ sells vegetables near our gate is very kind.",
+        "hi": "रिक्त स्थान भरें: The woman ___ sells vegetables near our gate is very kind."
+      },
+      "options": {
+        "en": [
+          "who",
+          "which",
+          "whose",
+          "whom"
+        ],
+        "hi": [
+          "who",
+          "which",
+          "whose",
+          "whom"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The woman is a person and she is the one who sells, so we use \"who\". \"Which\" is used for things.",
+        "hi": "woman एक व्यक्ति है और बेचने का काम वही करती है, इसलिए \"who\" आएगा। \"which\" चीज़ों के लिए आता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses: \"who and whom for people\", \"which for things\" (example \"Lord Thompson, who is 76, has just retired.\") (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng4-05",
+      "q": {
+        "en": "Fill in the blank: This is the bag ___ I bought in Delhi.",
+        "hi": "रिक्त स्थान भरें: This is the bag ___ I bought in Delhi."
+      },
+      "options": {
+        "en": [
+          "who",
+          "whose",
+          "which",
+          "whom"
+        ],
+        "hi": [
+          "who",
+          "whose",
+          "which",
+          "whom"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "A bag is a thing, so we use \"which\". \"Who\" and \"whom\" are for people.",
+        "hi": "bag एक चीज़ है, इसलिए \"which\" आएगा। \"who\" और \"whom\" व्यक्तियों के लिए आते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses: \"which for things\", example \"This is the house which Jack built.\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng4-06",
+      "q": {
+        "en": "Fill in the blank: I know a boy ___ father drives a bus.",
+        "hi": "रिक्त स्थान भरें: I know a boy ___ father drives a bus."
+      },
+      "options": {
+        "en": [
+          "who",
+          "which",
+          "whom",
+          "whose"
+        ],
+        "hi": [
+          "who",
+          "which",
+          "whom",
+          "whose"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The father belongs to the boy, so we need the possessive \"whose\". \"Who father\" is not correct English.",
+        "hi": "father उस boy के हैं, यानी संबंध (possession) है, इसलिए \"whose\" आएगा। \"who father\" सही अंग्रेज़ी नहीं है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses: \"We use whose as the possessive form of who\", example \"This is George, whose brother went to school with me.\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng4-07",
+      "q": {
+        "en": "Fill in the blank: The exam starts ___ 10 o'clock.",
+        "hi": "रिक्त स्थान भरें: The exam starts ___ 10 o'clock."
+      },
+      "options": {
+        "en": [
+          "on",
+          "in",
+          "of",
+          "at"
+        ],
+        "hi": [
+          "on",
+          "in",
+          "of",
+          "at"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "We use \"at\" with clock times. \"On\" is for days and dates, and \"in\" for months and years.",
+        "hi": "घड़ी के समय के साथ \"at\" आता है। \"on\" दिन और तारीख के साथ, और \"in\" महीने और साल के साथ आता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/prepositions-of-time-at-in-on: \"We usually use at with clock times and mealtimes\", example \"at 6 o'clock\"; on with days and dates; in with months and years (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng4-08",
+      "q": {
+        "en": "Fill in the blank: My grandfather ___ walk five kilometres every morning, but now he cannot.",
+        "hi": "रिक्त स्थान भरें: My grandfather ___ walk five kilometres every morning, but now he cannot."
+      },
+      "options": {
+        "en": [
+          "use to",
+          "used to",
+          "is used to",
+          "using to"
+        ],
+        "hi": [
+          "use to",
+          "used to",
+          "is used to",
+          "using to"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "For a past habit that does not happen any more we use \"used to\" + verb. \"Use to\" (without d) is not used in a positive sentence like this.",
+        "hi": "जो आदत पहले थी पर अब नहीं है, उसके लिए \"used to\" + verb आता है। ऐसे सकारात्मक वाक्य में \"use to\" (बिना d) नहीं आता।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2-grammar/past-habits-used-to-would-past-simple: \"We can also use used to to talk about past habits (repeated past actions) that don't happen any more\", example \"I used to go swimming every Thursday when I was at school.\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng4-09",
+      "q": {
+        "en": "Fill in the blank: If I ___ you, I would study for one hour every day.",
+        "hi": "रिक्त स्थान भरें: If I ___ you, I would study for one hour every day."
+      },
+      "options": {
+        "en": [
+          "am",
+          "will be",
+          "were",
+          "have been"
+        ],
+        "hi": [
+          "am",
+          "will be",
+          "were",
+          "have been"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "This is an imagined situation (I am not you), so we use if + past form with \"would\". With \"be\" the correct form is \"If I were\". \"Am\" and \"will be\" are for real conditions.",
+        "hi": "यह कल्पना वाली स्थिति है (मैं आप नहीं हूँ), इसलिए if + past रूप और \"would\" आता है। \"be\" के साथ सही रूप \"If I were\" है। \"am\" और \"will be\" असली शर्त के लिए हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-zero-first-second: second conditional \"if + past simple >> + would + infinitive\"; \"it is grammatically correct to say if I were\", example \"If I were you, I wouldn't mention it.\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng4-10",
+      "q": {
+        "en": "Fill in the blank: Ravi finished ___ his report before lunch.",
+        "hi": "रिक्त स्थान भरें: Ravi finished ___ his report before lunch."
+      },
+      "options": {
+        "en": [
+          "writing",
+          "write",
+          "to write",
+          "wrote"
+        ],
+        "hi": [
+          "writing",
+          "write",
+          "to write",
+          "wrote"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"Finish\" is followed by the -ing form of the verb: finished writing. \"Finished to write\" is wrong.",
+        "hi": "\"finish\" के बाद verb का -ing रूप आता है: finished writing। \"finished to write\" गलत है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/verbs-followed-ing-form: finish is listed with verbs followed by -ing, example \"I haven't finished writing this letter.\" (read 17 Dec 2026)"
+    }
+  ]
+}

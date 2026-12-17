@@ -1,0 +1,310 @@
+{
+  "slug": "english-vocabulary-set-2",
+  "subject": "english",
+  "topic": "vocabulary",
+  "level": "easy",
+  "exams": [
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "English language: vocabulary set 2",
+    "hi": "अंग्रेज़ी भाषा: शब्दावली सेट 2"
+  },
+  "topicName": {
+    "en": "English vocabulary",
+    "hi": "अंग्रेज़ी शब्दावली"
+  },
+  "intro": {
+    "en": [
+      "More synonym, antonym, one-word and spelling questions. In antonym questions the wrong options are often synonyms of the given word, so first decide whether you need the same or the opposite meaning.",
+      "Every synonym and antonym here was checked on the Merriam-Webster thesaurus, and the wrong options were checked so that only one answer fits."
+    ],
+    "hi": [
+      "समानार्थी, विलोम, एक शब्द और spelling के और प्रश्न। विलोम प्रश्नों में गलत विकल्प अक्सर दिए गए शब्द के समानार्थी होते हैं, इसलिए पहले तय करें कि आपको समान अर्थ चाहिए या उल्टा।",
+      "यहाँ हर समानार्थी और विलोम Merriam-Webster thesaurus पर जाँचा गया है, और गलत विकल्प भी जाँचे गए हैं ताकि सिर्फ़ एक उत्तर सही हो।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "eng6-01",
+      "q": {
+        "en": "Choose the word closest in meaning to \"huge\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"huge\""
+      },
+      "options": {
+        "en": [
+          "light",
+          "enormous",
+          "narrow",
+          "gentle"
+        ],
+        "hi": [
+          "light",
+          "enormous",
+          "narrow",
+          "gentle"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"huge\" means \"enormous\". \"Narrow\" is about width, not size in general.",
+        "hi": "\"huge\" का अर्थ है \"enormous\" (बहुत बड़ा)। \"narrow\" चौड़ाई के बारे में है, पूरे आकार के बारे में नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/huge: enormous listed as a synonym; light, narrow and gentle not listed (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng6-02",
+      "q": {
+        "en": "Choose the word closest in meaning to \"polite\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"polite\""
+      },
+      "options": {
+        "en": [
+          "rude",
+          "shy",
+          "courteous",
+          "angry"
+        ],
+        "hi": [
+          "rude",
+          "shy",
+          "courteous",
+          "angry"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"polite\" means \"courteous\". \"Rude\" is the opposite.",
+        "hi": "\"polite\" का अर्थ है \"courteous\" (विनम्र)। \"rude\" उल्टा अर्थ है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/polite: courteous listed as a synonym; rude listed as an antonym; shy and angry not listed (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng6-03",
+      "q": {
+        "en": "Choose the word closest in meaning to \"famous\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"famous\""
+      },
+      "options": {
+        "en": [
+          "renowned",
+          "unknown",
+          "wealthy",
+          "ordinary"
+        ],
+        "hi": [
+          "renowned",
+          "unknown",
+          "wealthy",
+          "ordinary"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"famous\" means \"renowned\". \"Unknown\" is the opposite.",
+        "hi": "\"famous\" का अर्थ है \"renowned\" (प्रसिद्ध)। \"unknown\" उल्टा अर्थ है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/famous: renowned listed as a synonym; unknown listed as an antonym; wealthy and ordinary not listed (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng6-04",
+      "q": {
+        "en": "Choose the word closest in meaning to \"error\".",
+        "hi": "इस शब्द का समानार्थी (synonym) चुनें: \"error\""
+      },
+      "options": {
+        "en": [
+          "accuracy",
+          "reward",
+          "habit",
+          "mistake"
+        ],
+        "hi": [
+          "accuracy",
+          "reward",
+          "habit",
+          "mistake"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"error\" means \"mistake\". \"Accuracy\" is the opposite.",
+        "hi": "\"error\" का अर्थ है \"mistake\" (गलती)। \"accuracy\" उल्टा अर्थ है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/error: mistake listed as a synonym; accuracy listed as an antonym; reward and habit not listed (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng6-05",
+      "q": {
+        "en": "Choose the word opposite in meaning to \"increase\".",
+        "hi": "इस शब्द का विलोम (antonym) चुनें: \"increase\""
+      },
+      "options": {
+        "en": [
+          "raise",
+          "decrease",
+          "boost",
+          "enlarge"
+        ],
+        "hi": [
+          "raise",
+          "decrease",
+          "boost",
+          "enlarge"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The opposite of \"increase\" is \"decrease\". \"Raise\", \"boost\" and \"enlarge\" mean the same as \"increase\".",
+        "hi": "\"increase\" का उल्टा \"decrease\" है (बढ़ाना × घटाना)। \"raise\", \"boost\" और \"enlarge\" का अर्थ \"increase\" जैसा ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/increase: verb: decrease listed as an antonym; raise, boost and enlarge listed as synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng6-06",
+      "q": {
+        "en": "Choose the word opposite in meaning to \"arrive\".",
+        "hi": "इस शब्द का विलोम (antonym) चुनें: \"arrive\""
+      },
+      "options": {
+        "en": [
+          "reach",
+          "appear",
+          "land",
+          "leave"
+        ],
+        "hi": [
+          "reach",
+          "appear",
+          "land",
+          "leave"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The opposite of \"arrive\" is \"leave\". \"Reach\", \"appear\" and \"land\" mean almost the same as \"arrive\".",
+        "hi": "\"arrive\" का उल्टा \"leave\" है (पहुँचना × जाना)। \"reach\", \"appear\" और \"land\" का अर्थ लगभग \"arrive\" जैसा ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/arrive: leave listed as an antonym; reach, appear and land listed as synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng6-07",
+      "q": {
+        "en": "Choose the word opposite in meaning to \"include\".",
+        "hi": "इस शब्द का विलोम (antonym) चुनें: \"include\""
+      },
+      "options": {
+        "en": [
+          "exclude",
+          "contain",
+          "involve",
+          "comprise"
+        ],
+        "hi": [
+          "exclude",
+          "contain",
+          "involve",
+          "comprise"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The opposite of \"include\" is \"exclude\". \"Contain\", \"involve\" and \"comprise\" are close in meaning to \"include\".",
+        "hi": "\"include\" का उल्टा \"exclude\" है (शामिल करना × बाहर रखना)। \"contain\", \"involve\" और \"comprise\" का अर्थ \"include\" के पास है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/include: exclude listed as an antonym; contain, involve and comprise listed as synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng6-08",
+      "q": {
+        "en": "Choose the word opposite in meaning to \"maximum\".",
+        "hi": "इस शब्द का विलोम (antonym) चुनें: \"maximum\""
+      },
+      "options": {
+        "en": [
+          "greatest",
+          "utmost",
+          "minimum",
+          "total"
+        ],
+        "hi": [
+          "greatest",
+          "utmost",
+          "minimum",
+          "total"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The opposite of \"maximum\" is \"minimum\". \"Greatest\" and \"utmost\" mean the same as \"maximum\".",
+        "hi": "\"maximum\" का उल्टा \"minimum\" है (अधिकतम × न्यूनतम)। \"greatest\" और \"utmost\" का अर्थ \"maximum\" जैसा ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/thesaurus/maximum: minimum listed as an antonym; greatest and utmost listed as synonyms; total not listed (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng6-09",
+      "q": {
+        "en": "Choose one word for: a person who does not eat meat.",
+        "hi": "एक शब्द चुनें: वह व्यक्ति जो मांस नहीं खाता।"
+      },
+      "options": {
+        "en": [
+          "veterinarian",
+          "volunteer",
+          "vendor",
+          "vegetarian"
+        ],
+        "hi": [
+          "veterinarian",
+          "volunteer",
+          "vendor",
+          "vegetarian"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "A \"vegetarian\" is a person who does not eat meat. A veterinarian is a doctor for animals; do not mix up these two words.",
+        "hi": "\"vegetarian\" वह व्यक्ति है जो मांस नहीं खाता (शाकाहारी)। veterinarian जानवरों का डॉक्टर होता है, इन दोनों शब्दों में भ्रम न करें।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/vegetarian: noun, \"a person who does not eat meat\"; https://www.merriam-webster.com/dictionary/veterinarian: \"a person qualified and authorized to practice veterinary medicine\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng6-10",
+      "q": {
+        "en": "Choose the correctly spelt word.",
+        "hi": "सही वर्तनी (spelling) वाला शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "necessary",
+          "neccessary",
+          "necesary",
+          "nesessary"
+        ],
+        "hi": [
+          "necessary",
+          "neccessary",
+          "necesary",
+          "nesessary"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The correct spelling has one c and double s: necessary.",
+        "hi": "सही spelling में एक c और दो s हैं: necessary."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/necessary: headword spelt \"necessary\", \"absolutely needed : required\" (read 17 Dec 2026)"
+    }
+  ]
+}

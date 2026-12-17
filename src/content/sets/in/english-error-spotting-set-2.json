@@ -1,0 +1,310 @@
+{
+  "slug": "english-error-spotting-set-2",
+  "subject": "english",
+  "topic": "error-spotting",
+  "level": "easy",
+  "exams": [
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "English language: error spotting set 2",
+    "hi": "अंग्रेज़ी भाषा: त्रुटि पहचान सेट 2"
+  },
+  "topicName": {
+    "en": "English error spotting",
+    "hi": "अंग्रेज़ी त्रुटि पहचान"
+  },
+  "intro": {
+    "en": [
+      "Read the whole sentence first, then check each part for the verb form after he or she, words like advice and luggage that have no plural, who and which, a and an, and the verb after used to and suggest.",
+      "Each answer names the rule it uses and was checked against the British Council LearnEnglish grammar reference or the Merriam-Webster dictionary."
+    ],
+    "hi": [
+      "पहले पूरा वाक्य पढ़ें, फिर हर भाग में देखें: he या she के बाद क्रिया का रूप, advice और luggage जैसे शब्द जिनका बहुवचन नहीं होता, who और which, a और an, और used to और suggest के बाद की क्रिया।",
+      "हर उत्तर में उसका नियम दिया है और वह British Council LearnEnglish के व्याकरण पेज या Merriam-Webster शब्दकोश से जाँचा गया है।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "eng5-01",
+      "q": {
+        "en": "Find the part of the sentence that has an error: My sister watch / television / every evening.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: My sister watch / television / every evening."
+      },
+      "options": {
+        "en": [
+          "My sister watch",
+          "television",
+          "every evening.",
+          "No error"
+        ],
+        "hi": [
+          "My sister watch",
+          "television",
+          "every evening.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"My sister\" is she (third person singular), so the present simple verb takes -s: My sister watches television.",
+        "hi": "\"my sister\" यानी she (third person singular), इसलिए present simple में क्रिया में -s/-es लगेगा: My sister watches television."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-tense: LearnEnglish team answer \"He, she and it are third person singular. It uses the verb with \"s\" (e.g. He cooks / She studies / It works).\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng5-02",
+      "q": {
+        "en": "Find the part of the sentence that has an error: Please give me / your opinion / and some advices.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: Please give me / your opinion / and some advices."
+      },
+      "options": {
+        "en": [
+          "Please give me",
+          "your opinion",
+          "and some advices.",
+          "No error"
+        ],
+        "hi": [
+          "Please give me",
+          "your opinion",
+          "and some advices.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"Advice\" is an uncount noun and has no plural: some advice, or a piece of advice.",
+        "hi": "\"advice\" अगणनीय (uncount) संज्ञा है, इसका बहुवचन नहीं होता: some advice या a piece of advice."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/uncount-nouns: advice in the common uncount nouns table; \"We do not use uncount nouns in the plural\"; example \"Let me give you a piece of advice.\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng5-03",
+      "q": {
+        "en": "Find the part of the sentence that has an error: We will meet again / at the station / in Monday.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: We will meet again / at the station / in Monday."
+      },
+      "options": {
+        "en": [
+          "We will meet again",
+          "at the station",
+          "in Monday.",
+          "No error"
+        ],
+        "hi": [
+          "We will meet again",
+          "at the station",
+          "in Monday.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "We use \"on\" with days: on Monday. \"In\" is for months and years.",
+        "hi": "दिनों के साथ \"on\" आता है: on Monday. \"in\" महीने और साल के साथ आता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/prepositions-of-time-at-in-on: \"We usually use on with days and dates\", example \"on Monday/Tuesday\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng5-04",
+      "q": {
+        "en": "Find the part of the sentence that has an error: Do you know / the boy which / won the race?",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: Do you know / the boy which / won the race?"
+      },
+      "options": {
+        "en": [
+          "Do you know",
+          "the boy which",
+          "won the race?",
+          "No error"
+        ],
+        "hi": [
+          "Do you know",
+          "the boy which",
+          "won the race?",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "A boy is a person, so we use \"who\", not \"which\": the boy who won the race. \"Which\" is for things.",
+        "hi": "boy एक व्यक्ति है, इसलिए \"which\" नहीं, \"who\" आएगा: the boy who won the race. \"which\" चीज़ों के लिए है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses: \"who and whom for people\", \"which for things\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng5-05",
+      "q": {
+        "en": "Find the part of the sentence that has an error: In this new city / I have / a little friends.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: In this new city / I have / a little friends."
+      },
+      "options": {
+        "en": [
+          "In this new city",
+          "I have",
+          "a little friends.",
+          "No error"
+        ],
+        "hi": [
+          "In this new city",
+          "I have",
+          "a little friends.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"Friends\" is a plural count noun, so we use \"a few\": a few friends. \"A little\" goes with uncount nouns (a little milk).",
+        "hi": "\"friends\" गिनी जाने वाली बहुवचन संज्ञा है, इसलिए \"a few\" आएगा: a few friends. \"a little\" अगणनीय संज्ञा के साथ आता है (a little milk)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/quantifiers: \"a little\" listed with quantifiers for uncount nouns (\"Would you like a little wine?\"); \"(a) few\" listed with quantifiers used \"only with count nouns\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng5-06",
+      "q": {
+        "en": "Find the part of the sentence that has an error: He is a honest / shopkeeper / in our market.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: He is a honest / shopkeeper / in our market."
+      },
+      "options": {
+        "en": [
+          "He is a honest",
+          "shopkeeper",
+          "in our market.",
+          "No error"
+        ],
+        "hi": [
+          "He is a honest",
+          "shopkeeper",
+          "in our market.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The h in \"honest\" is silent, so the word starts with a vowel sound and takes \"an\": an honest shopkeeper.",
+        "hi": "\"honest\" में h नहीं बोला जाता, शब्द स्वर ध्वनि से शुरू होता है, इसलिए \"an\" आएगा: an honest shopkeeper."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/indefinite-article: \"the choice of a or an depends on sound, not spelling\" (an hour); https://www.merriam-webster.com/dictionary/honest: pronunciation \\ˈä-nəst\\ starts with a vowel sound (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng5-07",
+      "q": {
+        "en": "Find the part of the sentence that has an error: My friend suggested / to go / for a walk.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: My friend suggested / to go / for a walk."
+      },
+      "options": {
+        "en": [
+          "My friend suggested",
+          "to go",
+          "for a walk.",
+          "No error"
+        ],
+        "hi": [
+          "My friend suggested",
+          "to go",
+          "for a walk.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Suggest\" is followed by the -ing form, not \"to\" + verb: My friend suggested going for a walk.",
+        "hi": "\"suggest\" के बाद \"to\" + verb नहीं, -ing रूप आता है: My friend suggested going for a walk."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/verbs-followed-ing-form: suggest listed with verbs followed by -ing, example \"Our leader suggested waiting until the storm was over.\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng5-08",
+      "q": {
+        "en": "Find the part of the sentence that has an error: Ravi used to lives / in Patna / as a child.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: Ravi used to lives / in Patna / as a child."
+      },
+      "options": {
+        "en": [
+          "Ravi used to lives",
+          "in Patna",
+          "as a child.",
+          "No error"
+        ],
+        "hi": [
+          "Ravi used to lives",
+          "in Patna",
+          "as a child.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"Used to\" is followed by the base form of the verb: Ravi used to live in Patna.",
+        "hi": "\"used to\" के बाद क्रिया का मूल रूप आता है: Ravi used to live in Patna."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2-grammar/past-habits-used-to-would-past-simple: heading \"Used to + infinitive\", example \"We used to live in New York when I was a kid.\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng5-09",
+      "q": {
+        "en": "Find the part of the sentence that has an error: If I were / the captain, I would / change the team.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: If I were / the captain, I would / change the team."
+      },
+      "options": {
+        "en": [
+          "If I were",
+          "the captain, I would",
+          "change the team.",
+          "No error"
+        ],
+        "hi": [
+          "If I were",
+          "the captain, I would",
+          "change the team.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The sentence is correct: an imagined situation takes \"If I were ... I would ...\".",
+        "hi": "वाक्य सही है: कल्पना वाली स्थिति में \"If I were ... I would ...\" आता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-zero-first-second: second conditional \"if + past simple >> + would + infinitive\"; \"it is grammatically correct to say if I were\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng5-10",
+      "q": {
+        "en": "Find the part of the sentence that has an error: We put all / our luggages / on the train.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: We put all / our luggages / on the train."
+      },
+      "options": {
+        "en": [
+          "We put all",
+          "our luggages",
+          "on the train.",
+          "No error"
+        ],
+        "hi": [
+          "We put all",
+          "our luggages",
+          "on the train.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Luggage\" is an uncount noun and has no plural: all our luggage.",
+        "hi": "\"luggage\" अगणनीय (uncount) संज्ञा है, इसका बहुवचन नहीं होता: all our luggage."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/uncount-nouns: luggage in the common uncount nouns table; \"We do not use uncount nouns in the plural\" (read 17 Dec 2026)"
+    }
+  ]
+}

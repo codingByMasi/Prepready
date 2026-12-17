@@ -1,0 +1,310 @@
+{
+  "slug": "hindi-ling-vachan-set-2",
+  "subject": "hindi",
+  "topic": "ling-vachan",
+  "level": "easy",
+  "exams": [
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Hindi language: gender and number (लिंग और वचन) set 2",
+    "hi": "हिंदी भाषा: लिंग और वचन सेट 2"
+  },
+  "topicName": {
+    "en": "Hindi gender and number",
+    "hi": "लिंग और वचन"
+  },
+  "intro": {
+    "en": [
+      "More plural and feminine questions. Besides the -ए, -इयाँ and -एँ rules, some words stay the same in the plural (एक आदमी, चार आदमी), a group word can make a plural (छात्रवृंद), and some feminines are separate words (पिता, माता).",
+      "The rules and examples were checked against the e-PG Pathshala Hindi grammar chapter from INFLIBNET."
+    ],
+    "hi": [
+      "बहुवचन और स्त्रीलिंग के और प्रश्न। -ए, -इयाँ और -एँ के नियमों के अलावा कुछ शब्द बहुवचन में वैसे ही रहते हैं (एक आदमी, चार आदमी), समूहवाची शब्द से भी बहुवचन बनता है (छात्रवृंद), और कुछ स्त्रीलिंग अलग शब्द होते हैं (पिता, माता)।",
+      "नियम और उदाहरण INFLIBNET के e-PG Pathshala हिंदी व्याकरण अध्याय से जाँचे गए हैं।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "hin6-01",
+      "q": {
+        "en": "Choose the plural (बहुवचन) of \"कपड़ा\".",
+        "hi": "\"कपड़ा\" का बहुवचन चुनें।"
+      },
+      "options": {
+        "en": [
+          "कपड़ाएँ",
+          "कपड़े",
+          "कपड़ियाँ",
+          "कपड़ा"
+        ],
+        "hi": [
+          "कपड़ाएँ",
+          "कपड़े",
+          "कपड़ियाँ",
+          "कपड़ा"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "A masculine word ending in \"आ\" changes \"आ\" to \"ए\" in the plural. So the plural of \"कपड़ा\" is \"कपड़े\".",
+        "hi": "आ पर खत्म होने वाले पुल्लिंग शब्द में बहुवचन में \"आ\" की जगह \"ए\" आता है। इसलिए \"कपड़ा\" का बहुवचन \"कपड़े\" है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "e-PG Pathshala (INFLIBNET), Hindi paper 9, ch. 16 शब्दवर्ग और व्याकरणिक कोटियाँ (ebooks.inflibnet.ac.in/hinp09/chapter/165/): section 4.2.1, पुल्लिंग शब्दों में \"-ए\" प्रत्यय से बहुवचन, example लड़का – लड़के (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin6-02",
+      "q": {
+        "en": "Choose the plural (बहुवचन) of \"बच्चा\".",
+        "hi": "\"बच्चा\" का बहुवचन चुनें।"
+      },
+      "options": {
+        "en": [
+          "बच्चाएँ",
+          "बच्चा",
+          "बच्चे",
+          "बच्चें"
+        ],
+        "hi": [
+          "बच्चाएँ",
+          "बच्चा",
+          "बच्चे",
+          "बच्चें"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "A masculine word ending in \"आ\" changes \"आ\" to \"ए\" in the plural. So the plural of \"बच्चा\" is \"बच्चे\".",
+        "hi": "आ पर खत्म होने वाले पुल्लिंग शब्द में बहुवचन में \"आ\" की जगह \"ए\" आता है। इसलिए \"बच्चा\" का बहुवचन \"बच्चे\" है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "e-PG Pathshala (INFLIBNET), Hindi paper 9, ch. 16 शब्दवर्ग और व्याकरणिक कोटियाँ (ebooks.inflibnet.ac.in/hinp09/chapter/165/): section 4.2.1, पुल्लिंग शब्दों में \"-ए\" प्रत्यय से बहुवचन, example लड़का – लड़के (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin6-03",
+      "q": {
+        "en": "Choose the plural (बहुवचन) of \"खिड़की\".",
+        "hi": "\"खिड़की\" का बहुवचन चुनें।"
+      },
+      "options": {
+        "en": [
+          "खिड़कियाँ",
+          "खिड़कीएँ",
+          "खिड़के",
+          "खिड़कीयें"
+        ],
+        "hi": [
+          "खिड़कियाँ",
+          "खिड़कीएँ",
+          "खिड़के",
+          "खिड़कीयें"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "A feminine word ending in \"ई\" takes \"इयाँ\" in the plural. So the plural of \"खिड़की\" is \"खिड़कियाँ\".",
+        "hi": "ई पर खत्म होने वाले स्त्रीलिंग शब्द में बहुवचन में \"इयाँ\" लगता है। इसलिए \"खिड़की\" का बहुवचन \"खिड़कियाँ\" है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "e-PG Pathshala (INFLIBNET), Hindi paper 9, ch. 16 शब्दवर्ग और व्याकरणिक कोटियाँ (ebooks.inflibnet.ac.in/hinp09/chapter/165/): section 4.2.2, स्त्रीलिंग शब्दों में \"-आँ\" प्रत्यय से बहुवचन, example लड़की – लड़कियाँ (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin6-04",
+      "q": {
+        "en": "Choose the plural (बहुवचन) of \"रोटी\".",
+        "hi": "\"रोटी\" का बहुवचन चुनें।"
+      },
+      "options": {
+        "en": [
+          "रोटीएँ",
+          "रोटे",
+          "रोटीयें",
+          "रोटियाँ"
+        ],
+        "hi": [
+          "रोटीएँ",
+          "रोटे",
+          "रोटीयें",
+          "रोटियाँ"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "A feminine word ending in \"ई\" takes \"इयाँ\" in the plural. So the plural of \"रोटी\" is \"रोटियाँ\".",
+        "hi": "ई पर खत्म होने वाले स्त्रीलिंग शब्द में बहुवचन में \"इयाँ\" लगता है। इसलिए \"रोटी\" का बहुवचन \"रोटियाँ\" है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "e-PG Pathshala (INFLIBNET), Hindi paper 9, ch. 16 शब्दवर्ग और व्याकरणिक कोटियाँ (ebooks.inflibnet.ac.in/hinp09/chapter/165/): section 4.2.2, स्त्रीलिंग शब्दों में \"-आँ\" प्रत्यय से बहुवचन, example लड़की – लड़कियाँ (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin6-05",
+      "q": {
+        "en": "Choose the plural (बहुवचन) of \"बात\".",
+        "hi": "\"बात\" का बहुवचन चुनें।"
+      },
+      "options": {
+        "en": [
+          "बातियाँ",
+          "बातें",
+          "बाते",
+          "बाताएँ"
+        ],
+        "hi": [
+          "बातियाँ",
+          "बातें",
+          "बाते",
+          "बाताएँ"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Many feminine words ending in a consonant sound take \"एँ\" in the plural. So the plural of \"बात\" is \"बातें\".",
+        "hi": "व्यंजन ध्वनि पर खत्म होने वाले कई स्त्रीलिंग शब्दों में बहुवचन में \"एँ\" लगता है। इसलिए \"बात\" का बहुवचन \"बातें\" है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "e-PG Pathshala (INFLIBNET), Hindi paper 9, ch. 16 शब्दवर्ग और व्याकरणिक कोटियाँ (ebooks.inflibnet.ac.in/hinp09/chapter/165/): section 4.2.2, स्त्रीलिंग शब्दों में \"-एँ\" प्रत्यय से बहुवचन, example औरत – औरतें (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin6-06",
+      "q": {
+        "en": "Choose the plural (बहुवचन) of \"आँख\".",
+        "hi": "\"आँख\" का बहुवचन चुनें।"
+      },
+      "options": {
+        "en": [
+          "आँखीं",
+          "आँखे",
+          "आँखाएँ",
+          "आँखें"
+        ],
+        "hi": [
+          "आँखीं",
+          "आँखे",
+          "आँखाएँ",
+          "आँखें"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Many feminine words ending in a consonant sound take \"एँ\" in the plural. So the plural of \"आँख\" is \"आँखें\".",
+        "hi": "व्यंजन ध्वनि पर खत्म होने वाले कई स्त्रीलिंग शब्दों में बहुवचन में \"एँ\" लगता है। इसलिए \"आँख\" का बहुवचन \"आँखें\" है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "e-PG Pathshala (INFLIBNET), Hindi paper 9, ch. 16 शब्दवर्ग और व्याकरणिक कोटियाँ (ebooks.inflibnet.ac.in/hinp09/chapter/165/): section 4.2.2, स्त्रीलिंग शब्दों में \"-एँ\" प्रत्यय से बहुवचन, example औरत – औरतें (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin6-07",
+      "q": {
+        "en": "In the sentence \"चार ___ आए।\", choose the plural (बहुवचन) of \"आदमी\".",
+        "hi": "\"चार ___ आए।\" वाक्य में \"आदमी\" का बहुवचन चुनें।"
+      },
+      "options": {
+        "en": [
+          "आदमे",
+          "आदमियाँ",
+          "आदमी",
+          "आदमीएँ"
+        ],
+        "hi": [
+          "आदमे",
+          "आदमियाँ",
+          "आदमी",
+          "आदमीएँ"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Some masculine words that do not end in \"आ\" stay the same in the plural: एक आदमी, चार आदमी. \"आदमियाँ\" is wrong because \"इयाँ\" is used for feminine words like लड़की.",
+        "hi": "जो पुल्लिंग शब्द \"आ\" पर खत्म नहीं होते, उनमें से कुछ बहुवचन में वैसे ही रहते हैं: एक आदमी, चार आदमी। \"आदमियाँ\" गलत है, क्योंकि \"इयाँ\" लड़की जैसे स्त्रीलिंग शब्दों में लगता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "e-PG Pathshala (INFLIBNET), Hindi paper 9, ch. 16 शब्दवर्ग और व्याकरणिक कोटियाँ (ebooks.inflibnet.ac.in/hinp09/chapter/165/): section 4.2.1, कुछ पुल्लिंग शब्दों में शून्य प्रत्यय (रूप वही रहता है), example आदमी – आदमी (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin6-08",
+      "q": {
+        "en": "Which word makes \"छात्र\" plural by adding a group word?",
+        "hi": "\"छात्र\" में समूहवाची शब्द जोड़कर कौन-सा बहुवचन बनता है?"
+      },
+      "options": {
+        "en": [
+          "छात्रा",
+          "छात्रवृंद",
+          "छात्रावास",
+          "छात्रवृत्ति"
+        ],
+        "hi": [
+          "छात्रा",
+          "छात्रवृंद",
+          "छात्रावास",
+          "छात्रवृत्ति"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Adding a group word like \"वृंद\" or \"गण\" makes a plural: छात्रवृंद means a group of students. \"छात्रा\" is the feminine of छात्र, not a plural.",
+        "hi": "\"वृंद\" या \"गण\" जैसे समूहवाची शब्द जोड़ने से बहुवचन बनता है: छात्रवृंद यानी छात्रों का समूह। \"छात्रा\" छात्र का स्त्रीलिंग है, बहुवचन नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "e-PG Pathshala (INFLIBNET), Hindi paper 9, ch. 16 शब्दवर्ग और व्याकरणिक कोटियाँ (ebooks.inflibnet.ac.in/hinp09/chapter/165/): section 4.2.3, समूहवाची शब्दों (गण, वृंद, लोग, समूह) के योग से बहुवचन, examples शिक्षकगण, छात्रवृंद (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin6-09",
+      "q": {
+        "en": "Choose the feminine form (स्त्रीलिंग) of \"नर\".",
+        "hi": "\"नर\" का स्त्रीलिंग चुनें।"
+      },
+      "options": {
+        "en": [
+          "नरी",
+          "नरनी",
+          "नराइन",
+          "नारी"
+        ],
+        "hi": [
+          "नरी",
+          "नरनी",
+          "नराइन",
+          "नारी"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The feminine of \"नर\" is \"नारी\". \"नरी\" and \"नरनी\" are not Hindi words.",
+        "hi": "\"नर\" का स्त्रीलिंग \"नारी\" है। \"नरी\" और \"नरनी\" हिंदी के शब्द नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "e-PG Pathshala (INFLIBNET), Hindi paper 9, ch. 16 शब्दवर्ग और व्याकरणिक कोटियाँ (ebooks.inflibnet.ac.in/hinp09/chapter/165/): प्रत्यय-योग से स्त्रीलिंग, example नर – नारी (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin6-10",
+      "q": {
+        "en": "Choose the feminine form (स्त्रीलिंग) of \"पिता\".",
+        "hi": "\"पिता\" का स्त्रीलिंग चुनें।"
+      },
+      "options": {
+        "en": [
+          "माता",
+          "पितानी",
+          "पिती",
+          "पितारी"
+        ],
+        "hi": [
+          "माता",
+          "पितानी",
+          "पिती",
+          "पितारी"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Some words have a separate word for the feminine: the feminine of \"पिता\" is \"माता\". No suffix is added to \"पिता\".",
+        "hi": "कुछ शब्दों का स्त्रीलिंग अलग शब्द होता है: \"पिता\" का स्त्रीलिंग \"माता\" है। \"पिता\" में कोई प्रत्यय नहीं जुड़ता।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "e-PG Pathshala (INFLIBNET), Hindi paper 9, ch. 16 शब्दवर्ग और व्याकरणिक कोटियाँ (ebooks.inflibnet.ac.in/hinp09/chapter/165/): स्वतंत्र शब्द-प्रयोग से स्त्रीलिंग, example पिता – माता (read 17 Dec 2026)"
+    }
+  ]
+}

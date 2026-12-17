@@ -1,0 +1,310 @@
+{
+  "slug": "hindi-vilom-set-2",
+  "subject": "hindi",
+  "topic": "vilom",
+  "level": "easy",
+  "exams": [
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Hindi language: antonyms (विलोम) set 2",
+    "hi": "हिंदी भाषा: विलोम शब्द सेट 2"
+  },
+  "topicName": {
+    "en": "Hindi antonyms",
+    "hi": "विलोम शब्द"
+  },
+  "intro": {
+    "en": [
+      "Ten more antonym pairs. Some opposites are made by adding अ- (संभव, असंभव) or a different start (सम्मान, अपमान); others are separate words (मित्र, शत्रु). The wrong options are often synonyms, so read each one carefully.",
+      "Every pair here comes from the Hindi course material of the government's Rajbhasha teaching scheme."
+    ],
+    "hi": [
+      "दस और विलोम जोड़े। कुछ विलोम अ- लगाकर बनते हैं (संभव, असंभव) या शुरुआत बदलकर (सम्मान, अपमान); कुछ अलग शब्द होते हैं (मित्र, शत्रु)। गलत विकल्प अक्सर पर्यायवाची होते हैं, इसलिए हर विकल्प ध्यान से पढ़ें।",
+      "यहाँ हर जोड़ा सरकार की राजभाषा हिंदी शिक्षण योजना की पाठ्य सामग्री से लिया गया है।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "hin5-01",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"अच्छाई\".",
+        "hi": "\"अच्छाई\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "भलाई",
+          "बुराई",
+          "नेकी",
+          "सज्जनता"
+        ],
+        "hi": [
+          "भलाई",
+          "बुराई",
+          "नेकी",
+          "सज्जनता"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"बुराई\" is the opposite of \"अच्छाई\". \"भलाई\" means the same as अच्छाई, so it is a synonym.",
+        "hi": "\"अच्छाई\" का उल्टा अर्थ \"बुराई\" है। \"भलाई\" का अर्थ अच्छाई जैसा ही है, यह पर्यायवाची है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list entry 4 gives अच्छाई × बुराई; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin5-02",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"सम्मान\".",
+        "hi": "\"सम्मान\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "अपमान",
+          "आदर",
+          "इज़्ज़त",
+          "प्रशंसा"
+        ],
+        "hi": [
+          "अपमान",
+          "आदर",
+          "इज़्ज़त",
+          "प्रशंसा"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"अपमान\" is the opposite of \"सम्मान\". \"आदर\" means the same as सम्मान, so it is a synonym.",
+        "hi": "\"सम्मान\" का उल्टा अर्थ \"अपमान\" है। \"आदर\" का अर्थ सम्मान जैसा ही है, यह पर्यायवाची है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list entry 9 gives सम्मान × अपमान; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin5-03",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"सूर्योदय\".",
+        "hi": "\"सूर्योदय\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "सवेरा",
+          "प्रभात",
+          "सूर्यास्त",
+          "उजाला"
+        ],
+        "hi": [
+          "सवेरा",
+          "प्रभात",
+          "सूर्यास्त",
+          "उजाला"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"सूर्यास्त\" is the opposite of \"सूर्योदय\". \"सवेरा\" is the time of sunrise, not its opposite.",
+        "hi": "\"सूर्योदय\" का उल्टा अर्थ \"सूर्यास्त\" है। \"सवेरा\" सूर्योदय का ही समय है, उल्टा नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list entry 6 gives सूर्योदय × सूर्यास्त; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin5-04",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"महँगा\".",
+        "hi": "\"महँगा\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "कीमती",
+          "बहुमूल्य",
+          "भारी",
+          "सस्ता"
+        ],
+        "hi": [
+          "कीमती",
+          "बहुमूल्य",
+          "भारी",
+          "सस्ता"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"सस्ता\" is the opposite of \"महँगा\". \"कीमती\" means costly, close to महँगा.",
+        "hi": "\"महँगा\" का उल्टा अर्थ \"सस्ता\" है। \"कीमती\" का अर्थ महँगे के पास है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list entry 25 gives महँगा × सस्ता; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin5-05",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"योग्य\".",
+        "hi": "\"योग्य\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "काबिल",
+          "अयोग्य",
+          "लायक",
+          "होशियार"
+        ],
+        "hi": [
+          "काबिल",
+          "अयोग्य",
+          "लायक",
+          "होशियार"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"अयोग्य\" is the opposite of \"योग्य\". \"काबिल\" means the same as योग्य, so it is a synonym.",
+        "hi": "\"योग्य\" का उल्टा अर्थ \"अयोग्य\" है। \"काबिल\" का अर्थ योग्य जैसा ही है, यह पर्यायवाची है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list entry 47 gives योग्य × अयोग्य; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin5-06",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"सुबह\".",
+        "hi": "\"सुबह\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "प्रातः",
+          "दोपहर",
+          "भोर",
+          "शाम"
+        ],
+        "hi": [
+          "प्रातः",
+          "दोपहर",
+          "भोर",
+          "शाम"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"शाम\" is the opposite of \"सुबह\". \"दोपहर\" is the middle of the day, not the opposite of morning.",
+        "hi": "\"सुबह\" का उल्टा अर्थ \"शाम\" है। \"दोपहर\" दिन का बीच का समय है, सुबह का उल्टा नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list entry 38 gives सुबह × शाम; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin5-07",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"मित्र\".",
+        "hi": "\"मित्र\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "शत्रु",
+          "दोस्त",
+          "साथी",
+          "सखा"
+        ],
+        "hi": [
+          "शत्रु",
+          "दोस्त",
+          "साथी",
+          "सखा"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"शत्रु\" is the opposite of \"मित्र\". \"दोस्त\" means the same as मित्र, so it is a synonym.",
+        "hi": "\"मित्र\" का उल्टा अर्थ \"शत्रु\" है। \"दोस्त\" का अर्थ मित्र जैसा ही है, यह पर्यायवाची है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list entry 45 gives मित्र × शत्रु; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin5-08",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"झूठ\".",
+        "hi": "\"झूठ\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "असत्य",
+          "धोखा",
+          "सच",
+          "बहाना"
+        ],
+        "hi": [
+          "असत्य",
+          "धोखा",
+          "सच",
+          "बहाना"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"सच\" is the opposite of \"झूठ\". \"असत्य\" means the same as झूठ, so it is a synonym.",
+        "hi": "\"झूठ\" का उल्टा अर्थ \"सच\" है। \"असत्य\" का अर्थ झूठ जैसा ही है, यह पर्यायवाची है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list entry 49 gives झूठ × सच; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin5-09",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"लिखित\".",
+        "hi": "\"लिखित\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "लिखा हुआ",
+          "मौखिक",
+          "छपा हुआ",
+          "हस्तलिखित"
+        ],
+        "hi": [
+          "लिखा हुआ",
+          "मौखिक",
+          "छपा हुआ",
+          "हस्तलिखित"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"मौखिक\" is the opposite of \"लिखित\". \"लिखा हुआ\" means the same as लिखित.",
+        "hi": "\"लिखित\" का उल्टा अर्थ \"मौखिक\" है। \"लिखा हुआ\" का अर्थ लिखित जैसा ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list entry 58 gives लिखित × मौखिक; the other options are not its opposites (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin5-10",
+      "q": {
+        "en": "Choose the antonym (विलोम) of \"संभव\".",
+        "hi": "\"संभव\" का विलोम शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "मुमकिन",
+          "आसान",
+          "निश्चित",
+          "असंभव"
+        ],
+        "hi": [
+          "मुमकिन",
+          "आसान",
+          "निश्चित",
+          "असंभव"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"असंभव\" is the opposite of \"संभव\". \"मुमकिन\" means the same as संभव, so it is a synonym.",
+        "hi": "\"संभव\" का उल्टा अर्थ \"असंभव\" है। \"मुमकिन\" का अर्थ संभव जैसा ही है, यह पर्यायवाची है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): विलोम list entry 31 gives संभव × असंभव; the other options are not its opposites (read 17 Dec 2026)"
+    }
+  ]
+}
