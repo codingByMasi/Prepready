@@ -49,12 +49,12 @@ export function AwarenessPage({ route, data, t }) {
         {topic.exams.map((e, i) => <span key={e.id}>{i ? ', ' : ''}<a href={`${base}/${e.id}/`}>{e.name}</a></span>)}
         {'. '}{t('setLastChecked', { date: showDate(topic.lastChecked, lang) })}
       </p>
-      <p className="small">{t(`${k}SyllabusIntro`, { item: topic.syllabusItem })}</p>
-      <ul className="small source-list">
+      <p className="small">{t(syllabus.length ? `${k}SyllabusIntro` : 'gaSyllabusOnly', { item: topic.syllabusItem })}</p>
+      {syllabus.length > 0 && <ul className="small source-list">
         {syllabus.map((n) => (
           <li key={n.url}>{t(`${k}SyllabusItem`, { exam: n.exam, no: n.no, para: n.para })}{' '}<a href={n.url} rel="noopener">{t('notesSyllabusLink')}</a></li>
         ))}
-      </ul>
+      </ul>}
       {ga && <p className="small">{t('gaNtpcNote')}</p>}
       <p className="small">{t(`${k}Sources`)}</p>
       <ul className="small source-list">

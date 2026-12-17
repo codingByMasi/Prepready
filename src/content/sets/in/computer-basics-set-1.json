@@ -1,0 +1,443 @@
+{
+  "slug": "computer-basics-set-1",
+  "subject": "awareness",
+  "topic": "computer-basics",
+  "level": "easy",
+  "exams": [
+    "rrb-ntpc"
+  ],
+  "title": {
+    "en": "Computer basics set 1",
+    "hi": "कंप्यूटर की बुनियादी बातें सेट 1"
+  },
+  "topicName": {
+    "en": "computer basics",
+    "hi": "कंप्यूटर की बुनियादी बातें"
+  },
+  "intro": {
+    "en": [
+      "These questions cover number systems, data units, keyboard shortcuts, file types, devices and email addresses. The number questions are checked by working them out; the rest were checked against the Wikipedia pages named on the computer basics notes page.",
+      "We could not open the official RRB NTPC notice, so we could not confirm that it names computer basics. Use this set as extra practice for the general awareness section."
+    ],
+    "hi": [
+      "ये प्रश्न संख्या प्रणालियों, डेटा की इकाइयों, कीबोर्ड शॉर्टकट, फ़ाइल के प्रकार, डिवाइस और ईमेल पतों पर हैं। संख्या वाले प्रश्न हल करके जाँचे गए हैं; बाकी कंप्यूटर की बुनियादी बातों वाले नोट्स पेज पर लिखे Wikipedia पेजों से जाँचे गए हैं।",
+      "हम RRB NTPC का आधिकारिक नोटिस नहीं खोल सके, इसलिए पक्का नहीं कर सके कि उसमें कंप्यूटर की बुनियादी बातें लिखी हैं। इस सेट को सामान्य जागरूकता खंड का अतिरिक्त अभ्यास मानें।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "comp1-01",
+      "q": {
+        "en": "What is the binary number 1010 in decimal?",
+        "hi": "बाइनरी संख्या 1010 दशमलव में क्या है?"
+      },
+      "options": {
+        "en": [
+          "8",
+          "10",
+          "12",
+          "5"
+        ],
+        "hi": [
+          "8",
+          "10",
+          "12",
+          "5"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Place values from the right are 1, 2, 4 and 8. So 1010 = 8 + 0 + 2 + 0 = 10.",
+        "hi": "दाएँ से स्थानीय मान 1, 2, 4 और 8 हैं। इसलिए 1010 = 8 + 0 + 2 + 0 = 10।"
+      },
+      "check": "parseInt('1010', 2)"
+    },
+    {
+      "id": "comp1-02",
+      "q": {
+        "en": "What is the decimal number 13 in binary?",
+        "hi": "दशमलव संख्या 13 बाइनरी में क्या है?"
+      },
+      "options": {
+        "en": [
+          "1011",
+          "1110",
+          "1101",
+          "1001"
+        ],
+        "hi": [
+          "1011",
+          "1110",
+          "1101",
+          "1001"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "13 = 8 + 4 + 0 + 1, so the places 8, 4, 2, 1 get 1, 1, 0, 1, which is 1101.",
+        "hi": "13 = 8 + 4 + 0 + 1, इसलिए 8, 4, 2, 1 वाले स्थानों पर 1, 1, 0, 1 आते हैं, यानी 1101।"
+      },
+      "check": "(13).toString(2)"
+    },
+    {
+      "id": "comp1-03",
+      "q": {
+        "en": "In binary, what is 111 + 1?",
+        "hi": "बाइनरी में 111 + 1 कितना है?"
+      },
+      "options": {
+        "en": [
+          "1000",
+          "1110",
+          "1100",
+          "112"
+        ],
+        "hi": [
+          "1000",
+          "1110",
+          "1100",
+          "112"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Binary 111 is 7. Adding 1 gives 8, which is 1000 in binary. The digit 2 never appears in binary.",
+        "hi": "बाइनरी 111 का मान 7 है। 1 जोड़ने पर 8 मिलता है, जो बाइनरी में 1000 है। बाइनरी में अंक 2 कभी नहीं आता।"
+      },
+      "check": "(parseInt('111', 2) + 1).toString(2)"
+    },
+    {
+      "id": "comp1-04",
+      "q": {
+        "en": "In hexadecimal, what is the decimal value of the digit F?",
+        "hi": "हेक्साडेसिमल में अंक F का दशमलव मान क्या है?"
+      },
+      "options": {
+        "en": [
+          "16",
+          "14",
+          "15",
+          "6"
+        ],
+        "hi": [
+          "16",
+          "14",
+          "15",
+          "6"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Hexadecimal uses 0 to 9 and then A to F for 10 to 15, so F is 15.",
+        "hi": "हेक्साडेसिमल में 0 से 9 और फिर 10 से 15 के लिए A से F आते हैं, इसलिए F का मान 15 है।"
+      },
+      "check": "parseInt('F', 16)"
+    },
+    {
+      "id": "comp1-05",
+      "q": {
+        "en": "What is the hexadecimal number 1A in decimal?",
+        "hi": "हेक्साडेसिमल संख्या 1A दशमलव में क्या है?"
+      },
+      "options": {
+        "en": [
+          "26",
+          "11",
+          "20",
+          "110"
+        ],
+        "hi": [
+          "26",
+          "11",
+          "20",
+          "110"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The places in base 16 are worth 16 and 1. So 1A = 1 × 16 + 10 = 26.",
+        "hi": "आधार 16 में स्थानों के मान 16 और 1 हैं। इसलिए 1A = 1 × 16 + 10 = 26।"
+      },
+      "check": "parseInt('1A', 16)"
+    },
+    {
+      "id": "comp1-06",
+      "q": {
+        "en": "Taking 1 KB as 1,024 bytes, how many bytes are there in 4 KB?",
+        "hi": "1 KB को 1,024 बाइट मानें, तो 4 KB में कितने बाइट हैं?"
+      },
+      "options": {
+        "en": [
+          "4,000",
+          "4,096",
+          "1,024",
+          "4,024"
+        ],
+        "hi": [
+          "4,000",
+          "4,096",
+          "1,024",
+          "4,024"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "4 × 1,024 = 4,096 bytes. The question says 1 KB is 1,024 bytes, so 4,000 is not the answer here.",
+        "hi": "4 × 1,024 = 4,096 बाइट। प्रश्न में 1 KB = 1,024 बाइट दिया है, इसलिए यहाँ 4,000 उत्तर नहीं है।"
+      },
+      "check": "4 * 1024"
+    },
+    {
+      "id": "comp1-07",
+      "q": {
+        "en": "If one byte is 8 bits, how many bits are there in 4 bytes?",
+        "hi": "अगर एक बाइट 8 बिट का है, तो 4 बाइट में कितने बिट हैं?"
+      },
+      "options": {
+        "en": [
+          "12",
+          "16",
+          "32",
+          "48"
+        ],
+        "hi": [
+          "12",
+          "16",
+          "32",
+          "48"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "4 × 8 = 32 bits.",
+        "hi": "4 × 8 = 32 बिट।"
+      },
+      "check": "4 * 8"
+    },
+    {
+      "id": "comp1-08",
+      "q": {
+        "en": "Which two digits does the binary system use?",
+        "hi": "बाइनरी प्रणाली किन दो अंकों का उपयोग करती है?"
+      },
+      "options": {
+        "en": [
+          "0 and 1",
+          "1 and 2",
+          "0 and 9",
+          "0 and 2"
+        ],
+        "hi": [
+          "0 और 1",
+          "1 और 2",
+          "0 और 9",
+          "0 और 2"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Binary is base 2 and uses only 0 and 1. Each of these digits is called a bit.",
+        "hi": "बाइनरी आधार 2 की प्रणाली है और केवल 0 और 1 का उपयोग करती है। इनमें से हर अंक को बिट कहते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Binary number (https://en.wikipedia.org/wiki/Binary_number, read 17 Dec 2026): uses 'only two symbols…typically 0 (zero) and 1 (one)'; 'Each digit is referred to as a bit, or binary digit.'"
+    },
+    {
+      "id": "comp1-09",
+      "q": {
+        "en": "On Windows, which shortcut pastes what you copied?",
+        "hi": "Windows में कॉपी की गई चीज़ को चिपकाने (पेस्ट करने) का शॉर्टकट कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Ctrl + P",
+          "Ctrl + V",
+          "Ctrl + C",
+          "Ctrl + A"
+        ],
+        "hi": [
+          "Ctrl + P",
+          "Ctrl + V",
+          "Ctrl + C",
+          "Ctrl + A"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Ctrl + V pastes. Ctrl + C copies, and Ctrl + A selects all.",
+        "hi": "Ctrl + V पेस्ट करता है। Ctrl + C कॉपी करता है, और Ctrl + A सब चुनता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Table of keyboard shortcuts (https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts, read 17 Dec 2026): Windows column: Copy Ctrl+C, Cut Ctrl+X, Paste Ctrl+V, Undo Ctrl+Z, Select all Ctrl+A, Find Ctrl+F, Refresh F5, Close Alt+F4."
+    },
+    {
+      "id": "comp1-10",
+      "q": {
+        "en": "On Windows, which shortcut selects all?",
+        "hi": "Windows में सब कुछ चुनने का शॉर्टकट कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Ctrl + S",
+          "Ctrl + X",
+          "Ctrl + A",
+          "Ctrl + F"
+        ],
+        "hi": [
+          "Ctrl + S",
+          "Ctrl + X",
+          "Ctrl + A",
+          "Ctrl + F"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Ctrl + A selects all. Ctrl + X cuts, and Ctrl + F finds text.",
+        "hi": "Ctrl + A सब चुनता है। Ctrl + X कट करता है, और Ctrl + F टेक्स्ट ढूँढता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Table of keyboard shortcuts (https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts, read 17 Dec 2026): Windows column: Copy Ctrl+C, Cut Ctrl+X, Paste Ctrl+V, Undo Ctrl+Z, Select all Ctrl+A, Find Ctrl+F, Refresh F5, Close Alt+F4."
+    },
+    {
+      "id": "comp1-11",
+      "q": {
+        "en": "On Windows, which key refreshes the page?",
+        "hi": "Windows में पेज को रीफ़्रेश करने वाली कुंजी कौन-सी है?"
+      },
+      "options": {
+        "en": [
+          "F1",
+          "F5",
+          "F2",
+          "Esc"
+        ],
+        "hi": [
+          "F1",
+          "F5",
+          "F2",
+          "Esc"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "F5 refreshes the page.",
+        "hi": "F5 पेज को रीफ़्रेश करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Table of keyboard shortcuts (https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts, read 17 Dec 2026): Windows column: Copy Ctrl+C, Cut Ctrl+X, Paste Ctrl+V, Undo Ctrl+Z, Select all Ctrl+A, Find Ctrl+F, Refresh F5, Close Alt+F4."
+    },
+    {
+      "id": "comp1-12",
+      "q": {
+        "en": "On Windows, what does Alt + F4 do?",
+        "hi": "Windows में Alt + F4 क्या करता है?"
+      },
+      "options": {
+        "en": [
+          "Closes the window you are using",
+          "Prints the page",
+          "Copies the text",
+          "Refreshes the page"
+        ],
+        "hi": [
+          "उस विंडो को बंद करता है जिसका आप उपयोग कर रहे हैं",
+          "पेज प्रिंट करता है",
+          "टेक्स्ट कॉपी करता है",
+          "पेज रीफ़्रेश करता है"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Alt + F4 closes the window. Refresh is F5.",
+        "hi": "Alt + F4 विंडो बंद करता है। रीफ़्रेश F5 से होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Table of keyboard shortcuts (https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts, read 17 Dec 2026): Windows column: Copy Ctrl+C, Cut Ctrl+X, Paste Ctrl+V, Undo Ctrl+Z, Select all Ctrl+A, Find Ctrl+F, Refresh F5, Close Alt+F4."
+    },
+    {
+      "id": "comp1-13",
+      "q": {
+        "en": "A Microsoft PowerPoint file usually ends with which extension?",
+        "hi": "Microsoft PowerPoint की फ़ाइल आमतौर पर किस एक्सटेंशन पर खत्म होती है?"
+      },
+      "options": {
+        "en": [
+          ".docx",
+          ".xlsx",
+          ".pptx",
+          ".html"
+        ],
+        "hi": [
+          ".docx",
+          ".xlsx",
+          ".pptx",
+          ".html"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "PowerPoint files end in .pptx. Word uses .docx and Excel uses .xlsx.",
+        "hi": "PowerPoint की फ़ाइलें .pptx पर खत्म होती हैं। Word .docx और Excel .xlsx का उपयोग करते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Office Open XML (https://en.wikipedia.org/wiki/Office_Open_XML, read 17 Dec 2026): Word .docx, Excel .xlsx, PowerPoint .pptx."
+    },
+    {
+      "id": "comp1-14",
+      "q": {
+        "en": "Which of these is an output device?",
+        "hi": "इनमें से कौन-सा आउटपुट डिवाइस है?"
+      },
+      "options": {
+        "en": [
+          "Keyboard",
+          "Mouse",
+          "Microphone",
+          "Printer"
+        ],
+        "hi": [
+          "कीबोर्ड",
+          "माउस",
+          "माइक्रोफ़ोन",
+          "प्रिंटर"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "A printer brings results out on paper, so it is an output device. The keyboard, mouse and microphone send data in.",
+        "hi": "प्रिंटर नतीजे कागज़ पर बाहर लाता है, इसलिए यह आउटपुट डिवाइस है। कीबोर्ड, माउस और माइक्रोफ़ोन डेटा अंदर भेजते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Input device (https://en.wikipedia.org/wiki/Input_device, read 17 Dec 2026): 'Examples of input devices include keyboards, computer mice, scanners, cameras, joysticks, and microphones.' Also Wikipedia: Output device (https://en.wikipedia.org/wiki/Output_device, read 17 Dec 2026): 'Examples include monitors, printers and sound cards'; 'A speaker is an output device that produces sound.'"
+    },
+    {
+      "id": "comp1-15",
+      "q": {
+        "en": "In the email address name@example.com, what is example.com called?",
+        "hi": "ईमेल पते name@example.com में example.com को क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "The local part",
+          "The domain",
+          "The subject",
+          "The password"
+        ],
+        "hi": [
+          "लोकल पार्ट",
+          "डोमेन",
+          "विषय (सब्जेक्ट)",
+          "पासवर्ड"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "An email address has the form local-part@domain, so example.com is the domain and name is the local part.",
+        "hi": "ईमेल पते का रूप local-part@domain होता है, इसलिए example.com डोमेन है और name लोकल पार्ट है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Email address (https://en.wikipedia.org/wiki/Email_address, read 17 Dec 2026): 'The general format of an email address is local-part@domain'."
+    }
+  ]
+}
