@@ -24,3 +24,6 @@ export function streak(all, today) {
   }
   return n;
 }
+
+// Removes every saved daily quiz score (and so the run of days) from this browser.
+export const clearDaily = (store) => writeJson(KEY, {}, store);

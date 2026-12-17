@@ -1,9 +1,12 @@
-// After the build: writes one finished HTML file per address, the data files (question bank, search index), 404.html, sitemap.xml and robots.txt.
+// After the build: writes one finished HTML file per address, the data files (question bank, search index), 404.html, sitemap.xml, robots.txt,
+// and the offline files (manifest, icons, service worker).
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { fillTemplate } from './fillTemplate.js';
 import { buildRobots, buildSitemap } from './sitemap.js';
+import { writePwaFiles } from './pwa.js';
+import { SW_FILES } from './buildSw.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
@@ -27,4 +30,7 @@ writeFileSync(join(dist, '404.html'), fillTemplate(template, ssr.renderPage({ ki
 writeFileSync(join(dist, 'sitemap.xml'), buildSitemap(ssr, new Date().toISOString().slice(0, 10)));
 writeFileSync(join(dist, 'robots.txt'), buildRobots(ssr.config.siteUrl));
 rmSync(join(root, 'dist-ssr'), { recursive: true, force: true });
+// Last, because the service worker version is a hash of the finished files it keeps.
+const sw = writePwaFiles(dist, ssr.config, SW_FILES.map((f) => readFileSync(join(root, 'src', 'sw', f), 'utf8')));
+console.log(`Service worker ${sw.version} keeps ${sw.precache.length} files`);
 console.log(`Prerendered ${count} pages and 404.html`);

@@ -1,25 +1,28 @@
-// "Retry my mistakes": up to 20 saved questions as a quiz. A right answer takes the question off the list. No ads here.
+// A revision quiz of up to 20 listed questions (mistakes or saved ones). For mistakes, a right answer moves the question to a later revision day. No ads here.
 import { useState } from 'react';
 import { QuestionCard } from '../practice/QuestionCard.jsx';
 import { scoreSet } from '../practice/scoreSet.js';
-import { addMistake, removeMistake } from './mistakesStore.js';
+import { addMistake, reviseRight } from './mistakesStore.js';
 
 export const RETRY_SIZE = 20;
 
-export function MistakesRetry({ questions, onDone, t }) {
+// The default, for "My mistakes": right moves the question forward in its revision plan, wrong starts it again.
+const reviseMistake = (q, i) => (i === q.answer ? reviseRight(q.id) : addMistake(q.id));
+
+export function MistakesRetry({ questions, onDone, t, onAnswer = reviseMistake, keys = {} }) {
+  const k = { title: 'mistakesRetryTitle', note: 'mistakesRetryNote', done: 'mistakesRetryDone', ...keys };
   const [chosen, setChosen] = useState({});
   const score = scoreSet(questions, chosen);
   const choose = (id, i) => {
     if (chosen[id] !== undefined) return;
     const q = questions.find((x) => x.id === id);
-    if (q && i === q.answer) removeMistake(id);
-    else addMistake(id);
+    if (q) onAnswer(q, i);
     setChosen((c) => (c[id] === undefined ? { ...c, [id]: i } : c));
   };
   return (
     <>
-      <h2>{t('mistakesRetryTitle')}</h2>
-      <p className="muted">{t('mistakesRetryNote')}</p>
+      <h2>{t(k.title)}</h2>
+      <p className="muted">{t(k.note)}</p>
       <div className="score-bar" aria-live="polite">
         <span>{t('scoreBar', { a: score.answered, n: score.total, c: score.correct })}</span>
         <progress className="score-track" value={score.answered} max={score.total} aria-hidden="true" />
@@ -32,7 +35,7 @@ export function MistakesRetry({ questions, onDone, t }) {
           />
         ))}
       </ol>
-      {score.done && <p className="notice" id="retry-result" role="status">{t('mistakesRetryDone', { c: score.correct, n: score.total })}</p>}
+      {score.done && <p className="notice" id="retry-result" role="status">{t(k.done, { c: score.correct, n: score.total })}</p>}
       <button type="button" className="button button-primary" onClick={onDone}>{t('mistakesBack')}</button>
     </>
   );

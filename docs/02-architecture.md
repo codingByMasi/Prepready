@@ -34,6 +34,10 @@ At build time `src/app/pageSeo.js` writes each page's title and description for 
 
 ## Saving progress
 `src/features/practice/progressStore.js` keeps `{ setSlug: { best, last, total, at } }` in localStorage under one key. The daily quiz (`readyprep.daily.v1`) and mocks (`readyprep.mocks.v1`) have their own keys. If storage is blocked (private mode), practice still works; only saving is skipped.
+Wrong answers (`readyprep.mistakes.v1`, each with a revision step and due day), saved questions (`readyprep.saved.v1`), pages saved for offline (`readyprep.offline.v1`) and the exam screen choice (`readyprep.examscreen.v1`) have their own keys too. The My mistakes and Saved questions pages can clear their own data after a second tap.
+
+## Offline use
+`scripts/prerender.js` writes `/manifest.webmanifest`, the app icons (drawn by `scripts/pwaIcons.js`) and `/sw.js`, which `scripts/buildSw.js` makes from `src/sw/swCore.js` and `src/sw/swMessages.js` plus the build version (a hash of the kept files) and the list of files kept at install. The worker is registered by `src/shared/lib/offlineClient.js` in production only. Build files are served cache-first; pages and data stale-while-revalidate; with no internet and no kept copy, `/en/offline/` or `/hi/offline/` is shown. "Save for offline" on practice set and mock pages asks the worker to keep that page.
 
 ## Adding a country later
 A new exam is a new file in `src/content/exams/<country>/`. A new country needs its entry in `src/content/countries.js`, its languages and its sets. No engine changes.

@@ -15,6 +15,7 @@ export function crumbsFor(r, data) {
   const t = makeT(r.lang || 'en');
   const here = (name) => ({ name, href: pathFor(r) });
   if (r.kind === 'info') return [{ name: t('home'), href: '/' }, here(t(infoTitles[r.page]))];
+  if (r.kind === 'offline') return [{ name: t('home'), href: '/' }, here(t('offlineTitle'))];
   if (!r.country || r.kind === 'country') return [];
   const home = { name: t('home'), href: pathFor({ kind: 'country', country: r.country, lang: r.lang }) };
   const under = (kind, key) => ({ name: t(key), href: pathFor({ kind, country: r.country, lang: r.lang }) });
@@ -24,6 +25,7 @@ export function crumbsFor(r, data) {
     case 'set': return [home, under('practiceIndex', 'practiceTitle'), here(data.set.title)];
     case 'scienceTopic': return [home, under('scienceIndex', 'sciIndexShort'), here(data.topic.name)];
     case 'notesTopic': return [home, under('notesIndex', 'notesIndexShort'), here(data.topic.name)];
+    case 'saved': return [home, under('mistakes', 'mistakesTitle'), here(t('savedTitle'))];
     case 'cutoff': return [home, under('cutoffIndex', 'cutIndexShort'), here(t('cutTitle', { exam: data.exam.name }))];
     default: return single[r.kind] ? [home, here(t(single[r.kind]))] : [];
   }

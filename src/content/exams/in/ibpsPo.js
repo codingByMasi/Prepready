@@ -13,10 +13,11 @@ export default {
   totalMarks: 100,
   // The cut is one fourth of that question's own marks (ofQuestion), so it is smaller in maths than in reasoning.
   negative: { value: 0.25, ofQuestion: true, label: { en: 'one fourth (0.25) of the marks of that question', hi: 'उस प्रश्न के अंकों का एक-चौथाई (0.25)' } },
+  // Each test has its own 20 minutes (notice page 12), so the mocks time each section on its own.
   sections: [
-    { subject: 'english', name: { en: 'English Language (30 marks, 20 minutes)', hi: 'अंग्रेज़ी भाषा (30 अंक, 20 मिनट)' }, questions: 30, marks: 30 },
-    { subject: 'maths', name: { en: 'Quantitative Aptitude (30 marks, 20 minutes)', hi: 'संख्यात्मक अभियोग्यता (Quantitative Aptitude) (30 अंक, 20 मिनट)' }, questions: 35, marks: 30 },
-    { subject: 'reasoning', name: { en: 'Reasoning Ability (40 marks, 20 minutes)', hi: 'तर्कशक्ति (Reasoning Ability) (40 अंक, 20 मिनट)' }, questions: 35, marks: 40 },
+    { subject: 'english', name: { en: 'English Language (30 marks, 20 minutes)', hi: 'अंग्रेज़ी भाषा (30 अंक, 20 मिनट)' }, questions: 30, marks: 30, minutes: 20 },
+    { subject: 'maths', name: { en: 'Quantitative Aptitude (30 marks, 20 minutes)', hi: 'संख्यात्मक अभियोग्यता (Quantitative Aptitude) (30 अंक, 20 मिनट)' }, questions: 35, marks: 30, minutes: 20 },
+    { subject: 'reasoning', name: { en: 'Reasoning Ability (40 marks, 20 minutes)', hi: 'तर्कशक्ति (Reasoning Ability) (40 अंक, 20 मिनट)' }, questions: 35, marks: 40, minutes: 20 },
   ],
   setsFrom: ['ssc-gd', 'rrb-ntpc'],
   source: { name: 'IBPS, CRP PO/MT-XVI detailed notice (2026), page 12 (preliminary exam)', url: notice },

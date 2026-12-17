@@ -1,5 +1,8 @@
-// Fetches the question bank (text, options, answer, solution by id) only on the "My mistakes" page.
+// Fetches the question bank (text, options, answer, solution by id) only on the "My mistakes" and "Saved questions" pages.
 import { useEffect, useState } from 'react';
+
+// Own keys only, so a saved id such as "constructor" can never match something built into every object.
+export const inBank = (bank, id) => Boolean(bank) && Object.prototype.hasOwnProperty.call(bank, id);
 
 // state: 'loading', 'ready' or 'error'. reload() tries again after a failed fetch.
 export function useQuestionBank(url, wanted) {

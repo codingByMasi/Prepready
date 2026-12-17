@@ -1,4 +1,6 @@
-// After a mock: every question with the visitor's answer, the right answer and the worked solution.
+// After a mock: every question with the visitor's answer, the right answer, the worked solution and a Save button.
+import { SaveQuestion } from '../saved/SaveQuestion.jsx';
+
 const LETTERS = ['A', 'B', 'C', 'D'];
 
 export function MockReview({ mock, flat, answers, t }) {
@@ -16,6 +18,7 @@ export function MockReview({ mock, flat, answers, t }) {
             </p>
             <p className="answer-line">{t('answerIs', { letter: LETTERS[q.answer], opt: q.options[q.answer] })}</p>
             {q.explain.split('\n').map((line, k) => <p key={k}>{line}</p>)}
+            <SaveQuestion id={q.id} t={t} />
           </li>
         );
       })}

@@ -11,6 +11,9 @@ import './styles/marks.css';
 import './styles/science.css';
 import './styles/notes.css';
 import './styles/search.css';
+import './styles/offline.css';
+import './styles/examscreen.css';
+import { registerServiceWorker } from './shared/lib/offlineClient.js';
 
 const block = document.getElementById('page-data');
 const root = document.getElementById('root');
@@ -19,3 +22,6 @@ if (block && root) {
   if (root.firstElementChild) hydrateRoot(root, <App route={route} data={data} />);
   else createRoot(root).render(<App route={route} data={data} />);
 }
+
+// Offline copies only in the real site, never in "npm run dev" (a stale copy there would hide code changes).
+registerServiceWorker({ enabled: import.meta.env.PROD });

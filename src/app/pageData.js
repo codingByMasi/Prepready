@@ -41,6 +41,7 @@ export function allRoutes() {
       list.push({ kind: 'marks', country: c.id, lang });
       list.push({ kind: 'typing', country: c.id, lang });
       list.push({ kind: 'mistakes', country: c.id, lang });
+      list.push({ kind: 'saved', country: c.id, lang });
       list.push({ kind: 'search', country: c.id, lang });
       if (datesData(c.id, lang)) list.push({ kind: 'dates', country: c.id, lang });
       if (eligibilityData(c.id, lang)) list.push({ kind: 'eligibility', country: c.id, lang });
@@ -62,6 +63,7 @@ export function allRoutes() {
     }
   }
   for (const lang of siteLangs) for (const page of infoPages) list.push({ kind: 'info', lang, page });
+  for (const lang of siteLangs) list.push({ kind: 'offline', lang });
   return list;
 }
 
@@ -141,6 +143,10 @@ export function dataFor(r) {
       return { seo: { title: t('marksSeoTitle'), description: t('marksSeoDesc') }, ...marksData(r.country, lang) };
     case 'mistakes':
       return { seo: { title: t('mistakesSeoTitle'), description: t('mistakesSeoDesc') }, bankUrl: bankUrl(r.country, lang) };
+    case 'saved':
+      return { seo: { title: t('savedSeoTitle'), description: t('savedSeoDesc') }, bankUrl: bankUrl(r.country, lang) };
+    case 'offline':
+      return { seo: { title: t('offlineTitle'), description: t('offlineSeoDesc') } };
     case 'search':
       return { seo: { title: t('searchSeoTitle'), description: t('searchSeoDesc') }, indexUrl: searchIndexUrl(r.country, lang), notes: notesPages(r.country).length > 0, science: scienceIn(r.country).length > 0 };
     case 'typing':
