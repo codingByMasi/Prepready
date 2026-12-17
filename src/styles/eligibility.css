@@ -1,0 +1,12 @@
+/* Eligibility checker: date of birth boxes, tick boxes and the answer box. */
+.elig-group { border: 0; padding: 0; margin: 0; min-width: 0; }
+.elig-group legend { padding: 0; }
+.field-row-3 { grid-template-columns: 1fr 1.2fr 1.3fr; }
+.check-row { display: flex; align-items: center; gap: 12px; min-height: 52px; margin-top: 0.5rem; font-weight: 600; cursor: pointer; }
+.check-row input { width: 24px; height: 24px; flex: none; accent-color: var(--brand); }
+.elig-result { text-align: left; border-top: 1px solid var(--line); padding-top: 0.75rem; }
+.elig-maybe { color: #8a5a00; }
+.elig-facts { padding-left: 1.2rem; margin: 0.5rem 0; }
+.elig-facts li { margin: 0.25rem 0; }
+.elig-rules dt { font-weight: 600; margin-top: 0.75rem; }
+.elig-rules dd { margin: 0.15rem 0 0; }

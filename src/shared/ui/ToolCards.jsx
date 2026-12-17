@@ -1,5 +1,5 @@
-// Cards for the free tools on the country home: daily quiz, marks calculator, typing test and exam dates.
-const TOOLS = [['daily-quiz', 'dailyTitle', 'dailyCard'], ['marks-calculator', 'marksTitle', 'marksCard'], ['typing-test', 'typingTitle', 'typingCard'], ['exam-dates', 'datesTitle', 'datesCard']];
+// Cards for the free tools on the country home: daily quiz, marks calculator, typing test, exam dates and eligibility.
+const TOOLS = [['daily-quiz', 'dailyTitle', 'dailyCard'], ['marks-calculator', 'marksTitle', 'marksCard'], ['typing-test', 'typingTitle', 'typingCard'], ['exam-dates', 'datesTitle', 'datesCard'], ['eligibility', 'eligTitle', 'eligCard']];
 
 export function ToolCards({ country, lang, t }) {
   return (

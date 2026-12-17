@@ -11,7 +11,7 @@
           "current": true,
           "rows": [
             { "stage": "notice", "status": "confirmed", "value": { "en": "Published on 31.01.2026", "hi": "31.01.2026 को जारी" }, "source": "https://www.rrbcdg.gov.in/2025-09-level1.php" },
-            { "stage": "apply", "status": "unconfirmed", "value": { "en": "Opened on 31.01.2026. RRB changed the dates on 02.03.2026 (Corrigendum 4), and we could not read the new closing date.", "hi": "31.01.2026 को शुरू हुआ। RRB ने 02.03.2026 को तारीख़ें बदलीं (शुद्धिपत्र 4), और हम नई आख़िरी तारीख़ नहीं पढ़ सके।" }, "source": "https://www.rrbcdg.gov.in/2025-09-level1.php" },
+            { "stage": "apply", "status": "confirmed", "value": { "en": "31.01.2026 to 09.03.2026 (closed). The last date was moved from 02.03.2026 by Corrigendum 4.", "hi": "31.01.2026 से 09.03.2026 तक (बंद)। आख़िरी तारीख़ 02.03.2026 थी, जिसे शुद्धिपत्र 4 ने आगे बढ़ाया।" }, "source": "https://rrbahmedabad.gov.in/wp-content/uploads/2026/01/Corrigendum-4-CEN-09-2025-02.03.2026.pdf" },
             { "stage": "exam", "status": "unconfirmed", "source": "https://www.rrbcdg.gov.in/2025-09-level1.php" },
             { "stage": "admit", "status": "unconfirmed", "source": "https://www.rrbcdg.gov.in/2025-09-level1.php" },
             { "stage": "answerKey", "status": "unconfirmed", "source": "https://www.rrbcdg.gov.in/2025-09-level1.php" },
@@ -54,7 +54,7 @@
           "current": true,
           "rows": [
             { "stage": "notice", "status": "confirmed", "value": { "en": "Published on 27.10.2025", "hi": "27.10.2025 को जारी" }, "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/" },
-            { "stage": "apply", "status": "unconfirmed", "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/" },
+            { "stage": "apply", "status": "confirmed", "value": { "en": "28.10.2025 to 04.12.2025 (closed). The last date was moved from 27.11.2025 by Corrigendum 1.", "hi": "28.10.2025 से 04.12.2025 तक (बंद)। आख़िरी तारीख़ 27.11.2025 थी, जिसे शुद्धिपत्र 1 ने आगे बढ़ाया।" }, "source": "https://www.rrbcdg.gov.in/uploads/2025/07-NTPCUG/072025NTPCUG-Corrigendum1.pdf" },
             { "stage": "exam", "status": "unconfirmed", "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/" },
             { "stage": "admit", "status": "unconfirmed", "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/" },
             { "stage": "answerKey", "status": "unconfirmed", "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/" },

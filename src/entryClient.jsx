@@ -3,6 +3,7 @@ import { hydrateRoot, createRoot } from 'react-dom/client';
 import { App } from './app/App.jsx';
 import './styles/main.css';
 import './styles/dates.css';
+import './styles/eligibility.css';
 
 const block = document.getElementById('page-data');
 const root = document.getElementById('root');

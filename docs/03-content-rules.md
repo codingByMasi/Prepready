@@ -59,3 +59,10 @@ Each exam pack names its source and `lastChecked` date, and the guide page shows
 - Sources: only notices and PDFs on ssc.gov.in and the RRB sites (rrbcdg.gov.in and the regional rrb*.gov.in sites). Coaching and news sites are leads only, never a source. The test rejects any other host.
 - Status: `confirmed` only when the official notice was opened and shows the date. `notAnnounced` when the official site says nothing yet. `unconfirmed` when a notice may exist but could not be read; the page then says so and links to the official site.
 - Hindi values must carry the same numbers as English ones (checked by the test).
+
+## Eligibility rules
+- Data: `src/content/eligibility/<country>.json`, one entry per exam cycle with the notice number, link and check date.
+- Only official notice PDFs (ssc.gov.in, RRB sites). A cycle whose notice cannot be opened there is `unconfirmed` and carries no age limits, relaxations or qualifications.
+- `dobFrom` and `dobTo` are copied from the notice; the test checks they match the age limits and the age date.
+- `combine` is `max` when the notice says only the biggest relaxation applies, `unclear` when the notice is silent; then the checker says "depends" instead of guessing.
+- Edge tests in `src/features/eligibility/checkEligibility.test.js` cover the cut-off day, one day either side and every category relaxation.

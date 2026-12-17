@@ -40,6 +40,8 @@ export function DatesPage({ route, data, t }) {
         </section>
       ))}
 
+      <p><a href={`/${country}/${lang}/eligibility/`}>{t('datesEligLink')}</a></p>
+
       <h2>{t('datesHowTitle')}</h2>
       <p>{t('datesHowText')}</p>
     </>

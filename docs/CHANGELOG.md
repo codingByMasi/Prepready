@@ -1,6 +1,8 @@
 # Changelog
 
 ## 0.4.0 (not released)
+- Age and eligibility checker at /<country>/<lang>/eligibility/, linked from the home page, each exam guide and the exam dates page. Enter date of birth, category, ex-serviceman service, PwBD and qualification; see yes, no or "depends", the age on the cut-off date, the upper age limit after relaxation, the allowed birth dates and the notice paragraph. Rules for RRB Group D CEN 09/2025 and SSC GD 2026 are read from the official notices; RRB NTPC CEN 07/2025 is shown as not confirmed because its main notice could not be opened on an official RRB site.
+- Exam dates: RRB Group D CEN 09/2025 form dates (31.01.2026 to 09.03.2026, Corrigendum 4) and RRB NTPC CEN 07/2025 form dates (28.10.2025 to 04.12.2025, Corrigendum 1) are now confirmed.
 - Exam dates and notices page at /<country>/<lang>/exam-dates/, linked from the home page and each exam guide. One row per stage (notice, form, CBT, admit card, answer key, result) for the current and last cycle of RRB Group D, RRB NTPC and SSC GD. Every row links to the official notice it came from, with the date it was last checked.
 - A row shows a date only when an official notice on ssc.gov.in or an RRB site confirms it. Otherwise it says the date is not confirmed and links to the official site. Data lives in src/content/dates/in.json; a test rejects links outside official hosts.
 
