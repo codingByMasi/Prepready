@@ -6,7 +6,7 @@ import { mockNumbers } from './routes.js';
 
 describe('mock tests', () => {
   it('gives no mock to an exam whose pattern is not confirmed', () => {
-    for (const e of examsIn('in').filter((x) => x.patternConfirmed === false)) expect(mockData('in', e.id, 1, 'en')).toBeNull();
+    for (const e of examsIn('in').filter((x) => x.patternConfirmed === false || x.mock === false)) expect(mockData('in', e.id, 1, 'en')).toBeNull();
   });
   it('keeps state-only sets out of the daily quiz and other exams\' mocks', () => {
     const daily = dailyData('in', 'en').pool.awareness.map((q) => q.id);
@@ -14,7 +14,7 @@ describe('mock tests', () => {
     const ids = mockData('in', 'rrb-ntpc', 1, 'en').sections.flatMap((s) => s.questions.map((q) => q.id));
     expect(ids.some((id) => id.startsWith('upgk'))).toBe(false);
   });
-  for (const e of examsIn('in').filter((x) => x.patternConfirmed !== false)) {
+  for (const e of examsIn('in').filter((x) => x.patternConfirmed !== false && x.mock !== false)) {
     for (const n of mockNumbers) {
       it(`${e.id} mock ${n} has the exam's question counts and no repeats`, () => {
         const m = mockData('in', e.id, n, 'en');
@@ -53,7 +53,7 @@ describe('mock tests', () => {
     expect(shared.length).toBeLessThan(10);
   });
   it('gives the three mocks of each exam almost no shared questions', () => {
-    for (const e of examsIn('in').filter((x) => x.patternConfirmed !== false)) {
+    for (const e of examsIn('in').filter((x) => x.patternConfirmed !== false && x.mock !== false)) {
       const ids = (n) => mockData('in', e.id, n, 'en').sections.flatMap((s) => (s.choices || [s]).flatMap((c) => c.questions.map((q) => q.id)));
       const seen = new Map();
       for (const n of mockNumbers) for (const id of ids(n)) seen.set(id, (seen.get(id) || 0) + 1);

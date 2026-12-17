@@ -8,7 +8,9 @@ import { ExamSyllabus } from './ExamSyllabus.jsx';
 export function ExamPage({ route, data, t }) {
   const { exam, sets } = data;
   const { country, lang } = route;
-  const marks = (q) => (q == null ? t('examNotConfirmed') : q * exam.marksPerQuestion);
+  // A number the notice does not give shows as "not confirmed", never as 0.
+  const known = (v) => (v == null ? t('examNotConfirmed') : v);
+  const marks = (q) => (q == null || exam.marksPerQuestion == null ? t('examNotConfirmed') : q * exam.marksPerQuestion);
   return (
     <>
       <nav className="crumbs" aria-label="Breadcrumb"><a href={`/${country}/${lang}/`}>{t('home')}</a></nav>
@@ -24,12 +26,12 @@ export function ExamPage({ route, data, t }) {
             {exam.sections.map((s) => (
               <tr key={s.name}><td>{s.name}</td><td>{s.questions ?? t('examNotConfirmed')}</td><td>{marks(s.questions)}</td></tr>
             ))}
-            <tr className="total-row"><th scope="row">{t('examTotal')}</th><td>{exam.questions}</td><td>{exam.totalMarks ?? exam.questions * exam.marksPerQuestion}</td></tr>
+            <tr className="total-row"><th scope="row">{t('examTotal')}</th><td>{known(exam.questions)}</td><td>{exam.totalMarks ?? marks(exam.questions)}</td></tr>
           </tbody>
         </table>
       </div>
       <ul className="facts">
-        <li><strong>{t('examTime')}:</strong> {t('examMinutes', { min: exam.minutes })}</li>
+        <li><strong>{t('examTime')}:</strong> {exam.minutes ? t('examMinutes', { min: exam.minutes }) : t('examNotConfirmed')}</li>
         <li><strong>{t('examNegative')}:</strong> {exam.neg}</li>
       </ul>
       <p className="small">{t('examLastChecked', { date: showDate(exam.lastChecked, lang) })}<a href={exam.source.url} rel="noopener">{exam.source.name}</a></p>

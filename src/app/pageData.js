@@ -61,7 +61,7 @@ const setSummary = (s, lang) => ({ slug: s.slug, title: pick(s.title, lang), sub
 
 const examSummary = (e, lang) => ({
   id: e.id, name: pick(e.name, lang), minutes: e.minutes, neg: pick(e.negative.label, lang), group: e.group, state: e.state || null,
-  questions: e.totalQuestions ?? e.sections.reduce((n, s) => n + s.questions, 0), mock: mocksFor(e).length > 0,
+  questions: e.totalQuestions ?? (e.sections.every((s) => s.questions > 0) ? e.sections.reduce((n, s) => n + s.questions, 0) : null), mock: mocksFor(e).length > 0,
 });
 
 const localFact = (f, lang) => ({ label: pick(f.label, lang), value: pick(f.value, lang), ref: pick(f.ref, lang), url: f.url });

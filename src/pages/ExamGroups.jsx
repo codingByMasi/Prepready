@@ -3,7 +3,7 @@ const ExamCard = ({ e, country, lang, t }) => (
   <li>
     <a className="card card-link" href={`/${country}/${lang}/${e.id}/`}>
       <span className="card-title">{e.name}</span>
-      <span className="card-meta">{e.questions ? t('examCardMeta', { q: e.questions, min: e.minutes, neg: e.neg }) : t('examCardGuide')}</span>
+      <span className="card-meta">{e.questions && e.minutes ? t('examCardMeta', { q: e.questions, min: e.minutes, neg: e.neg }) : t('examCardGuide')}</span>
     </a>
   </li>
 );
