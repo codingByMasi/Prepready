@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.14.0 (not released)
+- Answer re-check: 118 of the 1,185 questions (10%), picked at random with a fixed seed, were worked out again by hand: 70 hand-checked and 48 test-checked. The Hindi text was read against the English for each. All 118 answers were correct and nothing needed a change. Method, seed, the full list and what the re-check does not cover are in docs/07-answer-recheck.md. The roadmap item is split: the re-check is done, the real-phone review is still open.
+
 ## 0.13.0 (not released)
 - Typing test: new RRB exam mode next to practice. It runs as the RRB typing skill test notices describe: 1 minute warm-up on a different passage (not scored), a break screen, then a 10 minute test on the chosen passage, which starts again from the beginning if you finish it. Speed is worked out over the full 10 minutes. The result shows words typed, mistakes, mistakes left after the 5% allowance, net speed and whether the RRB NTPC bar (30 wpm and 300 words English, 25 wpm and 250 words Hindi) is met.
 - Scoring checked against two official RRB notices: CBTST special instructions for CEN 05/2024 (22.12.2025, points 5 and 6, rrbchennai.gov.in) and CEN 06/2024 (06.02.2026, points 4 and 5, rrbahmedabad.gov.in). Both say final mistakes = mistakes − 5% of words typed and speed = (words − 10 × final mistakes) ÷ minutes, which is what the page already did. The formula now lives in two small functions with tests, including half mistakes at half weight. The notices do not say which errors are half mistakes, so the page still counts every mistake as a full one and says so.
