@@ -45,12 +45,13 @@ describe('exam packs', () => {
       if (e.patternConfirmed === false) {
         it('says what could not be confirmed', () => both(e.notConfirmed, 'notConfirmed'));
       } else {
-        it('has a full pattern and practice for every mock section', () => {
+        it('has a full pattern, and practice for every section when it has mocks', () => {
           expect(typeof e.negative.value).toBe('number');
           expect(e.minutes).toBeGreaterThan(0);
           const sets = setsForExam(e);
           for (const s of e.sections) {
             expect(s.questions, s.subject).toBeGreaterThan(0);
+            if (e.mock === false) continue;
             for (const bank of banksOf(s)) {
               const pool = sets.filter((x) => bank.includes(x.subject)).reduce((n, x) => n + x.questions.length, 0);
               expect(pool, `${s.subject} pool`).toBeGreaterThanOrEqual(s.questions);

@@ -24,8 +24,8 @@ import { examGroupsFor } from './examGroupsData.js';
 // True when any of these notes is for this exam or an exam it borrows practice from.
 const forPool = (e, list) => list.some((s) => poolOf(e).some((id) => s.exams.includes(id)));
 
-// Mock tests only for exams whose full pattern was confirmed from an official notice.
-const mocksFor = (e) => (e.patternConfirmed === false ? [] : mockNumbers);
+// Mock tests only for exams whose full pattern was confirmed from an official notice and whose sections have enough practice questions (mock: false otherwise).
+const mocksFor = (e) => (e.patternConfirmed === false || e.mock === false ? [] : mockNumbers);
 
 export function allRoutes() {
   const list = [{ kind: 'world' }];

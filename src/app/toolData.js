@@ -62,7 +62,7 @@ export function pickMock(exam, n, lang) {
 
 export function mockData(country, examId, n, lang) {
   const e = examById(country, examId);
-  if (!e || e.patternConfirmed === false) return null;
+  if (!e || e.patternConfirmed === false || e.mock === false) return null;
   const { sections, skipped } = pickMock(e, n, lang);
   const basics = examBasics(e, lang);
   const count = sections.reduce((k, s) => k + s.questions.length, 0);
