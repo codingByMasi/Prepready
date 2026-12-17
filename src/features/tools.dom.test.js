@@ -84,6 +84,30 @@ describe('tool pages in a browser', () => {
     expect(document.querySelector('#result').textContent).toContain('Mistakes 1');
     act(() => root.unmount());
   });
+  it('typing test RRB exam mode: warm-up not scored, then a 10 minute test', () => {
+    const { data, errors, root } = mount({ kind: 'typing', country: 'in', lang: 'en' });
+    expect(errors).not.toHaveBeenCalled();
+    const mode = document.getElementById('ty-mode');
+    act(() => { mode.value = 'exam'; mode.dispatchEvent(new Event('change', { bubbles: true })); });
+    expect(document.getElementById('ty-min')).toBeNull();
+    act(() => document.querySelector('form.calc .button-primary').click());
+    expect(document.querySelector('.typing-step').textContent).toContain('Warm-up');
+    // Warm-up types the second passage; this text must not reach the score.
+    act(() => typeInto(document.getElementById('ty-box'), 'warm up words that do not count'));
+    act(() => buttonWith('Skip warm-up').click());
+    act(() => buttonWith('Start the 10 minute test').click());
+    expect(document.getElementById('ty-box').value).toBe('');
+    const words = data.passages.en[0].text.split(' ').slice(0, 20);
+    words[5] = 'wrongword';
+    act(() => typeInto(document.getElementById('ty-box'), words.join(' ')));
+    act(() => buttonWith('End test').click());
+    const text = document.querySelector('#result').textContent;
+    expect(text).toContain('Words typed 20');
+    expect(text).toContain('Mistakes 1');
+    expect(text).toContain('Not yet at the RRB NTPC bar');
+    expect(text).toContain('warm-up was not marked');
+    act(() => root.unmount());
+  });
   it('typing test types Hindi with the Remington GAIL layout', () => {
     const { errors, root } = mount({ kind: 'typing', country: 'in', lang: 'hi' });
     expect(errors).not.toHaveBeenCalled();

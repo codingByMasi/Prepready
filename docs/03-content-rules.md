@@ -96,3 +96,10 @@ Each exam pack names its source and `lastChecked` date, and the guide page shows
 - Every worked example carries a `check` object with its numbers (for example `{ "kind": "si", "p": 5000, "r": 8, "t": 3, "answer": 1200 }`). `src/content/notes.test.js` works each answer out again with its own small functions in `src/content/notesSolvers.js` (percentages, ratio shares, simple and compound interest, time and work, speed and trains, a BODMAS calculator, number series rules, and walks and turns for directions). No `eval` is used. The test also checks that the question shows the numbers the check uses, that the answer text in both languages says the same number (and direction), and that every number in the Hindi text matches the English text.
 - Each notes page links to its two practice sets, and each of those set pages links back (`notesForSet` in `src/content/notes.js`). The test fails if a set does not exist or does not link back.
 - No quiz and no ad slot on these pages: the practice sets are the practice.
+
+## Typing passages (`src/content/typing/passages.js`)
+- Write every passage fresh for the site. Never copy from a book, a coaching site, a past paper or another typing site.
+- Everyday topics with no facts to check (home, walks, rain, travel, study habits). No names of real people, no numbers that could be wrong.
+- English: plain words and normal punctuation, no curly quotes or long dashes. Hindi: Devanagari only, simple words, correct matras, । at the end of a sentence.
+- About 200 words each, 10 per language. A test checks the count, the length, the spacing and the script.
+- Typing rules on the page (format, speed bars, mistakes) come only from an official RRB notice, named with its CEN number, date and point number. Anything a notice does not say (which errors are half mistakes, backspace) is said to be not confirmed.
