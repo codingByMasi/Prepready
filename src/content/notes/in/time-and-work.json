@@ -1,0 +1,96 @@
+{
+  "slug": "time-and-work",
+  "order": 4,
+  "area": "maths",
+  "syllabusItem": "Time and Work",
+  "exams": ["rrb-group-d", "rrb-ntpc", "ssc-gd"],
+  "related": ["time-and-work-set-1", "time-and-work-set-2"],
+  "name": { "en": "Time and work", "hi": "समय और कार्य" },
+  "summary": {
+    "en": "One day's work, working together, the total work (LCM) method, groups of workers, and pipes and tanks, with 3 solved examples.",
+    "hi": "एक दिन का काम, साथ काम करना, कुल कार्य (LCM) विधि, मज़दूरों के समूह, और नल और टंकी, 3 हल किए गए उदाहरणों के साथ।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    { "name": "RRB CEN No. 09/2025 (Level 1), para 14.1: syllabus for the computer based test", "url": "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf" }
+  ],
+  "notes": {
+    "en": [
+      "Time and work questions ask how long people or machines take to finish a job when they work alone or together. The key idea is to think about how much of the job is done in one day. If a worker can finish a job in 10 days, the worker does 1/10 of it each day. In 4 days that is 4/10 of the job, and 6/10 of the job is still left.",
+      "When two people work together, add the work they do in one day. If A finishes a job in 6 days and B in 12 days, then in one day they do 1/6 + 1/12 = 2/12 + 1/12 = 3/12 = 1/4 of the job. So together they need 4 days. A short form for two people is: days together = (a × b) ÷ (a + b). Here (6 × 12) ÷ 18 = 4. Notice that working together is always faster than even the faster person working alone.",
+      "If you know how long two people take together and how long one of them takes alone, subtract to find the other. If A and B together take 8 days and A alone takes 12, then B does 1/8 − 1/12 = 3/24 − 2/24 = 1/24 of the job each day, so B alone needs 24 days.",
+      "A neat way to avoid fractions is the total work method. Take the total work as the LCM of the days. For A in 6 days and B in 12 days, call the job 12 units. A does 12 ÷ 6 = 2 units a day and B does 1 unit a day. Together they do 3 units a day, so 12 units take 4 days. This method is very quick when someone leaves partway or joins later.",
+      "When someone leaves, first find how much work was done before they left, then find who finishes the rest and at what speed. Write the work done and the work left at each stage, and the answer follows.",
+      "Efficiency is another word for speed of work. If A is twice as efficient as B, A takes half the time that B takes. If A does 3 units a day and B does 2, the ratio of their efficiency is 3 : 2 and the ratio of their days is 2 : 3. Days and efficiency are always in inverse ratio.",
+      "For groups of workers, use M₁ × D₁ = M₂ × D₂, where M is the number of workers and D the number of days for the same job. If 15 workers build a wall in 8 days, the wall needs 15 × 8 = 120 worker-days, so 10 workers will take 120 ÷ 10 = 12 days. If the hours per day also change, multiply by the hours too: M₁ × D₁ × H₁ = M₂ × D₂ × H₂.",
+      "Pipes and tanks are time and work questions in disguise. A filling pipe does positive work and an emptying pipe does negative work. If one pipe fills a tank in 6 hours and another empties it in 12 hours, then with both open the tank fills 1/6 − 1/12 = 1/12 of the way each hour, so it is full in 12 hours. Wages are shared in the ratio of work done, not in the ratio of days."
+    ],
+    "hi": [
+      "समय और कार्य के प्रश्न पूछते हैं कि लोग या मशीनें अकेले या साथ मिलकर कोई काम कितने समय में पूरा करते हैं। मुख्य बात यह सोचना है कि एक दिन में काम का कितना हिस्सा होता है। अगर कोई मज़दूर किसी काम को 10 दिन में पूरा करता है, तो वह हर दिन उसका 1/10 भाग करता है। 4 दिन में यह काम का 4/10 भाग होता है, और काम का 6/10 भाग बाकी रहता है।",
+      "जब दो लोग साथ काम करते हैं, तो उनके एक दिन के काम को जोड़ें। अगर A कोई काम 6 दिन में और B 12 दिन में पूरा करता है, तो एक दिन में दोनों मिलकर 1/6 + 1/12 = 2/12 + 1/12 = 3/12 = 1/4 काम करते हैं। इसलिए साथ में उन्हें 4 दिन लगते हैं। दो लोगों के लिए छोटा सूत्र है: साथ में दिन = (a × b) ÷ (a + b)। यहाँ (6 × 12) ÷ 18 = 4। ध्यान दें कि साथ काम करना हमेशा तेज़ व्यक्ति के अकेले काम से भी जल्दी होता है।",
+      "अगर आपको पता है कि दो लोग साथ में कितना समय लेते हैं और उनमें से एक अकेले कितना, तो घटाकर दूसरे का समय निकालें। अगर A और B साथ में 8 दिन लेते हैं और A अकेले 12 दिन, तो B हर दिन 1/8 − 1/12 = 3/24 − 2/24 = 1/24 काम करता है, इसलिए B अकेले 24 दिन लेगा।",
+      "भिन्नों से बचने का एक अच्छा तरीका कुल कार्य विधि है। कुल काम को दिनों का LCM मान लें। A के 6 दिन और B के 12 दिन हों, तो काम को 12 इकाई मानें। A रोज़ 12 ÷ 6 = 2 इकाई और B रोज़ 1 इकाई काम करता है। साथ में वे रोज़ 3 इकाई करते हैं, इसलिए 12 इकाई में 4 दिन लगते हैं। जब कोई बीच में छोड़ दे या बाद में जुड़े, तब यह विधि बहुत तेज़ है।",
+      "जब कोई काम छोड़ देता है, तो पहले निकालें कि उसके जाने से पहले कितना काम हुआ, फिर देखें कि बाकी काम कौन और किस गति से पूरा करेगा। हर चरण पर हुआ काम और बचा काम लिखें, उत्तर अपने आप निकल आएगा।",
+      "दक्षता का मतलब है काम करने की गति। अगर A, B से दोगुना दक्ष है, तो A, B से आधा समय लेता है। अगर A रोज़ 3 इकाई और B रोज़ 2 इकाई काम करता है, तो उनकी दक्षता का अनुपात 3 : 2 और दिनों का अनुपात 2 : 3 है। दिन और दक्षता हमेशा उलटे अनुपात में होते हैं।",
+      "मज़दूरों के समूहों के लिए M₁ × D₁ = M₂ × D₂ लगाएँ, जहाँ एक ही काम के लिए M मज़दूरों की संख्या और D दिनों की संख्या है। अगर 15 मज़दूर एक दीवार 8 दिन में बनाते हैं, तो दीवार के लिए 15 × 8 = 120 मज़दूर-दिन चाहिए, इसलिए 10 मज़दूर 120 ÷ 10 = 12 दिन लेंगे। अगर रोज़ के घंटे भी बदलें, तो घंटों से भी गुणा करें: M₁ × D₁ × H₁ = M₂ × D₂ × H₂।",
+      "नल और टंकी के प्रश्न भी समय और कार्य के ही प्रश्न हैं। भरने वाला नल धनात्मक काम करता है और खाली करने वाला नल ऋणात्मक काम। अगर एक नल टंकी को 6 घंटे में भरता है और दूसरा 12 घंटे में खाली करता है, तो दोनों खुले होने पर टंकी हर घंटे 1/6 − 1/12 = 1/12 भरती है, इसलिए 12 घंटे में भर जाएगी। मज़दूरी किए गए काम के अनुपात में बाँटी जाती है, दिनों के अनुपात में नहीं।"
+    ]
+  },
+  "formulas": {
+    "en": [
+      { "label": "One day's work", "formula": "1 ÷ (days to finish alone)" },
+      { "label": "A and B together", "formula": "days = (a × b) ÷ (a + b)" },
+      { "label": "B alone, if A takes a days and both take t days", "formula": "b = (a × t) ÷ (a − t)" },
+      { "label": "Work done in n days", "formula": "n × one day's work" },
+      { "label": "Groups of workers, same job", "formula": "M₁ × D₁ × H₁ = M₂ × D₂ × H₂" }
+    ],
+    "hi": [
+      { "label": "एक दिन का काम", "formula": "1 ÷ (अकेले काम पूरा करने के दिन)" },
+      { "label": "A और B साथ में", "formula": "दिन = (a × b) ÷ (a + b)" },
+      { "label": "A को a दिन और दोनों को t दिन लगें, तो B अकेले", "formula": "b = (a × t) ÷ (a − t)" },
+      { "label": "n दिन में हुआ काम", "formula": "n × एक दिन का काम" },
+      { "label": "मज़दूरों के समूह, एक ही काम", "formula": "M₁ × D₁ × H₁ = M₂ × D₂ × H₂" }
+    ]
+  },
+  "examples": [
+    {
+      "id": "work-ex-1",
+      "question": {
+        "en": "A can finish a job in 12 days and B can finish it in 24 days. In how many days will they finish it working together?",
+        "hi": "A एक काम को 12 दिन में और B उसी काम को 24 दिन में पूरा कर सकता है। साथ मिलकर वे इसे कितने दिन में पूरा करेंगे?"
+      },
+      "steps": {
+        "en": ["Total work = LCM of 12 and 24 = 24 units", "A does 24 ÷ 12 = 2 units a day; B does 24 ÷ 24 = 1 unit a day", "Together: 2 + 1 = 3 units a day", "Days = 24 ÷ 3 = 8"],
+        "hi": ["कुल काम = 12 और 24 का LCM = 24 इकाई", "A रोज़ 24 ÷ 12 = 2 इकाई; B रोज़ 24 ÷ 24 = 1 इकाई करता है", "साथ में: 2 + 1 = 3 इकाई रोज़", "दिन = 24 ÷ 3 = 8"]
+      },
+      "answer": { "en": "8 days", "hi": "8 दिन" },
+      "check": { "kind": "workTogether", "days": [12, 24], "answer": 8 }
+    },
+    {
+      "id": "work-ex-2",
+      "question": {
+        "en": "A and B together can do a piece of work in 10 days. A alone can do it in 15 days. How many days will B take alone?",
+        "hi": "A और B साथ मिलकर एक काम 10 दिन में कर सकते हैं। A अकेले उसे 15 दिन में कर सकता है। B अकेले कितने दिन लेगा?"
+      },
+      "steps": {
+        "en": ["Total work = LCM of 10 and 15 = 30 units", "A and B together do 30 ÷ 10 = 3 units a day", "A alone does 30 ÷ 15 = 2 units a day", "So B does 3 − 2 = 1 unit a day and needs 30 ÷ 1 = 30 days"],
+        "hi": ["कुल काम = 10 और 15 का LCM = 30 इकाई", "A और B साथ में रोज़ 30 ÷ 10 = 3 इकाई करते हैं", "A अकेले रोज़ 30 ÷ 15 = 2 इकाई करता है", "इसलिए B रोज़ 3 − 2 = 1 इकाई करता है और उसे 30 ÷ 1 = 30 दिन चाहिए"]
+      },
+      "answer": { "en": "30 days", "hi": "30 दिन" },
+      "check": { "kind": "workAlone", "together": 10, "known": 15, "answer": 30 }
+    },
+    {
+      "id": "work-ex-3",
+      "question": {
+        "en": "A can do a job in 20 days and B in 30 days. They work together for 6 days, and then B leaves. In how many more days will A finish the job?",
+        "hi": "A एक काम 20 दिन में और B 30 दिन में कर सकता है। वे 6 दिन साथ काम करते हैं, फिर B चला जाता है। A बाकी काम और कितने दिन में पूरा करेगा?"
+      },
+      "steps": {
+        "en": ["Total work = LCM of 20 and 30 = 60 units", "A does 3 units a day and B does 2 units a day, so together they do 5 units a day", "In 6 days they do 6 × 5 = 30 units, so 60 − 30 = 30 units are left", "A alone finishes 30 units in 30 ÷ 3 = 10 days"],
+        "hi": ["कुल काम = 20 और 30 का LCM = 60 इकाई", "A रोज़ 3 इकाई और B रोज़ 2 इकाई करता है, यानी साथ में रोज़ 5 इकाई", "6 दिन में वे 6 × 5 = 30 इकाई करते हैं, इसलिए 60 − 30 = 30 इकाई बचती हैं", "A अकेले 30 इकाई 30 ÷ 3 = 10 दिन में पूरी करता है"]
+      },
+      "answer": { "en": "10 more days", "hi": "10 दिन और" },
+      "check": { "kind": "workLeft", "days": [20, 30], "together": 6, "answer": 10 }
+    }
+  ]
+}

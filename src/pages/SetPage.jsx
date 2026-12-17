@@ -1,10 +1,10 @@
-// A practice set page: title, topic note, the practice engine, and an ad slot after the result.
+// A practice set page: title, topic note, a link to the topic's notes page, the practice engine, and an ad slot after the result.
 import { PracticeSet } from '../features/practice/PracticeSet.jsx';
 import { AdSlot } from '../shared/ui/AdSlot.jsx';
 import { showDate } from '../shared/lib/dates.js';
 
 export function SetPage({ route, data, t }) {
-  const { set } = data;
+  const { set, notes } = data;
   const { country, lang } = route;
   return (
     <>
@@ -17,6 +17,7 @@ export function SetPage({ route, data, t }) {
         <summary>{t('setAbout')}</summary>
         {set.intro.map((p) => <p key={p}>{p}</p>)}
       </details>
+      {notes && <p><a href={`/${country}/${lang}/notes/${notes.slug}/`}>{t('setNotesLink', { topic: notes.name })}</a></p>}
       <p className="small">
         {t('setUsefulFor')}
         {set.exams.map((e, i) => <span key={e.id}>{i ? ', ' : ''}<a href={`/${country}/${lang}/${e.id}/`}>{e.name}</a></span>)}

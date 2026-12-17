@@ -10,6 +10,8 @@ import { eligibilityData } from './eligibilityData.js';
 import { physicalData } from './physicalData.js';
 import { scienceIndexData, scienceTopicData } from './scienceData.js';
 import { scienceIn } from '../content/science.js';
+import { notesIndexData, notesLinkForSet, notesTopicData } from './notesData.js';
+import { notesIn } from '../content/notes.js';
 
 export function allRoutes() {
   const list = [{ kind: 'world' }];
@@ -25,6 +27,8 @@ export function allRoutes() {
       if (physicalData(c.id, lang)) list.push({ kind: 'gdPhysical', country: c.id, lang });
       if (scienceIn(c.id).length) list.push({ kind: 'scienceIndex', country: c.id, lang });
       for (const s of scienceIn(c.id)) list.push({ kind: 'scienceTopic', country: c.id, lang, topic: s.slug });
+      if (notesIn(c.id).length) list.push({ kind: 'notesIndex', country: c.id, lang });
+      for (const s of notesIn(c.id)) list.push({ kind: 'notesTopic', country: c.id, lang, topic: s.slug });
       for (const e of examsIn(c.id)) {
         list.push({ kind: 'exam', country: c.id, lang, exam: e.id });
         for (const mock of mockNumbers) list.push({ kind: 'mock', country: c.id, lang, exam: e.id, mock });
@@ -71,21 +75,21 @@ export function dataFor(r) {
     case 'country':
       return {
         seo: { title: t('countrySeoTitle'), description: t('countrySeoDesc') },
-        exams: examsIn(r.country).map((e) => examSummary(e, lang)), sets: setsIn(r.country).map((s) => setSummary(s, lang)), mocks: mockNumbers, science: scienceIn(r.country).length > 0,
+        exams: examsIn(r.country).map((e) => examSummary(e, lang)), sets: setsIn(r.country).map((s) => setSummary(s, lang)), mocks: mockNumbers, science: scienceIn(r.country).length > 0, notes: notesIn(r.country).length > 0,
       };
     case 'practiceIndex':
-      return { seo: { title: t('practiceSeoTitle'), description: t('practiceSeoDesc') }, sets: setsIn(r.country).map((s) => setSummary(s, lang)), science: scienceIn(r.country).length > 0 };
+      return { seo: { title: t('practiceSeoTitle'), description: t('practiceSeoDesc') }, sets: setsIn(r.country).map((s) => setSummary(s, lang)), science: scienceIn(r.country).length > 0, notes: notesIn(r.country).length > 0 };
     case 'exam': {
       const e = examById(r.country, r.exam);
       if (!e) return null;
       const name = pick(e.name, lang);
-      return { seo: { title: t('examSeoTitle', { exam: name }), description: t('examSeoDesc', { exam: name }) }, exam: localExam(e, lang), sets: setsForExam(e).map((s) => setSummary(s, lang)), mocks: mockNumbers, science: scienceIn(r.country).some((s) => s.exams.includes(e.id)) };
+      return { seo: { title: t('examSeoTitle', { exam: name }), description: t('examSeoDesc', { exam: name }) }, exam: localExam(e, lang), sets: setsForExam(e).map((s) => setSummary(s, lang)), mocks: mockNumbers, science: scienceIn(r.country).some((s) => s.exams.includes(e.id)), notes: notesIn(r.country).some((s) => s.exams.includes(e.id)) };
     }
     case 'set': {
       const s = setBySlug(r.country, r.set);
       if (!s) return null;
       const title = pick(s.title, lang);
-      return { seo: { title: t('setSeoTitle', { title }), description: t('setSeoDesc', { n: s.questions.length, topic: pick(s.topicName, lang) }) }, set: localSet(s, lang) };
+      return { seo: { title: t('setSeoTitle', { title }), description: t('setSeoDesc', { n: s.questions.length, topic: pick(s.topicName, lang) }) }, set: localSet(s, lang), notes: notesLinkForSet(r.country, s.slug, lang) };
     }
     case 'daily':
       return { seo: { title: t('dailySeoTitle'), description: t('dailySeoDesc') }, ...dailyData(r.country, lang) };
@@ -114,6 +118,16 @@ export function dataFor(r) {
       if (!d) return null;
       const vars = { topic: d.topic.name, n: d.topic.count };
       return { seo: { title: t('sciTopicSeoTitle', vars), description: t('sciTopicSeoDesc', vars) }, ...d };
+    }
+    case 'notesIndex': {
+      const d = notesIndexData(r.country, lang);
+      return d ? { seo: { title: t('notesSeoTitle'), description: t('notesSeoDesc') }, ...d } : null;
+    }
+    case 'notesTopic': {
+      const d = notesTopicData(r.country, r.topic, lang);
+      if (!d) return null;
+      const vars = { topic: d.topic.name, n: d.topic.examples.length };
+      return { seo: { title: t('notesTopicSeoTitle', vars), description: t('notesTopicSeoDesc', vars) }, ...d };
     }
     case 'mock': {
       const m = mockNumbers.includes(r.mock) ? mockData(r.country, r.exam, r.mock, lang) : null;

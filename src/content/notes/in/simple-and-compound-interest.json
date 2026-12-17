@@ -1,0 +1,98 @@
+{
+  "slug": "simple-and-compound-interest",
+  "order": 3,
+  "area": "maths",
+  "syllabusItem": "Simple and Compound Interest",
+  "exams": ["rrb-group-d", "rrb-ntpc", "ssc-gd"],
+  "related": ["simple-interest-set-1", "simple-interest-set-2"],
+  "name": { "en": "Simple and compound interest", "hi": "साधारण और चक्रवृद्धि ब्याज" },
+  "summary": {
+    "en": "Principal, rate and time, the simple interest formula, compound interest year by year and the CI − SI shortcut, with 3 solved examples.",
+    "hi": "मूलधन, दर और समय, साधारण ब्याज का सूत्र, साल-दर-साल चक्रवृद्धि ब्याज और CI − SI का छोटा तरीका, 3 हल किए गए उदाहरणों के साथ।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    { "name": "RRB CEN No. 09/2025 (Level 1), para 14.1: syllabus for the computer based test", "url": "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf" }
+  ],
+  "notes": {
+    "en": [
+      "When you borrow money, you pay something extra for using it; when you save money in a bank, the bank pays you something extra. This extra money is called interest. The money borrowed or saved is the principal (P), the interest on each 100 rupees for one year is the rate (R, in % per year), and the time T is counted in years. The principal plus the interest is called the amount.",
+      "In simple interest (SI), the interest is the same every year, because it is always worked out on the original principal. So SI = P × R × T ÷ 100. On ₹2,000 at 6% per year, the interest each year is ₹120, and for 3 years it is ₹360. The amount after 3 years is ₹2,360.",
+      "The same formula can be turned around to find any one of P, R or T: R = SI × 100 ÷ (P × T), T = SI × 100 ÷ (P × R) and P = SI × 100 ÷ (R × T). If the time is given in months, divide by 12 to change it into years: 9 months is 9/12 = 0.75 year. A sum doubles under simple interest when the interest equals the principal, that is when R × T = 100; at 10% this takes 10 years.",
+      "In compound interest (CI), the interest of each year is added to the principal, and the next year's interest is worked out on this bigger sum. So the interest grows every year. When interest is added once a year, Amount = P × (1 + R/100)ᵀ, which means: multiply P by (1 + R/100) once for each year. Then CI = Amount − P.",
+      "Take ₹1,000 at 10% per year. Under simple interest the interest is ₹100 every year. Under compound interest, the first year also gives ₹100, so the amount is ₹1,100. The second year gives 10% of ₹1,100, which is ₹110, so the amount becomes ₹1,210. The third year gives ₹121. For one year, SI and CI are equal; after that, CI is always more.",
+      "For two years, the gap between CI and SI is easy to find: CI − SI = P × (R/100)². This extra money is just the interest earned in the second year on the first year's interest. On ₹1,000 at 10%, the gap is 1,000 × 0.01 = ₹10, which matches ₹210 − ₹200.",
+      "If interest is added every half year, use half the rate and twice the number of periods. At 10% per year for 1 year, added half-yearly, use 5% for 2 periods: 1,000 × 1.05 × 1.05 = ₹1,102.50. Exam numbers are usually chosen so that step-by-step working gives neat answers, so write each year's amount on its own line instead of working out a big power.",
+      "Before you start, read the question for three things: is it simple or compound interest, is the rate per year, and does it ask for the interest or the amount? Most wrong options come from giving the amount when the question asked for the interest, or the other way round."
+    ],
+    "hi": [
+      "जब आप पैसा उधार लेते हैं, तो उसके इस्तेमाल के लिए कुछ अधिक चुकाते हैं; जब आप बैंक में पैसा जमा करते हैं, तो बैंक आपको कुछ अधिक देता है। इस अधिक पैसे को ब्याज कहते हैं। उधार लिया या जमा किया गया पैसा मूलधन (P) है, हर 100 रुपये पर एक साल का ब्याज दर (R, % प्रति वर्ष) है, और समय T सालों में गिना जाता है। मूलधन और ब्याज का जोड़ मिश्रधन कहलाता है।",
+      "साधारण ब्याज (SI) में ब्याज हर साल बराबर होता है, क्योंकि यह हमेशा शुरू वाले मूलधन पर निकाला जाता है। इसलिए SI = P × R × T ÷ 100। ₹2,000 पर 6% प्रति वर्ष की दर से हर साल का ब्याज ₹120 है, और 3 साल का ₹360। 3 साल बाद मिश्रधन ₹2,360 है।",
+      "इसी सूत्र को उलटकर P, R या T में से कोई भी निकाला जा सकता है: R = SI × 100 ÷ (P × T), T = SI × 100 ÷ (P × R) और P = SI × 100 ÷ (R × T)। अगर समय महीनों में दिया हो, तो सालों में बदलने के लिए 12 से भाग दें: 9 महीने = 9/12 = 0.75 साल। साधारण ब्याज पर कोई राशि तब दोगुनी होती है जब ब्याज मूलधन के बराबर हो जाए, यानी जब R × T = 100; 10% पर इसमें 10 साल लगते हैं।",
+      "चक्रवृद्धि ब्याज (CI) में हर साल का ब्याज मूलधन में जुड़ जाता है, और अगले साल का ब्याज इस बड़ी राशि पर निकाला जाता है। इसलिए ब्याज हर साल बढ़ता है। जब ब्याज साल में एक बार जुड़ता है, तो मिश्रधन = P × (1 + R/100)ᵀ, यानी हर साल के लिए P को एक बार (1 + R/100) से गुणा करें। फिर CI = मिश्रधन − P।",
+      "₹1,000 को 10% प्रति वर्ष पर लें। साधारण ब्याज में हर साल ₹100 ब्याज मिलता है। चक्रवृद्धि ब्याज में पहले साल भी ₹100 मिलते हैं, तो मिश्रधन ₹1,100 होता है। दूसरे साल ₹1,100 का 10%, यानी ₹110 मिलते हैं, तो मिश्रधन ₹1,210 हो जाता है। तीसरे साल ₹121 मिलते हैं। एक साल के लिए SI और CI बराबर होते हैं; उसके बाद CI हमेशा ज़्यादा होता है।",
+      "दो साल के लिए CI और SI का अंतर आसानी से निकलता है: CI − SI = P × (R/100)²। यह अधिक पैसा बस पहले साल के ब्याज पर दूसरे साल में मिला ब्याज है। ₹1,000 पर 10% से अंतर 1,000 × 0.01 = ₹10 है, जो ₹210 − ₹200 से मेल खाता है।",
+      "अगर ब्याज हर छह महीने में जुड़ता है, तो आधी दर और दोगुनी अवधियाँ लें। 10% प्रति वर्ष पर 1 साल के लिए, छमाही जोड़ने पर 5% और 2 अवधियाँ लें: 1,000 × 1.05 × 1.05 = ₹1,102.50। परीक्षा की संख्याएँ अक्सर ऐसी होती हैं कि कदम-दर-कदम हल करने पर साफ़ उत्तर आता है, इसलिए बड़ी घात निकालने की जगह हर साल का मिश्रधन अलग पंक्ति में लिखें।",
+      "शुरू करने से पहले प्रश्न में तीन बातें देखें: साधारण ब्याज है या चक्रवृद्धि, दर प्रति वर्ष है या नहीं, और प्रश्न ब्याज पूछ रहा है या मिश्रधन? ज़्यादातर गलत विकल्प इसी से आते हैं कि ब्याज पूछने पर मिश्रधन दे दिया जाए, या उलटा।"
+    ]
+  },
+  "formulas": {
+    "en": [
+      { "label": "Simple interest", "formula": "SI = P × R × T ÷ 100" },
+      { "label": "Amount (simple interest)", "formula": "A = P + SI" },
+      { "label": "Rate from simple interest", "formula": "R = SI × 100 ÷ (P × T)" },
+      { "label": "Amount, compound interest added yearly", "formula": "A = P × (1 + R/100)ᵀ" },
+      { "label": "Compound interest", "formula": "CI = A − P" },
+      { "label": "CI − SI for 2 years", "formula": "P × (R/100)²" }
+    ],
+    "hi": [
+      { "label": "साधारण ब्याज", "formula": "SI = P × R × T ÷ 100" },
+      { "label": "मिश्रधन (साधारण ब्याज)", "formula": "A = P + SI" },
+      { "label": "साधारण ब्याज से दर", "formula": "R = SI × 100 ÷ (P × T)" },
+      { "label": "मिश्रधन, चक्रवृद्धि ब्याज (हर साल जुड़ने पर)", "formula": "A = P × (1 + R/100)ᵀ" },
+      { "label": "चक्रवृद्धि ब्याज", "formula": "CI = A − P" },
+      { "label": "2 साल के लिए CI − SI", "formula": "P × (R/100)²" }
+    ]
+  },
+  "examples": [
+    {
+      "id": "int-ex-1",
+      "question": {
+        "en": "Find the simple interest on ₹5,000 at 8% per year for 3 years.",
+        "hi": "₹5,000 पर 8% प्रति वर्ष की दर से 3 साल का साधारण ब्याज ज्ञात कीजिए।"
+      },
+      "steps": {
+        "en": ["P = 5000, R = 8, T = 3", "SI = 5000 × 8 × 3 ÷ 100", "5000 ÷ 100 = 50, and 50 × 8 × 3 = 1200"],
+        "hi": ["P = 5000, R = 8, T = 3", "SI = 5000 × 8 × 3 ÷ 100", "5000 ÷ 100 = 50, और 50 × 8 × 3 = 1200"]
+      },
+      "answer": { "en": "₹1,200", "hi": "₹1,200" },
+      "check": { "kind": "si", "p": 5000, "r": 8, "t": 3, "answer": 1200 }
+    },
+    {
+      "id": "int-ex-2",
+      "question": {
+        "en": "Find the compound interest on ₹10,000 at 10% per year for 2 years, when interest is added every year.",
+        "hi": "₹10,000 पर 10% प्रति वर्ष की दर से 2 साल का चक्रवृद्धि ब्याज ज्ञात कीजिए, जब ब्याज हर साल जुड़ता है।"
+      },
+      "steps": {
+        "en": ["Amount after year 1 = 10,000 × 110 ÷ 100 = ₹11,000", "Amount after year 2 = 11,000 × 110 ÷ 100 = ₹12,100", "CI = ₹12,100 − ₹10,000 = ₹2,100"],
+        "hi": ["साल 1 के बाद मिश्रधन = 10,000 × 110 ÷ 100 = ₹11,000", "साल 2 के बाद मिश्रधन = 11,000 × 110 ÷ 100 = ₹12,100", "CI = ₹12,100 − ₹10,000 = ₹2,100"]
+      },
+      "answer": { "en": "₹2,100", "hi": "₹2,100" },
+      "check": { "kind": "ci", "p": 10000, "r": 10, "t": 2, "answer": 2100 }
+    },
+    {
+      "id": "int-ex-3",
+      "question": {
+        "en": "What is the difference between the compound interest and the simple interest on ₹8,000 for 2 years at 5% per year?",
+        "hi": "₹8,000 पर 5% प्रति वर्ष की दर से 2 साल के चक्रवृद्धि ब्याज और साधारण ब्याज में क्या अंतर है?"
+      },
+      "steps": {
+        "en": ["SI = 8000 × 5 × 2 ÷ 100 = ₹800", "CI: 8000 × 1.05 = 8400, then 8400 × 1.05 = 8820, so CI = 8820 − 8000 = ₹820", "Difference = 820 − 800 = ₹20", "Short way: P × (R/100)² = 8000 × 0.05 × 0.05 = ₹20"],
+        "hi": ["SI = 8000 × 5 × 2 ÷ 100 = ₹800", "CI: 8000 × 1.05 = 8400, फिर 8400 × 1.05 = 8820, इसलिए CI = 8820 − 8000 = ₹820", "अंतर = 820 − 800 = ₹20", "छोटा तरीका: P × (R/100)² = 8000 × 0.05 × 0.05 = ₹20"]
+      },
+      "answer": { "en": "₹20", "hi": "₹20" },
+      "check": { "kind": "ciMinusSi", "p": 8000, "r": 5, "t": 2, "answer": 20 }
+    }
+  ]
+}

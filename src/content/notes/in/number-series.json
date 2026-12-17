@@ -1,0 +1,89 @@
+{
+  "slug": "number-series",
+  "order": 7,
+  "area": "reasoning",
+  "syllabusItem": "Alphabetical and Number Series",
+  "exams": ["rrb-group-d", "rrb-ntpc", "ssc-gd"],
+  "related": ["number-series-set-1", "number-series-set-2"],
+  "name": { "en": "Number series", "hi": "संख्या श्रृंखला" },
+  "summary": {
+    "en": "Differences, multiply-and-add rules, squares and cubes, mixed series, wrong numbers and letter series, with 3 solved examples.",
+    "hi": "अंतर, गुणा-और-जोड़ के नियम, वर्ग और घन, मिली हुई श्रृंखला, गलत संख्या और अक्षर श्रृंखला, 3 हल किए गए उदाहरणों के साथ।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    { "name": "RRB CEN No. 09/2025 (Level 1), para 14.1: syllabus for the computer based test", "url": "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf" }
+  ],
+  "notes": {
+    "en": [
+      "In a number series, the numbers follow a hidden rule. The question asks for the next number, a missing number, or the one number that breaks the rule. Most exam series are built from a small set of rules, so a fixed method finds the rule quickly.",
+      "Step one is always to write the differences between neighbouring numbers. In 7, 11, 15, 19, the difference is 4 every time, so the next number is 23. If the differences are not equal, look at them as a new series. In 2, 5, 10, 17, 26 the differences are 3, 5, 7, 9, which go up by 2 each time, so the next difference is 11 and the next number is 37. Sometimes you must take the differences of the differences before a pattern appears.",
+      "If the numbers grow very fast, try multiplying or dividing. In 3, 6, 12, 24, each number is double the one before, so the next is 48. Many series mix two steps, such as “multiply by 2 and add 1”: 4, 9, 19, 39, 79. In others the multiplier itself changes: 1, 2, 6, 24, 120 goes ×2, ×3, ×4, ×5, so the next number is 720.",
+      "Know your squares and cubes well, because many series are built from them. 1, 4, 9, 16, 25 are the squares of 1 to 5; 1, 8, 27, 64, 125 are the cubes. A series can also be a square or a cube plus or minus a small number. In 0, 3, 8, 15, 24 each number is one less than a square (1 − 1, 4 − 1, 9 − 1 …), so the next is 36 − 1 = 35. Prime numbers (2, 3, 5, 7, 11, 13, 17, 19, 23) also appear often.",
+      "If nothing works, the series may be two series woven together. Look at the numbers in odd places (1st, 3rd, 5th …) and in even places (2nd, 4th …) separately. In 2, 10, 4, 20, 6, 30, 8, the odd places go 2, 4, 6, 8 and the even places go 10, 20, 30, so the next number is 40.",
+      "For a wrong-number question, find the rule from most of the numbers, then check each number against it. The number that does not fit is the answer. In 5, 10, 20, 40, 82, 160, the rule is ×2, so 82 is wrong; it should be 80.",
+      "Alphabet series work the same way with letters. Give each letter its place in the alphabet (A = 1, B = 2 … Z = 26) and look at the gaps. In C, F, I, L the places are 3, 6, 9, 12, so the next letter is the 15th, which is O. To count fast, learn the places of a few letters by heart: E = 5, J = 10, O = 15, T = 20 and Y = 25.",
+      "Always test your rule on every number given, not only on the first two or three, before you choose an option. A rule that fits only part of the series is the most common trap. If two rules seem to fit, the simpler one is usually the intended rule."
+    ],
+    "hi": [
+      "संख्या श्रृंखला में संख्याएँ किसी छिपे नियम से चलती हैं। प्रश्न अगली संख्या, छूटी हुई संख्या, या नियम तोड़ने वाली एक संख्या पूछता है। परीक्षा की ज़्यादातर श्रृंखलाएँ कुछ ही नियमों से बनती हैं, इसलिए एक तय तरीके से नियम जल्दी मिल जाता है।",
+      "पहला कदम हमेशा पास-पास की संख्याओं का अंतर लिखना है। 7, 11, 15, 19 में अंतर हर बार 4 है, इसलिए अगली संख्या 23 है। अगर अंतर बराबर न हों, तो उन्हें एक नई श्रृंखला की तरह देखें। 2, 5, 10, 17, 26 में अंतर 3, 5, 7, 9 हैं, जो हर बार 2 बढ़ते हैं, इसलिए अगला अंतर 11 और अगली संख्या 37 है। कभी-कभी पैटर्न दिखने से पहले अंतरों का भी अंतर लेना पड़ता है।",
+      "अगर संख्याएँ बहुत तेज़ी से बढ़ें, तो गुणा या भाग आज़माएँ। 3, 6, 12, 24 में हर संख्या पिछली की दोगुनी है, इसलिए अगली 48 है। कई श्रृंखलाओं में दो कदम मिले होते हैं, जैसे “2 से गुणा करो और 1 जोड़ो”: 4, 9, 19, 39, 79। कुछ में गुणा करने वाली संख्या खुद बदलती है: 1, 2, 6, 24, 120 में ×2, ×3, ×4, ×5 है, इसलिए अगली संख्या 720 है।",
+      "वर्ग और घन अच्छी तरह याद रखें, क्योंकि कई श्रृंखलाएँ इन्हीं से बनती हैं। 1, 4, 9, 16, 25 संख्याओं 1 से 5 के वर्ग हैं; 1, 8, 27, 64, 125 घन हैं। श्रृंखला किसी वर्ग या घन में छोटी संख्या जोड़कर या घटाकर भी बन सकती है। 0, 3, 8, 15, 24 में हर संख्या किसी वर्ग से एक कम है (1 − 1, 4 − 1, 9 − 1 …), इसलिए अगली संख्या 36 − 1 = 35 है। अभाज्य संख्याएँ (2, 3, 5, 7, 11, 13, 17, 19, 23) भी अक्सर आती हैं।",
+      "अगर कुछ काम न करे, तो श्रृंखला दो श्रृंखलाओं का मेल हो सकती है। विषम स्थानों (1, 3, 5 …) और सम स्थानों (2, 4 …) की संख्याओं को अलग-अलग देखें। 2, 10, 4, 20, 6, 30, 8 में विषम स्थान 2, 4, 6, 8 और सम स्थान 10, 20, 30 हैं, इसलिए अगली संख्या 40 है।",
+      "गलत संख्या वाले प्रश्न में ज़्यादातर संख्याओं से नियम निकालें, फिर हर संख्या को उस नियम पर जाँचें। जो संख्या मेल न खाए, वही उत्तर है। 5, 10, 20, 40, 82, 160 में नियम ×2 है, इसलिए 82 गलत है; यह 80 होनी चाहिए।",
+      "अक्षर श्रृंखला भी अक्षरों के साथ इसी तरह चलती है। हर अक्षर को वर्णमाला में उसका स्थान दें (A = 1, B = 2 … Z = 26) और अंतर देखें। C, F, I, L में स्थान 3, 6, 9, 12 हैं, इसलिए अगला अक्षर 15वाँ, यानी O है। जल्दी गिनने के लिए कुछ अक्षरों के स्थान याद कर लें: E = 5, J = 10, O = 15, T = 20 और Y = 25।",
+      "विकल्प चुनने से पहले अपना नियम दी गई हर संख्या पर जाँचें, सिर्फ़ पहली दो-तीन पर नहीं। जो नियम श्रृंखला के केवल एक हिस्से पर बैठे, वही सबसे आम जाल है। अगर दो नियम ठीक लगें, तो आम तौर पर आसान नियम ही सही होता है।"
+    ]
+  },
+  "formulas": {
+    "en": [
+      { "label": "Equal steps", "formula": "next = last + d (7, 11, 15, 19: d = 4)" },
+      { "label": "Growing steps", "formula": "the differences go up evenly (3, 5, 7, 9 …)" },
+      { "label": "Multiply and add", "formula": "next = last × m + c (×2 + 1: 4, 9, 19, 39)" },
+      { "label": "Squares and cubes", "formula": "n²: 1, 4, 9, 16, 25; n³: 1, 8, 27, 64, 125" },
+      { "label": "Two series mixed", "formula": "odd places follow one rule, even places another" },
+      { "label": "Letter places", "formula": "A = 1, E = 5, J = 10, O = 15, T = 20, Z = 26" }
+    ],
+    "hi": [
+      { "label": "बराबर अंतर", "formula": "अगली = पिछली + d (7, 11, 15, 19: d = 4)" },
+      { "label": "बढ़ता अंतर", "formula": "अंतर बराबर-बराबर बढ़ते हैं (3, 5, 7, 9 …)" },
+      { "label": "गुणा और जोड़", "formula": "अगली = पिछली × m + c (×2 + 1: 4, 9, 19, 39)" },
+      { "label": "वर्ग और घन", "formula": "n²: 1, 4, 9, 16, 25; n³: 1, 8, 27, 64, 125" },
+      { "label": "दो मिली हुई श्रृंखलाएँ", "formula": "विषम स्थानों का एक नियम, सम स्थानों का दूसरा" },
+      { "label": "अक्षरों के स्थान", "formula": "A = 1, E = 5, J = 10, O = 15, T = 20, Z = 26" }
+    ]
+  },
+  "examples": [
+    {
+      "id": "ser-ex-1",
+      "question": { "en": "Find the next number: 5, 8, 14, 23, 35, ?", "hi": "अगली संख्या ज्ञात कीजिए: 5, 8, 14, 23, 35, ?" },
+      "steps": {
+        "en": ["Differences: 3, 6, 9, 12", "The differences go up by 3 each time, so the next difference is 15", "Next number = 35 + 15 = 50"],
+        "hi": ["अंतर: 3, 6, 9, 12", "अंतर हर बार 3 बढ़ते हैं, इसलिए अगला अंतर 15 है", "अगली संख्या = 35 + 15 = 50"]
+      },
+      "answer": { "en": "50", "hi": "50" },
+      "check": { "kind": "series", "terms": [5, 8, 14, 23, 35], "rule": { "type": "diffs", "first": 3, "step": 3 }, "answer": 50 }
+    },
+    {
+      "id": "ser-ex-2",
+      "question": { "en": "Find the next number: 3, 7, 15, 31, 63, ?", "hi": "अगली संख्या ज्ञात कीजिए: 3, 7, 15, 31, 63, ?" },
+      "steps": {
+        "en": ["The numbers roughly double, so try “× 2, then + 1”", "3 × 2 + 1 = 7, 7 × 2 + 1 = 15, 15 × 2 + 1 = 31, 31 × 2 + 1 = 63", "Next number = 63 × 2 + 1 = 127"],
+        "hi": ["संख्याएँ लगभग दोगुनी हो रही हैं, इसलिए “× 2, फिर + 1” आज़माएँ", "3 × 2 + 1 = 7, 7 × 2 + 1 = 15, 15 × 2 + 1 = 31, 31 × 2 + 1 = 63", "अगली संख्या = 63 × 2 + 1 = 127"]
+      },
+      "answer": { "en": "127", "hi": "127" },
+      "check": { "kind": "series", "terms": [3, 7, 15, 31, 63], "rule": { "type": "linear", "mul": 2, "add": 1 }, "answer": 127 }
+    },
+    {
+      "id": "ser-ex-3",
+      "question": { "en": "Find the next number: 2, 9, 28, 65, 126, ?", "hi": "अगली संख्या ज्ञात कीजिए: 2, 9, 28, 65, 126, ?" },
+      "steps": {
+        "en": ["Compare with the cubes 1, 8, 27, 64, 125", "Each number is one more than a cube: 1³ + 1, 2³ + 1, 3³ + 1, 4³ + 1, 5³ + 1", "Next number = 6³ + 1 = 216 + 1 = 217"],
+        "hi": ["घनों 1, 8, 27, 64, 125 से तुलना करें", "हर संख्या किसी घन से एक अधिक है: 1³ + 1, 2³ + 1, 3³ + 1, 4³ + 1, 5³ + 1", "अगली संख्या = 6³ + 1 = 216 + 1 = 217"]
+      },
+      "answer": { "en": "217", "hi": "217" },
+      "check": { "kind": "series", "terms": [2, 9, 28, 65, 126], "rule": { "type": "powers", "power": 3, "start": 1, "offset": 1 }, "answer": 217 }
+    }
+  ]
+}

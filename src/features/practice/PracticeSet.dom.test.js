@@ -47,5 +47,5 @@ describe('practice page in a browser', () => {
       act(() => root.unmount());
       vi.restoreAllMocks();
     }
-  }, 30000); // walks every page (185 and growing), so it needs more than the 5 s default
+  }, 60000); // walks every page (200 and growing), so it needs more than the 5 s default
 });

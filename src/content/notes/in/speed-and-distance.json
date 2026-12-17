@@ -1,0 +1,98 @@
+{
+  "slug": "speed-and-distance",
+  "order": 5,
+  "area": "maths",
+  "syllabusItem": "Time and Distance",
+  "exams": ["rrb-group-d", "rrb-ntpc", "ssc-gd"],
+  "related": ["speed-time-distance-set-1", "speed-time-distance-set-2"],
+  "name": { "en": "Speed, time and distance", "hi": "चाल, समय और दूरी" },
+  "summary": {
+    "en": "Distance = speed × time, km/h and m/s, average and relative speed, trains and boats, with 3 solved examples.",
+    "hi": "दूरी = चाल × समय, km/h और m/s, औसत और सापेक्ष चाल, ट्रेन और नाव, 3 हल किए गए उदाहरणों के साथ।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    { "name": "RRB CEN No. 09/2025 (Level 1), para 14.1: syllabus for the computer based test", "url": "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf" }
+  ],
+  "notes": {
+    "en": [
+      "Speed tells how much distance is covered in a unit of time. The three quantities are tied by one rule: Distance = Speed × Time. From it we get Speed = Distance ÷ Time and Time = Distance ÷ Speed. A scooter that covers 90 km in 2 hours has a speed of 45 km/h, and at that speed it needs 4 hours for 180 km.",
+      "Units must match. If the speed is in km/h, the time must be in hours and the distance in km. If the speed is in m/s, use metres and seconds. To change km/h into m/s, multiply by 5/18, because 1 km/h = 1000 m ÷ 3600 s = 5/18 m/s. To change m/s into km/h, multiply by 18/5. So 72 km/h = 20 m/s and 15 m/s = 54 km/h. Minutes must be changed into hours too: 45 minutes is 45/60 = 3/4 hour.",
+      "Average speed is the total distance divided by the total time. It is not the simple average of the speeds, unless equal time is spent at each speed. If a car goes to a town at 30 km/h and comes back on the same road at 60 km/h, the average speed is 2 × 30 × 60 ÷ (30 + 60) = 40 km/h, not 45 km/h, because the car spends more time at the slower speed.",
+      "When two objects move, use relative speed. If they move in the same direction, subtract the speeds; if they move towards each other or in opposite directions, add them. Two trains at 50 km/h and 40 km/h running towards each other close the gap between them at 90 km/h. If they run the same way, the faster train gains only 10 km/h.",
+      "Train questions add one more idea: a train must cover its own length to pass something. To pass a pole, a person or a signal post, the distance is the length of the train. To pass a platform, a bridge or another train, the distance is the length of the train plus the length of the other object. A 150 m train at 36 km/h (10 m/s) passes a pole in 15 seconds and a 250 m platform in 40 seconds.",
+      "When the distance is fixed, speed and time are in inverse ratio. If the speeds are in the ratio 3 : 4, the times taken are in the ratio 4 : 3. This helps with questions like “walking at 3/4 of the usual speed, a person reaches 20 minutes late”. The time becomes 4/3 of the usual time, so the extra 1/3 of the usual time is 20 minutes, and the usual time is 60 minutes.",
+      "Boats and streams use the same idea. Going with the stream, the speed is boat speed + stream speed; going against the stream, it is boat speed − stream speed. Half the sum of these two speeds gives the speed of the boat in still water, and half their difference gives the speed of the stream.",
+      "Write the unit next to every number and change units before you calculate. Most mistakes come from mixing metres with kilometres, or minutes with hours."
+    ],
+    "hi": [
+      "चाल बताती है कि एक इकाई समय में कितनी दूरी तय होती है। तीनों राशियाँ एक नियम से जुड़ी हैं: दूरी = चाल × समय। इसी से चाल = दूरी ÷ समय और समय = दूरी ÷ चाल मिलते हैं। जो स्कूटर 2 घंटे में 90 km चलता है, उसकी चाल 45 km/h है, और इस चाल से 180 km के लिए उसे 4 घंटे चाहिए।",
+      "मात्रक मेल खाने चाहिए। अगर चाल km/h में है, तो समय घंटों में और दूरी km में होनी चाहिए। अगर चाल m/s में है, तो मीटर और सेकंड लें। km/h को m/s में बदलने के लिए 5/18 से गुणा करें, क्योंकि 1 km/h = 1000 m ÷ 3600 s = 5/18 m/s। m/s को km/h में बदलने के लिए 18/5 से गुणा करें। इसलिए 72 km/h = 20 m/s और 15 m/s = 54 km/h। मिनट को भी घंटों में बदलना होता है: 45 मिनट = 45/60 = 3/4 घंटा।",
+      "औसत चाल कुल दूरी को कुल समय से भाग देने पर मिलती है। यह चालों का सीधा औसत नहीं होती, जब तक हर चाल पर बराबर समय न बिताया जाए। अगर कोई कार किसी शहर तक 30 km/h से जाती है और उसी रास्ते से 60 km/h से लौटती है, तो औसत चाल 2 × 30 × 60 ÷ (30 + 60) = 40 km/h है, 45 km/h नहीं, क्योंकि कार धीमी चाल पर ज़्यादा समय बिताती है।",
+      "जब दो वस्तुएँ चलती हैं, तो सापेक्ष चाल लगाएँ। अगर वे एक ही दिशा में चलें, तो चालें घटाएँ; अगर एक-दूसरे की ओर या उलटी दिशाओं में चलें, तो जोड़ें। 50 km/h और 40 km/h की दो ट्रेनें एक-दूसरे की ओर चलें, तो उनके बीच की दूरी 90 km/h से घटती है। अगर वे एक ही ओर चलें, तो तेज़ ट्रेन केवल 10 km/h से आगे बढ़ती है।",
+      "ट्रेन के प्रश्नों में एक और बात जुड़ती है: किसी चीज़ को पार करने के लिए ट्रेन को अपनी लंबाई जितनी दूरी तय करनी पड़ती है। खंभा, व्यक्ति या सिग्नल पोस्ट पार करने के लिए दूरी ट्रेन की लंबाई होती है। प्लेटफ़ॉर्म, पुल या दूसरी ट्रेन पार करने के लिए दूरी ट्रेन की लंबाई और दूसरी वस्तु की लंबाई का जोड़ होती है। 36 km/h (10 m/s) से चलती 150 m की ट्रेन खंभे को 15 सेकंड में और 250 m के प्लेटफ़ॉर्म को 40 सेकंड में पार करती है।",
+      "जब दूरी तय हो, तो चाल और समय उलटे अनुपात में होते हैं। अगर चालों का अनुपात 3 : 4 है, तो लगे समय का अनुपात 4 : 3 है। इससे ऐसे प्रश्न हल होते हैं: “सामान्य चाल के 3/4 से चलने पर कोई व्यक्ति 20 मिनट देर से पहुँचता है”। समय सामान्य समय का 4/3 हो जाता है, इसलिए सामान्य समय का अतिरिक्त 1/3 भाग 20 मिनट है, और सामान्य समय 60 मिनट है।",
+      "नाव और धारा के प्रश्नों में भी यही बात है। धारा के साथ चाल = नाव की चाल + धारा की चाल; धारा के विरुद्ध चाल = नाव की चाल − धारा की चाल। इन दोनों चालों के जोड़ का आधा शांत पानी में नाव की चाल देता है, और उनके अंतर का आधा धारा की चाल।",
+      "हर संख्या के साथ उसका मात्रक लिखें और गणना से पहले मात्रक बदल लें। ज़्यादातर गलतियाँ मीटर और किलोमीटर, या मिनट और घंटे को मिलाने से होती हैं।"
+    ]
+  },
+  "formulas": {
+    "en": [
+      { "label": "Speed, distance and time", "formula": "Distance = Speed × Time" },
+      { "label": "km/h to m/s", "formula": "× 5/18 (and m/s to km/h: × 18/5)" },
+      { "label": "Average speed, same distance at x and y", "formula": "2xy ÷ (x + y)" },
+      { "label": "Relative speed", "formula": "same direction: x − y; opposite directions: x + y" },
+      { "label": "Train passing a pole", "formula": "time = train length ÷ speed" },
+      { "label": "Train passing a platform", "formula": "time = (train length + platform length) ÷ speed" }
+    ],
+    "hi": [
+      { "label": "चाल, दूरी और समय", "formula": "दूरी = चाल × समय" },
+      { "label": "km/h से m/s", "formula": "× 5/18 (और m/s से km/h: × 18/5)" },
+      { "label": "x और y चाल से बराबर दूरी, औसत चाल", "formula": "2xy ÷ (x + y)" },
+      { "label": "सापेक्ष चाल", "formula": "एक ही दिशा: x − y; उलटी दिशाएँ: x + y" },
+      { "label": "ट्रेन का खंभा पार करना", "formula": "समय = ट्रेन की लंबाई ÷ चाल" },
+      { "label": "ट्रेन का प्लेटफ़ॉर्म पार करना", "formula": "समय = (ट्रेन की लंबाई + प्लेटफ़ॉर्म की लंबाई) ÷ चाल" }
+    ]
+  },
+  "examples": [
+    {
+      "id": "spd-ex-1",
+      "question": {
+        "en": "A bus covers 216 km in 4 hours. What is its speed in metres per second?",
+        "hi": "एक बस 4 घंटे में 216 km चलती है। उसकी चाल मीटर प्रति सेकंड में कितनी है?"
+      },
+      "steps": {
+        "en": ["Speed = 216 ÷ 4 = 54 km/h", "Change to m/s: 54 × 5/18", "54 ÷ 18 = 3, and 3 × 5 = 15"],
+        "hi": ["चाल = 216 ÷ 4 = 54 km/h", "m/s में बदलें: 54 × 5/18", "54 ÷ 18 = 3, और 3 × 5 = 15"]
+      },
+      "answer": { "en": "15 m/s", "hi": "15 m/s" },
+      "check": { "kind": "speedMs", "distanceKm": 216, "hours": 4, "answer": 15 }
+    },
+    {
+      "id": "spd-ex-2",
+      "question": {
+        "en": "A train 200 m long runs at 72 km/h. How long does it take to cross a platform 160 m long?",
+        "hi": "200 m लंबी एक ट्रेन 72 km/h की चाल से चलती है। 160 m लंबे प्लेटफ़ॉर्म को पार करने में उसे कितना समय लगेगा?"
+      },
+      "steps": {
+        "en": ["Distance = train + platform = 200 + 160 = 360 m", "Speed = 72 × 5/18 = 20 m/s", "Time = 360 ÷ 20 = 18 seconds"],
+        "hi": ["दूरी = ट्रेन + प्लेटफ़ॉर्म = 200 + 160 = 360 m", "चाल = 72 × 5/18 = 20 m/s", "समय = 360 ÷ 20 = 18 सेकंड"]
+      },
+      "answer": { "en": "18 seconds", "hi": "18 सेकंड" },
+      "check": { "kind": "trainPass", "lengthM": 200, "extraM": 160, "speedKmh": 72, "answer": 18 }
+    },
+    {
+      "id": "spd-ex-3",
+      "question": {
+        "en": "A car goes from town P to town Q at 40 km/h and comes back on the same road at 60 km/h. What is its average speed for the whole trip?",
+        "hi": "एक कार शहर P से शहर Q तक 40 km/h से जाती है और उसी रास्ते से 60 km/h से लौटती है। पूरी यात्रा में उसकी औसत चाल क्या है?"
+      },
+      "steps": {
+        "en": ["The distance is the same both ways, so use 2xy ÷ (x + y)", "2 × 40 × 60 = 4800 and 40 + 60 = 100", "Average speed = 4800 ÷ 100 = 48 km/h", "Check with a distance of 120 km: time = 3 h + 2 h = 5 h, and 240 km ÷ 5 h = 48 km/h"],
+        "hi": ["दोनों ओर दूरी बराबर है, इसलिए 2xy ÷ (x + y) लगाएँ", "2 × 40 × 60 = 4800 और 40 + 60 = 100", "औसत चाल = 4800 ÷ 100 = 48 km/h", "120 km दूरी लेकर जाँच: समय = 3 h + 2 h = 5 h, और 240 km ÷ 5 h = 48 km/h"]
+      },
+      "answer": { "en": "48 km/h", "hi": "48 km/h" },
+      "check": { "kind": "averageSpeed", "speeds": [40, 60], "answer": 48 }
+    }
+  ]
+}

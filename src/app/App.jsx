@@ -18,11 +18,14 @@ import { EligibilityPage } from '../pages/EligibilityPage.jsx';
 import { PhysicalPage } from '../pages/PhysicalPage.jsx';
 import { ScienceIndex } from '../pages/ScienceIndex.jsx';
 import { SciencePage } from '../pages/SciencePage.jsx';
+import { NotesIndex } from '../pages/NotesIndex.jsx';
+import { NotesPage } from '../pages/NotesPage.jsx';
 
 const pages = {
   world: WorldHome, country: CountryHome, exam: ExamPage, practiceIndex: PracticeIndex, set: SetPage, info: InfoPage,
   daily: DailyPage, marks: MarksPage, typing: TypingPage, mock: MockPage, dates: DatesPage, eligibility: EligibilityPage,
   gdPhysical: PhysicalPage, scienceIndex: ScienceIndex, scienceTopic: SciencePage,
+  notesIndex: NotesIndex, notesTopic: NotesPage,
 };
 
 export function App({ route, data }) {

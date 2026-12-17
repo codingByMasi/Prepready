@@ -1,0 +1,14 @@
+/* Maths and reasoning notes pages: the formula box, worked examples and the practice section. Mobile first. */
+.notes-text { overflow-wrap: anywhere; }
+.formula-box { background: var(--brand-soft); border-radius: var(--radius); padding: 4px 16px 12px; margin: 1.5rem 0; }
+.formula-box h2 { margin-top: 0.75rem; }
+.formula-list { margin: 0; }
+.formula-list dt { font-weight: 600; margin-top: 0.75rem; overflow-wrap: anywhere; }
+.formula-list dd { margin: 0.25rem 0 0; font-size: 1.1rem; overflow-wrap: anywhere; }
+.worked-example { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 4px 16px 12px; margin: 1rem 0; }
+.worked-example h3 { margin-top: 0.75rem; }
+.worked-example p, .example-steps li { overflow-wrap: anywhere; }
+.example-steps { padding-left: 1.4rem; margin: 0.5rem 0; }
+.example-steps li { margin: 0.35rem 0; }
+.example-answer { font-weight: 700; color: var(--brand-dark); }
+.notes-practice { margin-top: 1.5rem; }

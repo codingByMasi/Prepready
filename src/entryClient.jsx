@@ -7,6 +7,7 @@ import './styles/eligibility.css';
 import './styles/physical.css';
 import './styles/marks.css';
 import './styles/science.css';
+import './styles/notes.css';
 
 const block = document.getElementById('page-data');
 const root = document.getElementById('root');
