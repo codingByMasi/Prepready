@@ -2,6 +2,9 @@
 import { PracticeSet } from '../features/practice/PracticeSet.jsx';
 import { AdSlot } from '../shared/ui/AdSlot.jsx';
 import { showDate } from '../shared/lib/dates.js';
+import { UsefulFor } from '../shared/ui/UsefulFor.jsx';
+import { RelatedLinks } from '../shared/ui/RelatedLinks.jsx';
+import { Breadcrumbs } from '../shared/ui/Breadcrumbs.jsx';
 
 // The words of the link back to the notes page, by kind of notes.
 const setNotesKey = (area) => ({ awareness: 'setGaNotesLink', english: 'setLangNotesLink', hindi: 'setLangNotesLink', pedagogy: 'setPedNotesLink' })[area] || 'setNotesLink';
@@ -11,9 +14,7 @@ export function SetPage({ route, data, t }) {
   const { country, lang } = route;
   return (
     <>
-      <nav className="crumbs" aria-label="Breadcrumb">
-        <a href={`/${country}/${lang}/`}>{t('home')}</a> › <a href={`/${country}/${lang}/practice/`}>{t(`subject_${set.subject}`)}</a>
-      </nav>
+      <Breadcrumbs items={data.crumbs} />
       <h1>{set.title}</h1>
       <p className="muted">{t('setMeta', { n: set.count, level: t(`level_${set.level}`) })}</p>
       <details className="topic-note" open>
@@ -22,11 +23,11 @@ export function SetPage({ route, data, t }) {
       </details>
       {notes && <p><a href={`/${country}/${lang}/notes/${notes.slug}/`}>{t(setNotesKey(notes.area), { topic: notes.name })}</a></p>}
       <p className="small">
-        {t('setUsefulFor')}
-        {set.exams.map((e, i) => <span key={e.id}>{i ? ', ' : ''}<a href={`/${country}/${lang}/${e.id}/`}>{e.name}</a></span>)}
+        <UsefulFor useful={data.usefulFor} fallback={set.exams} base={`/${country}/${lang}`} t={t} />
         {'. '}{t('setLastChecked', { date: showDate(set.lastChecked, lang) })}
       </p>
       <PracticeSet set={set} country={country} lang={lang} t={t} />
+      <RelatedLinks rows={data.related} t={t} />
       <AdSlot name="set-bottom" />
     </>
   );

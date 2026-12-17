@@ -1,11 +1,12 @@
 // Notes index: the maths, reasoning and general awareness topic pages grouped by section, with the syllabus source.
 import { notesAreas } from '../content/notesAreas.js';
+import { Breadcrumbs } from '../shared/ui/Breadcrumbs.jsx';
 
 export function NotesIndex({ route, data, t }) {
   const { country, lang } = route;
   return (
     <>
-      <nav className="crumbs" aria-label="Breadcrumb"><a href={`/${country}/${lang}/`}>{t('home')}</a></nav>
+      <Breadcrumbs items={data.crumbs} />
       <h1>{t('notesIndexTitle')}</h1>
       <p className="lead">{t('notesIndexIntro')}</p>
       {notesAreas.map((area) => {

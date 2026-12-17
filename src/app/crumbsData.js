@@ -1,0 +1,29 @@
+// Build time: the breadcrumb trail of a page, from home to the page itself. The same list draws the visible trail and the BreadcrumbList data.
+import { makeT } from '../shared/i18n/i18n.js';
+import { pathFor } from './routes.js';
+
+// One-of-a-kind pages directly under the country home, with the words that name them.
+const single = {
+  practiceIndex: 'practiceTitle', daily: 'dailyTitle', marks: 'marksTitle', typing: 'typingTitle', dates: 'datesTitle',
+  eligibility: 'eligTitle', gdPhysical: 'physTitle', scienceIndex: 'sciIndexShort', notesIndex: 'notesIndexShort',
+  mistakes: 'mistakesTitle', search: 'searchTitle',
+};
+const infoTitles = { about: 'aboutTitle', 'how-we-check': 'howTitle', privacy: 'privacyTitle', contact: 'contactTitle' };
+
+// [{ name, href }] or [] for the home pages. The last item is the page itself.
+export function crumbsFor(r, data) {
+  const t = makeT(r.lang || 'en');
+  const here = (name) => ({ name, href: pathFor(r) });
+  if (r.kind === 'info') return [{ name: t('home'), href: '/' }, here(t(infoTitles[r.page]))];
+  if (!r.country || r.kind === 'country') return [];
+  const home = { name: t('home'), href: pathFor({ kind: 'country', country: r.country, lang: r.lang }) };
+  const under = (kind, key) => ({ name: t(key), href: pathFor({ kind, country: r.country, lang: r.lang }) });
+  switch (r.kind) {
+    case 'exam': return [home, here(data.exam.name)];
+    case 'mock': return [home, { name: data.mock.exam.name, href: pathFor({ ...r, kind: 'exam' }) }, here(t('mockName', { n: r.mock }))];
+    case 'set': return [home, under('practiceIndex', 'practiceTitle'), here(data.set.title)];
+    case 'scienceTopic': return [home, under('scienceIndex', 'sciIndexShort'), here(data.topic.name)];
+    case 'notesTopic': return [home, under('notesIndex', 'notesIndexShort'), here(data.topic.name)];
+    default: return single[r.kind] ? [home, here(t(single[r.kind]))] : [];
+  }
+}

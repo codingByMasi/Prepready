@@ -3,6 +3,7 @@ import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { config } from '../src/config.js';
+import { seoAudit, summary } from './seoAudit.js';
 import { candidateFiles, canonicalOf, fileToPath, inlineCodeProblems, linksIn, looksLikeEmail, sitemapLocs, toSitePath } from './deployChecks.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -78,7 +79,13 @@ for (const file of htmlFiles) {
 }
 for (const [path, from] of broken) fail(`Broken internal link ${path} (on ${from.length} page(s), e.g. ${from[0]})`);
 
-// 6. Contact email: a warning only, because the site can go up before the inbox exists.
+// 6. SEO: duplicate or missing titles, missing descriptions or canonicals, more than one H1 and broken structured data fail;
+// softer gaps (length, links, pictures) are warnings. "npm run audit:seo -- --list" names every page.
+const seo = seoAudit(dist, siteUrl);
+for (const line of summary(seo.errors)) fail(`SEO: ${line}`);
+for (const line of summary(seo.warnings)) warnings.push(`SEO: ${line}`);
+
+// 7. Contact email: a warning only, because the site can go up before the inbox exists.
 if (!contactEmail) warnings.push('contactEmail in src/config.js is empty: the Contact page has no address and "Report a mistake" is hidden. Set it before launch.');
 else if (!looksLikeEmail(contactEmail)) fail(`contactEmail does not look like an email address: ${contactEmail}`);
 

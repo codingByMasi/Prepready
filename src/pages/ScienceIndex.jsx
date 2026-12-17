@@ -1,11 +1,12 @@
 // General science index: the topic pages grouped by physics, chemistry and life science, with the syllabus source.
 import { scienceAreas } from '../content/scienceAreas.js';
+import { Breadcrumbs } from '../shared/ui/Breadcrumbs.jsx';
 
 export function ScienceIndex({ route, data, t }) {
   const { country, lang } = route;
   return (
     <>
-      <nav className="crumbs" aria-label="Breadcrumb"><a href={`/${country}/${lang}/`}>{t('home')}</a></nav>
+      <Breadcrumbs items={data.crumbs} />
       <h1>{t('sciIndexTitle')}</h1>
       <p className="lead">{t('sciIndexIntro')}</p>
       {scienceAreas.map((area) => {

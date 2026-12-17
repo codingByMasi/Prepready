@@ -2,12 +2,13 @@
 import { MarksCalculator } from '../features/marks/MarksCalculator.jsx';
 import { marksFor } from '../features/marks/marksFor.js';
 import { showDate } from '../shared/lib/dates.js';
+import { Breadcrumbs } from '../shared/ui/Breadcrumbs.jsx';
 
 export function MarksPage({ route, data, t }) {
   const { country, lang } = route;
   return (
     <>
-      <nav className="crumbs" aria-label="Breadcrumb"><a href={`/${country}/${lang}/`}>{t('home')}</a></nav>
+      <Breadcrumbs items={data.crumbs} />
       <h1>{t('marksTitle')}</h1>
       <p className="lead">{t('marksIntro')}</p>
       <MarksCalculator exams={data.exams} categories={data.categories} lang={lang} t={t} />

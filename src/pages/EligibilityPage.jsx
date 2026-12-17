@@ -1,6 +1,7 @@
 // Age and eligibility checker page: the checker, the rules used for each exam, and how they were checked.
 import { EligibilityChecker } from '../features/eligibility/EligibilityChecker.jsx';
 import { showDate } from '../features/eligibility/dateMath.js';
+import { Breadcrumbs } from '../shared/ui/Breadcrumbs.jsx';
 
 const yearsList = (map, t) => Object.entries(map).filter(([, n]) => n > 0).map(([c, n]) => `${c} ${n}`).join(', ') + t('eligYearsWord');
 
@@ -37,7 +38,7 @@ export function EligibilityPage({ route, data, t }) {
   const { country, lang } = route;
   return (
     <>
-      <nav className="crumbs" aria-label="Breadcrumb"><a href={`/${country}/${lang}/`}>{t('home')}</a></nav>
+      <Breadcrumbs items={data.crumbs} />
       <h1>{t('eligTitle')}</h1>
       <p className="lead">{t('eligIntro')}</p>
       <p className="notice-box">{t('eligFinal', { date: showDate(data.lastChecked) })}</p>

@@ -2,6 +2,7 @@
 import { PhysicalChecker } from '../features/physical/PhysicalChecker.jsx';
 import { raceText, weightText } from '../features/physical/raceText.js';
 import { showDate } from '../features/eligibility/dateMath.js';
+import { Breadcrumbs } from '../shared/ui/Breadcrumbs.jsx';
 
 function GroupCard({ g, t }) {
   return (
@@ -22,7 +23,7 @@ export function PhysicalPage({ route, data, t }) {
   const { race, paras } = data;
   return (
     <>
-      <nav className="crumbs" aria-label="Breadcrumb"><a href={`/${country}/${lang}/`}>{t('home')}</a></nav>
+      <Breadcrumbs items={data.crumbs} />
       <h1>{t('physTitle')}</h1>
       <p className="lead">{t('physIntro')}</p>
       <p className="notice-box">{t('physFinal', { date: showDate(data.lastChecked) })}</p>

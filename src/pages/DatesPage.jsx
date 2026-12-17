@@ -1,5 +1,6 @@
 // Exam dates and notices: each exam's current and last cycle, stage by stage, with the official notice behind each line.
 import { showDate } from '../shared/lib/dates.js';
+import { Breadcrumbs } from '../shared/ui/Breadcrumbs.jsx';
 
 const statusKey = { confirmed: null, notAnnounced: 'datesNotAnnounced', unconfirmed: 'datesUnconfirmed' };
 
@@ -8,7 +9,7 @@ export function DatesPage({ route, data, t }) {
   const checked = showDate(data.lastChecked, lang);
   return (
     <>
-      <nav className="crumbs" aria-label="Breadcrumb"><a href={`/${country}/${lang}/`}>{t('home')}</a></nav>
+      <Breadcrumbs items={data.crumbs} />
       <h1>{t('datesTitle')}</h1>
       <p className="lead">{t('datesIntro')}</p>
       <p className="notice-box">{t('datesWarning', { date: checked })}</p>

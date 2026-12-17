@@ -29,6 +29,9 @@ Links between pages are normal links (full page loads). Pages are small and stat
 ## Site search
 `scripts/prerender.js` writes `/data/<country>/<lang>/search.json` next to the question bank. The search page (`/<country>/<lang>/search/`, noindex) fetches it the first time the box is used, then matches in the browser as the visitor types. The header links to the search page; the country home has a plain form that opens it with `?q=`.
 
+## Search engines (SEO)
+At build time `src/app/pageSeo.js` writes each page's title and description for real searches (exam guides from `seoExam.js`, the year only from `examYears.js`), `pageExtras.js` adds the breadcrumb trail, the exam FAQ (`examFaq.js`, built only from pack fields) and the "Related" and "Useful for" links, and `structuredData.js` turns the visible trail and FAQ into JSON-LD in the head. `src/app/lastmod.js` gives the sitemap date from each page's own "last checked" date. After a build, `npm run audit:seo` (scripts/seoAudit.js) reports every page's gaps; `npm run check:deploy` runs the same audit and fails on duplicate or missing titles, missing descriptions or canonicals, more than one H1, or structured data that does not match the page.
+
 ## Saving progress
 `src/features/practice/progressStore.js` keeps `{ setSlug: { best, last, total, at } }` in localStorage under one key. The daily quiz (`readyprep.daily.v1`) and mocks (`readyprep.mocks.v1`) have their own keys. If storage is blocked (private mode), practice still works; only saving is skipped.
 

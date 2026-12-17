@@ -4,6 +4,9 @@ import { AdSlot } from '../shared/ui/AdSlot.jsx';
 import { showDate } from '../shared/lib/dates.js';
 import { ExamFacts } from './ExamFacts.jsx';
 import { ExamSyllabus } from './ExamSyllabus.jsx';
+import { ExamFaq } from './ExamFaq.jsx';
+import { RelatedLinks } from '../shared/ui/RelatedLinks.jsx';
+import { Breadcrumbs } from '../shared/ui/Breadcrumbs.jsx';
 
 export function ExamPage({ route, data, t }) {
   const { exam, sets } = data;
@@ -16,8 +19,8 @@ export function ExamPage({ route, data, t }) {
   const ownSum = exam.sections.every((s) => s.marks != null) ? exam.sections.reduce((n, s) => n + s.marks, 0) : null;
   return (
     <>
-      <nav className="crumbs" aria-label="Breadcrumb"><a href={`/${country}/${lang}/`}>{t('home')}</a></nav>
-      <h1>{t('examSeoTitle', { exam: exam.name })}</h1>
+      <Breadcrumbs items={data.crumbs} />
+      <h1>{data.heading || t('examSeoTitle', { exam: exam.name })}</h1>
       <p className="muted">{exam.fullName}</p>
       {exam.intro.map((p) => <p key={p}>{p}</p>)}
 
@@ -66,9 +69,11 @@ export function ExamPage({ route, data, t }) {
 
       <h2>{t('examPrepTitle')}</h2>
       <ul>{exam.prepTips.map((p) => <li key={p}>{p}</li>)}</ul>
+      <ExamFaq faq={data.faq} exam={exam.name} t={t} />
 
       <h2>{t('examSetsTitle')}</h2>
       <SetList sets={sets} country={country} lang={lang} t={t} />
+      <RelatedLinks rows={data.related} t={t} />
       <AdSlot name="exam-bottom" />
     </>
   );

@@ -1,6 +1,8 @@
 // Mock test page: what is in this mock (sections, time, marking), then the test itself after Start.
 import { MockTest } from '../features/mock/MockTest.jsx';
 import { round2 } from '../shared/lib/timeText.js';
+import { RelatedLinks } from '../shared/ui/RelatedLinks.jsx';
+import { Breadcrumbs } from '../shared/ui/Breadcrumbs.jsx';
 
 export function MockPage({ route, data, t }) {
   const { mock, mocks } = data;
@@ -10,10 +12,8 @@ export function MockPage({ route, data, t }) {
   const ownMarks = (s) => round2((s.questions.length * s.sectionMarks) / s.sectionQuestions);
   return (
     <>
-      <nav className="crumbs" aria-label="Breadcrumb">
-        <a href={`/${country}/${lang}/`}>{t('home')}</a> › <a href={`/${country}/${lang}/${exam}/`}>{mock.exam.name}</a>
-      </nav>
-      <h1>{t('mockSeoTitle', { exam: mock.exam.name, n: mock.n })}</h1>
+      <Breadcrumbs items={data.crumbs} />
+      <h1>{data.heading || t('mockSeoTitle', { exam: mock.exam.name, n: mock.n })}</h1>
       <p className="lead">{t(own ? 'mockIntroOwn' : 'mockIntro', { q: mock.count, min: mock.minutes, neg: mock.exam.neg, m: mock.exam.marksPerQuestion })}</p>
       <div className="table-wrap">
         <table className="pattern-table">
@@ -30,6 +30,7 @@ export function MockPage({ route, data, t }) {
       <p className="small">{t('mockOther')}{mocks.filter((n) => n !== mock.n).map((n) => (
         <a key={n} href={`/${country}/${lang}/${exam}/mock-test-${n}/`}>{t('mockName', { n })}</a>
       ))}. <a href={`/${country}/${lang}/marks-calculator/#${exam}`}>{t('marksTitle')}</a></p>
+      <RelatedLinks rows={data.related} t={t} />
     </>
   );
 }

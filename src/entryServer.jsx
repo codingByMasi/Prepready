@@ -8,8 +8,12 @@ import { countries } from './content/countries.js';
 import { bankUrl, questionBank } from './app/questionBank.js';
 import { dataBlock, headTags } from './shared/lib/head.js';
 import { config } from './config.js';
+import { pageSeo } from './app/pageSeo.js';
+import { pageExtras } from './app/pageExtras.js';
+import { jsonLdFor } from './app/structuredData.js';
+import { lastmodFor } from './app/lastmod.js';
 
-export { allRoutes, pathFor, langsFor, hreflang, isNoindex, config };
+export { allRoutes, pathFor, langsFor, hreflang, isNoindex, config, lastmodFor };
 
 // The question bank files the "My mistakes" page fetches: one per country and language.
 export const questionFiles = () => countries.flatMap((c) => c.langs.map((lang) => ({ path: bankUrl(c.id, lang), json: JSON.stringify(questionBank(c.id, lang)) })));
@@ -20,10 +24,13 @@ export const searchFiles = () => countries.flatMap((c) => c.langs.map((lang) => 
 export function renderPage(route) {
   const data = dataFor(route);
   if (!data) throw new Error(`No data for ${pathFor(route)}`);
-  const { seo, ...pageData } = data;
+  const { seo: base, ...raw } = data;
+  // Search-intent title and description, then the breadcrumb, FAQ and related links that go with them.
+  const seo = pageSeo(route, raw, base);
+  const pageData = { ...raw, ...pageExtras(route, raw, seo.title) };
   return {
     lang: route.lang || 'en',
-    head: headTags(route, seo),
+    head: headTags(route, seo, jsonLdFor(route, pageData)),
     html: renderToString(<App route={route} data={pageData} />),
     data: dataBlock({ route, data: pageData }),
   };

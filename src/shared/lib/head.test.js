@@ -1,6 +1,6 @@
 // Checks head tags and that page data cannot break out of its script block.
 import { describe, expect, it } from 'vitest';
-import { dataBlock, headTags } from './head.js';
+import { dataBlock, headTags, ldBlock } from './head.js';
 
 describe('head', () => {
   it('adds canonical and both language versions', () => {
@@ -21,5 +21,12 @@ describe('head', () => {
   it('escapes text', () => {
     expect(headTags({ kind: 'world' }, { title: '<b>', description: '"x"' })).toContain('&lt;b&gt;');
     expect(dataBlock({ a: '</script><script>alert(1)</script>' })).not.toContain('</script><script>');
+  });
+  it('adds structured data that cannot break out of its block', () => {
+    const b = ldBlock({ name: '</script><script>alert(1)</script>' });
+    expect(b.startsWith('<script type="application/ld+json">')).toBe(true);
+    expect(b).not.toContain('</script><script>');
+    expect(JSON.parse(b.replace(/^<script[^>]*>|<\/script>$/g, ''))).toEqual({ name: '</script><script>alert(1)</script>' });
+    expect(headTags({ kind: 'world' }, { title: 'T', full: 'Site: T', description: 'D' }, [{ a: 1 }])).toContain('<title>Site: T</title>');
   });
 });
