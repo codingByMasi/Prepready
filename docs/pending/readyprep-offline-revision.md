@@ -1,0 +1,30 @@
+# Pending: offline use, saved questions, revision days and exam screen practice
+
+Branch `claude/readyprep-offline-revision`. Copy the parts below into docs/CHANGELOG.md, docs/06-roadmap.md and docs/08-check-later.md when this branch is merged.
+
+## Changelog
+- Offline and installable: the site has a web app manifest (name from src/config.js, theme colour from the site's own green) and app icons drawn at build time from the same "R" as favicon.svg (192, 512, a maskable 512 and an Apple touch icon). Phones can add the site to the home screen.
+- A small hand-written service worker (/sw.js, made at build time from src/sw/). It keeps the home page, the two offline pages, the build files and icons at install; serves build files cache-first; serves pages and data stale-while-revalidate (the kept copy at once, refreshed in the background); keeps at most 150 visited pages; and shows /en/offline/ or /hi/offline/ when there is no internet and no kept copy. Caches are named by a hash of the build, so each new build replaces the old caches; the build before is kept only until its pages have been refreshed. Registered only in the production build, only where supported, and every failure leaves the site as before. /sw.js and the manifest are served with `no-cache`.
+- "Save for offline" on every practice set and mock test page (shown only where the browser can do it). The page, with its questions inside, is kept on the phone (at most 60 pages). A new page per language, /en/offline/ and /hi/offline/ (noindex), lists the saved pages and can remove the copies after a second tap.
+- Saved questions: a "Save question" button on each question after it is answered, in practice sets, quizzes, the daily quiz and mock test review. A new Saved questions page per language (/<country>/<lang>/saved/, noindex) lists them with the answer and solution, "Remove", "Practise these" and "Clear all saved questions".
+- Revision days on My mistakes: a wrong answer comes back after 1 day; a right answer on revision moves it to 3 days, then 7 days, then off the list; a wrong answer starts again. "Due for revision today: N" and the daily quiz days in a row show on the country home and on My mistakes, with "Revise now". Each mistake shows its next revision day. My mistakes has "Clear my mistakes and streak" (second tap to confirm) and says plainly that this data stays on this phone.
+- Exam screen practice mode on mock tests (off by default, a tick box on the start screen, remembered on the phone): timer at the top right, section tabs, a question palette with five states (answered, not answered, not visited, marked for review, answered and marked), Save & Next, Mark for review & Next, Clear response, Previous, and a summary of each section before submitting. Our own neutral design and words.
+- IBPS PO, IBPS Clerk, SBI PO and SBI Clerk prelims mocks are now timed section by section (20 minutes each, from each pack's official notice): sections open one at a time, a section closes when its time ends or the visitor ends it, and the mock page shows each section's time. Other mocks are unchanged.
+- 517 pages and 404.html (was 513): Saved questions (2 languages) and the offline page (2 languages). None of the new pages are in the sitemap.
+- New tests: service worker logic on fake caches (install, cache-first, stale-while-revalidate, offline page language, limits, update and refresh, save and clear), the worker build and its version, the manifest and PNG icons, the offline client with a fake worker, the saved, offline and revision stores, study status, section timing, exam screen states, and fake-browser tests for saved questions, revision days, the home status box, exam screen mode, the timed IBPS PO mock and offline saving. 2,826 tests pass.
+
+## Roadmap lines to tick or add
+- [x] Offline and installable: manifest, icons, service worker with versioned caches, offline page in both languages, "Save for offline" on practice and mock pages
+- [x] Saved questions: Save button after answering, Saved questions page per language (noindex) with remove, practise again and clear
+- [x] Revision days on My mistakes (1, 3, 7 days), "Due for revision today" on the home and My mistakes pages, clear button
+- [x] Exam screen practice mode on mock tests (palette with five states, section tabs, Save & Next, Mark for review & Next, Clear response, summary)
+- [x] Section-by-section timing for IBPS PO, IBPS Clerk, SBI PO and SBI Clerk prelims mocks
+- [ ] Section pass marks in bank mocks (waiting for numbers from an official source)
+
+## Check later
+- No real browser was used. Phone widths (320px and up), the install prompt, offline behaviour, the service worker update path and the exam screen layout were checked only by tests in a fake browser (jsdom) and by reading the CSS. Check on a real Android phone (Chrome, Samsung Internet) and an iPhone (Safari) after deploy: add to home screen, open a saved page in flight mode, and use exam screen mode at 320px.
+- IBPS PO, IBPS Clerk, SBI PO and SBI Clerk section pass marks: the packs say a candidate must qualify in each test, but give no fixed numbers (IBPS and SBI decide cut-offs after the exam). No pass mark is applied in the mocks. Add one only if an official notice gives a number.
+- Whether a candidate can end a section early in the real IBPS and SBI prelims is not confirmed. Our mock allows it (with a confirm step).
+- If a visitor stays offline across two new builds, pages kept from two builds back are deleted on the second update (only the build before is kept), so a few kept pages may need saving again. This keeps storage small and was chosen on purpose.
+- The main script grew by about 37 KB, from 459 KB to 496 KB (136 KB compressed), for the exam screen, saved questions, revision and offline parts. Consider loading the exam screen only when it is chosen, if page speed needs it.
+- Apple devices use the PNG apple-touch-icon; iOS shows no install prompt, so visitors use Share, then "Add to Home Screen". The site does not explain this yet.

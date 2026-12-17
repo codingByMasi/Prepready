@@ -52,10 +52,10 @@ describe('search index', () => {
     expect(index.en.items.find((i) => i.u === '/en/privacy/')).toMatchObject({ t: 'Privacy', k: 'page' });
   });
 
-  it('never lists a page that search engines are told to skip, except "My mistakes", which visitors look for', () => {
+  it('never lists a page that search engines are told to skip, except "My mistakes" and "Saved questions", which visitors look for', () => {
     const hidden = allRoutes().filter(isNoindex).map(pathFor);
     for (const lang of ['en', 'hi']) {
-      expect(index[lang].items.map((i) => i.u).filter((u) => hidden.includes(u))).toEqual([`/in/${lang}/mistakes/`]);
+      expect(index[lang].items.map((i) => i.u).filter((u) => hidden.includes(u))).toEqual([`/in/${lang}/mistakes/`, `/in/${lang}/saved/`]);
     }
   });
 

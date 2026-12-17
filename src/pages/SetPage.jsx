@@ -1,7 +1,8 @@
-// A practice set page: title, topic note, a link to the topic's notes page, the practice engine, and an ad slot after the result.
+// A practice set page: title, topic note, a link to the topic's notes page, "Save for offline", the practice engine, and an ad slot after the result.
 import { PracticeSet } from '../features/practice/PracticeSet.jsx';
 import { AdSlot } from '../shared/ui/AdSlot.jsx';
 import { showDate } from '../shared/lib/dates.js';
+import { SaveOffline } from '../features/offline/SaveOffline.jsx';
 
 // The words of the link back to the notes page, by kind of notes.
 const setNotesKey = (area) => ({ awareness: 'setGaNotesLink', english: 'setLangNotesLink', hindi: 'setLangNotesLink', pedagogy: 'setPedNotesLink' })[area] || 'setNotesLink';
@@ -26,6 +27,7 @@ export function SetPage({ route, data, t }) {
         {set.exams.map((e, i) => <span key={e.id}>{i ? ', ' : ''}<a href={`/${country}/${lang}/${e.id}/`}>{e.name}</a></span>)}
         {'. '}{t('setLastChecked', { date: showDate(set.lastChecked, lang) })}
       </p>
+      <SaveOffline path={`/${country}/${lang}/practice/${set.slug}/`} title={set.title} lang={lang} t={t} />
       <PracticeSet set={set} country={country} lang={lang} t={t} />
       <AdSlot name="set-bottom" />
     </>

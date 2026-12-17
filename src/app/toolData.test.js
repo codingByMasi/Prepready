@@ -71,6 +71,14 @@ describe('mock tests', () => {
     expect(m.exam.negOfQuestion).toBe(true);
     expect(m.sections.map((s) => [s.questions.length, s.sectionMarks, s.sectionQuestions])).toEqual([[30, 30, 30], [35, 30, 35], [35, 40, 35]]);
   });
+  it('times IBPS and SBI prelims mocks section by section, 20 minutes each, as their notices say', () => {
+    for (const id of ['ibps-po', 'ibps-clerk', 'sbi-po', 'sbi-clerk']) {
+      const m = mockData('in', id, 1, 'en');
+      expect(m.sections.map((s) => s.minutes), id).toEqual([20, 20, 20]);
+      expect(m.minutes, id).toBe(60);
+    }
+    expect(mockData('in', 'rrb-group-d', 1, 'en').sections.some((s) => 'minutes' in s)).toBe(false);
+  });
   it('leaves every other exam\'s mock on one mark per question', () => {
     for (const e of examsIn('in').filter((x) => x.id !== 'ibps-po' && x.patternConfirmed !== false && x.mock !== false)) {
       const m = mockData('in', e.id, 1, 'en');

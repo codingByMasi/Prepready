@@ -22,12 +22,14 @@ import { NotesIndex } from '../pages/NotesIndex.jsx';
 import { NotesPage } from '../pages/NotesPage.jsx';
 import { MistakesPage } from '../pages/MistakesPage.jsx';
 import { SearchPage } from '../pages/SearchPage.jsx';
+import { SavedPage } from '../pages/SavedPage.jsx';
+import { OfflinePage } from '../pages/OfflinePage.jsx';
 
 const pages = {
   world: WorldHome, country: CountryHome, exam: ExamPage, practiceIndex: PracticeIndex, set: SetPage, info: InfoPage,
   daily: DailyPage, marks: MarksPage, typing: TypingPage, mock: MockPage, dates: DatesPage, eligibility: EligibilityPage,
   gdPhysical: PhysicalPage, scienceIndex: ScienceIndex, scienceTopic: SciencePage,
-  notesIndex: NotesIndex, notesTopic: NotesPage, mistakes: MistakesPage, search: SearchPage,
+  notesIndex: NotesIndex, notesTopic: NotesPage, mistakes: MistakesPage, search: SearchPage, saved: SavedPage, offline: OfflinePage,
 };
 
 export function App({ route, data }) {

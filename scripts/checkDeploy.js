@@ -18,7 +18,7 @@ if (!existsSync(dist)) {
 }
 
 // 1. The files Cloudflare Pages needs at the top of the build folder.
-for (const f of ['index.html', '404.html', 'robots.txt', 'sitemap.xml', '_headers']) {
+for (const f of ['index.html', '404.html', 'robots.txt', 'sitemap.xml', '_headers', 'sw.js', 'manifest.webmanifest', 'en/offline/index.html', 'hi/offline/index.html']) {
   if (!existsSync(join(dist, f))) fail(`Missing dist/${f}`);
 }
 
@@ -42,6 +42,8 @@ if (exists('robots.txt') && !read('robots.txt').includes(`Sitemap: ${siteUrl}/si
 
 // 3. _headers still sets the security policy.
 if (exists('_headers') && !read('_headers').includes('Content-Security-Policy:')) fail('_headers has no Content-Security-Policy');
+// The service worker must never be kept by the browser's own cache, or phones would miss new builds.
+if (exists('_headers') && !/^\/sw\.js\n\s+Cache-Control: no-cache/m.test(read('_headers'))) fail('_headers does not mark /sw.js "Cache-Control: no-cache"');
 
 // 4. Every sitemap address has a page, and every page is in the sitemap.
 const locs = exists('sitemap.xml') ? sitemapLocs(read('sitemap.xml')) : [];

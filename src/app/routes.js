@@ -24,15 +24,18 @@ export function pathFor(r) {
     case 'notesIndex': return `/${r.country}/${r.lang}/notes/`;
     case 'notesTopic': return `/${r.country}/${r.lang}/notes/${r.topic}/`;
     case 'mistakes': return `/${r.country}/${r.lang}/mistakes/`;
+    case 'saved': return `/${r.country}/${r.lang}/saved/`;
     case 'search': return `/${r.country}/${r.lang}/search/`;
     case 'mock': return `/${r.country}/${r.lang}/${r.exam}/mock-test-${r.mock}/`;
     case 'info': return `/${r.lang}/${r.page}/`;
+    case 'offline': return `/${r.lang}/offline/`;
     default: return '/404';
   }
 }
 
-// Pages search engines should not list: private pages built from this browser's own data, and the site search page (its results are made in the browser).
-export const isNoindex = (r) => r.kind === 'notFound' || r.kind === 'mistakes' || r.kind === 'search';
+// Pages search engines should not list: private pages built from this browser's own data (mistakes, saved questions, the offline page), and the site search page (its results are made in the browser).
+const hidden = new Set(['notFound', 'mistakes', 'saved', 'search', 'offline']);
+export const isNoindex = (r) => hidden.has(r.kind);
 
 // Where the browser fetches the site search index from: one file per country and language.
 export const searchIndexUrl = (country, lang) => `/data/${country}/${lang}/search.json`;
@@ -40,7 +43,7 @@ export const searchIndexUrl = (country, lang) => `/data/${country}/${lang}/searc
 // Languages this page exists in.
 export function langsFor(r) {
   if (r.kind === 'world' || r.kind === 'notFound') return [];
-  if (r.kind === 'info') return siteLangs;
+  if (r.kind === 'info' || r.kind === 'offline') return siteLangs;
   return countryById(r.country)?.langs || [];
 }
 

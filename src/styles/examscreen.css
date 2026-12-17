@@ -1,0 +1,46 @@
+/* Exam screen mode of the mock test: our own neutral layout like a computer-based exam. Mobile first; two columns from 700px. */
+.xs { --xs-answered: var(--right); --xs-not: var(--wrong); --xs-marked: #5b3cc4; --xs-none: #eef1f0; margin: 0.5rem 0 1rem; }
+.xs-top {
+  position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 12px;
+  background: var(--brand-dark); color: #fff; padding: 8px 12px; border-radius: var(--radius) var(--radius) 0 0;
+}
+.xs-title { font-weight: 700; }
+.xs-timer { margin-left: auto; font-variant-numeric: tabular-nums; background: #fff; color: var(--text); border-radius: 8px; padding: 4px 10px; }
+.xs-timer.is-low { color: var(--wrong); }
+.xs-tabs { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; background: #fff; border: 1px solid var(--line); border-top: 0; padding: 8px; }
+.xs-tab { min-height: 52px; padding: 6px 12px; font: inherit; font-size: 0.95rem; border: 2px solid var(--line); border-radius: 8px; background: #fff; color: var(--text); cursor: pointer; }
+.xs-tab.is-on { border-color: var(--brand-dark); background: var(--brand-soft); font-weight: 700; }
+.xs-tab:disabled { opacity: 0.55; cursor: not-allowed; }
+.xs-submit { margin-left: auto; }
+.xs-body { display: grid; gap: 12px; margin-top: 12px; }
+.xs-question, .xs-palette, .xs-summary { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 16px; }
+.xs-qhead { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+.xs-options { border: 0; margin: 0; padding: 0; display: grid; gap: 8px; }
+.xs-option { display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 8px 12px; border: 2px solid var(--line); border-radius: 10px; cursor: pointer; }
+.xs-option input { flex: none; width: 22px; height: 22px; margin: 0; accent-color: var(--brand); }
+.xs-option.is-picked { border-color: var(--brand); background: var(--brand-soft); }
+.xs-letter { flex: none; font-weight: 700; color: var(--muted); }
+.xs-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.xs-actions .button { flex: 1 1 140px; padding: 8px 12px; }
+.xs-mark { border-color: var(--xs-marked); color: var(--xs-marked); }
+.xs-palette-title { font-size: 1.05rem; margin: 0 0 0.5rem; }
+.xs-legend { list-style: none; margin: 0 0 0.75rem; padding: 0; display: grid; gap: 6px; font-size: 0.92rem; }
+.xs-legend li { display: flex; align-items: center; gap: 8px; }
+.xs-swatch { flex: none; display: inline-grid; place-items: center; min-width: 30px; height: 30px; padding: 0 4px; font-weight: 700; font-size: 0.85rem; }
+.xs-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(52px, 1fr)); }
+.xs-pal { position: relative; width: 100%; min-height: 52px; font: inherit; font-weight: 700; cursor: pointer; }
+/* Each state has its own colour and shape, so it is not told by colour alone. */
+.xs-pal.is-notVisited, .xs-swatch.is-notVisited { background: var(--xs-none); color: var(--text); border: 2px solid var(--line); border-radius: 6px; }
+.xs-pal.is-notAnswered, .xs-swatch.is-notAnswered { background: var(--xs-not); color: #fff; border: 2px solid var(--xs-not); border-radius: 6px 6px 18px 18px; }
+.xs-pal.is-answered, .xs-swatch.is-answered { background: var(--xs-answered); color: #fff; border: 2px solid var(--xs-answered); border-radius: 18px 18px 6px 6px; }
+.xs-pal.is-marked, .xs-swatch.is-marked { background: var(--xs-marked); color: #fff; border: 2px solid var(--xs-marked); border-radius: 50%; }
+.xs-pal.is-answeredMarked, .xs-swatch.is-answeredMarked { background: var(--xs-marked); color: #fff; border: 2px solid var(--xs-marked); border-radius: 50%; box-shadow: inset 0 0 0 3px var(--xs-answered); }
+.xs-pal.is-current { outline: 3px solid var(--text); outline-offset: 2px; }
+/* The site's focus ring is a box-shadow; keep it visible on every state (the answered-and-marked state has its own inner ring). */
+.xs-pal:focus-visible { box-shadow: var(--focus); }
+.xs-pal.is-answeredMarked:focus-visible { box-shadow: inset 0 0 0 3px var(--xs-answered), var(--focus); }
+.xs-sum-block h3 { margin: 1rem 0 0.5rem; }
+@media (min-width: 700px) {
+  .xs-body { grid-template-columns: minmax(0, 1fr) 250px; align-items: start; }
+  .xs-palette { position: sticky; top: 56px; }
+}

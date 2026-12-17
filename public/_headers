@@ -10,6 +10,13 @@
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
 
+# The service worker and the app manifest must never be kept by the browser's own cache, so a new build reaches phones at once.
+/sw.js
+  Cache-Control: no-cache
+
+/manifest.webmanifest
+  Cache-Control: no-cache
+
 # Keep the Cloudflare test addresses (*.pages.dev) out of Google; only readyprep.org should be found.
 https://:project.pages.dev/*
   X-Robots-Tag: noindex
