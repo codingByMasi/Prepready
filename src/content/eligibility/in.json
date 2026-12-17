@@ -1,0 +1,83 @@
+{
+  "lastChecked": "2026-12-17",
+  "cycles": [
+    {
+      "id": "rrb-group-d-cen-09-2025",
+      "exam": "rrb-group-d",
+      "name": { "en": "RRB Group D, CEN 09/2025", "hi": "RRB ग्रुप डी, CEN 09/2025" },
+      "status": "confirmed",
+      "notice": { "no": "CEN No. 09/2025", "url": "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf", "checked": "2026-12-17" },
+      "ageDate": "2026-01-01",
+      "minAge": 18,
+      "maxAge": 33,
+      "dobFrom": "1993-01-02",
+      "dobTo": "2008-01-01",
+      "relax": { "UR": 0, "EWS": 0, "OBC": 3, "SC": 5, "ST": 5 },
+      "esm": { "relax": { "UR": 3, "EWS": 3, "OBC": 6, "SC": 8, "ST": 8 }, "minServiceMonths": 6 },
+      "pwbd": { "allowed": true, "relax": { "UR": 10, "EWS": 10, "OBC": 13, "SC": 15, "ST": 15 } },
+      "combine": "max",
+      "qualification": {
+        "accept": ["10th", "iti", "12th", "graduate"],
+        "text": { "en": "10th pass, or ITI, or National Apprenticeship Certificate (NAC), held by the last date of the online form. The notice gives 02.03.2026; Corrigendum 4 moved the last date to 09.03.2026.", "hi": "10वीं पास, या ITI, या नेशनल अप्रेंटिसशिप सर्टिफ़िकेट (NAC), जो ऑनलाइन फ़ॉर्म की आख़िरी तारीख़ तक हो। नोटिस में 02.03.2026 लिखा है; शुद्धिपत्र 4 ने आख़िरी तारीख़ 09.03.2026 कर दी।" }
+      },
+      "refs": {
+        "age": { "en": "CEN 09/2025, para 5.0 and 5.1", "hi": "CEN 09/2025, पैरा 5.0 और 5.1" },
+        "relax": { "en": "CEN 09/2025, para 5.2", "hi": "CEN 09/2025, पैरा 5.2" },
+        "qual": { "en": "CEN 09/2025, para 6.0 and Annexure-A; Corrigendum 4 of 02.03.2026", "hi": "CEN 09/2025, पैरा 6.0 और अनुलग्नक-A; 02.03.2026 का शुद्धिपत्र 4" }
+      },
+      "notes": [
+        { "en": "If you fit more than one relaxation, you get the biggest one. They are not added together (para 5.2).", "hi": "अगर आपको एक से ज़्यादा छूट मिलती है, तो सबसे बड़ी छूट मिलती है। छूटें जोड़ी नहीं जातीं (पैरा 5.2)।" },
+        { "en": "SC, ST and OBC candidates who apply for unreserved posts get no age relaxation (para 5.2).", "hi": "SC, ST और OBC उम्मीदवार अगर अनारक्षित पदों के लिए आवेदन करें, तो उन्हें उम्र में छूट नहीं मिलती (पैरा 5.2)।" },
+        { "en": "Ex-servicemen need at least 6 months of service after attestation, and the service is taken off the age.", "hi": "पूर्व सैनिक के लिए अटेस्टेशन के बाद कम से कम 6 महीने की सेवा ज़रूरी है, और सेवा का समय उम्र में से घटाया जाता है।" },
+        { "en": "The notice has more relaxations that this checker does not cover, for example for serving railway staff, apprentices and widowed or divorced women.", "hi": "नोटिस में और भी छूटें हैं जो यह जाँच नहीं करती, जैसे रेलवे कर्मचारी, अप्रेंटिस और विधवा या तलाक़शुदा महिलाएँ।" }
+      ]
+    },
+    {
+      "id": "rrb-ntpc-cen-07-2025",
+      "exam": "rrb-ntpc",
+      "name": { "en": "RRB NTPC Undergraduate, CEN 07/2025", "hi": "RRB NTPC स्नातक से नीचे के पद, CEN 07/2025" },
+      "status": "unconfirmed",
+      "notice": { "no": "CEN No. 07/2025, Corrigendum 1", "url": "https://www.rrbcdg.gov.in/uploads/2025/07-NTPCUG/072025NTPCUG-Corrigendum1.pdf", "checked": "2026-12-17" },
+      "ageDate": "2026-01-01",
+      "qualification": {
+        "accept": [],
+        "text": { "en": "Must be held by 04.12.2025, the last date of the online form after Corrigendum 1. The qualification itself is in the main notice, which we could not open on an official RRB site.", "hi": "04.12.2025 तक होनी चाहिए, जो शुद्धिपत्र 1 के बाद ऑनलाइन फ़ॉर्म की आख़िरी तारीख़ है। योग्यता मुख्य नोटिस में है, जिसे हम आधिकारिक RRB साइट पर नहीं खोल सके।" }
+      },
+      "refs": {
+        "age": { "en": "CEN 07/2025, Corrigendum 1 of 27.11.2025 (age is counted on 01.01.2026)", "hi": "CEN 07/2025, 27.11.2025 का शुद्धिपत्र 1 (उम्र 01.01.2026 को गिनी जाती है)" }
+      },
+      "notes": []
+    },
+    {
+      "id": "ssc-gd-2026",
+      "exam": "ssc-gd",
+      "name": { "en": "SSC GD Constable 2026", "hi": "SSC GD कांस्टेबल 2026" },
+      "status": "confirmed",
+      "notice": { "no": "F. No. HQ-C-3007/10/2025-C-3", "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf", "checked": "2026-12-17" },
+      "ageDate": "2026-01-01",
+      "minAge": 18,
+      "maxAge": 23,
+      "dobFrom": "2003-01-02",
+      "dobTo": "2008-01-01",
+      "relax": { "UR": 0, "EWS": 0, "OBC": 3, "SC": 5, "ST": 5 },
+      "esm": { "relax": { "UR": 3, "EWS": 3, "OBC": 3, "SC": 3, "ST": 3 }, "minServiceMonths": 0 },
+      "pwbd": { "allowed": false },
+      "combine": "unclear",
+      "qualification": {
+        "accept": ["10th", "iti", "12th", "graduate"],
+        "text": { "en": "10th pass (Matriculation) from a recognised board, passed on or before 01.01.2026. A result still being processed on that day does not count.", "hi": "किसी मान्य बोर्ड से 10वीं (मैट्रिक) पास, 01.01.2026 या उससे पहले। उस दिन तक सिर्फ़ परिणाम तैयार हो रहा हो, तो वह नहीं गिना जाता।" }
+      },
+      "refs": {
+        "age": { "en": "SSC GD 2026 notice, para 5", "hi": "SSC GD 2026 नोटिस, पैरा 5" },
+        "relax": { "en": "SSC GD 2026 notice, para 5.1", "hi": "SSC GD 2026 नोटिस, पैरा 5.1" },
+        "pwbd": { "en": "SSC GD 2026 notice, para 20 point 8", "hi": "SSC GD 2026 नोटिस, पैरा 20 बिंदु 8" },
+        "qual": { "en": "SSC GD 2026 notice, para 7.1 and 7.4", "hi": "SSC GD 2026 नोटिस, पैरा 7.1 और 7.4" }
+      },
+      "notes": [
+        { "en": "Persons with disabilities cannot apply for this exam (para 20).", "hi": "दिव्यांग उम्मीदवार इस परीक्षा के लिए आवेदन नहीं कर सकते (पैरा 20)।" },
+        { "en": "Ex-servicemen get 3 years after their military service is taken off their age (para 5.1). The notice does not say whether this adds to the SC, ST or OBC relaxation.", "hi": "पूर्व सैनिकों को सेना की सेवा का समय उम्र से घटाने के बाद 3 साल की छूट मिलती है (पैरा 5.1)। नोटिस यह नहीं बताता कि यह SC, ST या OBC की छूट में जुड़ती है या नहीं।" },
+        { "en": "The notice has more relaxations that this checker does not cover, for example for children of 1984 riot victims.", "hi": "नोटिस में और भी छूटें हैं जो यह जाँच नहीं करती, जैसे 1984 के दंगा पीड़ितों के बच्चे।" }
+      ]
+    }
+  ]
+}
