@@ -1,0 +1,591 @@
+{
+  "slug": "hindi-ling-vachan-set-3",
+  "subject": "hindi",
+  "topic": "ling-vachan",
+  "level": "easy",
+  "exams": [
+    "ssc-gd",
+    "up-police-constable"
+  ],
+  "title": {
+    "en": "Hindi language: gender and number (लिंग और वचन) set 3",
+    "hi": "हिंदी भाषा: लिंग और वचन सेट 3"
+  },
+  "topicName": {
+    "en": "Hindi gender and number",
+    "hi": "लिंग और वचन"
+  },
+  "intro": {
+    "en": [
+      "More plural and feminine questions, and sentences where the verb must match the gender of the noun: चाय नहीं मिलती, काम करना है, and the respectful plural दादाजी आए हैं. Feminine plurals are written with chandrabindu: लताएँ, चींटियाँ.",
+      "The rules were checked against the e-PG Pathshala Hindi grammar chapter from INFLIBNET and the Central Hindi Directorate's standard Hindi spelling guide (2024); the sentence corrections come from the Rajbhasha Hindi Praveen course material."
+    ],
+    "hi": [
+      "बहुवचन और स्त्रीलिंग के और प्रश्न, और ऐसे वाक्य जिनमें क्रिया संज्ञा के लिंग से मेल खाए: चाय नहीं मिलती, काम करना है, और आदर वाला बहुवचन दादाजी आए हैं। स्त्रीलिंग बहुवचन चंद्रबिंदु के साथ लिखे जाते हैं: लताएँ, चींटियाँ।",
+      "नियम INFLIBNET के e-PG Pathshala हिंदी व्याकरण अध्याय और केंद्रीय हिंदी निदेशालय की मानक हिंदी वर्तनी पुस्तिका (2024) से जाँचे गए हैं; वाक्य सुधार राजभाषा हिंदी प्रवीण पाठ्यक्रम की सामग्री से हैं।"
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "questions": [
+    {
+      "id": "hin9-01",
+      "q": {
+        "en": "Choose the plural (बहुवचन) of \"लता\".",
+        "hi": "\"लता\" का बहुवचन चुनें।"
+      },
+      "options": {
+        "en": [
+          "लते",
+          "लताएँ",
+          "लतियाँ",
+          "लताईं"
+        ],
+        "hi": [
+          "लते",
+          "लताएँ",
+          "लतियाँ",
+          "लताईं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "A feminine word ending in \"आ\" takes \"एँ\" in the plural: \"लता\" becomes \"लताएँ\".",
+        "hi": "\"आ\" पर खत्म होने वाले स्त्रीलिंग शब्द में बहुवचन के लिए \"एँ\" लगता है: \"लता\" से \"लताएँ\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Central Hindi Directorate, देवनागरी लिपि एवं हिंदी वर्तनी का मानकीकरण, 2024 (chd.education.gov.in/sites/default/files/devanagarilipiandhindivartanikamankikaran.pdf, read 17 Dec 2026): §3.6.2.4 examples 'लड़कियाँ, लताएँ, चींटियाँ, नदियाँ, महिलाएँ, ऋतुएँ, वस्तुएँ'"
+    },
+    {
+      "id": "hin9-02",
+      "q": {
+        "en": "Choose the plural (बहुवचन) of \"महिला\".",
+        "hi": "\"महिला\" का बहुवचन चुनें।"
+      },
+      "options": {
+        "en": [
+          "महिलाएँ",
+          "महिले",
+          "महिलियाँ",
+          "महिलाईं"
+        ],
+        "hi": [
+          "महिलाएँ",
+          "महिले",
+          "महिलियाँ",
+          "महिलाईं"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "A feminine word ending in \"आ\" takes \"एँ\" in the plural: \"महिला\" becomes \"महिलाएँ\".",
+        "hi": "\"आ\" पर खत्म होने वाले स्त्रीलिंग शब्द में बहुवचन के लिए \"एँ\" लगता है: \"महिला\" से \"महिलाएँ\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Central Hindi Directorate, देवनागरी लिपि एवं हिंदी वर्तनी का मानकीकरण, 2024 (chd.education.gov.in/sites/default/files/devanagarilipiandhindivartanikamankikaran.pdf, read 17 Dec 2026): §3.6.2.4 examples 'लड़कियाँ, लताएँ, चींटियाँ, नदियाँ, महिलाएँ, ऋतुएँ, वस्तुएँ'"
+    },
+    {
+      "id": "hin9-03",
+      "q": {
+        "en": "Choose the plural (बहुवचन) of \"ऋतु\".",
+        "hi": "\"ऋतु\" का बहुवचन चुनें।"
+      },
+      "options": {
+        "en": [
+          "ऋतुयाँ",
+          "ऋते",
+          "ऋतुईं",
+          "ऋतुएँ"
+        ],
+        "hi": [
+          "ऋतुयाँ",
+          "ऋते",
+          "ऋतुईं",
+          "ऋतुएँ"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "A feminine word ending in \"उ\" takes \"एँ\" in the plural: \"ऋतु\" becomes \"ऋतुएँ\".",
+        "hi": "\"उ\" पर खत्म होने वाले स्त्रीलिंग शब्द में बहुवचन के लिए \"एँ\" लगता है: \"ऋतु\" से \"ऋतुएँ\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Central Hindi Directorate, देवनागरी लिपि एवं हिंदी वर्तनी का मानकीकरण, 2024 (chd.education.gov.in/sites/default/files/devanagarilipiandhindivartanikamankikaran.pdf, read 17 Dec 2026): §3.6.2.4 examples 'लड़कियाँ, लताएँ, चींटियाँ, नदियाँ, महिलाएँ, ऋतुएँ, वस्तुएँ'"
+    },
+    {
+      "id": "hin9-04",
+      "q": {
+        "en": "Choose the plural (बहुवचन) of \"चींटी\".",
+        "hi": "\"चींटी\" का बहुवचन चुनें।"
+      },
+      "options": {
+        "en": [
+          "चींटीएँ",
+          "चींटियाँ",
+          "चींटे",
+          "चींटीयें"
+        ],
+        "hi": [
+          "चींटीएँ",
+          "चींटियाँ",
+          "चींटे",
+          "चींटीयें"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "A feminine word ending in \"ई\" takes \"इयाँ\" in the plural: \"चींटी\" becomes \"चींटियाँ\". \"इयाँ\" is written with a short इ.",
+        "hi": "\"ई\" पर खत्म होने वाले स्त्रीलिंग शब्द में बहुवचन के लिए \"इयाँ\" लगता है: \"चींटी\" से \"चींटियाँ\"। \"इयाँ\" में छोटी इ लगती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Central Hindi Directorate, देवनागरी लिपि एवं हिंदी वर्तनी का मानकीकरण, 2024 (chd.education.gov.in/sites/default/files/devanagarilipiandhindivartanikamankikaran.pdf, read 17 Dec 2026): §3.6.2.4 examples 'लड़कियाँ, लताएँ, चींटियाँ, नदियाँ, महिलाएँ, ऋतुएँ, वस्तुएँ'"
+    },
+    {
+      "id": "hin9-05",
+      "q": {
+        "en": "Choose the plural (बहुवचन) of \"रीति\".",
+        "hi": "\"रीति\" का बहुवचन चुनें।"
+      },
+      "options": {
+        "en": [
+          "रीतिएँ",
+          "रीते",
+          "रीतियाँ",
+          "रीतीयें"
+        ],
+        "hi": [
+          "रीतिएँ",
+          "रीते",
+          "रीतियाँ",
+          "रीतीयें"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "A feminine word ending in \"इ\" takes \"इयाँ\" in the plural: \"रीति\" becomes \"रीतियाँ\". \"इयाँ\" is written with a short इ.",
+        "hi": "\"इ\" पर खत्म होने वाले स्त्रीलिंग शब्द में बहुवचन के लिए \"इयाँ\" लगता है: \"रीति\" से \"रीतियाँ\"। \"इयाँ\" में छोटी इ लगती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Central Hindi Directorate, देवनागरी लिपि एवं हिंदी वर्तनी का मानकीकरण, 2024 (chd.education.gov.in/sites/default/files/devanagarilipiandhindivartanikamankikaran.pdf, read 17 Dec 2026): §3.6.2.4 lists 'रीतियाँ' among feminine plurals with chandrabindu"
+    },
+    {
+      "id": "hin9-06",
+      "q": {
+        "en": "Choose the plural (बहुवचन) of \"चिट्ठी\".",
+        "hi": "\"चिट्ठी\" का बहुवचन चुनें।"
+      },
+      "options": {
+        "en": [
+          "चिट्ठियाँ",
+          "चिट्ठीएँ",
+          "चिट्ठे",
+          "चिट्ठीयें"
+        ],
+        "hi": [
+          "चिट्ठियाँ",
+          "चिट्ठीएँ",
+          "चिट्ठे",
+          "चिट्ठीयें"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "A feminine word ending in \"ई\" takes \"इयाँ\" in the plural: \"चिट्ठी\" becomes \"चिट्ठियाँ\". \"इयाँ\" is written with a short इ.",
+        "hi": "\"ई\" पर खत्म होने वाले स्त्रीलिंग शब्द में बहुवचन के लिए \"इयाँ\" लगता है: \"चिट्ठी\" से \"चिट्ठियाँ\"। \"इयाँ\" में छोटी इ लगती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Central Hindi Directorate, देवनागरी लिपि एवं हिंदी वर्तनी का मानकीकरण, 2024 (chd.education.gov.in/sites/default/files/devanagarilipiandhindivartanikamankikaran.pdf, read 17 Dec 2026): §3.1.2.5 gives the plural form 'चिट्ठियाँ' as an example"
+    },
+    {
+      "id": "hin9-07",
+      "q": {
+        "en": "Choose the plural (बहुवचन) of \"कौवा\".",
+        "hi": "\"कौवा\" का बहुवचन चुनें।"
+      },
+      "options": {
+        "en": [
+          "कौवाएँ",
+          "कौवियाँ",
+          "कौवें",
+          "कौवे"
+        ],
+        "hi": [
+          "कौवाएँ",
+          "कौवियाँ",
+          "कौवें",
+          "कौवे"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "A masculine word ending in \"आ\" changes \"आ\" to \"ए\" in the plural: \"कौवा\" becomes \"कौवे\".",
+        "hi": "\"आ\" पर खत्म होने वाले पुल्लिंग शब्द में बहुवचन में \"आ\" की जगह \"ए\" आता है: \"कौवा\" से \"कौवे\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Central Hindi Directorate, देवनागरी लिपि एवं हिंदी वर्तनी का मानकीकरण, 2024 (chd.education.gov.in/sites/default/files/devanagarilipiandhindivartanikamankikaran.pdf, read 17 Dec 2026): §3.14.1 forms 'कौवा—कौवे—कौवों', feminine 'कौवी'"
+    },
+    {
+      "id": "hin9-08",
+      "q": {
+        "en": "Choose the feminine form (स्त्रीलिंग) of \"कौवा\".",
+        "hi": "\"कौवा\" का स्त्रीलिंग चुनें।"
+      },
+      "options": {
+        "en": [
+          "कौवे",
+          "कौवी",
+          "कौवानी",
+          "कौवाइन"
+        ],
+        "hi": [
+          "कौवे",
+          "कौवी",
+          "कौवानी",
+          "कौवाइन"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Many masculine words ending in \"आ\" take \"ई\" for the feminine: \"कौवा\" becomes \"कौवी\". \"कौवे\" is the plural, not the feminine.",
+        "hi": "\"आ\" पर खत्म होने वाले कई पुल्लिंग शब्दों में स्त्रीलिंग के लिए \"ई\" लगता है: \"कौवा\" से \"कौवी\"। \"कौवे\" बहुवचन है, स्त्रीलिंग नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Central Hindi Directorate, देवनागरी लिपि एवं हिंदी वर्तनी का मानकीकरण, 2024 (chd.education.gov.in/sites/default/files/devanagarilipiandhindivartanikamankikaran.pdf, read 17 Dec 2026): §3.14.1 forms 'कौवा—कौवे—कौवों', feminine 'कौवी'"
+    },
+    {
+      "id": "hin9-09",
+      "q": {
+        "en": "Choose the plural (बहुवचन) of \"रास्ता\".",
+        "hi": "\"रास्ता\" का बहुवचन चुनें।"
+      },
+      "options": {
+        "en": [
+          "रास्ते",
+          "रास्ताएँ",
+          "रास्तियाँ",
+          "रास्तें"
+        ],
+        "hi": [
+          "रास्ते",
+          "रास्ताएँ",
+          "रास्तियाँ",
+          "रास्तें"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "A masculine word ending in \"आ\" changes \"आ\" to \"ए\" in the plural: \"रास्ता\" becomes \"रास्ते\".",
+        "hi": "\"आ\" पर खत्म होने वाले पुल्लिंग शब्द में बहुवचन में \"आ\" की जगह \"ए\" आता है: \"रास्ता\" से \"रास्ते\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "e-PG Pathshala (INFLIBNET), Hindi paper 9, ch. 16 शब्दवर्ग और व्याकरणिक कोटियाँ (ebooks.inflibnet.ac.in/hinp09/chapter/165/, read 17 Dec 2026): section 4.2.1, पुल्लिंग शब्दों में -ए से बहुवचन, example लड़के"
+    },
+    {
+      "id": "hin9-10",
+      "q": {
+        "en": "Choose the plural (बहुवचन) of \"केला\".",
+        "hi": "\"केला\" का बहुवचन चुनें।"
+      },
+      "options": {
+        "en": [
+          "केलाएँ",
+          "केलियाँ",
+          "केले",
+          "केलें"
+        ],
+        "hi": [
+          "केलाएँ",
+          "केलियाँ",
+          "केले",
+          "केलें"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "A masculine word ending in \"आ\" changes \"आ\" to \"ए\" in the plural: \"केला\" becomes \"केले\".",
+        "hi": "\"आ\" पर खत्म होने वाले पुल्लिंग शब्द में बहुवचन में \"आ\" की जगह \"ए\" आता है: \"केला\" से \"केले\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "e-PG Pathshala (INFLIBNET), Hindi paper 9, ch. 16 शब्दवर्ग और व्याकरणिक कोटियाँ (ebooks.inflibnet.ac.in/hinp09/chapter/165/, read 17 Dec 2026): section 4.2.1, पुल्लिंग शब्दों में -ए से बहुवचन, example लड़के"
+    },
+    {
+      "id": "hin9-11",
+      "q": {
+        "en": "In the sentence \"गाँव में दस ___ हैं।\", choose the plural (बहुवचन) of \"घर\".",
+        "hi": "\"गाँव में दस ___ हैं।\" वाक्य में \"घर\" का बहुवचन चुनें।"
+      },
+      "options": {
+        "en": [
+          "घरें",
+          "घर",
+          "घरे",
+          "घरियाँ"
+        ],
+        "hi": [
+          "घरें",
+          "घर",
+          "घरे",
+          "घरियाँ"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Masculine words that do not end in \"आ\" usually stay the same in the plural: एक घर, दस घर.",
+        "hi": "जो पुल्लिंग शब्द \"आ\" पर खत्म नहीं होते, वे आम तौर पर बहुवचन में वैसे ही रहते हैं: एक घर, दस घर।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "e-PG Pathshala (INFLIBNET), Hindi paper 9, ch. 16 शब्दवर्ग और व्याकरणिक कोटियाँ (ebooks.inflibnet.ac.in/hinp09/chapter/165/, read 17 Dec 2026): section 4.2.1, पुल्लिंग में शून्य प्रत्यय से बहुवचन (रूप वही रहता है), example आदमी"
+    },
+    {
+      "id": "hin9-12",
+      "q": {
+        "en": "In the sentence \"दो ___ नदी में नहा रहे हैं।\", choose the plural (बहुवचन) of \"हाथी\".",
+        "hi": "\"दो ___ नदी में नहा रहे हैं।\" वाक्य में \"हाथी\" का बहुवचन चुनें।"
+      },
+      "options": {
+        "en": [
+          "हाथे",
+          "हाथियाँ",
+          "हाथीएँ",
+          "हाथी"
+        ],
+        "hi": [
+          "हाथे",
+          "हाथियाँ",
+          "हाथीएँ",
+          "हाथी"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"हाथी\" is masculine, so it does not take the feminine ending \"इयाँ\". It stays the same in the plural: एक हाथी, दो हाथी.",
+        "hi": "\"हाथी\" पुल्लिंग है, इसलिए इसमें स्त्रीलिंग वाला \"इयाँ\" नहीं लगता। बहुवचन में यह वैसा ही रहता है: एक हाथी, दो हाथी।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "e-PG Pathshala (INFLIBNET), Hindi paper 9, ch. 16 शब्दवर्ग और व्याकरणिक कोटियाँ (ebooks.inflibnet.ac.in/hinp09/chapter/165/, read 17 Dec 2026): section 4.2.1, पुल्लिंग में शून्य प्रत्यय से बहुवचन, example आदमी (एक आदमी, चार आदमी)"
+    },
+    {
+      "id": "hin9-13",
+      "q": {
+        "en": "Choose the plural (बहुवचन) of \"बहन\".",
+        "hi": "\"बहन\" का बहुवचन चुनें।"
+      },
+      "options": {
+        "en": [
+          "बहनियाँ",
+          "बहने",
+          "बहनें",
+          "बहनाएँ"
+        ],
+        "hi": [
+          "बहनियाँ",
+          "बहने",
+          "बहनें",
+          "बहनाएँ"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "A feminine word ending in a consonant sound takes \"एँ\" in the plural, like औरत, औरतें. So \"बहन\" becomes \"बहनें\".",
+        "hi": "व्यंजन पर खत्म होने वाले स्त्रीलिंग शब्द में बहुवचन के लिए \"एँ\" लगता है, जैसे औरत से औरतें। इसलिए \"बहन\" से \"बहनें\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "e-PG Pathshala (INFLIBNET), Hindi paper 9, ch. 16 शब्दवर्ग और व्याकरणिक कोटियाँ (ebooks.inflibnet.ac.in/hinp09/chapter/165/, read 17 Dec 2026): section 4.2.2, स्त्रीलिंग शब्दों में -आँ और -एँ से बहुवचन, examples लड़कियाँ, औरतें"
+    },
+    {
+      "id": "hin9-14",
+      "q": {
+        "en": "Choose the plural (बहुवचन) of \"दीवार\".",
+        "hi": "\"दीवार\" का बहुवचन चुनें।"
+      },
+      "options": {
+        "en": [
+          "दीवारें",
+          "दीवारियाँ",
+          "दीवारे",
+          "दीवाराएँ"
+        ],
+        "hi": [
+          "दीवारें",
+          "दीवारियाँ",
+          "दीवारे",
+          "दीवाराएँ"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "A feminine word ending in a consonant sound takes \"एँ\" in the plural, like औरत, औरतें. So \"दीवार\" becomes \"दीवारें\".",
+        "hi": "व्यंजन पर खत्म होने वाले स्त्रीलिंग शब्द में बहुवचन के लिए \"एँ\" लगता है, जैसे औरत से औरतें। इसलिए \"दीवार\" से \"दीवारें\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "e-PG Pathshala (INFLIBNET), Hindi paper 9, ch. 16 शब्दवर्ग और व्याकरणिक कोटियाँ (ebooks.inflibnet.ac.in/hinp09/chapter/165/, read 17 Dec 2026): section 4.2.2, स्त्रीलिंग शब्दों में -आँ और -एँ से बहुवचन, examples लड़कियाँ, औरतें"
+    },
+    {
+      "id": "hin9-15",
+      "q": {
+        "en": "Which of these makes \"मज़दूर\" plural by adding a group word?",
+        "hi": "\"मज़दूर\" में समूहवाची शब्द जोड़कर कौन-सा बहुवचन बनता है?"
+      },
+      "options": {
+        "en": [
+          "मज़दूरी",
+          "मज़दूर लोग",
+          "मज़दूरिन",
+          "मज़दूरा"
+        ],
+        "hi": [
+          "मज़दूरी",
+          "मज़दूर लोग",
+          "मज़दूरिन",
+          "मज़दूरा"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "A group word such as \"लोग\", \"गण\" or \"वृंद\" makes a plural: मज़दूर लोग. \"मज़दूरी\" means wages, not a plural.",
+        "hi": "\"लोग\", \"गण\" या \"वृंद\" जैसे समूहवाची शब्द जोड़ने से बहुवचन बनता है: मज़दूर लोग। \"मज़दूरी\" का अर्थ मेहनताना है, बहुवचन नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "e-PG Pathshala (INFLIBNET), Hindi paper 9, ch. 16 शब्दवर्ग और व्याकरणिक कोटियाँ (ebooks.inflibnet.ac.in/hinp09/chapter/165/, read 17 Dec 2026): section 4.2.3, समूहवाची शब्दों (गण, वृंद, लोग, समूह) से बहुवचन, example मजदूर लोग"
+    },
+    {
+      "id": "hin9-16",
+      "q": {
+        "en": "Which of these makes \"जन\" plural by adding a group word?",
+        "hi": "\"जन\" में समूहवाची शब्द जोड़कर कौन-सा बहुवचन बनता है?"
+      },
+      "options": {
+        "en": [
+          "जननी",
+          "जनक",
+          "जन्म",
+          "जनसमूह"
+        ],
+        "hi": [
+          "जननी",
+          "जनक",
+          "जन्म",
+          "जनसमूह"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Adding the group word \"समूह\" makes a plural: जनसमूह means a crowd of people. \"जननी\" means mother and \"जनक\" means father.",
+        "hi": "समूहवाची शब्द \"समूह\" जोड़ने से बहुवचन बनता है: जनसमूह यानी लोगों की भीड़। \"जननी\" का अर्थ माँ और \"जनक\" का अर्थ पिता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "e-PG Pathshala (INFLIBNET), Hindi paper 9, ch. 16 शब्दवर्ग और व्याकरणिक कोटियाँ (ebooks.inflibnet.ac.in/hinp09/chapter/165/, read 17 Dec 2026): section 4.2.3, समूहवाची शब्दों से बहुवचन, example जनसमूह"
+    },
+    {
+      "id": "hin9-17",
+      "q": {
+        "en": "Choose the feminine form (स्त्रीलिंग) of \"बालक\".",
+        "hi": "\"बालक\" का स्त्रीलिंग चुनें।"
+      },
+      "options": {
+        "en": [
+          "बालकी",
+          "बालिका",
+          "बालकिन",
+          "बालकानी"
+        ],
+        "hi": [
+          "बालकी",
+          "बालिका",
+          "बालकिन",
+          "बालकानी"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"बालक\" takes the suffix \"इका\" for the feminine: \"बालिका\".",
+        "hi": "\"बालक\" में स्त्रीलिंग के लिए \"इका\" प्रत्यय लगता है: \"बालिका\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "e-PG Pathshala (INFLIBNET), Hindi paper 9, ch. 16 शब्दवर्ग और व्याकरणिक कोटियाँ (ebooks.inflibnet.ac.in/hinp09/chapter/165/, read 17 Dec 2026): section 4.1.1, प्रत्यय योग से स्त्रीलिंग, example (listed under Sanskrit) बालकः – बालिका"
+    },
+    {
+      "id": "hin9-18",
+      "q": {
+        "en": "Fill in the blank: \"आजकल बाज़ार में चाय नहीं ___।\"",
+        "hi": "रिक्त स्थान भरें: \"आजकल बाज़ार में चाय नहीं ___।\""
+      },
+      "options": {
+        "en": [
+          "मिलता",
+          "मिलती",
+          "मिलते",
+          "मिलना"
+        ],
+        "hi": [
+          "मिलता",
+          "मिलती",
+          "मिलते",
+          "मिलना"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"चाय\" is feminine, so the verb takes the feminine form: चाय नहीं मिलती.",
+        "hi": "\"चाय\" स्त्रीलिंग है, इसलिए क्रिया भी स्त्रीलिंग में होगी: चाय नहीं मिलती।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026), exercise 'वाक्यों को शुद्ध करके लिखिए': correction 'चाय नहीं मिलता' to 'चाय नहीं मिलती'"
+    },
+    {
+      "id": "hin9-19",
+      "q": {
+        "en": "Fill in the blank: \"आपको अभी बहुत काम ___ है।\"",
+        "hi": "रिक्त स्थान भरें: \"आपको अभी बहुत काम ___ है।\""
+      },
+      "options": {
+        "en": [
+          "करनी",
+          "करने",
+          "करना",
+          "करो"
+        ],
+        "hi": [
+          "करनी",
+          "करने",
+          "करना",
+          "करो"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"काम\" is masculine and singular, so the verb is \"करना\": बहुत काम करना है.",
+        "hi": "\"काम\" पुल्लिंग और एकवचन है, इसलिए क्रिया \"करना\" होगी: बहुत काम करना है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026), exercise 'वाक्यों को शुद्ध करके लिखिए': correction 'बहुत काम करनी है' to 'बहुत काम करना है'"
+    },
+    {
+      "id": "hin9-20",
+      "q": {
+        "en": "Fill in the blank: \"दादाजी पैदल घर ___ हैं।\"",
+        "hi": "रिक्त स्थान भरें: \"दादाजी पैदल घर ___ हैं।\""
+      },
+      "options": {
+        "en": [
+          "आया",
+          "आई",
+          "आए",
+          "आओ"
+        ],
+        "hi": [
+          "आया",
+          "आई",
+          "आए",
+          "आओ"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "For respect, an elder like दादाजी takes the plural verb form \"आए हैं\", even for one person.",
+        "hi": "आदर के लिए दादाजी जैसे बड़ों के साथ एक व्यक्ति होने पर भी बहुवचन क्रिया \"आए हैं\" लगती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026), exercise 'वाक्यों को शुद्ध करके लिखिए': correction 'दादाजी ... आया है' to 'आये हैं'; CHD 2024 §3.14.1: respectful plural takes ए (गया – गई – गए)"
+    }
+  ]
+}

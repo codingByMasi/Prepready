@@ -1,0 +1,591 @@
+{
+  "slug": "hindi-paryayvachi-set-3",
+  "subject": "hindi",
+  "topic": "paryayvachi",
+  "level": "easy",
+  "exams": [
+    "ssc-gd",
+    "up-police-constable"
+  ],
+  "title": {
+    "en": "Hindi language: synonyms (पर्यायवाची) set 3",
+    "hi": "हिंदी भाषा: पर्यायवाची शब्द सेट 3"
+  },
+  "topicName": {
+    "en": "Hindi synonyms",
+    "hi": "पर्यायवाची शब्द"
+  },
+  "intro": {
+    "en": [
+      "Twenty more synonym pairs, many from everyday office and home use, such as सलाह and परामर्श or ऋण and कर्ज़. Some wrong options are opposites or related words, so check the meaning, not just the topic.",
+      "Every pair here comes from the Hindi course material of the government's Rajbhasha (official language) teaching scheme, and the wrong options were chosen so that only one fits."
+    ],
+    "hi": [
+      "बीस और पर्यायवाची जोड़े, कई रोज़ के दफ़्तर और घर के काम के, जैसे सलाह और परामर्श या ऋण और कर्ज़। कुछ गलत विकल्प उल्टे या उसी विषय के शब्द हैं, इसलिए सिर्फ़ विषय नहीं, अर्थ देखें।",
+      "यहाँ हर जोड़ा सरकार की राजभाषा हिंदी शिक्षण योजना की पाठ्य सामग्री से लिया गया है, और गलत विकल्प ऐसे रखे गए हैं कि सिर्फ़ एक सही बैठे।"
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "questions": [
+    {
+      "id": "hin7-01",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"शंका\".",
+        "hi": "\"शंका\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "विश्वास",
+          "संदेह",
+          "उत्साह",
+          "आनंद"
+        ],
+        "hi": [
+          "विश्वास",
+          "संदेह",
+          "उत्साह",
+          "आनंद"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"शंका\" and \"संदेह\" have the same meaning: doubt. \"विश्वास\" (trust) is nearly the opposite.",
+        "hi": "\"शंका\" और \"संदेह\" का अर्थ एक ही है। \"विश्वास\" लगभग उल्टा अर्थ है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): पर्यायवाची list entry 66 gives शंका = संदेह; the other options are not its synonyms"
+    },
+    {
+      "id": "hin7-02",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"अतिथि\".",
+        "hi": "\"अतिथि\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "मेज़बान",
+          "नौकर",
+          "मेहमान",
+          "पड़ोसी"
+        ],
+        "hi": [
+          "मेज़बान",
+          "नौकर",
+          "मेहमान",
+          "पड़ोसी"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"अतिथि\" and \"मेहमान\" have the same meaning: guest. \"मेज़बान\" is the host, the opposite role.",
+        "hi": "\"अतिथि\" और \"मेहमान\" का अर्थ एक ही है। \"मेज़बान\" वह है जो मेहमान का स्वागत करता है, यानी उल्टी भूमिका।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): पर्यायवाची list entry 101 gives अतिथि = मेहमान; the other options are not its synonyms"
+    },
+    {
+      "id": "hin7-03",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"उपहार\".",
+        "hi": "\"उपहार\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "कीमत",
+          "भेंट",
+          "सज़ा",
+          "कर्ज़"
+        ],
+        "hi": [
+          "कीमत",
+          "भेंट",
+          "सज़ा",
+          "कर्ज़"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"उपहार\" and \"भेंट\" have the same meaning: gift.",
+        "hi": "\"उपहार\" और \"भेंट\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): पर्यायवाची list entry 106 gives उपहार = भेंट; the other options are not its synonyms"
+    },
+    {
+      "id": "hin7-04",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"पुरस्कार\".",
+        "hi": "\"पुरस्कार\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "दंड",
+          "शुल्क",
+          "वेतन",
+          "इनाम"
+        ],
+        "hi": [
+          "दंड",
+          "शुल्क",
+          "वेतन",
+          "इनाम"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"पुरस्कार\" and \"इनाम\" have the same meaning: reward or prize. \"दंड\" (punishment) is nearly the opposite.",
+        "hi": "\"पुरस्कार\" और \"इनाम\" का अर्थ एक ही है। \"दंड\" लगभग उल्टा अर्थ है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): पर्यायवाची list entry 108 gives पुरस्कार = इनाम; the other options are not its synonyms"
+    },
+    {
+      "id": "hin7-05",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"मृत्यु\".",
+        "hi": "\"मृत्यु\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "जन्म",
+          "मौत",
+          "जीवन",
+          "रोग"
+        ],
+        "hi": [
+          "जन्म",
+          "मौत",
+          "जीवन",
+          "रोग"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"मृत्यु\" and \"मौत\" have the same meaning: death. \"जन्म\" and \"जीवन\" are opposites, not synonyms.",
+        "hi": "\"मृत्यु\" और \"मौत\" का अर्थ एक ही है। \"जन्म\" और \"जीवन\" उल्टे अर्थ वाले हैं, पर्यायवाची नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): पर्यायवाची list entry 94 gives मृत्यु = मौत; the other options are not its synonyms"
+    },
+    {
+      "id": "hin7-06",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"परीक्षा\".",
+        "hi": "\"परीक्षा\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "इम्तहान",
+          "पढ़ाई",
+          "कक्षा",
+          "छुट्टी"
+        ],
+        "hi": [
+          "इम्तहान",
+          "पढ़ाई",
+          "कक्षा",
+          "छुट्टी"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"परीक्षा\" and \"इम्तहान\" have the same meaning: examination.",
+        "hi": "\"परीक्षा\" और \"इम्तहान\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): पर्यायवाची list entry 124 gives परीक्षा = इम्तहान; the other options are not its synonyms"
+    },
+    {
+      "id": "hin7-07",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"सायंकाल\".",
+        "hi": "\"सायंकाल\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "सुबह",
+          "दोपहर",
+          "शाम",
+          "आधी रात"
+        ],
+        "hi": [
+          "सुबह",
+          "दोपहर",
+          "शाम",
+          "आधी रात"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"सायंकाल\" and \"शाम\" have the same meaning: evening.",
+        "hi": "\"सायंकाल\" और \"शाम\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): पर्यायवाची list entry 125 gives सायंकाल = शाम; the other options are not its synonyms"
+    },
+    {
+      "id": "hin7-08",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"संसार\".",
+        "hi": "\"संसार\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "गाँव",
+          "दुनिया",
+          "घर",
+          "मोहल्ला"
+        ],
+        "hi": [
+          "गाँव",
+          "दुनिया",
+          "घर",
+          "मोहल्ला"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"संसार\" and \"दुनिया\" have the same meaning: the world.",
+        "hi": "\"संसार\" और \"दुनिया\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): पर्यायवाची list entry 132 gives संसार = दुनिया; the other options are not its synonyms"
+    },
+    {
+      "id": "hin7-09",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"तलाश\".",
+        "hi": "\"तलाश\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "आराम",
+          "भूल",
+          "जीत",
+          "खोज"
+        ],
+        "hi": [
+          "आराम",
+          "भूल",
+          "जीत",
+          "खोज"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"तलाश\" and \"खोज\" have the same meaning: search.",
+        "hi": "\"तलाश\" और \"खोज\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): पर्यायवाची list entry 138 gives तलाश = खोज; the other options are not its synonyms"
+    },
+    {
+      "id": "hin7-10",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"सहानुभूति\".",
+        "hi": "\"सहानुभूति\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "हमदर्दी",
+          "घृणा",
+          "ईर्ष्या",
+          "क्रोध"
+        ],
+        "hi": [
+          "हमदर्दी",
+          "घृणा",
+          "ईर्ष्या",
+          "क्रोध"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"सहानुभूति\" and \"हमदर्दी\" have the same meaning: sympathy.",
+        "hi": "\"सहानुभूति\" और \"हमदर्दी\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): पर्यायवाची list entry 142 gives सहानुभूति = हमदर्दी; the other options are not its synonyms"
+    },
+    {
+      "id": "hin7-11",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"सलाह\".",
+        "hi": "\"सलाह\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "आदेश",
+          "परामर्श",
+          "शिकायत",
+          "विवाद"
+        ],
+        "hi": [
+          "आदेश",
+          "परामर्श",
+          "शिकायत",
+          "विवाद"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"सलाह\" and \"परामर्श\" have the same meaning: advice. \"आदेश\" is an order, not advice.",
+        "hi": "\"सलाह\" और \"परामर्श\" का अर्थ एक ही है। \"आदेश\" का अर्थ हुक्म है, सलाह नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): पर्यायवाची list entry 155 gives सलाह = परामर्श; the other options are not its synonyms"
+    },
+    {
+      "id": "hin7-12",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"आयु\".",
+        "hi": "\"आयु\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "ऊँचाई",
+          "वज़न",
+          "उम्र",
+          "शक्ति"
+        ],
+        "hi": [
+          "ऊँचाई",
+          "वज़न",
+          "उम्र",
+          "शक्ति"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"आयु\" and \"उम्र\" have the same meaning: age.",
+        "hi": "\"आयु\" और \"उम्र\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): पर्यायवाची list entry 156 gives आयु = उम्र; the other options are not its synonyms"
+    },
+    {
+      "id": "hin7-13",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"तत्काल\".",
+        "hi": "\"तत्काल\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "धीरे-धीरे",
+          "कभी-कभी",
+          "बाद में",
+          "तुरंत"
+        ],
+        "hi": [
+          "धीरे-धीरे",
+          "कभी-कभी",
+          "बाद में",
+          "तुरंत"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"तत्काल\" and \"तुरंत\" have the same meaning: at once.",
+        "hi": "\"तत्काल\" और \"तुरंत\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): पर्यायवाची list entry 158 gives तत्काल = तुरंत; the other options are not its synonyms"
+    },
+    {
+      "id": "hin7-14",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"ऋण\".",
+        "hi": "\"ऋण\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "कर्ज़",
+          "बचत",
+          "लाभ",
+          "ब्याज"
+        ],
+        "hi": [
+          "कर्ज़",
+          "बचत",
+          "लाभ",
+          "ब्याज"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"ऋण\" and \"कर्ज़\" have the same meaning: a loan or debt. \"ब्याज\" is the interest paid on a loan, not the loan itself.",
+        "hi": "\"ऋण\" और \"कर्ज़\" का अर्थ एक ही है। \"ब्याज\" कर्ज़ पर दिया जाने वाला अतिरिक्त पैसा है, कर्ज़ खुद नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): पर्यायवाची list entry 166 gives ऋण = कर्ज़; the other options are not its synonyms"
+    },
+    {
+      "id": "hin7-15",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"हृदय\".",
+        "hi": "\"हृदय\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "दिमाग",
+          "दिल",
+          "फेफड़ा",
+          "पेट"
+        ],
+        "hi": [
+          "दिमाग",
+          "दिल",
+          "फेफड़ा",
+          "पेट"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"हृदय\" and \"दिल\" have the same meaning: heart.",
+        "hi": "\"हृदय\" और \"दिल\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): पर्यायवाची list entry 76 gives हृदय = दिल; the other options are not its synonyms"
+    },
+    {
+      "id": "hin7-16",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"तट\".",
+        "hi": "\"तट\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "लहर",
+          "गहराई",
+          "किनारा",
+          "नाव"
+        ],
+        "hi": [
+          "लहर",
+          "गहराई",
+          "किनारा",
+          "नाव"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"तट\" and \"किनारा\" have the same meaning: shore or bank.",
+        "hi": "\"तट\" और \"किनारा\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): पर्यायवाची list entry 82 gives तट = किनारा; the other options are not its synonyms"
+    },
+    {
+      "id": "hin7-17",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"अवसर\".",
+        "hi": "\"अवसर\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "संकट",
+          "हार",
+          "बाधा",
+          "मौका"
+        ],
+        "hi": [
+          "संकट",
+          "हार",
+          "बाधा",
+          "मौका"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"अवसर\" and \"मौका\" have the same meaning: chance.",
+        "hi": "\"अवसर\" और \"मौका\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): पर्यायवाची list entry 86 gives अवसर = मौका; the other options are not its synonyms"
+    },
+    {
+      "id": "hin7-18",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"लज्जा\".",
+        "hi": "\"लज्जा\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "शर्म",
+          "गर्व",
+          "साहस",
+          "क्रोध"
+        ],
+        "hi": [
+          "शर्म",
+          "गर्व",
+          "साहस",
+          "क्रोध"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"लज्जा\" and \"शर्म\" have the same meaning: shame.",
+        "hi": "\"लज्जा\" और \"शर्म\" का अर्थ एक ही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): पर्यायवाची list entry 92 gives लज्जा = शर्म; the other options are not its synonyms"
+    },
+    {
+      "id": "hin7-19",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"वृद्ध\".",
+        "hi": "\"वृद्ध\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "बालक",
+          "बूढ़ा",
+          "जवान",
+          "बीमार"
+        ],
+        "hi": [
+          "बालक",
+          "बूढ़ा",
+          "जवान",
+          "बीमार"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"वृद्ध\" and \"बूढ़ा\" have the same meaning: old (person). \"बालक\" and \"जवान\" are opposites in age.",
+        "hi": "\"वृद्ध\" और \"बूढ़ा\" का अर्थ एक ही है। \"बालक\" और \"जवान\" उम्र में उल्टे हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): पर्यायवाची list entry 149 gives वृद्ध = बूढ़ा; the other options are not its synonyms"
+    },
+    {
+      "id": "hin7-20",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"आलोक\".",
+        "hi": "\"आलोक\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "अंधकार",
+          "छाया",
+          "प्रकाश",
+          "धुआँ"
+        ],
+        "hi": [
+          "अंधकार",
+          "छाया",
+          "प्रकाश",
+          "धुआँ"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"आलोक\" and \"प्रकाश\" have the same meaning: light. \"अंधकार\" (darkness) is the opposite.",
+        "hi": "\"आलोक\" और \"प्रकाश\" का अर्थ एक ही है। \"अंधकार\" इसका उल्टा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): पर्यायवाची list entry 140 gives आलोक = प्रकाश; the other options are not its synonyms"
+    }
+  ]
+}

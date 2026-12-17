@@ -2,6 +2,7 @@
 export default {
   id: 'ssc-gd',
   country: 'in',
+  group: 'ssc',
   name: { en: 'SSC GD Constable', hi: 'SSC GD कांस्टेबल' },
   fullName: { en: 'SSC GD Constable (CAPF, NIA, SSF, Assam Rifles)', hi: 'SSC GD कांस्टेबल (CAPF, NIA, SSF, असम राइफ़ल्स)' },
   minutes: 60,

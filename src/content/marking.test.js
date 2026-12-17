@@ -16,10 +16,13 @@ const fromNotice = {
 const sscCutoff = { UR: 146.17817, EWS: 144.20658, OBC: 145.55766, SC: 140.95414, ST: 135.03155, ESM: 100.52099 };
 
 describe('official marking rules for India', () => {
-  // An exam whose full pattern is not confirmed from an official notice (UP Police Constable) has no marking entry.
-  const confirmed = examsIn('in').filter((x) => x.patternConfirmed !== false);
-  it('covers every India exam with a confirmed pattern once, and no other', () => {
-    expect(data.exams.map((e) => e.exam).sort()).toEqual(confirmed.map((e) => e.id).sort());
+  // Only exams with a confirmed pattern can have a marking entry; an entry also needs the board's notice and cut-off, so newer confirmed exams may have none yet.
+  const confirmed = examsIn('in').filter((x) => x.patternConfirmed !== false && byId[x.id]);
+  it('covers each exam once, only exams with a confirmed pattern, and the first three exams', () => {
+    const ids = data.exams.map((e) => e.exam);
+    expect(new Set(ids).size).toBe(ids.length);
+    for (const id of ids) expect(examsIn('in').find((x) => x.id === id)?.patternConfirmed, id).not.toBe(false);
+    for (const id of ['rrb-group-d', 'rrb-ntpc', 'ssc-gd']) expect(ids).toContain(id);
   });
 
   it.each(data.exams.map((e) => [e.exam, e]))('%s: sources are official and dated', (id, e) => {

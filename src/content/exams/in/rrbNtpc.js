@@ -2,6 +2,7 @@
 export default {
   id: 'rrb-ntpc',
   country: 'in',
+  group: 'railway',
   name: { en: 'RRB NTPC', hi: 'RRB NTPC' },
   fullName: { en: 'RRB NTPC, first stage (CBT 1)', hi: 'RRB NTPC, पहला चरण (CBT 1)' },
   minutes: 90,

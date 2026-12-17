@@ -2,6 +2,7 @@
 export default {
   id: 'rrb-group-d',
   country: 'in',
+  group: 'railway',
   name: { en: 'RRB Group D', hi: 'RRB Group D' },
   fullName: { en: 'RRB Group D (Railway Level 1 posts)', hi: 'RRB Group D (रेलवे लेवल 1 पद)' },
   minutes: 90,

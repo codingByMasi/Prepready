@@ -40,5 +40,11 @@
 - [x] Second set for the six English and Hindi language topics (SSC GD part D): 64 sets, 805 questions in all
 - [x] UP Police Constable: exam guide from the UPPRPB notices (per-subject counts and negative marking not confirmed, so no mock or marks calculator yet), two UP GK sets, matching maths, reasoning and Hindi sets linked
 - [ ] UP Police Constable mock test and tools, once the full pattern is read in an official notice
-- [ ] New checked sets daily; SSC CGL/CHSL
-- [ ] Worldwide: US citizenship civics test first, then US driving permit tests, Canada and Australia citizenship
+- [x] Third mock test for each exam with a confirmed pattern
+- [x] India central exams: 33 guides (SSC, railway, banking, defence, UPSC, teaching), from official notices or SATHEE
+- [x] First state exams: Bihar, Rajasthan, Haryana, Delhi, Maharashtra, West Bengal (8 guides) and 4 state GK sets
+- [ ] More states (UP SSSC and PCS, MPPSC, MP Police, Rajasthan Police and RSSB, MPSC, Gujarat, WBCS, Punjab, Uttarakhand, Jharkhand, Chhattisgarh, Himachal) once their official notices can be read; see docs/08-check-later.md
+- [ ] State TETs (UPTET, REET, MP TET, Bihar STET, HTET, MAHA TET), once readable notices exist
+- [ ] Practice banks for computer, engineering, pedagogy and state languages, so confirmed exams without mocks can get them
+- [ ] New checked sets daily
+- [ ] Later (not now, by the owner's choice): worldwide, starting with the US citizenship civics test

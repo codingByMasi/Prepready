@@ -1,0 +1,590 @@
+{
+  "slug": "bihar-gk-set-2",
+  "subject": "awareness",
+  "topic": "bihar-gk",
+  "level": "medium",
+  "region": "bihar",
+  "exams": [
+    "bihar-police-constable",
+    "bihar-police-si"
+  ],
+  "title": {
+    "en": "Bihar GK set 2: geography, rivers, fairs and culture",
+    "hi": "बिहार GK सेट 2: भूगोल, नदियाँ, मेले और संस्कृति"
+  },
+  "topicName": {
+    "en": "Bihar general knowledge",
+    "hi": "बिहार सामान्य ज्ञान"
+  },
+  "intro": {
+    "en": [
+      "Questions on Bihar today, for the Bihar Police Constable and Bihar Police SI exams: districts and borders, rivers and where they meet, famous fairs, Chhath, languages and wildlife areas. Each answer was checked against the page named in its note: the Government of Bihar portal or the Government of India's Know India site."
+    ],
+    "hi": [
+      "बिहार पुलिस सिपाही और बिहार पुलिस SI परीक्षा के लिए आज के बिहार पर प्रश्न: ज़िले और सीमाएँ, नदियाँ और उनके संगम, प्रसिद्ध मेले, छठ, भाषाएँ और वन्यजीव क्षेत्र। हर उत्तर उसके नोट में लिखे पेज से जाँचा गया है: बिहार सरकार का पोर्टल या भारत सरकार की Know India वेबसाइट।"
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "questions": [
+    {
+      "id": "bhgk2-01",
+      "q": {
+        "en": "According to the Bihar government's state profile, how many districts does Bihar have?",
+        "hi": "बिहार सरकार के राज्य परिचय के अनुसार बिहार में कितने ज़िले हैं?"
+      },
+      "options": {
+        "en": [
+          "38",
+          "36",
+          "40",
+          "33"
+        ],
+        "hi": [
+          "38",
+          "36",
+          "40",
+          "33"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The state profile lists 38 districts, grouped into 9 divisions.",
+        "hi": "राज्य परिचय में 38 ज़िले बताए गए हैं, जो 9 प्रमंडलों में बँटे हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, State Profile (betastate.bihar.gov.in/statebiharprofile.aspx, read 18 Dec 2026): '38Districts'"
+    },
+    {
+      "id": "bhgk2-02",
+      "q": {
+        "en": "How many divisions (प्रमंडल) does Bihar have, according to the state profile?",
+        "hi": "राज्य परिचय के अनुसार बिहार में कितने प्रमंडल हैं?"
+      },
+      "options": {
+        "en": [
+          "7",
+          "10",
+          "9",
+          "12"
+        ],
+        "hi": [
+          "7",
+          "10",
+          "9",
+          "12"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Bihar has 9 divisions, and its 38 districts are grouped under them.",
+        "hi": "बिहार में 9 प्रमंडल हैं, और 38 ज़िले इन्हीं के अंतर्गत आते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, State Profile (betastate.bihar.gov.in/statebiharprofile.aspx, read 18 Dec 2026): '9Divisions'"
+    },
+    {
+      "id": "bhgk2-03",
+      "q": {
+        "en": "Which country lies on the northern border of Bihar?",
+        "hi": "बिहार की उत्तरी सीमा पर कौन-सा देश है?"
+      },
+      "options": {
+        "en": [
+          "Bhutan",
+          "Nepal",
+          "Bangladesh",
+          "China"
+        ],
+        "hi": [
+          "भूटान",
+          "नेपाल",
+          "बांग्लादेश",
+          "चीन"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Bihar has Nepal to the north, West Bengal to the east, Uttar Pradesh to the west and Jharkhand to the south.",
+        "hi": "बिहार के उत्तर में नेपाल, पूर्व में पश्चिम बंगाल, पश्चिम में उत्तर प्रदेश और दक्षिण में झारखंड है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Know India (Government of India), Bihar page (knowindia.india.gov.in/states-uts/bihar.php, read 18 Dec 2026): 'bounded on the north by Nepal, on the east by West Bengal'"
+    },
+    {
+      "id": "bhgk2-04",
+      "q": {
+        "en": "Which state lies to the south of Bihar?",
+        "hi": "बिहार के दक्षिण में कौन-सा राज्य है?"
+      },
+      "options": {
+        "en": [
+          "West Bengal",
+          "Uttar Pradesh",
+          "Odisha",
+          "Jharkhand"
+        ],
+        "hi": [
+          "पश्चिम बंगाल",
+          "उत्तर प्रदेश",
+          "ओडिशा",
+          "झारखंड"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Jharkhand lies to the south of Bihar. Uttar Pradesh is to the west and West Bengal to the east.",
+        "hi": "बिहार के दक्षिण में झारखंड है। पश्चिम में उत्तर प्रदेश और पूर्व में पश्चिम बंगाल है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Know India (Government of India), Bihar page (knowindia.india.gov.in/states-uts/bihar.php, read 18 Dec 2026): 'on west by Uttar Pradesh and on the south by Jharkhand'"
+    },
+    {
+      "id": "bhgk2-05",
+      "q": {
+        "en": "At which place does the Gandak river join the Ganga?",
+        "hi": "गंडक नदी गंगा से किस स्थान पर मिलती है?"
+      },
+      "options": {
+        "en": [
+          "Fatuha",
+          "Buxar",
+          "Hajipur",
+          "Munger"
+        ],
+        "hi": [
+          "फतुहा",
+          "बक्सर",
+          "हाजीपुर",
+          "मुंगेर"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The Gandak joins the Ganga at Hajipur, in Vaishali district.",
+        "hi": "गंडक नदी वैशाली ज़िले के हाजीपुर में गंगा से मिलती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, Rivers (betastate.bihar.gov.in/river.aspx, read 18 Dec 2026): 'before joining Ganga at Hajipur'"
+    },
+    {
+      "id": "bhgk2-06",
+      "q": {
+        "en": "The Kosi joins the Ganga near Kursela. Which district is Kursela in?",
+        "hi": "कोसी नदी कुरसेला के पास गंगा से मिलती है। कुरसेला किस ज़िले में है?"
+      },
+      "options": {
+        "en": [
+          "Katihar",
+          "Bhagalpur",
+          "Purnea",
+          "Saharsa"
+        ],
+        "hi": [
+          "कटिहार",
+          "भागलपुर",
+          "पूर्णिया",
+          "सहरसा"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The Kosi meets the Ganga near Kursela in Katihar district.",
+        "hi": "कोसी नदी कटिहार ज़िले में कुरसेला के पास गंगा से मिलती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, Rivers (betastate.bihar.gov.in/river.aspx, read 18 Dec 2026): 'It joins the Ganga river near Kursela in Katihar district.'"
+    },
+    {
+      "id": "bhgk2-07",
+      "q": {
+        "en": "By what name is the Kosi river known in Nepal?",
+        "hi": "नेपाल में कोसी नदी को किस नाम से जाना जाता है?"
+      },
+      "options": {
+        "en": [
+          "Narayani",
+          "Karnali",
+          "Trishuli",
+          "Sapta Kosi"
+        ],
+        "hi": [
+          "नारायणी",
+          "करनाली",
+          "त्रिशूली",
+          "सप्त कोसी"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "In Nepal the Kosi is called the Sapta Kosi.",
+        "hi": "नेपाल में कोसी को सप्त कोसी कहा जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, Rivers (betastate.bihar.gov.in/river.aspx, read 18 Dec 2026): 'It is known as Sapta Kosi in Nepal.'"
+    },
+    {
+      "id": "bhgk2-08",
+      "q": {
+        "en": "Under which name is the Phalgu river of Gaya mentioned in ancient texts?",
+        "hi": "गया की फल्गु नदी का प्राचीन ग्रंथों में किस नाम से उल्लेख है?"
+      },
+      "options": {
+        "en": [
+          "Sadanira",
+          "Niranjana",
+          "Hiranyavati",
+          "Kaushiki"
+        ],
+        "hi": [
+          "सदानीरा",
+          "निरंजना",
+          "हिरण्यवती",
+          "कौशिकी"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Phalgu, which flows through Gaya district, is called the Niranjana in ancient texts.",
+        "hi": "गया ज़िले से बहने वाली फल्गु नदी को प्राचीन ग्रंथों में निरंजना कहा गया है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, Rivers (betastate.bihar.gov.in/river.aspx, read 18 Dec 2026): 'this river is mentioned as Niranjana River.'"
+    },
+    {
+      "id": "bhgk2-09",
+      "q": {
+        "en": "At which place does the Punpun river join the Ganga?",
+        "hi": "पुनपुन नदी गंगा से किस स्थान पर मिलती है?"
+      },
+      "options": {
+        "en": [
+          "Fatuha",
+          "Hajipur",
+          "Kursela",
+          "Chausa"
+        ],
+        "hi": [
+          "फतुहा",
+          "हाजीपुर",
+          "कुरसेला",
+          "चौसा"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The Punpun joins the Ganga at Fatuha, downstream of Patna.",
+        "hi": "पुनपुन नदी पटना से आगे फतुहा में गंगा से मिलती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, Rivers (betastate.bihar.gov.in/river.aspx, read 18 Dec 2026): 'finally joins the Ganga river at Fatuha'"
+    },
+    {
+      "id": "bhgk2-10",
+      "q": {
+        "en": "The Karmanasha river starts in which district of Bihar?",
+        "hi": "कर्मनाशा नदी बिहार के किस ज़िले से निकलती है?"
+      },
+      "options": {
+        "en": [
+          "Rohtas",
+          "Gaya",
+          "Kaimur",
+          "Nawada"
+        ],
+        "hi": [
+          "रोहतास",
+          "गया",
+          "कैमूर",
+          "नवादा"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The Karmanasha starts in Kaimur district and meets the Ganga near Chausa.",
+        "hi": "कर्मनाशा नदी कैमूर ज़िले से निकलती है और चौसा के पास गंगा से मिलती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, Rivers (betastate.bihar.gov.in/river.aspx, read 18 Dec 2026): 'Originates from Bihar's Kaimur district'"
+    },
+    {
+      "id": "bhgk2-11",
+      "q": {
+        "en": "The Sonepur Mela, called Asia's largest cattle fair, is held where the Ganga meets which river?",
+        "hi": "सोनपुर मेला, जिसे एशिया का सबसे बड़ा पशु मेला कहा जाता है, गंगा और किस नदी के संगम पर लगता है?"
+      },
+      "options": {
+        "en": [
+          "Sone",
+          "Gandak",
+          "Kosi",
+          "Bagmati"
+        ],
+        "hi": [
+          "सोन",
+          "गंडक",
+          "कोसी",
+          "बागमती"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Sonepur Mela is held at the meeting point of the Ganga and the Gandak in Sonepur (Saran). It begins on Kartik Purnima.",
+        "hi": "सोनपुर मेला सोनपुर (सारण) में गंगा और गंडक के संगम पर लगता है। यह कार्तिक पूर्णिमा से शुरू होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, Fairs (betastate.bihar.gov.in/fairs.aspx, read 18 Dec 2026): 'held at the sacred confluence of the Ganga River and Gandak River in Sonepur'"
+    },
+    {
+      "id": "bhgk2-12",
+      "q": {
+        "en": "The Pitrapaksha Mela, centred on the Vishnupad Temple, is held in which city?",
+        "hi": "विष्णुपद मंदिर पर केंद्रित पितृपक्ष मेला किस शहर में लगता है?"
+      },
+      "options": {
+        "en": [
+          "Rajgir",
+          "Sonepur",
+          "Sultanganj",
+          "Gaya"
+        ],
+        "hi": [
+          "राजगीर",
+          "सोनपुर",
+          "सुल्तानगंज",
+          "गया"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The Pitrapaksha Mela is held in Gaya. Pilgrims bathe in the Phalgu and offer prayers for their ancestors.",
+        "hi": "पितृपक्ष मेला गया में लगता है। तीर्थयात्री फल्गु में स्नान कर अपने पूर्वजों के लिए पिंडदान करते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, Fairs (betastate.bihar.gov.in/fairs.aspx, read 18 Dec 2026): 'held in the sacred city of Gaya'"
+    },
+    {
+      "id": "bhgk2-13",
+      "q": {
+        "en": "The Malmas Mela, held around the hot springs such as Brahmakund, takes place in which town?",
+        "hi": "ब्रह्मकुंड जैसे गर्म कुंडों के आसपास लगने वाला मलमास मेला किस नगर में होता है?"
+      },
+      "options": {
+        "en": [
+          "Gaya",
+          "Vaishali",
+          "Rajgir",
+          "Munger"
+        ],
+        "hi": [
+          "गया",
+          "वैशाली",
+          "राजगीर",
+          "मुंगेर"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The Malmas Mela is held in Rajgir during Adhik Maas, about once every three years.",
+        "hi": "मलमास मेला राजगीर में अधिक मास (मलमास) के समय, लगभग हर तीन साल में एक बार लगता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, Fairs (betastate.bihar.gov.in/fairs.aspx, read 18 Dec 2026): 'held in the ancient city of Rajgir'"
+    },
+    {
+      "id": "bhgk2-14",
+      "q": {
+        "en": "During the Shrawani Mela, devotees collect Ganga water near the Ajgaibinath Temple. Where is it?",
+        "hi": "श्रावणी मेले में श्रद्धालु अजगैबीनाथ मंदिर के पास गंगाजल भरते हैं। यह कहाँ है?"
+      },
+      "options": {
+        "en": [
+          "Sultanganj",
+          "Sonepur",
+          "Sitamarhi",
+          "Hajipur"
+        ],
+        "hi": [
+          "सुल्तानगंज",
+          "सोनपुर",
+          "सीतामढ़ी",
+          "हाजीपुर"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The main centre of the Shrawani Mela is Sultanganj in Bhagalpur district, near the Ajgaibinath Temple.",
+        "hi": "श्रावणी मेले का मुख्य केंद्र भागलपुर ज़िले का सुल्तानगंज है, जहाँ अजगैबीनाथ मंदिर है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, Fairs (betastate.bihar.gov.in/fairs.aspx, read 18 Dec 2026): 'near the revered Ajgaibinath Temple'"
+    },
+    {
+      "id": "bhgk2-15",
+      "q": {
+        "en": "Saurath Sabha, a traditional marriage gathering of the Mithila region, is held in which district?",
+        "hi": "मिथिला क्षेत्र की पारंपरिक विवाह सभा, सौराठ सभा, किस ज़िले में लगती है?"
+      },
+      "options": {
+        "en": [
+          "Darbhanga",
+          "Saharsa",
+          "Supaul",
+          "Madhubani"
+        ],
+        "hi": [
+          "दरभंगा",
+          "सहरसा",
+          "सुपौल",
+          "मधुबनी"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Saurath Sabha is held in Madhubani district. Panjikars keep the family records used there.",
+        "hi": "सौराठ सभा मधुबनी ज़िले में लगती है। वहाँ पंजीकार वंशावली का रिकॉर्ड रखते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, Fairs (betastate.bihar.gov.in/fairs.aspx, read 18 Dec 2026): 'held in Madhubani.'"
+    },
+    {
+      "id": "bhgk2-16",
+      "q": {
+        "en": "Chhath, called Mahaparv in Bihar, is dedicated to whom?",
+        "hi": "बिहार में महापर्व कहे जाने वाला छठ किसको समर्पित है?"
+      },
+      "options": {
+        "en": [
+          "Lord Shiva and Parvati",
+          "The Sun God and Chhathi Maiya",
+          "Goddess Durga",
+          "Lord Krishna"
+        ],
+        "hi": [
+          "भगवान शिव और पार्वती",
+          "सूर्य देव और छठी मैया",
+          "देवी दुर्गा",
+          "भगवान कृष्ण"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Chhath is dedicated to the Sun God (Surya) and Chhathi Maiya (Usha).",
+        "hi": "छठ सूर्य देव और छठी मैया (उषा) को समर्पित है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, Festivals (betastate.bihar.gov.in/festivals.aspx, read 18 Dec 2026): 'dedicated to the Sun God (Surya) and his consort Chhathi Maiya (Usha)'"
+    },
+    {
+      "id": "bhgk2-17",
+      "q": {
+        "en": "Which language is the second official language of Bihar, after Hindi?",
+        "hi": "हिंदी के बाद बिहार की दूसरी राजभाषा कौन-सी है?"
+      },
+      "options": {
+        "en": [
+          "Urdu",
+          "Maithili",
+          "Bhojpuri",
+          "Magahi"
+        ],
+        "hi": [
+          "उर्दू",
+          "मैथिली",
+          "भोजपुरी",
+          "मगही"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Hindi is the official language of Bihar and Urdu is the second official language. Maithili is in the Eighth Schedule of the Constitution.",
+        "hi": "हिंदी बिहार की राजभाषा है और उर्दू दूसरी राजभाषा है। मैथिली संविधान की आठवीं अनुसूची में है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, Culture (betastate.bihar.gov.in/culture.aspx, read 18 Dec 2026): 'Urdu as the second official language.'"
+    },
+    {
+      "id": "bhgk2-18",
+      "q": {
+        "en": "The Vikramshila Gangetic Dolphin Sanctuary covers the Ganga from Sultanganj to which place?",
+        "hi": "विक्रमशिला गांगेय डॉल्फ़िन अभयारण्य गंगा में सुल्तानगंज से किस स्थान तक फैला है?"
+      },
+      "options": {
+        "en": [
+          "Hajipur",
+          "Buxar",
+          "Kahalgaon",
+          "Fatuha"
+        ],
+        "hi": [
+          "हाजीपुर",
+          "बक्सर",
+          "कहलगाँव",
+          "फतुहा"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The sanctuary, in Bhagalpur, covers the Ganga from Sultanganj to Kahalgaon. It protects the Gangetic dolphin, called Susu.",
+        "hi": "भागलपुर का यह अभयारण्य गंगा में सुल्तानगंज से कहलगाँव तक फैला है। यह गांगेय डॉल्फ़िन (सूँस) की रक्षा करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, Vikramshila Gangetic Dolphin Sanctuary (betastate.bihar.gov.in/vikramshila.aspx, read 18 Dec 2026): 'a stretch of the Ganga River from Sultanganj to Kahalgaon'"
+    },
+    {
+      "id": "bhgk2-19",
+      "q": {
+        "en": "The Valmiki Tiger Reserve is in which district of Bihar?",
+        "hi": "वाल्मीकि टाइगर रिज़र्व बिहार के किस ज़िले में है?"
+      },
+      "options": {
+        "en": [
+          "East Champaran",
+          "West Champaran",
+          "Kaimur",
+          "Jamui"
+        ],
+        "hi": [
+          "पूर्वी चंपारण",
+          "पश्चिमी चंपारण",
+          "कैमूर",
+          "जमुई"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Valmiki Tiger Reserve is in West Champaran, the north-westernmost district of Bihar. It became a Project Tiger reserve in 1994.",
+        "hi": "वाल्मीकि टाइगर रिज़र्व बिहार के सबसे उत्तर-पश्चिमी ज़िले पश्चिमी चंपारण में है। यह 1994 में प्रोजेक्ट टाइगर का रिज़र्व बना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, Valmiki Tiger Reserve (betastate.bihar.gov.in/valmiki.aspx, read 18 Dec 2026): 'north-westernmost West Champaran district of Bihar'"
+    },
+    {
+      "id": "bhgk2-20",
+      "q": {
+        "en": "Which is the largest wildlife sanctuary in Bihar, according to the state portal?",
+        "hi": "राज्य पोर्टल के अनुसार बिहार का सबसे बड़ा वन्यजीव अभयारण्य कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Udaypur Wildlife Sanctuary",
+          "Bhimbandh",
+          "Baraila Lake Salim Ali Bird Sanctuary",
+          "Kaimur Wildlife Sanctuary"
+        ],
+        "hi": [
+          "उदयपुर वन्यजीव अभयारण्य",
+          "भीमबांध",
+          "बरैला झील सालिम अली पक्षी अभयारण्य",
+          "कैमूर वन्यजीव अभयारण्य"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Kaimur Wildlife Sanctuary, in Kaimur and Rohtas districts, covers about 1,539.86 sq km and is the largest in Bihar.",
+        "hi": "कैमूर और रोहतास ज़िलों में फैला कैमूर वन्यजीव अभयारण्य लगभग 1,539.86 वर्ग किमी का है और बिहार में सबसे बड़ा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Government of Bihar portal, Kaimur Wildlife Sanctuary (betastate.bihar.gov.in/kaimur.aspx, read 18 Dec 2026): 'the largest wildlife sanctuary in the state of Bihar'"
+    }
+  ]
+}

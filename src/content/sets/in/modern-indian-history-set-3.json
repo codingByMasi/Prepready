@@ -1,0 +1,590 @@
+{
+  "slug": "modern-indian-history-set-3",
+  "subject": "awareness",
+  "topic": "history",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "General awareness: modern Indian history set 3",
+    "hi": "सामान्य जागरूकता: आधुनिक भारत का इतिहास सेट 3"
+  },
+  "topicName": {
+    "en": "modern Indian history",
+    "hi": "आधुनिक भारत का इतिहास"
+  },
+  "intro": {
+    "en": [
+      "These questions cover how the East India Company won territory, from Buxar (1764) to Awadh (1856), and the social reformers of the nineteenth and early twentieth centuries. Each answer was checked against the NCERT Class 8 history book Our Pasts III."
+    ],
+    "hi": [
+      "ये प्रश्न ईस्ट इंडिया कंपनी के क्षेत्र जीतने पर हैं, बक्सर (1764) से अवध (1856) तक, और उन्नीसवीं तथा बीसवीं सदी की शुरुआत के समाज सुधारकों पर। हर उत्तर NCERT कक्षा 8 की इतिहास पुस्तक हमारे अतीत III से जाँचा गया है।"
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "questions": [
+    {
+      "id": "his3-01",
+      "q": {
+        "en": "In which year was the Battle of Buxar fought?",
+        "hi": "बक्सर का युद्ध किस वर्ष लड़ा गया?"
+      },
+      "options": {
+        "en": [
+          "1757",
+          "1764",
+          "1765",
+          "1799"
+        ],
+        "hi": [
+          "1757",
+          "1764",
+          "1765",
+          "1799"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Battle of Buxar was fought in 1764. After it, the Company appointed Residents in Indian states.",
+        "hi": "बक्सर का युद्ध 1764 में लड़ा गया। इसके बाद कंपनी ने भारतीय राज्यों में रेज़िडेंट नियुक्त किए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 Our Pasts III, From Trade to Territory: The Company Establishes Power (ncert.nic.in/textbook/pdf/hess202.pdf, read 18 Dec 2026): 'After the Battle of Buxar (1764), the Company appointed Residents'"
+    },
+    {
+      "id": "his3-02",
+      "q": {
+        "en": "In which year did the Mughal emperor appoint the East India Company as the Diwan of Bengal?",
+        "hi": "मुग़ल बादशाह ने ईस्ट इंडिया कंपनी को बंगाल का दीवान किस वर्ष नियुक्त किया?"
+      },
+      "options": {
+        "en": [
+          "1757",
+          "1765",
+          "1773",
+          "1793"
+        ],
+        "hi": [
+          "1757",
+          "1765",
+          "1773",
+          "1793"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "In 1765 the Mughal emperor made the Company the Diwan of Bengal.",
+        "hi": "1765 में मुग़ल बादशाह ने कंपनी को बंगाल का दीवान बनाया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 Our Pasts III, From Trade to Territory: The Company Establishes Power (ncert.nic.in/textbook/pdf/hess202.pdf, read 18 Dec 2026): 'in 1765 the Mughal emperor appointed the Company as the Diwan'"
+    },
+    {
+      "id": "his3-03",
+      "q": {
+        "en": "Tipu Sultan died in 1799 defending which capital?",
+        "hi": "टीपू सुल्तान 1799 में किस राजधानी की रक्षा करते हुए मारे गए?"
+      },
+      "options": {
+        "en": [
+          "Mysore",
+          "Hyderabad",
+          "Bidar",
+          "Shrirangapatnam (Seringapatam)"
+        ],
+        "hi": [
+          "मैसूर",
+          "हैदराबाद",
+          "बीदर",
+          "श्रीरंगपट्टनम"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Tipu Sultan died on 4 May 1799 defending his capital Shrirangapatnam. Four Anglo-Mysore wars were fought.",
+        "hi": "टीपू सुल्तान 4 मई 1799 को अपनी राजधानी श्रीरंगपट्टनम की रक्षा करते हुए मारे गए। मैसूर से चार युद्ध हुए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 Our Pasts III, From Trade to Territory: The Company Establishes Power (ncert.nic.in/textbook/pdf/hess202.pdf, read 18 Dec 2026): 'Tipu Sultan died defending his capital Shrirangapatnam on 4 May 1799.'"
+    },
+    {
+      "id": "his3-04",
+      "q": {
+        "en": "Haidar Ali (ruled 1761 to 1782) was a powerful ruler of which kingdom?",
+        "hi": "हैदर अली (शासन 1761 से 1782) किस राज्य के शक्तिशाली शासक थे?"
+      },
+      "options": {
+        "en": [
+          "Mysore",
+          "Awadh",
+          "Punjab",
+          "Bengal"
+        ],
+        "hi": [
+          "मैसूर",
+          "अवध",
+          "पंजाब",
+          "बंगाल"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Mysore grew strong under Haidar Ali and his son Tipu Sultan.",
+        "hi": "मैसूर हैदर अली और उनके पुत्र टीपू सुल्तान के समय शक्तिशाली हुआ।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 Our Pasts III, From Trade to Territory: The Company Establishes Power (ncert.nic.in/textbook/pdf/hess202.pdf, read 18 Dec 2026): 'Mysore had grown in strength under ... Haidar Ali (ruled from 1761 to 1782)'"
+    },
+    {
+      "id": "his3-05",
+      "q": {
+        "en": "Maratha power finally came to an end with which war?",
+        "hi": "मराठा शक्ति अंततः किस युद्ध के साथ समाप्त हुई?"
+      },
+      "options": {
+        "en": [
+          "First Anglo-Maratha War",
+          "Second Anglo-Maratha War",
+          "Third Anglo-Maratha War",
+          "Fourth Anglo-Mysore War"
+        ],
+        "hi": [
+          "पहला आंग्ल-मराठा युद्ध",
+          "दूसरा आंग्ल-मराठा युद्ध",
+          "तीसरा आंग्ल-मराठा युद्ध",
+          "चौथा आंग्ल-मैसूर युद्ध"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The Third Anglo-Maratha War of 1817–19 ended Maratha power.",
+        "hi": "1817–19 के तीसरे आंग्ल-मराठा युद्ध से मराठा शक्ति समाप्त हो गई।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 Our Pasts III, From Trade to Territory: The Company Establishes Power (ncert.nic.in/textbook/pdf/hess202.pdf, read 18 Dec 2026): 'the Maratha power came to end with the Third Anglo-Maratha War of 1817–19.'"
+    },
+    {
+      "id": "his3-06",
+      "q": {
+        "en": "In which year was Punjab annexed by the British?",
+        "hi": "अंग्रेज़ों ने पंजाब को किस वर्ष अपने राज्य में मिला लिया?"
+      },
+      "options": {
+        "en": [
+          "1839",
+          "1845",
+          "1849",
+          "1856"
+        ],
+        "hi": [
+          "1839",
+          "1845",
+          "1849",
+          "1856"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Punjab was annexed in 1849.",
+        "hi": "पंजाब को 1849 में मिला लिया गया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 Our Pasts III, From Trade to Territory: The Company Establishes Power (ncert.nic.in/textbook/pdf/hess202.pdf, read 18 Dec 2026): 'Ultimately, in 1849, Punjab was annexed.'"
+    },
+    {
+      "id": "his3-07",
+      "q": {
+        "en": "Under which Governor-General (1813 to 1823) was the policy of 'paramountcy' started?",
+        "hi": "किस गवर्नर-जनरल (1813 से 1823) के समय 'सर्वोच्चता' (पैरामाउंटसी) की नीति शुरू हुई?"
+      },
+      "options": {
+        "en": [
+          "Lord Hastings",
+          "Lord Dalhousie",
+          "Lord Cornwallis",
+          "Lord Curzon"
+        ],
+        "hi": [
+          "लॉर्ड हेस्टिंग्स",
+          "लॉर्ड डलहौज़ी",
+          "लॉर्ड कॉर्नवालिस",
+          "लॉर्ड कर्ज़न"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Under Lord Hastings the Company claimed paramountcy: its authority was above that of Indian states.",
+        "hi": "लॉर्ड हेस्टिंग्स के समय कंपनी ने सर्वोच्चता का दावा किया: उसकी सत्ता भारतीय राज्यों से ऊपर थी।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 Our Pasts III, From Trade to Territory: The Company Establishes Power (ncert.nic.in/textbook/pdf/hess202.pdf, read 18 Dec 2026): 'Under Lord Hastings ... a new policy of \"paramountcy\" was initiated.'"
+    },
+    {
+      "id": "his3-08",
+      "q": {
+        "en": "Who was the first Governor-General?",
+        "hi": "पहला गवर्नर-जनरल कौन था?"
+      },
+      "options": {
+        "en": [
+          "Robert Clive",
+          "Lord Wellesley",
+          "Lord Cornwallis",
+          "Warren Hastings"
+        ],
+        "hi": [
+          "रॉबर्ट क्लाइव",
+          "लॉर्ड वेलेज़ली",
+          "लॉर्ड कॉर्नवालिस",
+          "वॉरेन हेस्टिंग्स"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Warren Hastings was the first Governor-General. He brought in reforms, mainly in the field of justice.",
+        "hi": "वॉरेन हेस्टिंग्स पहला गवर्नर-जनरल था। उसने मुख्य रूप से न्याय के क्षेत्र में सुधार किए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 Our Pasts III, From Trade to Territory: The Company Establishes Power (ncert.nic.in/textbook/pdf/hess202.pdf, read 18 Dec 2026): 'Warren Hastings, the first Governor-General, introduced several administrative reforms'"
+    },
+    {
+      "id": "his3-09",
+      "q": {
+        "en": "The Regulating Act of 1773 set up a new:",
+        "hi": "1773 के रेगुलेटिंग एक्ट ने एक नया क्या स्थापित किया?"
+      },
+      "options": {
+        "en": [
+          "Railway board",
+          "Supreme Court",
+          "University",
+          "Civil service exam"
+        ],
+        "hi": [
+          "रेलवे बोर्ड",
+          "सर्वोच्च न्यायालय",
+          "विश्वविद्यालय",
+          "सिविल सेवा परीक्षा"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Under the Regulating Act of 1773 a new Supreme Court was established.",
+        "hi": "1773 के रेगुलेटिंग एक्ट के अंतर्गत एक नया सर्वोच्च न्यायालय स्थापित हुआ।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 Our Pasts III, From Trade to Territory: The Company Establishes Power (ncert.nic.in/textbook/pdf/hess202.pdf, read 18 Dec 2026): 'Under the Regulating Act of 1773, a new Supreme Court was established'"
+    },
+    {
+      "id": "his3-10",
+      "q": {
+        "en": "In which year did the Company take over Awadh?",
+        "hi": "कंपनी ने अवध पर किस वर्ष कब्ज़ा किया?"
+      },
+      "options": {
+        "en": [
+          "1801",
+          "1856",
+          "1849",
+          "1858"
+        ],
+        "hi": [
+          "1801",
+          "1856",
+          "1849",
+          "1858"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Company took over Awadh in 1856, the year before the revolt of 1857.",
+        "hi": "कंपनी ने 1856 में अवध पर कब्ज़ा किया, 1857 के विद्रोह से एक वर्ष पहले।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 Our Pasts III, From Trade to Territory: The Company Establishes Power (ncert.nic.in/textbook/pdf/hess202.pdf, read 18 Dec 2026): 'Finally, in 1856, the Company also took over Awadh.'"
+    },
+    {
+      "id": "his3-11",
+      "q": {
+        "en": "In which year was sati banned?",
+        "hi": "सती प्रथा पर किस वर्ष प्रतिबंध लगा?"
+      },
+      "options": {
+        "en": [
+          "1813",
+          "1872",
+          "1856",
+          "1829"
+        ],
+        "hi": [
+          "1813",
+          "1872",
+          "1856",
+          "1829"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Sati was banned in 1829. Raja Rammohun Roy had campaigned against it.",
+        "hi": "सती प्रथा पर 1829 में प्रतिबंध लगा। राजा राममोहन रॉय ने इसके विरुद्ध अभियान चलाया था।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 Our Pasts III, Women, Caste and Reform (ncert.nic.in/textbook/pdf/hess207.pdf, read 18 Dec 2026): 'In 1829, sati was banned.'"
+    },
+    {
+      "id": "his3-12",
+      "q": {
+        "en": "Who founded the Brahmo Sabha (later the Brahmo Samaj) in Calcutta?",
+        "hi": "कलकत्ता में ब्रह्म सभा (बाद में ब्रह्म समाज) की स्थापना किसने की?"
+      },
+      "options": {
+        "en": [
+          "Raja Rammohun Roy",
+          "Dayanand Saraswati",
+          "Swami Vivekananda",
+          "Jyotirao Phule"
+        ],
+        "hi": [
+          "राजा राममोहन रॉय",
+          "दयानंद सरस्वती",
+          "स्वामी विवेकानंद",
+          "ज्योतिराव फुले"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Raja Rammohun Roy (1772–1833) founded the Brahmo Sabha, later known as the Brahmo Samaj.",
+        "hi": "राजा राममोहन रॉय (1772–1833) ने ब्रह्म सभा की स्थापना की, जो बाद में ब्रह्म समाज कहलाई।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 Our Pasts III, Women, Caste and Reform (ncert.nic.in/textbook/pdf/hess207.pdf, read 18 Dec 2026): 'He founded a reform association known as the Brahmo Sabha'"
+    },
+    {
+      "id": "his3-13",
+      "q": {
+        "en": "Which reformer used ancient texts to argue that widows could remarry, leading to the 1856 law?",
+        "hi": "किस सुधारक ने प्राचीन ग्रंथों के आधार पर कहा कि विधवाएँ पुनर्विवाह कर सकती हैं, जिससे 1856 का क़ानून बना?"
+      },
+      "options": {
+        "en": [
+          "Sayyid Ahmed Khan",
+          "Raja Rammohun Roy",
+          "Ishwarchandra Vidyasagar",
+          "Periyar"
+        ],
+        "hi": [
+          "सैयद अहमद ख़ान",
+          "राजा राममोहन रॉय",
+          "ईश्वरचंद्र विद्यासागर",
+          "पेरियार"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Ishwarchandra Vidyasagar's suggestion was adopted, and a law permitting widow remarriage was passed in 1856.",
+        "hi": "ईश्वरचंद्र विद्यासागर का सुझाव माना गया, और 1856 में विधवा पुनर्विवाह की अनुमति देने वाला क़ानून बना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 Our Pasts III, Women, Caste and Reform (ncert.nic.in/textbook/pdf/hess207.pdf, read 18 Dec 2026): 'Ishwarchandra Vidyasagar, used the ancient texts to suggest that widows could remarry.'"
+    },
+    {
+      "id": "his3-14",
+      "q": {
+        "en": "Who wrote the book 'Gulamgiri' (slavery) in 1873?",
+        "hi": "1873 में 'गुलामगिरी' पुस्तक किसने लिखी?"
+      },
+      "options": {
+        "en": [
+          "B.R. Ambedkar",
+          "Periyar",
+          "Jyotirao Phule",
+          "Sri Narayana Guru"
+        ],
+        "hi": [
+          "बी.आर. आंबेडकर",
+          "पेरियार",
+          "ज्योतिराव फुले",
+          "श्री नारायण गुरु"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Jyotirao Phule wrote Gulamgiri in 1873. He also founded the Satyashodhak Samaj for caste equality.",
+        "hi": "ज्योतिराव फुले ने 1873 में गुलामगिरी लिखी। उन्होंने जातिगत समानता के लिए सत्यशोधक समाज भी बनाया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 Our Pasts III, Women, Caste and Reform (ncert.nic.in/textbook/pdf/hess207.pdf, read 18 Dec 2026): 'In 1873, Phule wrote a book named Gulamgiri, meaning slavery.'"
+    },
+    {
+      "id": "his3-15",
+      "q": {
+        "en": "Who founded the Arya Samaj in 1875?",
+        "hi": "1875 में आर्य समाज की स्थापना किसने की?"
+      },
+      "options": {
+        "en": [
+          "Dayanand Saraswati",
+          "Swami Vivekananda",
+          "Raja Rammohun Roy",
+          "Keshub Chandra Sen"
+        ],
+        "hi": [
+          "दयानंद सरस्वती",
+          "स्वामी विवेकानंद",
+          "राजा राममोहन रॉय",
+          "केशवचंद्र सेन"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Dayanand Saraswati founded the Arya Samaj in 1875 to reform Hinduism.",
+        "hi": "दयानंद सरस्वती ने हिंदू धर्म में सुधार के लिए 1875 में आर्य समाज की स्थापना की।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 Our Pasts III, Women, Caste and Reform (ncert.nic.in/textbook/pdf/hess207.pdf, read 18 Dec 2026): 'Dayanand founded the Arya Samaj in 1875'"
+    },
+    {
+      "id": "his3-16",
+      "q": {
+        "en": "Who founded the Self Respect Movement?",
+        "hi": "आत्मसम्मान आंदोलन (सेल्फ़ रिस्पेक्ट मूवमेंट) की स्थापना किसने की?"
+      },
+      "options": {
+        "en": [
+          "Veerasalingam Pantulu",
+          "Jyotirao Phule",
+          "Sri Narayana Guru",
+          "Periyar"
+        ],
+        "hi": [
+          "वीरेशलिंगम पंतुलु",
+          "ज्योतिराव फुले",
+          "श्री नारायण गुरु",
+          "पेरियार"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Periyar founded the Self Respect Movement, believing that untouchables had to fight for their dignity.",
+        "hi": "पेरियार ने आत्मसम्मान आंदोलन की स्थापना की; उनका मानना था कि अछूतों को अपने सम्मान के लिए लड़ना होगा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 Our Pasts III, Women, Caste and Reform (ncert.nic.in/textbook/pdf/hess207.pdf, read 18 Dec 2026): 'Periyar founded the Self Respect Movement.'"
+    },
+    {
+      "id": "his3-17",
+      "q": {
+        "en": "Who founded the Mohammedan Anglo-Oriental College at Aligarh in 1875?",
+        "hi": "1875 में अलीगढ़ में मोहम्मडन एंग्लो-ओरिएंटल कॉलेज की स्थापना किसने की?"
+      },
+      "options": {
+        "en": [
+          "Muhammad Ali",
+          "Sayyid Ahmed Khan",
+          "Maulana Azad",
+          "Shaukat Ali"
+        ],
+        "hi": [
+          "मुहम्मद अली",
+          "सैयद अहमद ख़ान",
+          "मौलाना आज़ाद",
+          "शौकत अली"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Sayyid Ahmed Khan founded the college at Aligarh in 1875. It later became Aligarh Muslim University.",
+        "hi": "सैयद अहमद ख़ान ने 1875 में अलीगढ़ में यह कॉलेज स्थापित किया। बाद में यह अलीगढ़ मुस्लिम विश्वविद्यालय बना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 Our Pasts III, Women, Caste and Reform (ncert.nic.in/textbook/pdf/hess207.pdf, read 18 Dec 2026): 'The Mohammedan Anglo‐Oriental College, founded by Sayyid Ahmed Khan in 1875 at Aligarh'"
+    },
+    {
+      "id": "his3-18",
+      "q": {
+        "en": "In which year was the Child Marriage Restraint Act passed?",
+        "hi": "बाल विवाह निरोधक अधिनियम किस वर्ष पारित हुआ?"
+      },
+      "options": {
+        "en": [
+          "1856",
+          "1929",
+          "1872",
+          "1947"
+        ],
+        "hi": [
+          "1856",
+          "1929",
+          "1872",
+          "1947"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Child Marriage Restraint Act was passed in 1929. Under it, no man below 18 and no woman below 16 could marry.",
+        "hi": "बाल विवाह निरोधक अधिनियम 1929 में पारित हुआ। इसके अनुसार 18 वर्ष से कम का पुरुष और 16 वर्ष से कम की स्त्री विवाह नहीं कर सकते थे।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 Our Pasts III, Women, Caste and Reform (ncert.nic.in/textbook/pdf/hess207.pdf, read 18 Dec 2026): 'In 1929, the Child Marriage Restraint Act was passed'"
+    },
+    {
+      "id": "his3-19",
+      "q": {
+        "en": "Who started schools for Muslim girls in Patna and Calcutta?",
+        "hi": "पटना और कलकत्ता में मुस्लिम लड़कियों के लिए स्कूल किसने शुरू किए?"
+      },
+      "options": {
+        "en": [
+          "Pandita Ramabai",
+          "Tarabai Shinde",
+          "Savitribai Phule",
+          "Begum Rokeya Sakhawat Hossain"
+        ],
+        "hi": [
+          "पंडिता रमाबाई",
+          "ताराबाई शिंदे",
+          "सावित्रीबाई फुले",
+          "बेगम रुकैया सख़ावत हुसैन"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Begum Rokeya Sakhawat Hossain started schools for Muslim girls in Patna and Calcutta.",
+        "hi": "बेगम रुकैया सख़ावत हुसैन ने पटना और कलकत्ता में मुस्लिम लड़कियों के लिए स्कूल शुरू किए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 Our Pasts III, Women, Caste and Reform (ncert.nic.in/textbook/pdf/hess207.pdf, read 18 Dec 2026): 'Begum Rokeya Sakhawat Hossain started schools for Muslim girls in Patna and Calcutta.'"
+    },
+    {
+      "id": "his3-20",
+      "q": {
+        "en": "Who founded a widows' home at Poona to shelter widows treated badly by their husbands' relatives?",
+        "hi": "पति के रिश्तेदारों द्वारा सताई गई विधवाओं को आश्रय देने के लिए पूना में विधवा आश्रम किसने बनाया?"
+      },
+      "options": {
+        "en": [
+          "Pandita Ramabai",
+          "Begum Rokeya Sakhawat Hossain",
+          "Tarabai Shinde",
+          "Annie Besant"
+        ],
+        "hi": [
+          "पंडिता रमाबाई",
+          "बेगम रुकैया सख़ावत हुसैन",
+          "ताराबाई शिंदे",
+          "एनी बेसेंट"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Pandita Ramabai founded a widows' home at Poona.",
+        "hi": "पंडिता रमाबाई ने पूना में विधवा आश्रम की स्थापना की।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 Our Pasts III, Women, Caste and Reform (ncert.nic.in/textbook/pdf/hess207.pdf, read 18 Dec 2026): 'She founded a widows’ home at Poona to provide shelter to widows'"
+    }
+  ]
+}

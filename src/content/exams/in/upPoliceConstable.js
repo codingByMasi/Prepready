@@ -5,6 +5,8 @@ const notices = 'https://uppbpb.gov.in/Home/Notice';
 export default {
   id: 'up-police-constable',
   country: 'in',
+  group: 'state',
+  state: 'uttar-pradesh',
   name: { en: 'UP Police Constable', hi: 'UP पुलिस कांस्टेबल' },
   fullName: { en: 'Uttar Pradesh Police Constable (Civil Police), written exam by UPPRPB', hi: 'उत्तर प्रदेश पुलिस आरक्षी (नागरिक पुलिस), UPPRPB की लिखित परीक्षा' },
   // Per-subject question counts and negative marking could not be read in an official notice, so there is no mock test or marks calculator.

@@ -2,6 +2,7 @@
 import { examById, examsIn, setsIn } from '../content/catalog.js';
 import { typingPassages } from '../content/typing/passages.js';
 import { pick } from '../shared/i18n/i18n.js';
+import { poolOf } from '../content/examGroups.js';
 import { seededShuffle } from '../shared/lib/seeded.js';
 
 // One question in the page language, tagged with its set so a page can link back to the full solution set.
@@ -10,9 +11,9 @@ const localQ = (s, q, lang) => ({
   q: pick(q.q, lang), options: pick(q.options, lang), answer: q.answer, explain: pick(q.explain, lang),
 });
 
-// examId limits the pool to sets made for that exam (mocks); without it, state-only sets (with a region) are left out (daily quiz).
-const questionsOf = (country, subjects, lang, examId) => setsIn(country)
-  .filter((s) => subjects.includes(s.subject) && (examId ? s.exams.includes(examId) : !s.region))
+// exam limits the pool to sets made for that exam or the exams it borrows from (mocks); without it, state-only sets (with a region) are left out (daily quiz).
+const questionsOf = (country, subjects, lang, exam) => setsIn(country)
+  .filter((s) => subjects.includes(s.subject) && (exam ? poolOf(exam).some((id) => s.exams.includes(id)) : !s.region))
   .flatMap((s) => s.questions.map((q) => localQ(s, q, lang)));
 
 // Daily quiz: every question by subject. The browser picks today's 10 from this pool.
@@ -32,7 +33,7 @@ export const typingData = () => ({ passages: typingPassages });
 
 // The nth block of a shuffled pool, so mock 1 and mock 2 overlap as little as the bank allows.
 function block(exam, bank, seed, size, n, lang) {
-  const pool = seededShuffle(questionsOf(exam.country, bank, lang, exam.id), seed);
+  const pool = seededShuffle(questionsOf(exam.country, bank, lang, exam), seed);
   if (!pool.length) return [];
   const start = ((n - 1) * size) % pool.length;
   return Array.from({ length: Math.min(size, pool.length) }, (_, i) => pool[(start + i) % pool.length]);
@@ -61,7 +62,7 @@ export function pickMock(exam, n, lang) {
 
 export function mockData(country, examId, n, lang) {
   const e = examById(country, examId);
-  if (!e || e.patternConfirmed === false) return null;
+  if (!e || e.patternConfirmed === false || e.mock === false) return null;
   const { sections, skipped } = pickMock(e, n, lang);
   const basics = examBasics(e, lang);
   const count = sections.reduce((k, s) => k + s.questions.length, 0);

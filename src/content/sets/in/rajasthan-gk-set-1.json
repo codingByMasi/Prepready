@@ -1,0 +1,589 @@
+{
+  "slug": "rajasthan-gk-set-1",
+  "subject": "awareness",
+  "topic": "rajasthan-gk",
+  "level": "easy",
+  "region": "rajasthan",
+  "exams": [
+    "rpsc-ras"
+  ],
+  "title": {
+    "en": "Rajasthan GK set 1: integration, geography and wildlife",
+    "hi": "राजस्थान GK सेट 1: एकीकरण, भूगोल और वन्यजीव"
+  },
+  "topicName": {
+    "en": "Rajasthan general knowledge",
+    "hi": "राजस्थान सामान्य ज्ञान"
+  },
+  "intro": {
+    "en": [
+      "Questions on Rajasthan itself, for the Rajasthan parts of the RPSC RAS syllabus: the capital and area, how the princely states joined to form Rajasthan between 1948 and 1956, the Aravalli and Mount Abu, the state bird and Keoladeo National Park. Every answer was checked on a Government of Rajasthan website named in its note (state portal, Rajasthan Foundation, Legislative Assembly, Forest Department, Tourism Department, State Biodiversity Board)."
+    ],
+    "hi": [
+      "RPSC RAS पाठ्यक्रम के राजस्थान वाले भागों के लिए खुद राजस्थान पर प्रश्न: राजधानी और क्षेत्रफल, 1948 से 1956 के बीच रियासतें मिलकर राजस्थान कैसे बना, अरावली और माउंट आबू, राज्य पक्षी और केवलादेव राष्ट्रीय उद्यान। हर उत्तर उसके नोट में लिखी राजस्थान सरकार की वेबसाइट पर जाँचा गया है (राज्य पोर्टल, राजस्थान फ़ाउंडेशन, विधानसभा, वन विभाग, पर्यटन विभाग, राज्य जैव विविधता बोर्ड)।"
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "questions": [
+    {
+      "id": "rjgk1-01",
+      "q": {
+        "en": "What is the capital of Rajasthan?",
+        "hi": "राजस्थान की राजधानी क्या है?"
+      },
+      "options": {
+        "en": [
+          "Jodhpur",
+          "Udaipur",
+          "Jaipur",
+          "Ajmer"
+        ],
+        "hi": [
+          "जोधपुर",
+          "उदयपुर",
+          "जयपुर",
+          "अजमेर"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Jaipur is the capital of Rajasthan and, the state portal adds, also its largest city.",
+        "hi": "जयपुर राजस्थान की राजधानी है, और राज्य पोर्टल के अनुसार सबसे बड़ा शहर भी।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajasthan state portal, Rajasthan at a Glance (rajasthan.gov.in, read 18 Dec 2026): 'Capital: Jaipur'"
+    },
+    {
+      "id": "rjgk1-02",
+      "q": {
+        "en": "According to the Rajasthan state portal, what is the total area of Rajasthan?",
+        "hi": "राजस्थान राज्य पोर्टल के अनुसार राजस्थान का कुल क्षेत्रफल कितना है?"
+      },
+      "options": {
+        "en": [
+          "3,08,252 sq km",
+          "3,42,239 sq km",
+          "2,40,928 sq km",
+          "3,07,713 sq km"
+        ],
+        "hi": [
+          "3,08,252 वर्ग किमी",
+          "3,42,239 वर्ग किमी",
+          "2,40,928 वर्ग किमी",
+          "3,07,713 वर्ग किमी"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The state portal gives Rajasthan's total area as 3,42,239 square kilometres.",
+        "hi": "राज्य पोर्टल राजस्थान का कुल क्षेत्रफल 3,42,239 वर्ग किलोमीटर बताता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajasthan state portal, Rajasthan at a Glance (rajasthan.gov.in, read 18 Dec 2026): 'Total Area: 3,42,239 Sq. Kms.'"
+    },
+    {
+      "id": "rjgk1-03",
+      "q": {
+        "en": "Which is the only hill station of Rajasthan?",
+        "hi": "राजस्थान का एकमात्र हिल स्टेशन कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Mount Abu",
+          "Kumbhalgarh",
+          "Bundi",
+          "Pushkar"
+        ],
+        "hi": [
+          "माउंट आबू",
+          "कुंभलगढ़",
+          "बूंदी",
+          "पुष्कर"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Rajasthan Tourism calls Mount Abu, in the Aravalli hills, the state's only hill station.",
+        "hi": "राजस्थान पर्यटन विभाग अरावली की पहाड़ियों में बसे माउंट आबू को राज्य का एकमात्र हिल स्टेशन बताता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajasthan Tourism, Mount Abu page (tourism.rajasthan.gov.in/content/rajasthan-tourism/en/tourist-destinations/mount-abu.html, read 18 Dec 2026): 'the state's only hill station'"
+    },
+    {
+      "id": "rjgk1-04",
+      "q": {
+        "en": "Which bird is the state bird of Rajasthan?",
+        "hi": "राजस्थान का राज्य पक्षी कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Peacock",
+          "Great Indian Bustard (Godawan)",
+          "Sarus crane",
+          "Great hornbill"
+        ],
+        "hi": [
+          "मोर",
+          "गोडावण (ग्रेट इंडियन बस्टर्ड)",
+          "सारस",
+          "बड़ा धनेश (ग्रेट हॉर्नबिल)"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Great Indian Bustard, called Godawan, is the state bird of Rajasthan. The peacock is India's national bird.",
+        "hi": "गोडावण (ग्रेट इंडियन बस्टर्ड) राजस्थान का राज्य पक्षी है। मोर भारत का राष्ट्रीय पक्षी है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajasthan Forest Department, Project Great Indian Bustard (forest.rajasthan.gov.in/content/raj/forest/en/footernav/department-wings/project-great-indian-bustard.html, read 18 Dec 2026): 'the Great Indian Bustard which is also the state bird of Rajasthan'"
+    },
+    {
+      "id": "rjgk1-05",
+      "q": {
+        "en": "In which protected area of Rajasthan is the Great Indian Bustard population mainly found?",
+        "hi": "राजस्थान के किस संरक्षित क्षेत्र में गोडावण की आबादी मुख्य रूप से पाई जाती है?"
+      },
+      "options": {
+        "en": [
+          "Ranthambore National Park",
+          "Keoladeo National Park",
+          "Desert National Park, Jaisalmer",
+          "Sariska Tiger Reserve"
+        ],
+        "hi": [
+          "रणथंभौर राष्ट्रीय उद्यान",
+          "केवलादेव राष्ट्रीय उद्यान",
+          "मरु राष्ट्रीय उद्यान (डेज़र्ट नेशनल पार्क), जैसलमेर",
+          "सरिस्का बाघ अभयारण्य"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The Forest Department says the bustard population is mainly in the Desert National Park (DNP) Sanctuary in Jaisalmer district.",
+        "hi": "वन विभाग के अनुसार गोडावण की आबादी मुख्य रूप से जैसलमेर ज़िले के मरु राष्ट्रीय उद्यान (DNP) अभयारण्य में है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajasthan Forest Department, Project Great Indian Bustard (forest.rajasthan.gov.in/content/raj/forest/en/footernav/department-wings/project-great-indian-bustard.html, read 18 Dec 2026): 'mainly concentrated in the Sudashri landscape area of DNP Sanctuary'"
+    },
+    {
+      "id": "rjgk1-06",
+      "q": {
+        "en": "Which was the first union of princely states formed in Rajasthan after independence?",
+        "hi": "आज़ादी के बाद राजस्थान में रियासतों का पहला संघ कौन-सा बना?"
+      },
+      "options": {
+        "en": [
+          "Rajasthan Union",
+          "Matsya Union",
+          "Greater Rajasthan",
+          "United Rajasthan"
+        ],
+        "hi": [
+          "राजस्थान संघ",
+          "मत्स्य संघ",
+          "वृहत् राजस्थान",
+          "संयुक्त राजस्थान"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Matsya Union, formed on 17 March 1948, was the first stage of the integration of Rajasthan.",
+        "hi": "17 मार्च 1948 को बना मत्स्य संघ राजस्थान के एकीकरण का पहला चरण था।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajasthan Foundation, Post-Independence (foundation.rajasthan.gov.in/Post-Independence.aspx, read 18 Dec 2026): 'Matsya Union was the first union formed post-independence on 17th March 1948'"
+    },
+    {
+      "id": "rjgk1-07",
+      "q": {
+        "en": "On which date was the Matsya Union formed?",
+        "hi": "मत्स्य संघ किस तारीख़ को बना?"
+      },
+      "options": {
+        "en": [
+          "17 March 1948",
+          "30 March 1949",
+          "26 January 1950",
+          "1 November 1956"
+        ],
+        "hi": [
+          "17 मार्च 1948",
+          "30 मार्च 1949",
+          "26 जनवरी 1950",
+          "1 नवंबर 1956"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The Matsya Union was formed on 17 March 1948. Greater Rajasthan followed on 30 March 1949.",
+        "hi": "मत्स्य संघ 17 मार्च 1948 को बना। वृहत् राजस्थान 30 मार्च 1949 को बना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajasthan Foundation, Post-Independence (foundation.rajasthan.gov.in/Post-Independence.aspx, read 18 Dec 2026): 'first union formed post-independence on 17th March 1948'"
+    },
+    {
+      "id": "rjgk1-08",
+      "q": {
+        "en": "Which of these princely states was NOT part of the Matsya Union?",
+        "hi": "इनमें से कौन-सी रियासत मत्स्य संघ में शामिल नहीं थी?"
+      },
+      "options": {
+        "en": [
+          "Alwar",
+          "Bharatpur",
+          "Dhaulpur",
+          "Udaipur"
+        ],
+        "hi": [
+          "अलवर",
+          "भरतपुर",
+          "धौलपुर",
+          "उदयपुर"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The Matsya Union was made of Alwar, Bharatpur, Dhaulpur and Karauli. Udaipur (Mewar) joined the Union of Rajasthan.",
+        "hi": "मत्स्य संघ अलवर, भरतपुर, धौलपुर और करौली से बना था। उदयपुर (मेवाड़) राजस्थान संघ में शामिल हुआ।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajasthan Foundation, Post-Independence (foundation.rajasthan.gov.in/Post-Independence.aspx, read 18 Dec 2026): 'it consisted of Alwar, Bharatpur, Dhaulpur, & Karauli'"
+    },
+    {
+      "id": "rjgk1-09",
+      "q": {
+        "en": "Who inaugurated the Union of Rajasthan on 18 April 1948?",
+        "hi": "18 अप्रैल 1948 को राजस्थान संघ का उद्घाटन किसने किया?"
+      },
+      "options": {
+        "en": [
+          "Sardar Vallabhbhai Patel",
+          "Pt. Jawaharlal Nehru",
+          "Dr. Rajendra Prasad",
+          "C. Rajagopalachari"
+        ],
+        "hi": [
+          "सरदार वल्लभभाई पटेल",
+          "पं. जवाहरलाल नेहरू",
+          "डॉ. राजेंद्र प्रसाद",
+          "सी. राजगोपालाचारी"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Pt. Jawaharlal Nehru inaugurated the Union of Rajasthan on 18 April 1948. The Maharana of Udaipur was its Rajpramukh.",
+        "hi": "18 अप्रैल 1948 को पं. जवाहरलाल नेहरू ने राजस्थान संघ का उद्घाटन किया। उदयपुर के महाराणा इसके राजप्रमुख थे।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajasthan Legislative Assembly, Rajasthan Legislature (assembly.rajasthan.gov.in/Containers/Overview/RajLegislature.aspx, read 18 Dec 2026): 'This Union was inaugurated by Pt. Jawaharlal Nehru on 18 April, 1948.'"
+    },
+    {
+      "id": "rjgk1-10",
+      "q": {
+        "en": "Who was appointed Rajpramukh of the Union of Rajasthan inaugurated in April 1948?",
+        "hi": "अप्रैल 1948 में उद्घाटित राजस्थान संघ का राजप्रमुख किसे बनाया गया?"
+      },
+      "options": {
+        "en": [
+          "Maharaja of Jaipur",
+          "Maharana of Udaipur",
+          "Maharaja of Jodhpur",
+          "Maharaja of Bikaner"
+        ],
+        "hi": [
+          "जयपुर के महाराजा",
+          "उदयपुर के महाराणा",
+          "जोधपुर के महाराजा",
+          "बीकानेर के महाराजा"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Maharana of Udaipur became Rajpramukh of this union, and the ruler of Kota became Up-Rajpramukh.",
+        "hi": "इस संघ में उदयपुर के महाराणा राजप्रमुख बने और कोटा के शासक उप-राजप्रमुख बने।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajasthan Legislative Assembly, Rajasthan Legislature (assembly.rajasthan.gov.in/Containers/Overview/RajLegislature.aspx, read 18 Dec 2026): 'The Maharana of Udaipur was appointed as Rajpramukh'"
+    },
+    {
+      "id": "rjgk1-11",
+      "q": {
+        "en": "Who formally inaugurated Greater Rajasthan on 30 March 1949?",
+        "hi": "30 मार्च 1949 को वृहत् राजस्थान का औपचारिक उद्घाटन किसने किया?"
+      },
+      "options": {
+        "en": [
+          "Sardar Vallabhbhai Patel",
+          "Pt. Jawaharlal Nehru",
+          "Lord Mountbatten",
+          "Dr. B. R. Ambedkar"
+        ],
+        "hi": [
+          "सरदार वल्लभभाई पटेल",
+          "पं. जवाहरलाल नेहरू",
+          "लॉर्ड माउंटबेटन",
+          "डॉ. बी. आर. आंबेडकर"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Sardar Vallabhbhai Patel formally inaugurated Greater Rajasthan on 30 March 1949.",
+        "hi": "सरदार वल्लभभाई पटेल ने 30 मार्च 1949 को वृहत् राजस्थान का औपचारिक उद्घाटन किया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajasthan Legislative Assembly, Rajasthan Legislature (assembly.rajasthan.gov.in/Containers/Overview/RajLegislature.aspx, read 18 Dec 2026): 'formally inaugurated on 30 March, 1949 by Sardar Vallabh Bhai Patel'"
+    },
+    {
+      "id": "rjgk1-12",
+      "q": {
+        "en": "Which princely state merged into Rajasthan on 26 January 1950?",
+        "hi": "26 जनवरी 1950 को कौन-सी रियासत राजस्थान में मिली?"
+      },
+      "options": {
+        "en": [
+          "Alwar",
+          "Bikaner",
+          "Sirohi",
+          "Karauli"
+        ],
+        "hi": [
+          "अलवर",
+          "बीकानेर",
+          "सिरोही",
+          "करौली"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "In the sixth stage of integration, the princely state of Sirohi merged on 26 January 1950. Alwar and Karauli came through the Matsya Union in 1949.",
+        "hi": "एकीकरण के छठे चरण में 26 जनवरी 1950 को सिरोही रियासत का विलय हुआ। अलवर और करौली 1949 में मत्स्य संघ के साथ आए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajasthan Foundation, Post-Independence (foundation.rajasthan.gov.in/Post-Independence.aspx, read 18 Dec 2026): 'the princely state of Sirohi got merged on 26th January 1950'"
+    },
+    {
+      "id": "rjgk1-13",
+      "q": {
+        "en": "On which date was the re-organised Rajasthan completed?",
+        "hi": "पुनर्गठित राजस्थान किस तारीख़ को पूरा हुआ?"
+      },
+      "options": {
+        "en": [
+          "15 August 1947",
+          "30 March 1949",
+          "26 January 1950",
+          "1 November 1956"
+        ],
+        "hi": [
+          "15 अगस्त 1947",
+          "30 मार्च 1949",
+          "26 जनवरी 1950",
+          "1 नवंबर 1956"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Under the States Reorganisation Act, 1956, the re-organised Rajasthan was completed on 1 November 1956.",
+        "hi": "राज्य पुनर्गठन अधिनियम, 1956 के तहत पुनर्गठित राजस्थान 1 नवंबर 1956 को पूरा हुआ।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajasthan Foundation, Post-Independence (foundation.rajasthan.gov.in/Post-Independence.aspx, read 18 Dec 2026): 'The Re-organised Rajasthan was completed on 1st November 1956.'"
+    },
+    {
+      "id": "rjgk1-14",
+      "q": {
+        "en": "In which year did the Rajasthan Vidhan Sabha come into existence?",
+        "hi": "राजस्थान विधानसभा किस वर्ष अस्तित्व में आई?"
+      },
+      "options": {
+        "en": [
+          "1949",
+          "1950",
+          "1952",
+          "1956"
+        ],
+        "hi": [
+          "1949",
+          "1950",
+          "1952",
+          "1956"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The Rajasthan Vidhan Sabha came into existence in March 1952.",
+        "hi": "राजस्थान विधानसभा मार्च 1952 में अस्तित्व में आई।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajasthan Legislative Assembly, Rajasthan Legislature (assembly.rajasthan.gov.in/Containers/Overview/RajLegislature.aspx, read 18 Dec 2026): 'the Rajasthan Vidhan Sabha came in to existence in March 1952'"
+    },
+    {
+      "id": "rjgk1-15",
+      "q": {
+        "en": "Keoladeo National Park was formerly known as which bird sanctuary?",
+        "hi": "केवलादेव राष्ट्रीय उद्यान पहले किस पक्षी अभयारण्य के नाम से जाना जाता था?"
+      },
+      "options": {
+        "en": [
+          "Bharatpur Bird Sanctuary",
+          "Sambhar Bird Sanctuary",
+          "Tal Chhapar Bird Sanctuary",
+          "Kota Bird Sanctuary"
+        ],
+        "hi": [
+          "भरतपुर पक्षी अभयारण्य",
+          "सांभर पक्षी अभयारण्य",
+          "ताल छापर पक्षी अभयारण्य",
+          "कोटा पक्षी अभयारण्य"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Keoladeo, at Bharatpur, was formerly known as the Bharatpur Bird Sanctuary.",
+        "hi": "भरतपुर में स्थित केवलादेव को पहले भरतपुर पक्षी अभयारण्य कहा जाता था।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajasthan Tourism, Keoladeo Ghana National Park (tourism.rajasthan.gov.in/keoladeo-ghana-national-park.html, read 18 Dec 2026): 'Formerly known as the Bharatpur Bird Sanctuary'"
+    },
+    {
+      "id": "rjgk1-16",
+      "q": {
+        "en": "In which year was Keoladeo declared a national park?",
+        "hi": "केवलादेव को किस वर्ष राष्ट्रीय उद्यान घोषित किया गया?"
+      },
+      "options": {
+        "en": [
+          "1972",
+          "1982",
+          "1985",
+          "1992"
+        ],
+        "hi": [
+          "1972",
+          "1982",
+          "1985",
+          "1992"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Keoladeo was declared a national park in 1982 and listed by UNESCO three years later, in 1985.",
+        "hi": "केवलादेव 1982 में राष्ट्रीय उद्यान घोषित हुआ और तीन साल बाद, 1985 में, UNESCO की सूची में आया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajasthan Tourism, Keoladeo Ghana National Park (tourism.rajasthan.gov.in/keoladeo-ghana-national-park.html, read 18 Dec 2026): 'In 1982, Keoladeo was declared a national park'"
+    },
+    {
+      "id": "rjgk1-17",
+      "q": {
+        "en": "In which year was Keoladeo National Park listed as a World Heritage Site by UNESCO?",
+        "hi": "केवलादेव राष्ट्रीय उद्यान को UNESCO ने किस वर्ष विश्व धरोहर स्थल की सूची में रखा?"
+      },
+      "options": {
+        "en": [
+          "1982",
+          "1985",
+          "1990",
+          "2013"
+        ],
+        "hi": [
+          "1982",
+          "1985",
+          "1990",
+          "2013"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "UNESCO listed Keoladeo as a World Heritage Site in 1985.",
+        "hi": "UNESCO ने केवलादेव को 1985 में विश्व धरोहर स्थल की सूची में रखा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajasthan Tourism, Keoladeo Ghana National Park (tourism.rajasthan.gov.in/keoladeo-ghana-national-park.html, read 18 Dec 2026): 'listed as a World Heritage Site by UNESCO in 1985'"
+    },
+    {
+      "id": "rjgk1-18",
+      "q": {
+        "en": "Keoladeo National Park was known for which rare bird?",
+        "hi": "केवलादेव राष्ट्रीय उद्यान किस दुर्लभ पक्षी के लिए जाना जाता था?"
+      },
+      "options": {
+        "en": [
+          "Siberian crane",
+          "Great Indian Bustard",
+          "Himalayan monal",
+          "Indian peafowl"
+        ],
+        "hi": [
+          "साइबेरियन सारस",
+          "गोडावण",
+          "हिमालयी मोनाल",
+          "मोर"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Rajasthan Tourism says Keoladeo was known for the rare Siberian crane.",
+        "hi": "राजस्थान पर्यटन विभाग के अनुसार केवलादेव दुर्लभ साइबेरियन सारस के लिए जाना जाता था।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajasthan Tourism, Keoladeo Ghana National Park (tourism.rajasthan.gov.in/keoladeo-ghana-national-park.html, read 18 Dec 2026): 'the rare and elusive to spot Siberian crane'"
+    },
+    {
+      "id": "rjgk1-19",
+      "q": {
+        "en": "Which peak at Mount Abu, 1,722 m high, is at the south-west end of the Aravalli range in Rajasthan?",
+        "hi": "माउंट आबू की कौन-सी चोटी, 1,722 मीटर ऊँची, राजस्थान में अरावली पर्वतमाला के दक्षिण-पश्चिमी छोर पर है?"
+      },
+      "options": {
+        "en": [
+          "Taragarh",
+          "Guru Shikhar",
+          "Khetri",
+          "Raghunathgarh"
+        ],
+        "hi": [
+          "तारागढ़",
+          "गुरु शिखर",
+          "खेतड़ी",
+          "रघुनाथगढ़"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Aravalli range runs across Rajasthan from Guru Shikhar (Mount Abu), 1,722 m high, in the south-west to Khetri in the north-east.",
+        "hi": "अरावली पर्वतमाला राजस्थान में दक्षिण-पश्चिम में गुरु शिखर (माउंट आबू, 1,722 मीटर) से उत्तर-पूर्व में खेतड़ी तक फैली है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajasthan State Biodiversity Board, Physiography of Rajasthan (environment.rajasthan.gov.in/content/environment/en/rsbb/about-rajasthan/physiography-of-rajasthan.html, read 18 Dec 2026): 'from the southwest peak Guru Shikhar (Mount Abu), which is 1,722 m'"
+    },
+    {
+      "id": "rjgk1-20",
+      "q": {
+        "en": "About what share of Rajasthan lies to the north-west of the Aravalli range?",
+        "hi": "राजस्थान का लगभग कितना भाग अरावली पर्वतमाला के उत्तर-पश्चिम में है?"
+      },
+      "options": {
+        "en": [
+          "20%",
+          "40%",
+          "60%",
+          "80%"
+        ],
+        "hi": [
+          "20%",
+          "40%",
+          "60%",
+          "80%"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The Aravalli divides the state into about 60% in the north-west, which is mostly desert, and 40% in the south-east.",
+        "hi": "अरावली राज्य को लगभग 60% उत्तर-पश्चिमी भाग (ज़्यादातर मरुस्थल) और 40% दक्षिण-पूर्वी भाग में बाँटती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajasthan State Biodiversity Board, Physiography of Rajasthan (environment.rajasthan.gov.in/content/environment/en/rsbb/about-rajasthan/physiography-of-rajasthan.html, read 18 Dec 2026): 'divides the state into 60% in the northwest of the range'"
+    }
+  ]
+}

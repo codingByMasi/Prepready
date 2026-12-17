@@ -1,0 +1,590 @@
+{
+  "slug": "indian-geography-set-3",
+  "subject": "awareness",
+  "topic": "geography",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "General awareness: Indian geography set 3",
+    "hi": "सामान्य जागरूकता: भारत का भूगोल सेट 3"
+  },
+  "topicName": {
+    "en": "Indian geography",
+    "hi": "भारत का भूगोल"
+  },
+  "intro": {
+    "en": [
+      "These questions cover India's soils, crops and minerals. Each answer was checked against the NCERT Class 10 book Contemporary India II."
+    ],
+    "hi": [
+      "ये प्रश्न भारत की मृदा, फ़सलों और खनिजों पर हैं। हर उत्तर NCERT कक्षा 10 की पुस्तक समकालीन भारत II से जाँचा गया है।"
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "questions": [
+    {
+      "id": "geo3-01",
+      "q": {
+        "en": "Black soil is also known as:",
+        "hi": "काली मृदा को और किस नाम से जाना जाता है?"
+      },
+      "options": {
+        "en": [
+          "Regur",
+          "Khadar",
+          "Bangar",
+          "Laterite"
+        ],
+        "hi": [
+          "रेगुर",
+          "खादर",
+          "बांगर",
+          "लेटराइट"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Black soils are also called regur soils. They are ideal for cotton, so they are also called black cotton soil.",
+        "hi": "काली मृदा को रेगुर मृदा भी कहते हैं। यह कपास के लिए आदर्श है, इसलिए इसे काली कपास मृदा भी कहते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Contemporary India II, ch. 1 Resources and Development (ncert.nic.in/textbook/pdf/jess101.pdf, read 18 Dec 2026): 'These soils are black in colour and are also known as regur soils.'"
+    },
+    {
+      "id": "geo3-02",
+      "q": {
+        "en": "Which soil forms as a result of intense leaching due to heavy rain?",
+        "hi": "भारी वर्षा के कारण तीव्र निक्षालन (लीचिंग) से कौन सी मृदा बनती है?"
+      },
+      "options": {
+        "en": [
+          "Arid soil",
+          "Alluvial soil",
+          "Laterite soil",
+          "Black soil"
+        ],
+        "hi": [
+          "शुष्क मृदा",
+          "जलोढ़ मृदा",
+          "लेटराइट मृदा",
+          "काली मृदा"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Laterite soil results from intense leaching in areas of heavy rain. It is very useful for growing tea and coffee.",
+        "hi": "लेटराइट मृदा भारी वर्षा वाले क्षेत्रों में तीव्र निक्षालन से बनती है। यह चाय और कॉफ़ी उगाने के लिए बहुत उपयोगी है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Contemporary India II, ch. 1 Resources and Development (ncert.nic.in/textbook/pdf/jess101.pdf, read 18 Dec 2026): 'This soil is the result of intense leaching due to heavy rain.'"
+    },
+    {
+      "id": "geo3-03",
+      "q": {
+        "en": "Red soil gets its reddish colour from the spread of which substance?",
+        "hi": "लाल मृदा का लाल रंग किस पदार्थ के फैलने के कारण होता है?"
+      },
+      "options": {
+        "en": [
+          "Humus",
+          "Calcium",
+          "Iron",
+          "Salt"
+        ],
+        "hi": [
+          "ह्यूमस",
+          "कैल्शियम",
+          "लोहा",
+          "नमक"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Red soil develops a reddish colour because iron diffuses through crystalline and metamorphic rocks.",
+        "hi": "रवेदार और कायांतरित चट्टानों में लोहे के फैलने से लाल मृदा का रंग लाल होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Contemporary India II, ch. 1 Resources and Development (ncert.nic.in/textbook/pdf/jess101.pdf, read 18 Dec 2026): 'These soils develop a reddish colour due to diffusion of iron'"
+    },
+    {
+      "id": "geo3-04",
+      "q": {
+        "en": "New alluvial soil is called:",
+        "hi": "नई जलोढ़ मृदा को क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Khadar",
+          "Bangar",
+          "Regur",
+          "Bhabar"
+        ],
+        "hi": [
+          "खादर",
+          "बांगर",
+          "रेगुर",
+          "भाबर"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "By age, alluvial soil is old alluvium (Bangar) or new alluvium (Khadar).",
+        "hi": "आयु के आधार पर जलोढ़ मृदा पुरानी (बांगर) या नई (खादर) होती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Contemporary India II, ch. 1 Resources and Development (ncert.nic.in/textbook/pdf/jess101.pdf, read 18 Dec 2026): 'old alluvial (Bangar) and new alluvial (Khadar).'"
+    },
+    {
+      "id": "geo3-05",
+      "q": {
+        "en": "What share of India's geographical area is the desired forest area?",
+        "hi": "भारत के भौगोलिक क्षेत्र का कितना भाग वनों के अंतर्गत होना वांछित है?"
+      },
+      "options": {
+        "en": [
+          "20 per cent",
+          "25 per cent",
+          "50 per cent",
+          "33 per cent"
+        ],
+        "hi": [
+          "20 प्रतिशत",
+          "25 प्रतिशत",
+          "50 प्रतिशत",
+          "33 प्रतिशत"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The desired forest area is 33 per cent of the geographical area, and India's forest area is far lower than this.",
+        "hi": "वांछित वन क्षेत्र भौगोलिक क्षेत्र का 33 प्रतिशत है, और भारत का वन क्षेत्र इससे काफ़ी कम है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Contemporary India II, ch. 1 Resources and Development (ncert.nic.in/textbook/pdf/jess101.pdf, read 18 Dec 2026): 'far lower than the desired 33 per cent of geographical area'"
+    },
+    {
+      "id": "geo3-06",
+      "q": {
+        "en": "In the Chambal basin, land cut up by deep gullies and unfit for farming is called:",
+        "hi": "चंबल बेसिन में गहरी नालियों (अवनालिकाओं) से कटी और खेती के अयोग्य भूमि को क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Kayals",
+          "Ravines",
+          "Doabs",
+          "Terai"
+        ],
+        "hi": [
+          "कयाल",
+          "खड्ड (बीहड़)",
+          "दोआब",
+          "तराई"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Running water cuts deep gullies and the land becomes badland. In the Chambal basin such land is called ravines.",
+        "hi": "बहता पानी गहरी नालियाँ काट देता है और भूमि उत्खात भूमि बन जाती है। चंबल बेसिन में ऐसी भूमि को खड्ड (बीहड़) कहते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Contemporary India II, ch. 1 Resources and Development (ncert.nic.in/textbook/pdf/jess101.pdf, read 18 Dec 2026): 'In the Chambal basin such lands are called ravines.'"
+    },
+    {
+      "id": "geo3-07",
+      "q": {
+        "en": "Rows of trees planted to break the force of wind and reduce soil erosion are called:",
+        "hi": "हवा की गति रोकने और मृदा अपरदन कम करने के लिए लगाई गई पेड़ों की कतारें क्या कहलाती हैं?"
+      },
+      "options": {
+        "en": [
+          "Terraces",
+          "Shelter belts",
+          "Contour bunds",
+          "Strip crops"
+        ],
+        "hi": [
+          "सीढ़ीदार खेत",
+          "रक्षक मेखला (शेल्टर बेल्ट)",
+          "समोच्च मेड़",
+          "पट्टी फ़सल"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Rows of trees that check wind and protect the soil are shelter belts.",
+        "hi": "हवा को रोककर मृदा बचाने वाली पेड़ों की कतारें रक्षक मेखला (शेल्टर बेल्ट) कहलाती हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Contemporary India II, ch. 1 Resources and Development (ncert.nic.in/textbook/pdf/jess101.pdf, read 18 Dec 2026): 'Rows of such trees are called shelter belts.'"
+    },
+    {
+      "id": "geo3-08",
+      "q": {
+        "en": "Where was the first International Earth Summit held in June 1992?",
+        "hi": "जून 1992 में पहला अंतरराष्ट्रीय पृथ्वी सम्मेलन कहाँ हुआ था?"
+      },
+      "options": {
+        "en": [
+          "New York",
+          "Stockholm",
+          "Geneva",
+          "Rio de Janeiro"
+        ],
+        "hi": [
+          "न्यूयॉर्क",
+          "स्टॉकहोम",
+          "जिनेवा",
+          "रियो डी जेनेरो"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "More than 100 heads of state met in Rio de Janeiro, Brazil, in June 1992 for the first International Earth Summit.",
+        "hi": "जून 1992 में ब्राज़ील के रियो डी जेनेरो में 100 से अधिक राष्ट्राध्यक्ष पहले अंतरराष्ट्रीय पृथ्वी सम्मेलन के लिए मिले।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Contemporary India II, ch. 1 Resources and Development (ncert.nic.in/textbook/pdf/jess101.pdf, read 18 Dec 2026): 'met in Rio de Janeiro in Brazil, for the first International Earth Summit.'"
+    },
+    {
+      "id": "geo3-09",
+      "q": {
+        "en": "Which of these is a rabi crop?",
+        "hi": "इनमें से कौन सी रबी की फ़सल है?"
+      },
+      "options": {
+        "en": [
+          "Gram",
+          "Maize",
+          "Paddy",
+          "Bajra"
+        ],
+        "hi": [
+          "चना",
+          "मक्का",
+          "धान",
+          "बाजरा"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Wheat, barley, peas, gram and mustard are rabi crops. Paddy, maize, jowar and bajra are kharif crops.",
+        "hi": "गेहूँ, जौ, मटर, चना और सरसों रबी की फ़सलें हैं। धान, मक्का, ज्वार और बाजरा खरीफ़ की फ़सलें हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Contemporary India II, ch. 4 Agriculture (ncert.nic.in/textbook/pdf/jess104.pdf, read 18 Dec 2026): 'Some of the important rabi crops are wheat, barley, peas, gram and mustard.'"
+    },
+    {
+      "id": "geo3-10",
+      "q": {
+        "en": "When are rabi crops sown?",
+        "hi": "रबी की फ़सलें कब बोई जाती हैं?"
+      },
+      "options": {
+        "en": [
+          "June to July",
+          "March to May",
+          "October to December",
+          "August to September"
+        ],
+        "hi": [
+          "जून से जुलाई",
+          "मार्च से मई",
+          "अक्टूबर से दिसंबर",
+          "अगस्त से सितंबर"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Rabi crops are sown in winter from October to December and harvested in summer from April to June.",
+        "hi": "रबी फ़सलें सर्दियों में अक्टूबर से दिसंबर तक बोई जाती हैं और गर्मियों में अप्रैल से जून तक काटी जाती हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Contemporary India II, ch. 4 Agriculture (ncert.nic.in/textbook/pdf/jess104.pdf, read 18 Dec 2026): 'Rabi crops are sown in winter from October to December'"
+    },
+    {
+      "id": "geo3-11",
+      "q": {
+        "en": "What is the short summer cropping season between the rabi and kharif seasons called?",
+        "hi": "रबी और खरीफ़ के बीच गर्मियों के छोटे फ़सल मौसम को क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Kayal",
+          "Jhum",
+          "Zaid",
+          "Loo"
+        ],
+        "hi": [
+          "कयाल",
+          "झूम",
+          "ज़ायद",
+          "लू"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The short summer season between the rabi and kharif seasons is the Zaid season.",
+        "hi": "रबी और खरीफ़ के बीच गर्मियों का छोटा मौसम ज़ायद कहलाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Contemporary India II, ch. 4 Agriculture (ncert.nic.in/textbook/pdf/jess104.pdf, read 18 Dec 2026): 'there is a short season during the summer months known as the Zaid season.'"
+    },
+    {
+      "id": "geo3-12",
+      "q": {
+        "en": "In north-eastern states like Assam, Meghalaya, Mizoram and Nagaland, slash and burn farming is called:",
+        "hi": "असम, मेघालय, मिज़ोरम और नागालैंड जैसे पूर्वोत्तर राज्यों में कर्तन-दहन (स्लैश एंड बर्न) खेती को क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Jhumming",
+          "Pamlou",
+          "Dipa",
+          "Zaid"
+        ],
+        "hi": [
+          "झूम खेती",
+          "पामलू",
+          "दीपा",
+          "ज़ायद"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "It is jhumming in these north-eastern states. In Manipur it is called Pamlou and in Bastar (Chhattisgarh) Dipa.",
+        "hi": "इन पूर्वोत्तर राज्यों में इसे झूम कहते हैं। मणिपुर में इसे पामलू और बस्तर (छत्तीसगढ़) में दीपा कहते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Contemporary India II, ch. 4 Agriculture (ncert.nic.in/textbook/pdf/jess104.pdf, read 18 Dec 2026): 'It is jhumming in north-eastern states like Assam, Meghalaya, Mizoram and Nagaland'"
+    },
+    {
+      "id": "geo3-13",
+      "q": {
+        "en": "Which fibre crop is known as the 'golden fibre'?",
+        "hi": "किस रेशे वाली फ़सल को 'सुनहरा रेशा' कहा जाता है?"
+      },
+      "options": {
+        "en": [
+          "Cotton",
+          "Hemp",
+          "Silk",
+          "Jute"
+        ],
+        "hi": [
+          "कपास",
+          "सन (हेम्प)",
+          "रेशम",
+          "जूट"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Jute is known as the golden fibre.",
+        "hi": "जूट को सुनहरा रेशा कहा जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Contemporary India II, ch. 4 Agriculture (ncert.nic.in/textbook/pdf/jess104.pdf, read 18 Dec 2026): 'It is known as the golden fibre.'"
+    },
+    {
+      "id": "geo3-14",
+      "q": {
+        "en": "What is sericulture?",
+        "hi": "रेशम उत्पादन (सेरीकल्चर) क्या है?"
+      },
+      "options": {
+        "en": [
+          "Growing fruits",
+          "Rearing silkworms for silk",
+          "Rearing bees for honey",
+          "Growing flowers"
+        ],
+        "hi": [
+          "फल उगाना",
+          "रेशम के लिए रेशम कीट पालना",
+          "शहद के लिए मधुमक्खी पालना",
+          "फूल उगाना"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Rearing silkworms to produce silk fibre is sericulture.",
+        "hi": "रेशम के रेशे के लिए रेशम के कीड़े पालना रेशम उत्पादन (सेरीकल्चर) है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Contemporary India II, ch. 4 Agriculture (ncert.nic.in/textbook/pdf/jess104.pdf, read 18 Dec 2026): 'Rearing of silk worms for the production of silk fibre is known as sericulture.'"
+    },
+    {
+      "id": "geo3-15",
+      "q": {
+        "en": "Who started the Bhoodan-Gramdan movement, also called the 'Blood-less Revolution'?",
+        "hi": "भूदान-ग्रामदान आंदोलन, जिसे 'रक्तहीन क्रांति' भी कहते हैं, किसने शुरू किया?"
+      },
+      "options": {
+        "en": [
+          "Jayaprakash Narayan",
+          "Vinoba Bhave",
+          "Baba Amte",
+          "Sunderlal Bahuguna"
+        ],
+        "hi": [
+          "जयप्रकाश नारायण",
+          "विनोबा भावे",
+          "बाबा आमटे",
+          "सुंदरलाल बहुगुणा"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Bhoodan-Gramdan movement was started by Vinoba Bhave.",
+        "hi": "भूदान-ग्रामदान आंदोलन विनोबा भावे ने शुरू किया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Contemporary India II, ch. 4 Agriculture (ncert.nic.in/textbook/pdf/jess104.pdf, read 18 Dec 2026): 'This Bhoodan-Gramdan movement initiated by Vinoba Bhave'"
+    },
+    {
+      "id": "geo3-16",
+      "q": {
+        "en": "In which state are the Kudremukh iron ore mines, a 100 per cent export unit?",
+        "hi": "कुद्रेमुख लौह अयस्क खदानें, जो 100 प्रतिशत निर्यात इकाई हैं, किस राज्य में हैं?"
+      },
+      "options": {
+        "en": [
+          "Kerala",
+          "Goa",
+          "Odisha",
+          "Karnataka"
+        ],
+        "hi": [
+          "केरल",
+          "गोवा",
+          "ओडिशा",
+          "कर्नाटक"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The Kudremukh mines are in the Western Ghats of Karnataka.",
+        "hi": "कुद्रेमुख की खदानें कर्नाटक के पश्चिमी घाट में हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Contemporary India II, ch. 5 Minerals and Energy Resources (ncert.nic.in/textbook/pdf/jess105.pdf, read 18 Dec 2026): 'The Kudremukh mines located in the Western Ghats of Karnataka'"
+    },
+    {
+      "id": "geo3-17",
+      "q": {
+        "en": "The Bailadila range of hills, famous for very high grade hematite iron ore, is in which state?",
+        "hi": "बहुत उच्च कोटि के हेमेटाइट लौह अयस्क के लिए प्रसिद्ध बैलाडीला पहाड़ियाँ किस राज्य में हैं?"
+      },
+      "options": {
+        "en": [
+          "Chhattisgarh",
+          "Jharkhand",
+          "Odisha",
+          "Madhya Pradesh"
+        ],
+        "hi": [
+          "छत्तीसगढ़",
+          "झारखंड",
+          "ओडिशा",
+          "मध्य प्रदेश"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The Bailadila hills are in the Bastar district of Chhattisgarh.",
+        "hi": "बैलाडीला पहाड़ियाँ छत्तीसगढ़ के बस्तर ज़िले में हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Contemporary India II, ch. 5 Minerals and Energy Resources (ncert.nic.in/textbook/pdf/jess105.pdf, read 18 Dec 2026): 'the famous Bailadila range of hills in the Bastar district of Chhattisgarh.'"
+    },
+    {
+      "id": "geo3-18",
+      "q": {
+        "en": "The principal lignite reserves of India, used for making electricity, are at Neyveli in which state?",
+        "hi": "भारत के प्रमुख लिग्नाइट भंडार, जिनसे बिजली बनती है, नेवेली में हैं। नेवेली किस राज्य में है?"
+      },
+      "options": {
+        "en": [
+          "Andhra Pradesh",
+          "Kerala",
+          "Tamil Nadu",
+          "Karnataka"
+        ],
+        "hi": [
+          "आंध्र प्रदेश",
+          "केरल",
+          "तमिलनाडु",
+          "कर्नाटक"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The main lignite reserves are at Neyveli in Tamil Nadu.",
+        "hi": "मुख्य लिग्नाइट भंडार तमिलनाडु के नेवेली में हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Contemporary India II, ch. 5 Minerals and Energy Resources (ncert.nic.in/textbook/pdf/jess105.pdf, read 18 Dec 2026): 'The principal lignite reserves are in Neyveli in Tamil Nadu'"
+    },
+    {
+      "id": "geo3-19",
+      "q": {
+        "en": "Which is the highest quality hard coal?",
+        "hi": "सबसे उच्च गुणवत्ता का कठोर कोयला कौन सा है?"
+      },
+      "options": {
+        "en": [
+          "Peat",
+          "Lignite",
+          "Anthracite",
+          "Bituminous"
+        ],
+        "hi": [
+          "पीट",
+          "लिग्नाइट",
+          "एंथ्रेसाइट",
+          "बिटुमिनस"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Anthracite is the highest quality hard coal. Lignite reserves are found mainly at Neyveli in Tamil Nadu.",
+        "hi": "एंथ्रेसाइट सबसे उच्च गुणवत्ता का कठोर कोयला है। लिग्नाइट के भंडार मुख्य रूप से तमिलनाडु के नेवेली में हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Contemporary India II, ch. 5 Minerals and Energy Resources (ncert.nic.in/textbook/pdf/jess105.pdf, read 18 Dec 2026): 'Anthracite is the highest quality hard coal.'"
+    },
+    {
+      "id": "geo3-20",
+      "q": {
+        "en": "The Puga Valley, where an experimental geothermal energy project is located, is in:",
+        "hi": "पुगा घाटी, जहाँ एक प्रायोगिक भूतापीय ऊर्जा परियोजना है, कहाँ है?"
+      },
+      "options": {
+        "en": [
+          "Ladakh",
+          "Sikkim",
+          "Uttarakhand",
+          "Arunachal Pradesh"
+        ],
+        "hi": [
+          "लद्दाख",
+          "सिक्किम",
+          "उत्तराखंड",
+          "अरुणाचल प्रदेश"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "India's two experimental geothermal projects are in the Parvati valley near Manikaran (Himachal Pradesh) and the Puga Valley (Ladakh).",
+        "hi": "भारत की दो प्रायोगिक भूतापीय परियोजनाएँ मणिकरण के पास पार्वती घाटी (हिमाचल प्रदेश) और पुगा घाटी (लद्दाख) में हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Contemporary India II, ch. 5 Minerals and Energy Resources (ncert.nic.in/textbook/pdf/jess105.pdf, read 18 Dec 2026): 'the other is located in the Puga Valley, Ladakh.'"
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 // Loads every exam pack and practice set (build time only; the browser bundle never imports this).
 import { countries, countryById } from './countries.js';
+import { poolOf } from './examGroups.js';
 
 const examModules = import.meta.glob('./exams/*/*.js', { eager: true, import: 'default' });
 const setModules = import.meta.glob('./sets/*/*.json', { eager: true, import: 'default' });
@@ -20,6 +21,6 @@ export const examsIn = (country) => exams.filter((e) => e.country === country);
 export const examById = (country, id) => exams.find((e) => e.country === country && e.id === id);
 export const setsIn = (country) => sets.filter((s) => s.country === country);
 export const setBySlug = (country, slug) => sets.find((s) => s.country === country && s.slug === slug);
-export const setsForExam = (exam) => sets.filter((s) => s.country === exam.country && s.exams.includes(exam.id));
+export const setsForExam = (exam) => sets.filter((s) => s.country === exam.country && poolOf(exam).some((id) => s.exams.includes(id)));
 
 export { countries, countryById };
