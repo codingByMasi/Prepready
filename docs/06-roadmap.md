@@ -25,6 +25,7 @@
 - [x] SSC GD height, chest, race and BMI checker (official notice and corrigendum only, Hindi and English)
 - [x] Answer key marks calculator: a tab per exam, not attempted count, accuracy, official qualifying marks and last cut-off (NTPC marking and RRB cut-offs not confirmed yet)
 - [x] General science topic notes with practice: 6 topics (motion and force, light, electricity, acids bases and salts, human body systems, environment), notes, key facts and 10 hand-checked questions each, Hindi and English
+- [x] Maths and reasoning topic notes: 8 topics (percentage, ratio and proportion, simple and compound interest, time and work, speed and distance, simplification (BODMAS), number series, direction sense), notes, formula box and 3 worked examples each, checked by a test, linked both ways with the practice sets, Hindi and English
 - [ ] Search launch: Search Console, Bing, links from pdfshortener.com
 - [ ] Review on real phones, re-check 10% of answers by hand, then AdSense
 

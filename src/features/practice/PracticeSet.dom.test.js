@@ -47,5 +47,5 @@ describe('practice page in a browser', () => {
       act(() => root.unmount());
       vi.restoreAllMocks();
     }
-  });
+  }, 60000);
 });

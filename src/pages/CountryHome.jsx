@@ -52,6 +52,7 @@ export function CountryHome({ route, data, t }) {
           <h3>{t(`subject_${g.subject}`)}</h3>
           <SetList sets={g.sets} country={country} lang={lang} t={t} />
           {g.subject === 'science' && data.science && <p><a href={`/${country}/${lang}/science/`}>{t('sciNotesLink')}</a></p>}
+          {g.subject === 'maths' && data.notes && <p><a href={`/${country}/${lang}/notes/`}>{t('notesLink')}</a></p>}
         </section>
       ))}
       <p><a href={`/${country}/${lang}/practice/`}>{t('allSets')}</a></p>

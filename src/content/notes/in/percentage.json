@@ -1,0 +1,95 @@
+{
+  "slug": "percentage",
+  "order": 1,
+  "area": "maths",
+  "syllabusItem": "Percentages",
+  "exams": ["rrb-group-d", "rrb-ntpc", "ssc-gd"],
+  "related": ["percentage-set-1", "percentage-set-2"],
+  "name": { "en": "Percentage", "hi": "प्रतिशत" },
+  "summary": {
+    "en": "Per cent as a fraction, finding a part, percentage change and two changes in a row, with 3 solved examples.",
+    "hi": "प्रतिशत को भिन्न के रूप में, भाग निकालना, प्रतिशत बदलाव और लगातार दो बदलाव, 3 हल किए गए उदाहरणों के साथ।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    { "name": "RRB CEN No. 09/2025 (Level 1), para 14.1: syllabus for the computer based test", "url": "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf" }
+  ],
+  "notes": {
+    "en": [
+      "Per cent means “for every hundred”. When we say that 30% of the students in a class are girls, we mean that out of every 100 students, 30 are girls. So a percentage is just a fraction with 100 at the bottom: 30% = 30/100 = 0.3. This is why every percentage question can be turned into a fraction or a decimal, and back again.",
+      "To find a percentage of a number, multiply the number by the percentage and divide by 100. For example, 20% of 350 = 350 × 20 ÷ 100 = 70. To find what percentage one number is of another, divide the part by the whole and multiply by 100. If you scored 42 marks out of 60, your percentage is 42 ÷ 60 × 100 = 70%. Always ask yourself what the whole is, because the whole is the number that stands for 100%.",
+      "Some fractions come up so often that it pays to learn them by heart: 50% = 1/2, 25% = 1/4, 20% = 1/5, 10% = 1/10, 12.5% = 1/8, 33⅓% = 1/3 and 66⅔% = 2/3. With these, 25% of 480 is simply 480 ÷ 4 = 120, with no long multiplication. In an exam with the clock running, this saves many seconds on every question.",
+      "When a value goes up or down, the change is always compared with the original value, not with the new one. If a price rises from ₹200 to ₹250, the rise is ₹50 and the percentage rise is 50 ÷ 200 × 100 = 25%. If the price then falls back from ₹250 to ₹200, the fall is still ₹50, but now it is 50 ÷ 250 × 100 = 20%. The same change gives a different percentage because the base is different. Many wrong options in exams are built on this mistake.",
+      "A quick way to apply a change is to use a multiplier. An increase of r% means multiplying by (100 + r) ÷ 100, so a 15% rise means × 1.15. A decrease of r% means multiplying by (100 − r) ÷ 100, so a 15% fall means × 0.85. This also explains why a 10% rise followed by a 10% fall does not bring you back to the start: 100 × 1.1 × 0.9 = 99, a net fall of 1%.",
+      "When two changes come one after the other, multiply their multipliers, or use the short formula: net change = a + b + (a × b ÷ 100), where a fall is written as a minus number. For a rise of 20% and then a fall of 10%, the net change is 20 − 10 + (20 × −10 ÷ 100) = 10 − 2 = 8%, a net rise of 8%.",
+      "Percentages are also the base of other syllabus topics. Profit and loss percentages are worked out on the cost price, a discount is worked out on the marked price, and simple interest is a fixed percentage of the principal every year. If you are comfortable with the ideas on this page, those topics become much easier.",
+      "How to practise: read the question, find the whole (the 100%), write down the change or the part, and only then divide. Then check whether the answer makes sense: a 25% rise on ₹400 cannot give less than ₹400. With a little practice, most percentage questions take less than a minute."
+    ],
+    "hi": [
+      "प्रतिशत का मतलब है “हर सौ में”। जब हम कहते हैं कि किसी कक्षा के 30% विद्यार्थी लड़कियाँ हैं, तो इसका अर्थ है कि हर 100 विद्यार्थियों में 30 लड़कियाँ हैं। यानी प्रतिशत एक ऐसी भिन्न है जिसके नीचे 100 है: 30% = 30/100 = 0.3। इसीलिए प्रतिशत के हर प्रश्न को भिन्न या दशमलव में बदला जा सकता है, और फिर वापस भी।",
+      "किसी संख्या का प्रतिशत निकालने के लिए संख्या को प्रतिशत से गुणा करके 100 से भाग दें। जैसे 350 का 20% = 350 × 20 ÷ 100 = 70। एक संख्या दूसरी संख्या का कितना प्रतिशत है, यह जानने के लिए भाग को पूरे से भाग देकर 100 से गुणा करें। अगर आपने 60 में से 42 अंक पाए, तो आपका प्रतिशत 42 ÷ 60 × 100 = 70% है। हमेशा देखें कि पूरा क्या है, क्योंकि वही संख्या 100% के बराबर होती है।",
+      "कुछ भिन्न इतनी बार आती हैं कि उन्हें याद कर लेना फ़ायदेमंद है: 50% = 1/2, 25% = 1/4, 20% = 1/5, 10% = 1/10, 12.5% = 1/8, 33⅓% = 1/3 और 66⅔% = 2/3। इनसे 480 का 25% सीधे 480 ÷ 4 = 120 हो जाता है, लंबा गुणा करने की ज़रूरत नहीं। घड़ी चलती परीक्षा में इससे हर प्रश्न पर कई सेकंड बचते हैं।",
+      "जब कोई मान बढ़ता या घटता है, तो बदलाव की तुलना हमेशा पुराने (मूल) मान से की जाती है, नए मान से नहीं। अगर कीमत ₹200 से बढ़कर ₹250 हो जाए, तो बढ़त ₹50 है और प्रतिशत बढ़त 50 ÷ 200 × 100 = 25% है। अगर कीमत फिर ₹250 से घटकर ₹200 हो जाए, तो कमी फिर भी ₹50 है, पर अब यह 50 ÷ 250 × 100 = 20% है। आधार बदलने से वही बदलाव अलग प्रतिशत देता है। परीक्षा के कई गलत विकल्प इसी भूल पर बने होते हैं।",
+      "बदलाव जल्दी लगाने का आसान तरीका गुणक है। r% बढ़त का मतलब है (100 + r) ÷ 100 से गुणा, यानी 15% बढ़त का मतलब × 1.15। r% कमी का मतलब है (100 − r) ÷ 100 से गुणा, यानी 15% कमी का मतलब × 0.85। इसी से समझ आता है कि 10% बढ़त के बाद 10% कमी से आप शुरुआत पर वापस क्यों नहीं आते: 100 × 1.1 × 0.9 = 99, यानी कुल 1% की कमी।",
+      "जब दो बदलाव एक के बाद एक हों, तो उनके गुणकों को गुणा करें, या यह छोटा सूत्र लगाएँ: कुल बदलाव = a + b + (a × b ÷ 100), जहाँ कमी को ऋण (माइनस) संख्या लिखते हैं। 20% बढ़त और फिर 10% कमी पर कुल बदलाव 20 − 10 + (20 × −10 ÷ 100) = 10 − 2 = 8% है, यानी कुल 8% की बढ़त।",
+      "प्रतिशत सिलेबस के दूसरे विषयों का भी आधार है। लाभ और हानि का प्रतिशत क्रय मूल्य पर निकाला जाता है, छूट अंकित मूल्य पर निकाली जाती है, और साधारण ब्याज हर साल मूलधन का एक तय प्रतिशत होता है। अगर इस पेज की बातें आपको अच्छी तरह समझ आ गईं, तो वे विषय भी काफ़ी आसान हो जाते हैं।",
+      "अभ्यास का तरीका: प्रश्न पढ़ें, पूरा (100%) पहचानें, बदलाव या भाग लिखें, और उसके बाद ही भाग दें। फिर जाँचें कि उत्तर समझ में आता है या नहीं: ₹400 पर 25% बढ़त से ₹400 से कम नहीं मिल सकता। थोड़े अभ्यास से प्रतिशत के ज़्यादातर प्रश्न एक मिनट से कम में हल हो जाते हैं।"
+    ]
+  },
+  "formulas": {
+    "en": [
+      { "label": "x% of a number N", "formula": "N × x ÷ 100" },
+      { "label": "What % A is of B", "formula": "A ÷ B × 100" },
+      { "label": "Percentage change", "formula": "change ÷ original value × 100" },
+      { "label": "After a rise of r%", "formula": "new = old × (100 + r) ÷ 100" },
+      { "label": "After a fall of r%", "formula": "new = old × (100 − r) ÷ 100" },
+      { "label": "Two changes, a% then b%", "formula": "net % = a + b + (a × b ÷ 100)" }
+    ],
+    "hi": [
+      { "label": "संख्या N का x%", "formula": "N × x ÷ 100" },
+      { "label": "A, B का कितना % है", "formula": "A ÷ B × 100" },
+      { "label": "प्रतिशत बदलाव", "formula": "बदलाव ÷ मूल मान × 100" },
+      { "label": "r% बढ़त के बाद", "formula": "नया = पुराना × (100 + r) ÷ 100" },
+      { "label": "r% कमी के बाद", "formula": "नया = पुराना × (100 − r) ÷ 100" },
+      { "label": "दो बदलाव, पहले a% फिर b%", "formula": "कुल % = a + b + (a × b ÷ 100)" }
+    ]
+  },
+  "examples": [
+    {
+      "id": "pct-ex-1",
+      "question": { "en": "What is 15% of 640?", "hi": "640 का 15% कितना है?" },
+      "steps": {
+        "en": ["15% of 640 = 640 × 15 ÷ 100", "640 × 15 = 9600", "9600 ÷ 100 = 96", "Quick check: 10% of 640 is 64 and 5% is 32, and 64 + 32 = 96."],
+        "hi": ["640 का 15% = 640 × 15 ÷ 100", "640 × 15 = 9600", "9600 ÷ 100 = 96", "जल्दी जाँच: 640 का 10% = 64 और 5% = 32, और 64 + 32 = 96।"]
+      },
+      "answer": { "en": "96", "hi": "96" },
+      "check": { "kind": "percentOf", "base": 640, "rate": 15, "answer": 96 }
+    },
+    {
+      "id": "pct-ex-2",
+      "question": {
+        "en": "The price of a school bag goes up from ₹2,500 to ₹2,800. By what percentage did the price go up?",
+        "hi": "एक स्कूल बैग की कीमत ₹2,500 से बढ़कर ₹2,800 हो जाती है। कीमत कितने प्रतिशत बढ़ी?"
+      },
+      "steps": {
+        "en": ["Rise = ₹2,800 − ₹2,500 = ₹300", "Compare the rise with the old price: 300 ÷ 2500 × 100", "300 ÷ 2500 = 0.12, and 0.12 × 100 = 12"],
+        "hi": ["बढ़त = ₹2,800 − ₹2,500 = ₹300", "बढ़त की तुलना पुरानी कीमत से करें: 300 ÷ 2500 × 100", "300 ÷ 2500 = 0.12, और 0.12 × 100 = 12"]
+      },
+      "answer": { "en": "12%", "hi": "12%" },
+      "check": { "kind": "percentChange", "from": 2500, "to": 2800, "answer": 12 }
+    },
+    {
+      "id": "pct-ex-3",
+      "question": {
+        "en": "A village has 20,000 people. The number goes up by 10% in the first year and down by 5% in the second year. How many people live there after the two years?",
+        "hi": "एक गाँव में 20,000 लोग रहते हैं। पहले साल यह संख्या 10% बढ़ती है और दूसरे साल 5% घटती है। दो साल बाद वहाँ कितने लोग रहते हैं?"
+      },
+      "steps": {
+        "en": ["After year 1: 20,000 × 110 ÷ 100 = 22,000", "After year 2: 22,000 × 95 ÷ 100 = 20,900", "Check with the short formula: net change = 10 − 5 + (10 × −5 ÷ 100) = 4.5%, and 4.5% of 20,000 is 900, so 20,000 + 900 = 20,900"],
+        "hi": ["साल 1 के बाद: 20,000 × 110 ÷ 100 = 22,000", "साल 2 के बाद: 22,000 × 95 ÷ 100 = 20,900", "छोटे सूत्र से जाँच: कुल बदलाव = 10 − 5 + (10 × −5 ÷ 100) = 4.5%, और 20,000 का 4.5% = 900, इसलिए 20,000 + 900 = 20,900"]
+      },
+      "answer": { "en": "20,900 people", "hi": "20,900 लोग" },
+      "check": { "kind": "successive", "base": 20000, "changes": [10, -5], "answer": 20900 }
+    }
+  ]
+}

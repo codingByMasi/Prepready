@@ -1,0 +1,96 @@
+{
+  "slug": "direction-sense",
+  "order": 8,
+  "area": "reasoning",
+  "syllabusItem": "Directions",
+  "exams": ["rrb-group-d", "rrb-ntpc", "ssc-gd"],
+  "related": ["direction-sense-set-1", "direction-sense-set-2"],
+  "name": { "en": "Direction sense", "hi": "दिशा ज्ञान" },
+  "summary": {
+    "en": "The eight directions, right and left turns, distance from the start with Pythagoras, and shadows, with 3 solved examples.",
+    "hi": "आठ दिशाएँ, दाएँ और बाएँ मोड़, पाइथागोरस से शुरुआत से दूरी, और परछाई, 3 हल किए गए उदाहरणों के साथ।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    { "name": "RRB CEN No. 09/2025 (Level 1), para 14.1: syllabus for the computer based test", "url": "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf" }
+  ],
+  "notes": {
+    "en": [
+      "Direction sense questions describe a walk or a drive with turns, and ask where the person ends up, how far they are from the start, or which way they are facing at the end. The safest method is to draw a small map for every question, however easy it looks.",
+      "Put North at the top of your page, South at the bottom, East on the right and West on the left. Between them lie the four corner directions: North-East (between North and East), South-East, South-West and North-West. Going clockwise, the order is North, East, South, West, and back to North.",
+      "Turns depend on the way the person is facing, not on your page. A right turn is a quarter turn (90°) clockwise and a left turn is a quarter turn anticlockwise. Facing North, a right turn makes you face East; facing South, a right turn makes you face West. A turn of 180° means facing the opposite way. For angles like 45° or 135°, move one corner direction for each 45°.",
+      "Mark the start with a dot and draw each part of the walk as a line, writing its length next to it. Keep two running totals: how far East (or West) and how far North (or South) the person is from the start. Distances in the same direction add up; distances in opposite directions cancel. If someone walks 10 km North and then 4 km South, they are 6 km North of the start.",
+      "The straight-line distance from the start uses the Pythagoras rule, because the East-West gap and the North-South gap meet at a right angle: distance = √(x² + y²). Learn a few whole-number sets so you can spot them at once: 3, 4, 5; 6, 8, 10; 5, 12, 13; 8, 15, 17. If the person is 6 km East and 8 km North of the start, they are 10 km away from it.",
+      "To name the direction of the end point from the start, look at both totals. If the person is North and East of the start, the answer is North-East; if only North, the answer is North. Read the question carefully: “the direction of A from B” is the opposite of “the direction of B from A”.",
+      "Shadow questions use the Sun. In the morning the Sun is in the East, so shadows fall towards the West. In the evening the Sun is in the West and shadows fall towards the East. Exam questions usually avoid noon, when shadows are very short. If a person's shadow falls to their right in the morning, the right side is West, so the person is facing South.",
+      "Most mistakes come from turning the wrong way or from losing track of the facing direction after several turns. After each turn, write the new facing direction next to your drawing before you go on. At the end, check the answer against the question: some ask for the distance, some for the direction, and some for both."
+    ],
+    "hi": [
+      "दिशा ज्ञान के प्रश्न किसी पैदल या गाड़ी की यात्रा को मोड़ों के साथ बताते हैं, और पूछते हैं कि व्यक्ति कहाँ पहुँचा, शुरुआत से कितनी दूर है, या अंत में किस ओर मुँह करके खड़ा है। सबसे सुरक्षित तरीका है हर प्रश्न के लिए छोटा नक्शा बनाना, चाहे प्रश्न कितना भी आसान लगे।",
+      "पेज पर उत्तर ऊपर, दक्षिण नीचे, पूर्व दाईं ओर और पश्चिम बाईं ओर रखें। इनके बीच चार कोने की दिशाएँ हैं: उत्तर-पूर्व (उत्तर और पूर्व के बीच), दक्षिण-पूर्व, दक्षिण-पश्चिम और उत्तर-पश्चिम। घड़ी की सुई की दिशा में क्रम है: उत्तर, पूर्व, दक्षिण, पश्चिम, और फिर उत्तर।",
+      "मोड़ इस पर निर्भर करता है कि व्यक्ति का मुँह किस ओर है, आपके पेज पर नहीं। दायाँ मोड़ घड़ी की दिशा में चौथाई चक्कर (90°) है और बायाँ मोड़ घड़ी की उलटी दिशा में चौथाई चक्कर। उत्तर की ओर मुँह हो तो दाएँ मुड़ने पर मुँह पूर्व की ओर होता है; दक्षिण की ओर मुँह हो तो दाएँ मुड़ने पर पश्चिम की ओर। 180° मुड़ने का मतलब है ठीक उलटी ओर मुँह करना। 45° या 135° जैसे कोणों के लिए हर 45° पर एक कोने वाली दिशा आगे बढ़ें।",
+      "शुरुआत को एक बिंदु से दिखाएँ और यात्रा के हर हिस्से को रेखा से बनाएँ, साथ में उसकी लंबाई लिखें। दो जोड़ चलते रखें: व्यक्ति शुरुआत से कितना पूर्व (या पश्चिम) में है और कितना उत्तर (या दक्षिण) में। एक ही दिशा की दूरियाँ जुड़ती हैं; उलटी दिशा की दूरियाँ कटती हैं। अगर कोई 10 km उत्तर और फिर 4 km दक्षिण चले, तो वह शुरुआत से 6 km उत्तर में है।",
+      "शुरुआत से सीधी दूरी पाइथागोरस नियम से निकलती है, क्योंकि पूर्व-पश्चिम अंतर और उत्तर-दक्षिण अंतर समकोण पर मिलते हैं: दूरी = √(x² + y²)। पूर्ण संख्याओं के कुछ समूह याद करें ताकि उन्हें तुरंत पहचान सकें: 3, 4, 5; 6, 8, 10; 5, 12, 13; 8, 15, 17। अगर व्यक्ति शुरुआत से 6 km पूर्व और 8 km उत्तर में है, तो वह वहाँ से 10 km दूर है।",
+      "शुरुआत से अंतिम बिंदु की दिशा बताने के लिए दोनों जोड़ देखें। अगर व्यक्ति शुरुआत से उत्तर और पूर्व दोनों में है, तो जवाब उत्तर-पूर्व है; अगर केवल उत्तर में, तो जवाब उत्तर है। प्रश्न ध्यान से पढ़ें: “B से A की दिशा” और “A से B की दिशा” एक-दूसरे की उलटी होती हैं।",
+      "परछाई वाले प्रश्नों में सूर्य का उपयोग होता है। सुबह सूर्य पूर्व में होता है, इसलिए परछाई पश्चिम की ओर पड़ती है। शाम को सूर्य पश्चिम में होता है और परछाई पूर्व की ओर पड़ती है। परीक्षा के प्रश्न आम तौर पर दोपहर से बचते हैं, जब परछाई बहुत छोटी होती है। अगर सुबह किसी व्यक्ति की परछाई उसके दाईं ओर पड़े, तो दायाँ हाथ पश्चिम की ओर है, इसलिए उसका मुँह दक्षिण की ओर है।",
+      "ज़्यादातर गलतियाँ गलत ओर मुड़ने से या कई मोड़ों के बाद मुँह की दिशा भूल जाने से होती हैं। हर मोड़ के बाद आगे बढ़ने से पहले चित्र के पास नई दिशा लिख लें। अंत में उत्तर को प्रश्न से मिलाएँ: कुछ प्रश्न दूरी पूछते हैं, कुछ दिशा, और कुछ दोनों।"
+    ]
+  },
+  "formulas": {
+    "en": [
+      { "label": "Clockwise order", "formula": "N → E → S → W → N" },
+      { "label": "Turns", "formula": "right = 90° clockwise; left = 90° anticlockwise" },
+      { "label": "Straight-line distance", "formula": "√(x² + y²), x = East-West gap, y = North-South gap" },
+      { "label": "Opposite directions", "formula": "N and S, E and W, NE and SW, NW and SE" },
+      { "label": "Shadows", "formula": "morning: towards West; evening: towards East" }
+    ],
+    "hi": [
+      { "label": "घड़ी की दिशा में क्रम", "formula": "उत्तर → पूर्व → दक्षिण → पश्चिम → उत्तर" },
+      { "label": "मोड़", "formula": "दायाँ = 90° घड़ी की दिशा में; बायाँ = 90° उलटी दिशा में" },
+      { "label": "सीधी दूरी", "formula": "√(x² + y²), x = पूर्व-पश्चिम अंतर, y = उत्तर-दक्षिण अंतर" },
+      { "label": "उलटी दिशाएँ", "formula": "उत्तर और दक्षिण, पूर्व और पश्चिम, उत्तर-पूर्व और दक्षिण-पश्चिम, उत्तर-पश्चिम और दक्षिण-पूर्व" },
+      { "label": "परछाई", "formula": "सुबह: पश्चिम की ओर; शाम: पूर्व की ओर" }
+    ]
+  },
+  "examples": [
+    {
+      "id": "dir-ex-1",
+      "question": {
+        "en": "A student starts from home facing North and walks 4 km. Then the student turns right and walks 3 km. How far is the student from home, and in which direction?",
+        "hi": "एक विद्यार्थी घर से उत्तर की ओर मुँह करके 4 km चलता है। फिर दाएँ मुड़कर 3 km चलता है। विद्यार्थी घर से कितनी दूर है, और किस दिशा में?"
+      },
+      "steps": {
+        "en": ["Walk 1: 4 km North", "Facing North, a right turn means facing East; walk 2: 3 km East", "The student is 3 km East and 4 km North of home", "Distance = √(3² + 4²) = √25 = 5 km", "North and East together give North-East"],
+        "hi": ["चाल 1: 4 km उत्तर", "उत्तर की ओर मुँह से दाएँ मुड़ने पर मुँह पूर्व की ओर होता है; चाल 2: 3 km पूर्व", "विद्यार्थी घर से 3 km पूर्व और 4 km उत्तर में है", "दूरी = √(3² + 4²) = √25 = 5 km", "उत्तर और पूर्व मिलकर उत्तर-पूर्व देते हैं"]
+      },
+      "answer": { "en": "5 km, North-East", "hi": "5 km, उत्तर-पूर्व" },
+      "check": { "kind": "walk", "face": "N", "legs": [["S", 4], ["R", 3]], "answer": { "distance": 5, "from": "NE" } }
+    },
+    {
+      "id": "dir-ex-2",
+      "question": {
+        "en": "A woman walks 10 km South, turns right and walks 6 km, then turns right again and walks 18 km. How far is she from the starting point, and in which direction?",
+        "hi": "एक महिला 10 km दक्षिण की ओर चलती है, दाएँ मुड़कर 6 km चलती है, फिर दोबारा दाएँ मुड़कर 18 km चलती है। वह शुरुआत से कितनी दूर है, और किस दिशा में?"
+      },
+      "steps": {
+        "en": ["Walk 1: 10 km South", "Facing South, a right turn means facing West; walk 2: 6 km West", "Facing West, a right turn means facing North; walk 3: 18 km North", "North-South total: 18 − 10 = 8 km North; East-West total: 6 km West", "Distance = √(6² + 8²) = √100 = 10 km, towards North-West"],
+        "hi": ["चाल 1: 10 km दक्षिण", "दक्षिण की ओर मुँह से दाएँ मुड़ने पर मुँह पश्चिम की ओर होता है; चाल 2: 6 km पश्चिम", "पश्चिम की ओर मुँह से दाएँ मुड़ने पर मुँह उत्तर की ओर होता है; चाल 3: 18 km उत्तर", "उत्तर-दक्षिण जोड़: 18 − 10 = 8 km उत्तर; पूर्व-पश्चिम जोड़: 6 km पश्चिम", "दूरी = √(6² + 8²) = √100 = 10 km, उत्तर-पश्चिम की ओर"]
+      },
+      "answer": { "en": "10 km, North-West", "hi": "10 km, उत्तर-पश्चिम" },
+      "check": { "kind": "walk", "face": "S", "legs": [["S", 10], ["R", 6], ["R", 18]], "answer": { "distance": 10, "from": "NW" } }
+    },
+    {
+      "id": "dir-ex-3",
+      "question": {
+        "en": "A man is facing North. He turns 90° clockwise and then 135° anticlockwise. Which direction is he facing now?",
+        "hi": "एक व्यक्ति उत्तर की ओर मुँह करके खड़ा है। वह 90° घड़ी की दिशा में और फिर 135° घड़ी की उलटी दिशा में मुड़ता है। अब उसका मुँह किस दिशा में है?"
+      },
+      "steps": {
+        "en": ["90° clockwise from North: facing East", "135° anticlockwise from East: the first 90° brings him back to North, and 45° more brings him to North-West", "Net turn: 135 − 90 = 45° anticlockwise from North"],
+        "hi": ["उत्तर से 90° घड़ी की दिशा में: मुँह पूर्व की ओर", "पूर्व से 135° उलटी दिशा में: पहले 90° से वह फिर उत्तर की ओर आता है, और 45° और मुड़ने पर उत्तर-पश्चिम की ओर", "कुल मोड़: 135 − 90 = 45° उत्तर से उलटी दिशा में"]
+      },
+      "answer": { "en": "North-West", "hi": "उत्तर-पश्चिम" },
+      "check": { "kind": "turns", "face": "N", "turns": [90, -135], "answer": "NW" }
+    }
+  ]
+}

@@ -13,6 +13,8 @@ describe('routes', () => {
     expect(pathFor({ kind: 'gdPhysical', country: 'in', lang: 'en' })).toBe('/in/en/ssc-gd-physical/');
     expect(pathFor({ kind: 'scienceIndex', country: 'in', lang: 'hi' })).toBe('/in/hi/science/');
     expect(pathFor({ kind: 'scienceTopic', country: 'in', lang: 'en', topic: 'light' })).toBe('/in/en/science/light/');
+    expect(pathFor({ kind: 'notesIndex', country: 'in', lang: 'hi' })).toBe('/in/hi/notes/');
+    expect(pathFor({ kind: 'notesTopic', country: 'in', lang: 'en', topic: 'time-and-work' })).toBe('/in/en/notes/time-and-work/');
   });
   it('switches language only where the page exists', () => {
     expect(inLang({ kind: 'exam', country: 'in', lang: 'en', exam: 'ssc-gd' }, 'hi').lang).toBe('hi');

@@ -13,6 +13,7 @@ export function PracticeIndex({ route, data, t }) {
           <h2>{t(`subject_${g.subject}`)}</h2>
           <SetList sets={g.sets} country={country} lang={lang} t={t} />
           {g.subject === 'science' && data.science && <p><a href={`/${country}/${lang}/science/`}>{t('sciNotesLink')}</a></p>}
+          {g.subject === 'maths' && data.notes && <p><a href={`/${country}/${lang}/notes/`}>{t('notesLink')}</a></p>}
         </section>
       ))}
     </>

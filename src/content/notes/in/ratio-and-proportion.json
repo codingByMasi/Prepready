@@ -1,0 +1,95 @@
+{
+  "slug": "ratio-and-proportion",
+  "order": 2,
+  "area": "maths",
+  "syllabusItem": "Ratio and Proportion",
+  "exams": ["rrb-group-d", "rrb-ntpc", "ssc-gd"],
+  "related": ["ratio-and-proportion-set-1", "ratio-and-proportion-set-2"],
+  "name": { "en": "Ratio and proportion", "hi": "अनुपात और समानुपात" },
+  "summary": {
+    "en": "Simplifying ratios, dividing an amount, proportions, the fourth and mean proportional and joining two ratios, with 3 solved examples.",
+    "hi": "अनुपात सरल करना, राशि बाँटना, समानुपात, चतुर्थ और मध्य समानुपाती और दो अनुपात जोड़ना, 3 हल किए गए उदाहरणों के साथ।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    { "name": "RRB CEN No. 09/2025 (Level 1), para 14.1: syllabus for the computer based test", "url": "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf" }
+  ],
+  "notes": {
+    "en": [
+      "A ratio compares two quantities of the same kind by division. If a class has 12 boys and 18 girls, the ratio of boys to girls is 12 : 18. A ratio is read “12 is to 18” and has no unit, because the units cancel out. Order matters: boys to girls is 12 : 18, but girls to boys is 18 : 12.",
+      "Like a fraction, a ratio can be simplified by dividing both terms by the same number. 12 : 18 becomes 2 : 3 when both terms are divided by 6. Multiplying both terms by the same number also leaves the ratio unchanged, so 2 : 3 = 4 : 6 = 10 : 15. Before comparing ratios, write them in their simplest form or turn them into decimals: 3 : 4 is 0.75 and 5 : 7 is about 0.71, so 3 : 4 is the bigger ratio.",
+      "Both terms of a ratio must be in the same unit. To compare 50 paise with ₹2, first change ₹2 into 200 paise; the ratio is then 50 : 200 = 1 : 4, not 50 : 2.",
+      "To divide an amount in a given ratio, add the parts, find the value of one part, then multiply. To split ₹900 in the ratio 2 : 7, there are 2 + 7 = 9 parts, so one part is ₹100. The shares are ₹200 and ₹700. Check that the shares add up to the total: 200 + 700 = 900. The same idea works for three people: in 1 : 2 : 3 there are 6 parts.",
+      "A proportion says that two ratios are equal, such as 2 : 3 = 8 : 12. In a : b = c : d, the outer terms a and d are called the extremes and the inner terms b and c are called the means. In every true proportion, the product of the extremes equals the product of the means: a × d = b × c. Here 2 × 12 = 24 and 3 × 8 = 24. This rule lets you find a missing term. If 4 : 5 = 20 : x, then 4 × x = 5 × 20, so x = 25.",
+      "The fourth proportional to a, b and c is the number d that makes a : b = c : d, so d = b × c ÷ a. The mean proportional of a and b is the number m with a : m = m : b, so m × m = a × b and m = √(a × b). For 4 and 9, the mean proportional is √36 = 6.",
+      "Sometimes two ratios share a middle quantity. If A : B = 2 : 3 and B : C = 4 : 5, make B the same in both. B is 3 in the first ratio and 4 in the second, so multiply the first ratio by 4 and the second by 3: A : B = 8 : 12 and B : C = 12 : 15. Now A : B : C = 8 : 12 : 15, and A : C = 8 : 15.",
+      "Many word problems hide a ratio. When the same number is added to both terms, the ratio changes, so write the numbers as 3x and 5x and form an equation. Ages, mixtures, coins and partnerships all use the same steps: write the parts with x, use the fact that is given, and solve for x. Then find exactly what the question asks for, which may be one number, the total or the difference."
+    ],
+    "hi": [
+      "अनुपात एक ही तरह की दो राशियों की भाग द्वारा तुलना है। अगर किसी कक्षा में 12 लड़के और 18 लड़कियाँ हैं, तो लड़कों और लड़कियों का अनुपात 12 : 18 है। इसे “12 अनुपात 18” पढ़ते हैं और इसका कोई मात्रक नहीं होता, क्योंकि मात्रक कट जाते हैं। क्रम ज़रूरी है: लड़कों का लड़कियों से अनुपात 12 : 18 है, पर लड़कियों का लड़कों से अनुपात 18 : 12 है।",
+      "भिन्न की तरह अनुपात को भी दोनों पदों को एक ही संख्या से भाग देकर सरल किया जा सकता है। दोनों पदों को 6 से भाग देने पर 12 : 18 बन जाता है 2 : 3। दोनों पदों को एक ही संख्या से गुणा करने पर भी अनुपात नहीं बदलता, इसलिए 2 : 3 = 4 : 6 = 10 : 15। अनुपातों की तुलना से पहले उन्हें सबसे सरल रूप में लिखें या दशमलव में बदलें: 3 : 4 = 0.75 और 5 : 7 लगभग 0.71 है, इसलिए 3 : 4 बड़ा अनुपात है।",
+      "अनुपात के दोनों पद एक ही मात्रक में होने चाहिए। 50 पैसे की ₹2 से तुलना करने के लिए पहले ₹2 को 200 पैसे में बदलें; तब अनुपात 50 : 200 = 1 : 4 है, 50 : 2 नहीं।",
+      "किसी राशि को दिए गए अनुपात में बाँटने के लिए भाग जोड़ें, एक भाग का मान निकालें, फिर गुणा करें। ₹900 को 2 : 7 में बाँटने के लिए कुल 2 + 7 = 9 भाग हैं, इसलिए एक भाग ₹100 है। हिस्से ₹200 और ₹700 हैं। जाँचें कि हिस्सों का जोड़ कुल के बराबर है: 200 + 700 = 900। तीन लोगों के लिए भी यही तरीका है: 1 : 2 : 3 में 6 भाग होते हैं।",
+      "समानुपात बताता है कि दो अनुपात बराबर हैं, जैसे 2 : 3 = 8 : 12। a : b = c : d में बाहर के पद a और d बाह्य पद कहलाते हैं और बीच के पद b और c मध्य पद। हर सही समानुपात में बाह्य पदों का गुणनफल मध्य पदों के गुणनफल के बराबर होता है: a × d = b × c। यहाँ 2 × 12 = 24 और 3 × 8 = 24। इस नियम से छूटा हुआ पद निकाला जा सकता है। अगर 4 : 5 = 20 : x, तो 4 × x = 5 × 20, इसलिए x = 25।",
+      "a, b और c का चतुर्थ समानुपाती वह संख्या d है जिससे a : b = c : d बने, इसलिए d = b × c ÷ a। a और b का मध्य समानुपाती वह संख्या m है जिससे a : m = m : b, इसलिए m × m = a × b और m = √(a × b)। 4 और 9 का मध्य समानुपाती √36 = 6 है।",
+      "कभी-कभी दो अनुपातों में बीच की राशि एक ही होती है। अगर A : B = 2 : 3 और B : C = 4 : 5, तो दोनों में B को बराबर करें। पहले अनुपात में B = 3 और दूसरे में B = 4 है, इसलिए पहले अनुपात को 4 से और दूसरे को 3 से गुणा करें: A : B = 8 : 12 और B : C = 12 : 15। अब A : B : C = 8 : 12 : 15 और A : C = 8 : 15।",
+      "कई शाब्दिक प्रश्नों में अनुपात छिपा होता है। जब दोनों पदों में एक ही संख्या जोड़ी जाती है, तो अनुपात बदल जाता है, इसलिए संख्याओं को 3x और 5x लिखें और समीकरण बनाएँ। आयु, मिश्रण, सिक्के और साझेदारी, सब में यही चरण हैं: भागों को x से लिखें, दी गई बात लगाएँ और x निकालें। फिर ठीक वही निकालें जो प्रश्न पूछता है, जो एक संख्या, कुल या अंतर हो सकता है।"
+    ]
+  },
+  "formulas": {
+    "en": [
+      { "label": "Ratio of a to b", "formula": "a : b = a ÷ b" },
+      { "label": "Share of A when T is split in a : b", "formula": "T × a ÷ (a + b)" },
+      { "label": "Proportion a : b = c : d", "formula": "a × d = b × c" },
+      { "label": "Fourth proportional to a, b, c", "formula": "d = b × c ÷ a" },
+      { "label": "Mean proportional of a and b", "formula": "m = √(a × b)" },
+      { "label": "A : B = a : b and B : C = c : d", "formula": "A : B : C = ac : bc : bd" }
+    ],
+    "hi": [
+      { "label": "a का b से अनुपात", "formula": "a : b = a ÷ b" },
+      { "label": "T को a : b में बाँटने पर A का हिस्सा", "formula": "T × a ÷ (a + b)" },
+      { "label": "समानुपात a : b = c : d", "formula": "a × d = b × c" },
+      { "label": "a, b, c का चतुर्थ समानुपाती", "formula": "d = b × c ÷ a" },
+      { "label": "a और b का मध्य समानुपाती", "formula": "m = √(a × b)" },
+      { "label": "A : B = a : b और B : C = c : d", "formula": "A : B : C = ac : bc : bd" }
+    ]
+  },
+  "examples": [
+    {
+      "id": "rat-ex-1",
+      "question": {
+        "en": "₹1,800 is shared between A and B in the ratio 4 : 5. How much does B get?",
+        "hi": "₹1,800 को A और B में 4 : 5 के अनुपात में बाँटा जाता है। B को कितना मिलता है?"
+      },
+      "steps": {
+        "en": ["Total parts = 4 + 5 = 9", "One part = ₹1,800 ÷ 9 = ₹200", "B's share = 5 parts = 5 × ₹200 = ₹1,000", "Check: A gets 4 × ₹200 = ₹800, and ₹800 + ₹1,000 = ₹1,800"],
+        "hi": ["कुल भाग = 4 + 5 = 9", "एक भाग = ₹1,800 ÷ 9 = ₹200", "B का हिस्सा = 5 भाग = 5 × ₹200 = ₹1,000", "जाँच: A को 4 × ₹200 = ₹800 मिलते हैं, और ₹800 + ₹1,000 = ₹1,800"]
+      },
+      "answer": { "en": "₹1,000", "hi": "₹1,000" },
+      "check": { "kind": "ratioShare", "total": 1800, "parts": [4, 5], "index": 1, "answer": 1000 }
+    },
+    {
+      "id": "rat-ex-2",
+      "question": { "en": "Find the fourth proportional to 6, 9 and 14.", "hi": "6, 9 और 14 का चतुर्थ समानुपाती ज्ञात कीजिए।" },
+      "steps": {
+        "en": ["We need d so that 6 : 9 = 14 : d", "Product of extremes = product of means: 6 × d = 9 × 14 = 126", "d = 126 ÷ 6 = 21", "Check: 6 : 9 = 2 : 3 and 14 : 21 = 2 : 3"],
+        "hi": ["हमें ऐसा d चाहिए कि 6 : 9 = 14 : d", "बाह्य पदों का गुणनफल = मध्य पदों का गुणनफल: 6 × d = 9 × 14 = 126", "d = 126 ÷ 6 = 21", "जाँच: 6 : 9 = 2 : 3 और 14 : 21 = 2 : 3"]
+      },
+      "answer": { "en": "21", "hi": "21" },
+      "check": { "kind": "fourthProportional", "a": 6, "b": 9, "c": 14, "answer": 21 }
+    },
+    {
+      "id": "rat-ex-3",
+      "question": {
+        "en": "Two numbers are in the ratio 3 : 5. If 6 is added to each number, the ratio becomes 3 : 4. What is the smaller number?",
+        "hi": "दो संख्याएँ 3 : 5 के अनुपात में हैं। अगर हर संख्या में 6 जोड़ा जाए, तो अनुपात 3 : 4 हो जाता है। छोटी संख्या क्या है?"
+      },
+      "steps": {
+        "en": ["Let the numbers be 3x and 5x", "(3x + 6) : (5x + 6) = 3 : 4", "Cross multiply: 4 × (3x + 6) = 3 × (5x + 6), so 12x + 24 = 15x + 18", "3x = 6, so x = 2", "The numbers are 6 and 10. Check: 12 : 16 = 3 : 4"],
+        "hi": ["मान लें संख्याएँ 3x और 5x हैं", "(3x + 6) : (5x + 6) = 3 : 4", "तिरछा गुणा: 4 × (3x + 6) = 3 × (5x + 6), इसलिए 12x + 24 = 15x + 18", "3x = 6, इसलिए x = 2", "संख्याएँ 6 और 10 हैं। जाँच: 12 : 16 = 3 : 4"]
+      },
+      "answer": { "en": "6", "hi": "6" },
+      "check": { "kind": "ratioAdd", "ratio": [3, 5], "add": 6, "newRatio": [3, 4], "index": 0, "answer": 6 }
+    }
+  ]
+}

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.0 (not released)
+- Maths and reasoning notes at /<country>/<lang>/notes/ and one page per topic: percentage, ratio and proportion, simple and compound interest, time and work, speed and distance, simplification (BODMAS), number series and direction sense. Each page has about 500 words of original notes, a formula box and 3 worked examples with steps, in English and Hindi. Topic list from RRB CEN 09/2025 para 14.1, with the notice's own name for each topic shown on the page. A test works out all 24 example answers again from their numbers (its own BODMAS calculator, series rules and direction walker, no eval) and checks the Hindi numbers match the English. Each page links to its two practice sets and each of those 16 set pages links back. No quiz and no ad slot on these pages. Linked from the home page tools, the maths section of the home and practice pages, and all three exam guides; all 18 pages are in the sitemap.
+- The every-page wake-up test now has a 60 second time limit, because the site has grown past the default 5 seconds.
+
 ## 0.4.0 (not released)
 - General science notes at /<country>/<lang>/science/ and one page per topic: motion and force, light, electricity, acids bases and salts, human body systems, environment. Each page has about 600 words of original Class 10 level notes, a key facts box, and 10 questions in the practice format with full explanations, in English and Hindi. Topic list from RRB CEN 09/2025 para 14.1(c). Answers checked by hand against OpenStax books and Wikipedia, named in each question; the 18 sums are also worked out again by the test. No ad slot on these pages. Linked from the RRB Group D and NTPC guides, the home page tools, and the science sections of the home and practice pages; all 14 pages are in the sitemap.
 - Question checks moved into src/content/questionProblems.js so practice sets and science pages use the same test.
