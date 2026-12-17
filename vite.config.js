@@ -41,6 +41,11 @@ const devPages = {
 
 export default defineConfig({
   plugins: [react(), devPages],
-  build: { target: ['es2020', 'chrome80', 'edge88', 'firefox78', 'safari13.1'], cssTarget: ['chrome80', 'safari13.1', 'firefox78'] },
+  build: {
+    target: ['es2020', 'chrome80', 'edge88', 'firefox78', 'safari13.1'],
+    cssTarget: ['chrome80', 'safari13.1', 'firefox78'],
+    // The English and Hindi words go in their own files, so a code change does not make phones download all the text again.
+    rolldownOptions: { output: { codeSplitting: { groups: [{ name: 'words-en', test: /i18n[\\/]en\.js/ }, { name: 'words-hi', test: /i18n[\\/]hi\.js/ }] } } },
+  },
   test: { environment: 'node', include: ['src/**/*.test.js', 'scripts/**/*.test.js'] },
 });

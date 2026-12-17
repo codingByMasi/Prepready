@@ -1,91 +1,1097 @@
 {
-  "lastChecked": "2026-12-17",
+  "lastChecked": "2026-12-18",
   "exams": [
     {
       "exam": "rrb-group-d",
-      "site": { "name": "RRB Chandigarh", "url": "https://www.rrbcdg.gov.in/" },
+      "site": {
+        "name": "RRB Chandigarh",
+        "url": "https://www.rrbcdg.gov.in/"
+      },
       "cycles": [
         {
           "id": "cen-09-2025",
-          "name": { "en": "CEN 09/2025 (Level 1 posts)", "hi": "CEN 09/2025 (लेवल 1 पद)" },
+          "name": {
+            "en": "CEN 09/2025 (Level 1 posts)",
+            "hi": "CEN 09/2025 (लेवल 1 पद)"
+          },
           "current": true,
           "rows": [
-            { "stage": "notice", "status": "confirmed", "value": { "en": "Published on 31.01.2026", "hi": "31.01.2026 को जारी" }, "source": "https://www.rrbcdg.gov.in/2025-09-level1.php" },
-            { "stage": "apply", "status": "confirmed", "value": { "en": "31.01.2026 to 09.03.2026 (closed). The last date was moved from 02.03.2026 by Corrigendum 4.", "hi": "31.01.2026 से 09.03.2026 तक (बंद)। आख़िरी तारीख़ 02.03.2026 थी, जिसे शुद्धिपत्र 4 ने आगे बढ़ाया।" }, "source": "https://rrbahmedabad.gov.in/wp-content/uploads/2026/01/Corrigendum-4-CEN-09-2025-02.03.2026.pdf" },
-            { "stage": "exam", "status": "unconfirmed", "source": "https://www.rrbcdg.gov.in/2025-09-level1.php" },
-            { "stage": "admit", "status": "unconfirmed", "source": "https://www.rrbcdg.gov.in/2025-09-level1.php" },
-            { "stage": "answerKey", "status": "unconfirmed", "source": "https://www.rrbcdg.gov.in/2025-09-level1.php" },
-            { "stage": "result", "status": "unconfirmed", "source": "https://www.rrbcdg.gov.in/2025-09-level1.php" }
+            {
+              "stage": "notice",
+              "status": "confirmed",
+              "value": {
+                "en": "Published on 31.01.2026",
+                "hi": "31.01.2026 को जारी"
+              },
+              "source": "https://www.rrbcdg.gov.in/2025-09-level1.php"
+            },
+            {
+              "stage": "apply",
+              "status": "confirmed",
+              "value": {
+                "en": "31.01.2026 to 09.03.2026 (closed). The last date was moved from 02.03.2026 by Corrigendum 4.",
+                "hi": "31.01.2026 से 09.03.2026 तक (बंद)। आख़िरी तारीख़ 02.03.2026 थी, जिसे शुद्धिपत्र 4 ने आगे बढ़ाया।"
+              },
+              "source": "https://rrbahmedabad.gov.in/wp-content/uploads/2026/01/Corrigendum-4-CEN-09-2025-02.03.2026.pdf"
+            },
+            {
+              "stage": "exam",
+              "status": "unconfirmed",
+              "source": "https://www.rrbcdg.gov.in/2025-09-level1.php"
+            },
+            {
+              "stage": "admit",
+              "status": "unconfirmed",
+              "source": "https://www.rrbcdg.gov.in/2025-09-level1.php"
+            },
+            {
+              "stage": "answerKey",
+              "status": "unconfirmed",
+              "source": "https://www.rrbcdg.gov.in/2025-09-level1.php"
+            },
+            {
+              "stage": "result",
+              "status": "unconfirmed",
+              "source": "https://www.rrbcdg.gov.in/2025-09-level1.php"
+            }
           ]
         },
         {
           "id": "cen-08-2024",
-          "name": { "en": "CEN 08/2024 (Level 1 posts)", "hi": "CEN 08/2024 (लेवल 1 पद)" },
+          "name": {
+            "en": "CEN 08/2024 (Level 1 posts)",
+            "hi": "CEN 08/2024 (लेवल 1 पद)"
+          },
           "current": false,
           "rows": [
-            { "stage": "notice", "status": "confirmed", "value": { "en": "Published on 22.01.2025", "hi": "22.01.2025 को जारी" }, "source": "https://www.rrbcdg.gov.in/2024-08-level1.php" },
-            { "stage": "exam", "status": "confirmed", "value": { "en": "Held from 27.11.2025 to 10.02.2026", "hi": "27.11.2025 से 10.02.2026 तक हुई" }, "source": "https://www.rrbchennai.gov.in/downloads/Notice-on-Answer-Key-and-Raising-of-Objection-CEN-No-08-2024-combined.pdf" },
-            { "stage": "answerKey", "status": "confirmed", "value": { "en": "Open from 17.02.2026 to 23.02.2026 (closed)", "hi": "17.02.2026 से 23.02.2026 तक खुली (बंद)" }, "source": "https://www.rrbchennai.gov.in/downloads/Notice-on-Answer-Key-and-Raising-of-Objection-CEN-No-08-2024-combined.pdf" },
-            { "stage": "result", "status": "unconfirmed", "value": { "en": "The result with the list for the physical test (PET) is out. We could not confirm its date.", "hi": "शारीरिक परीक्षा (PET) की सूची के साथ परिणाम आ चुका है। हम इसकी तारीख़ पक्की नहीं कर सके।" }, "source": "https://rrbahmedabad.gov.in/results/" }
+            {
+              "stage": "notice",
+              "status": "confirmed",
+              "value": {
+                "en": "Published on 22.01.2025",
+                "hi": "22.01.2025 को जारी"
+              },
+              "source": "https://www.rrbcdg.gov.in/2024-08-level1.php"
+            },
+            {
+              "stage": "exam",
+              "status": "confirmed",
+              "value": {
+                "en": "Held from 27.11.2025 to 10.02.2026",
+                "hi": "27.11.2025 से 10.02.2026 तक हुई"
+              },
+              "source": "https://www.rrbchennai.gov.in/downloads/Notice-on-Answer-Key-and-Raising-of-Objection-CEN-No-08-2024-combined.pdf"
+            },
+            {
+              "stage": "answerKey",
+              "status": "confirmed",
+              "value": {
+                "en": "Open from 17.02.2026 to 23.02.2026 (closed)",
+                "hi": "17.02.2026 से 23.02.2026 तक खुली (बंद)"
+              },
+              "source": "https://www.rrbchennai.gov.in/downloads/Notice-on-Answer-Key-and-Raising-of-Objection-CEN-No-08-2024-combined.pdf"
+            },
+            {
+              "stage": "result",
+              "status": "unconfirmed",
+              "value": {
+                "en": "The result with the list for the physical test (PET) is out. We could not confirm its date.",
+                "hi": "शारीरिक परीक्षा (PET) की सूची के साथ परिणाम आ चुका है। हम इसकी तारीख़ पक्की नहीं कर सके।"
+              },
+              "source": "https://rrbahmedabad.gov.in/results/"
+            }
           ]
         }
       ]
     },
     {
       "exam": "rrb-ntpc",
-      "site": { "name": "RRB Chandigarh", "url": "https://www.rrbcdg.gov.in/" },
+      "site": {
+        "name": "RRB Chandigarh",
+        "url": "https://www.rrbcdg.gov.in/"
+      },
       "cycles": [
         {
           "id": "cen-06-2025",
-          "name": { "en": "CEN 06/2025 (Graduate posts)", "hi": "CEN 06/2025 (स्नातक पद)" },
+          "name": {
+            "en": "CEN 06/2025 (Graduate posts)",
+            "hi": "CEN 06/2025 (स्नातक पद)"
+          },
           "current": true,
           "rows": [
-            { "stage": "notice", "status": "confirmed", "value": { "en": "Published on 21.10.2025", "hi": "21.10.2025 को जारी" }, "source": "https://www.rrbcdg.gov.in/2025-06-ntpcg.php" },
-            { "stage": "apply", "status": "unconfirmed", "value": { "en": "Opened on 21.10.2025 with a last date of 20.11.2025. RRB extended it on 19.11.2025 (Corrigendum 1), and we could not read the new date.", "hi": "21.10.2025 को शुरू हुआ, आख़िरी तारीख़ 20.11.2025 थी। RRB ने 19.11.2025 को इसे बढ़ाया (शुद्धिपत्र 1), और हम नई तारीख़ नहीं पढ़ सके।" }, "source": "https://www.rrbcdg.gov.in/2025-06-ntpcg.php" },
-            { "stage": "exam", "status": "unconfirmed", "source": "https://rrbbhopal.gov.in/hcen0625.htm" },
-            { "stage": "admit", "status": "unconfirmed", "source": "https://rrbbhopal.gov.in/hcen0625.htm" },
-            { "stage": "answerKey", "status": "unconfirmed", "source": "https://rrbbhopal.gov.in/hcen0625.htm" },
-            { "stage": "result", "status": "unconfirmed", "value": { "en": "The first exam (CBT 1) result with the list for CBT 2 is out. We could not confirm its date or what came after.", "hi": "पहली परीक्षा (CBT 1) का परिणाम CBT 2 की सूची के साथ आ चुका है। हम इसकी तारीख़ और आगे की जानकारी पक्की नहीं कर सके।" }, "source": "https://rrbahmedabad.gov.in/results/" }
+            {
+              "stage": "notice",
+              "status": "confirmed",
+              "value": {
+                "en": "Published on 21.10.2025",
+                "hi": "21.10.2025 को जारी"
+              },
+              "source": "https://www.rrbcdg.gov.in/2025-06-ntpcg.php"
+            },
+            {
+              "stage": "apply",
+              "status": "unconfirmed",
+              "value": {
+                "en": "Opened on 21.10.2025 with a last date of 20.11.2025. RRB extended it on 19.11.2025 (Corrigendum 1), and we could not read the new date.",
+                "hi": "21.10.2025 को शुरू हुआ, आख़िरी तारीख़ 20.11.2025 थी। RRB ने 19.11.2025 को इसे बढ़ाया (शुद्धिपत्र 1), और हम नई तारीख़ नहीं पढ़ सके।"
+              },
+              "source": "https://www.rrbcdg.gov.in/2025-06-ntpcg.php"
+            },
+            {
+              "stage": "exam",
+              "status": "unconfirmed",
+              "source": "https://rrbbhopal.gov.in/hcen0625.htm"
+            },
+            {
+              "stage": "admit",
+              "status": "unconfirmed",
+              "source": "https://rrbbhopal.gov.in/hcen0625.htm"
+            },
+            {
+              "stage": "answerKey",
+              "status": "unconfirmed",
+              "source": "https://rrbbhopal.gov.in/hcen0625.htm"
+            },
+            {
+              "stage": "result",
+              "status": "unconfirmed",
+              "value": {
+                "en": "The first exam (CBT 1) result with the list for CBT 2 is out. We could not confirm its date or what came after.",
+                "hi": "पहली परीक्षा (CBT 1) का परिणाम CBT 2 की सूची के साथ आ चुका है। हम इसकी तारीख़ और आगे की जानकारी पक्की नहीं कर सके।"
+              },
+              "source": "https://rrbahmedabad.gov.in/results/"
+            }
           ]
         },
         {
           "id": "cen-07-2025",
-          "name": { "en": "CEN 07/2025 (Undergraduate posts)", "hi": "CEN 07/2025 (स्नातक से नीचे के पद)" },
+          "name": {
+            "en": "CEN 07/2025 (Undergraduate posts)",
+            "hi": "CEN 07/2025 (स्नातक से नीचे के पद)"
+          },
           "current": true,
           "rows": [
-            { "stage": "notice", "status": "confirmed", "value": { "en": "Published on 27.10.2025", "hi": "27.10.2025 को जारी" }, "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/" },
-            { "stage": "apply", "status": "confirmed", "value": { "en": "28.10.2025 to 04.12.2025 (closed). The last date was moved from 27.11.2025 by Corrigendum 1.", "hi": "28.10.2025 से 04.12.2025 तक (बंद)। आख़िरी तारीख़ 27.11.2025 थी, जिसे शुद्धिपत्र 1 ने आगे बढ़ाया।" }, "source": "https://www.rrbcdg.gov.in/uploads/2025/07-NTPCUG/072025NTPCUG-Corrigendum1.pdf" },
-            { "stage": "exam", "status": "unconfirmed", "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/" },
-            { "stage": "admit", "status": "unconfirmed", "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/" },
-            { "stage": "answerKey", "status": "unconfirmed", "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/" },
-            { "stage": "result", "status": "unconfirmed", "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/" }
+            {
+              "stage": "notice",
+              "status": "confirmed",
+              "value": {
+                "en": "Published on 27.10.2025",
+                "hi": "27.10.2025 को जारी"
+              },
+              "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/"
+            },
+            {
+              "stage": "apply",
+              "status": "confirmed",
+              "value": {
+                "en": "28.10.2025 to 04.12.2025 (closed). The last date was moved from 27.11.2025 by Corrigendum 1.",
+                "hi": "28.10.2025 से 04.12.2025 तक (बंद)। आख़िरी तारीख़ 27.11.2025 थी, जिसे शुद्धिपत्र 1 ने आगे बढ़ाया।"
+              },
+              "source": "https://www.rrbcdg.gov.in/uploads/2025/07-NTPCUG/072025NTPCUG-Corrigendum1.pdf"
+            },
+            {
+              "stage": "exam",
+              "status": "unconfirmed",
+              "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/"
+            },
+            {
+              "stage": "admit",
+              "status": "unconfirmed",
+              "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/"
+            },
+            {
+              "stage": "answerKey",
+              "status": "unconfirmed",
+              "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/"
+            },
+            {
+              "stage": "result",
+              "status": "unconfirmed",
+              "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/"
+            }
           ]
         }
       ]
     },
     {
       "exam": "ssc-gd",
-      "site": { "name": "Staff Selection Commission", "url": "https://ssc.gov.in/" },
+      "site": {
+        "name": "Staff Selection Commission",
+        "url": "https://ssc.gov.in/"
+      },
       "cycles": [
         {
           "id": "ctgd-2027",
-          "name": { "en": "Constable (GD) Examination, 2027", "hi": "कांस्टेबल (GD) परीक्षा, 2027" },
+          "name": {
+            "en": "Constable (GD) Examination, 2027",
+            "hi": "कांस्टेबल (GD) परीक्षा, 2027"
+          },
           "current": true,
           "rows": [
-            { "stage": "notice", "status": "unconfirmed", "value": { "en": "SSC's tentative calendar planned the notice for September 2026 and the exam for January to March 2027. We did not find the 2027 notice on ssc.gov.in.", "hi": "SSC के अस्थायी कैलेंडर में नोटिस सितंबर 2026 और परीक्षा जनवरी से मार्च 2027 के लिए रखी गई थी। हमें ssc.gov.in पर 2027 का नोटिस नहीं मिला।" }, "source": "https://ssc.gov.in/api/attachment/uploads/masterData/ExamCalendar/Tentative_Calendar2026_27_08012026.pdf" }
+            {
+              "stage": "notice",
+              "status": "unconfirmed",
+              "value": {
+                "en": "SSC's tentative calendar planned the notice for September 2026 and the exam for January to March 2027. We did not find the 2027 notice on ssc.gov.in.",
+                "hi": "SSC के अस्थायी कैलेंडर में नोटिस सितंबर 2026 और परीक्षा जनवरी से मार्च 2027 के लिए रखी गई थी। हमें ssc.gov.in पर 2027 का नोटिस नहीं मिला।"
+              },
+              "source": "https://ssc.gov.in/api/attachment/uploads/masterData/ExamCalendar/Tentative_Calendar2026_27_08012026.pdf"
+            }
           ]
         },
         {
           "id": "ctgd-2026",
-          "name": { "en": "Constable (GD) Examination, 2026", "hi": "कांस्टेबल (GD) परीक्षा, 2026" },
+          "name": {
+            "en": "Constable (GD) Examination, 2026",
+            "hi": "कांस्टेबल (GD) परीक्षा, 2026"
+          },
           "current": false,
           "rows": [
-            { "stage": "notice", "status": "confirmed", "value": { "en": "Published on 01.12.2025 (F. No. HQ-C-3007/10/2025-C-3)", "hi": "01.12.2025 को जारी (F. No. HQ-C-3007/10/2025-C-3)" }, "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf" },
-            { "stage": "apply", "status": "confirmed", "value": { "en": "01.12.2025 to 31.12.2025 (closed)", "hi": "01.12.2025 से 31.12.2025 तक (बंद)" }, "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf" },
-            { "stage": "exam", "status": "confirmed", "value": { "en": "Held from 27.04.2026 to 30.05.2026", "hi": "27.04.2026 से 30.05.2026 तक हुई" }, "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_12102026.pdf" },
-            { "stage": "result", "status": "confirmed", "value": { "en": "Written exam result and list for the physical test (PET/PST) out on 12.10.2026", "hi": "लिखित परीक्षा का परिणाम और शारीरिक परीक्षा (PET/PST) की सूची 12.10.2026 को आई" }, "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_12102026.pdf" },
-            { "stage": "answerKey", "status": "confirmed", "value": { "en": "Final answer keys and marks open from 03.11.2026 to 17.11.2026 (closed)", "hi": "अंतिम उत्तर कुंजी और अंक 03.11.2026 से 17.11.2026 तक खुले (बंद)" }, "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_03112026.pdf" },
-            { "stage": "physical", "status": "confirmed", "value": { "en": "Held by the CRPF. SSC's notices do not give these dates; admit cards come on the CRPF website.", "hi": "CRPF करवाती है। SSC के नोटिस में ये तारीख़ें नहीं हैं; प्रवेश पत्र CRPF की वेबसाइट पर आते हैं।" }, "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf" }
+            {
+              "stage": "notice",
+              "status": "confirmed",
+              "value": {
+                "en": "Published on 01.12.2025 (F. No. HQ-C-3007/10/2025-C-3)",
+                "hi": "01.12.2025 को जारी (F. No. HQ-C-3007/10/2025-C-3)"
+              },
+              "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+            },
+            {
+              "stage": "apply",
+              "status": "confirmed",
+              "value": {
+                "en": "01.12.2025 to 31.12.2025 (closed)",
+                "hi": "01.12.2025 से 31.12.2025 तक (बंद)"
+              },
+              "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+            },
+            {
+              "stage": "exam",
+              "status": "confirmed",
+              "value": {
+                "en": "Held from 27.04.2026 to 30.05.2026",
+                "hi": "27.04.2026 से 30.05.2026 तक हुई"
+              },
+              "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_12102026.pdf"
+            },
+            {
+              "stage": "result",
+              "status": "confirmed",
+              "value": {
+                "en": "Written exam result and list for the physical test (PET/PST) out on 12.10.2026",
+                "hi": "लिखित परीक्षा का परिणाम और शारीरिक परीक्षा (PET/PST) की सूची 12.10.2026 को आई"
+              },
+              "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_12102026.pdf"
+            },
+            {
+              "stage": "answerKey",
+              "status": "confirmed",
+              "value": {
+                "en": "Final answer keys and marks open from 03.11.2026 to 17.11.2026 (closed)",
+                "hi": "अंतिम उत्तर कुंजी और अंक 03.11.2026 से 17.11.2026 तक खुले (बंद)"
+              },
+              "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_03112026.pdf"
+            },
+            {
+              "stage": "physical",
+              "status": "confirmed",
+              "value": {
+                "en": "Held by the CRPF. SSC's notices do not give these dates; admit cards come on the CRPF website.",
+                "hi": "CRPF करवाती है। SSC के नोटिस में ये तारीख़ें नहीं हैं; प्रवेश पत्र CRPF की वेबसाइट पर आते हैं।"
+              },
+              "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exam": "cds",
+      "site": {
+        "name": {
+          "en": "Union Public Service Commission, upsc.gov.in",
+          "hi": "संघ लोक सेवा आयोग, upsc.gov.in"
+        },
+        "url": "https://upsc.gov.in/"
+      },
+      "cycles": [
+        {
+          "id": "cds-i-2027",
+          "name": {
+            "en": "CDS (I) 2027 Examination",
+            "hi": "CDS (I) 2027 परीक्षा"
+          },
+          "current": true,
+          "rows": [
+            {
+              "stage": "notice",
+              "status": "confirmed",
+              "value": {
+                "en": "Published on 02.12.2026",
+                "hi": "02.12.2026 को जारी"
+              },
+              "source": "https://www.upsc.gov.in/uploads/2026/09/Notif-CDSE-I-27-Engl-02122027.pdf"
+            },
+            {
+              "stage": "apply",
+              "status": "confirmed",
+              "value": {
+                "en": "Online form until 22.12.2026, 6 PM",
+                "hi": "ऑनलाइन फ़ॉर्म 22.12.2026, शाम 6 बजे तक"
+              },
+              "source": "https://www.upsc.gov.in/uploads/2026/09/Notif-CDSE-I-27-Engl-02122027.pdf",
+              "events": [
+                {
+                  "start": "2026-12-22",
+                  "title": {
+                    "en": "CDS (I) 2027: last day to apply (6 PM)",
+                    "hi": "CDS (I) 2027: आवेदन का आख़िरी दिन (शाम 6 बजे)"
+                  }
+                }
+              ]
+            },
+            {
+              "stage": "exam",
+              "status": "confirmed",
+              "value": {
+                "en": "11.04.2027",
+                "hi": "11.04.2027"
+              },
+              "source": "https://www.upsc.gov.in/uploads/2026/09/Notif-CDSE-I-27-Engl-02122027.pdf",
+              "events": [
+                {
+                  "start": "2027-04-11",
+                  "title": {
+                    "en": "CDS (I) 2027: written exam",
+                    "hi": "CDS (I) 2027: लिखित परीक्षा"
+                  }
+                }
+              ]
+            },
+            {
+              "stage": "admit",
+              "status": "notAnnounced",
+              "value": {
+                "en": "Not announced in the notice yet",
+                "hi": "नोटिस में अभी घोषित नहीं"
+              },
+              "source": "https://www.upsc.gov.in/uploads/2026/09/Notif-CDSE-I-27-Engl-02122027.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exam": "nda-na",
+      "site": {
+        "name": {
+          "en": "Union Public Service Commission, upsc.gov.in",
+          "hi": "संघ लोक सेवा आयोग, upsc.gov.in"
+        },
+        "url": "https://upsc.gov.in/"
+      },
+      "cycles": [
+        {
+          "id": "nda-na-i-2027",
+          "name": {
+            "en": "NDA & NA (I) 2027 Examination",
+            "hi": "NDA & NA (I) 2027 परीक्षा"
+          },
+          "current": true,
+          "rows": [
+            {
+              "stage": "notice",
+              "status": "confirmed",
+              "value": {
+                "en": "Published on 02.12.2026",
+                "hi": "02.12.2026 को जारी"
+              },
+              "source": "https://www.upsc.gov.in/uploads/2026/09/Notif-NDANA-I-27-Engl-02122027.pdf"
+            },
+            {
+              "stage": "apply",
+              "status": "confirmed",
+              "value": {
+                "en": "Online form until 22.12.2026, 6 PM",
+                "hi": "ऑनलाइन फ़ॉर्म 22.12.2026, शाम 6 बजे तक"
+              },
+              "source": "https://www.upsc.gov.in/uploads/2026/09/Notif-NDANA-I-27-Engl-02122027.pdf",
+              "events": [
+                {
+                  "start": "2026-12-22",
+                  "title": {
+                    "en": "NDA & NA (I) 2027: last day to apply (6 PM)",
+                    "hi": "NDA & NA (I) 2027: आवेदन का आख़िरी दिन (शाम 6 बजे)"
+                  }
+                }
+              ]
+            },
+            {
+              "stage": "exam",
+              "status": "confirmed",
+              "value": {
+                "en": "11.04.2027",
+                "hi": "11.04.2027"
+              },
+              "source": "https://www.upsc.gov.in/uploads/2026/09/Notif-NDANA-I-27-Engl-02122027.pdf",
+              "events": [
+                {
+                  "start": "2027-04-11",
+                  "title": {
+                    "en": "NDA & NA (I) 2027: written exam",
+                    "hi": "NDA & NA (I) 2027: लिखित परीक्षा"
+                  }
+                }
+              ]
+            },
+            {
+              "stage": "admit",
+              "status": "notAnnounced",
+              "value": {
+                "en": "Not announced in the notice yet",
+                "hi": "नोटिस में अभी घोषित नहीं"
+              },
+              "source": "https://www.upsc.gov.in/uploads/2026/09/Notif-NDANA-I-27-Engl-02122027.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exam": "rbi-grade-a",
+      "site": {
+        "name": {
+          "en": "Reserve Bank of India, rbi.org.in",
+          "hi": "भारतीय रिज़र्व बैंक, rbi.org.in"
+        },
+        "url": "https://www.rbi.org.in/"
+      },
+      "cycles": [
+        {
+          "id": "rbi-grade-a-2026",
+          "name": {
+            "en": "Grade 'A' (DR) Panel Year 2026, advertisement RBISB/DA/03/2026-27",
+            "hi": "ग्रेड 'A' (DR) पैनल वर्ष 2026, विज्ञापन RBISB/DA/03/2026-27"
+          },
+          "current": true,
+          "rows": [
+            {
+              "stage": "notice",
+              "status": "confirmed",
+              "value": {
+                "en": "Published on 04.12.2026 (40 posts)",
+                "hi": "04.12.2026 को जारी (40 पद)"
+              },
+              "source": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5241"
+            },
+            {
+              "stage": "apply",
+              "status": "confirmed",
+              "value": {
+                "en": "04.12.2026 to 24.12.2026",
+                "hi": "04.12.2026 से 24.12.2026 तक"
+              },
+              "source": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5241",
+              "events": [
+                {
+                  "start": "2026-12-04",
+                  "end": "2026-12-24",
+                  "title": {
+                    "en": "RBI Grade 'A': online registration open",
+                    "hi": "RBI ग्रेड 'A': ऑनलाइन रजिस्ट्रेशन खुला"
+                  }
+                }
+              ]
+            },
+            {
+              "stage": "exam",
+              "status": "confirmed",
+              "value": {
+                "en": "Online exam on 18.01.2027",
+                "hi": "ऑनलाइन परीक्षा 18.01.2027 को"
+              },
+              "source": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5241",
+              "events": [
+                {
+                  "start": "2027-01-18",
+                  "title": {
+                    "en": "RBI Grade 'A': online exam",
+                    "hi": "RBI ग्रेड 'A': ऑनलाइन परीक्षा"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exam": "up-police-constable",
+      "site": {
+        "name": {
+          "en": "UP Police Recruitment and Promotion Board, uppbpb.gov.in",
+          "hi": "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड, uppbpb.gov.in"
+        },
+        "url": "https://uppbpb.gov.in/"
+      },
+      "cycles": [
+        {
+          "id": "up-police-constable-2026",
+          "name": {
+            "en": "Constable recruitment 2026",
+            "hi": "कांस्टेबल भर्ती 2026"
+          },
+          "current": true,
+          "rows": [
+            {
+              "stage": "apply",
+              "status": "confirmed",
+              "value": {
+                "en": "Apply and pay online 11-12-2026 to 10-01-2027 (fee reconciliation up to 13-01-2027)",
+                "hi": "ऑनलाइन आवेदन और फ़ीस 11-12-2026 से 10-01-2027 तक (फ़ीस मिलान 13-01-2027 तक)"
+              },
+              "source": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+              "events": [
+                {
+                  "start": "2026-12-11",
+                  "end": "2027-01-10",
+                  "title": {
+                    "en": "UP Police Constable: online form open",
+                    "hi": "UP पुलिस कांस्टेबल: ऑनलाइन फ़ॉर्म खुला"
+                  }
+                }
+              ]
+            },
+            {
+              "stage": "exam",
+              "status": "notAnnounced",
+              "value": {
+                "en": "Not announced in the notice yet",
+                "hi": "नोटिस में अभी घोषित नहीं"
+              },
+              "source": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exam": "up-police-si",
+      "site": {
+        "name": {
+          "en": "UP Police Recruitment and Promotion Board, uppbpb.gov.in",
+          "hi": "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड, uppbpb.gov.in"
+        },
+        "url": "https://uppbpb.gov.in/"
+      },
+      "cycles": [
+        {
+          "id": "up-police-si-2026",
+          "name": {
+            "en": "Sub-Inspector recruitment 2026 (notice of 04.12.2026)",
+            "hi": "सब-इंस्पेक्टर भर्ती 2026 (04.12.2026 का नोटिस)"
+          },
+          "current": true,
+          "rows": [
+            {
+              "stage": "notice",
+              "status": "confirmed",
+              "value": {
+                "en": "Published on 04.12.2026",
+                "hi": "04.12.2026 को जारी"
+              },
+              "source": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf"
+            },
+            {
+              "stage": "apply",
+              "status": "confirmed",
+              "value": {
+                "en": "Apply and pay online 05-12-2026 to 04-01-2027 (fee reconciliation up to 07-01-2027)",
+                "hi": "ऑनलाइन आवेदन और फ़ीस 05-12-2026 से 04-01-2027 तक (फ़ीस मिलान 07-01-2027 तक)"
+              },
+              "source": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
+              "events": [
+                {
+                  "start": "2026-12-05",
+                  "end": "2027-01-04",
+                  "title": {
+                    "en": "UP Police SI: online form open",
+                    "hi": "UP पुलिस SI: ऑनलाइन फ़ॉर्म खुला"
+                  }
+                }
+              ]
+            },
+            {
+              "stage": "exam",
+              "status": "notAnnounced",
+              "value": {
+                "en": "Not announced in the notice yet",
+                "hi": "नोटिस में अभी घोषित नहीं"
+              },
+              "source": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exam": "ctet",
+      "site": {
+        "name": {
+          "en": "Central Board of Secondary Education, ctet.nic.in",
+          "hi": "केंद्रीय माध्यमिक शिक्षा बोर्ड, ctet.nic.in"
+        },
+        "url": "https://ctet.nic.in/"
+      },
+      "cycles": [
+        {
+          "id": "ctet-22",
+          "name": {
+            "en": "CTET, 22nd edition",
+            "hi": "CTET, 22वाँ संस्करण"
+          },
+          "current": true,
+          "rows": [
+            {
+              "stage": "exam",
+              "status": "confirmed",
+              "value": {
+                "en": "12 and 13 December 2026 (CBSE notice of 14.09.2026)",
+                "hi": "12 और 13 दिसंबर 2026 (CBSE की 14.09.2026 की सूचना)"
+              },
+              "source": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/09/20260914325514446.pdf"
+            },
+            {
+              "stage": "result",
+              "status": "notAnnounced",
+              "value": {
+                "en": "Not announced in the notice yet",
+                "hi": "नोटिस में अभी घोषित नहीं"
+              },
+              "source": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/09/20260914325514446.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exam": "ibps-clerk",
+      "site": {
+        "name": {
+          "en": "Institute of Banking Personnel Selection, ibps.in",
+          "hi": "बैंकिंग कार्मिक चयन संस्थान (IBPS), ibps.in"
+        },
+        "url": "https://www.ibps.in/"
+      },
+      "cycles": [
+        {
+          "id": "ibps-clerk-xvi",
+          "name": {
+            "en": "CRP CSA-XVI (2026)",
+            "hi": "CRP CSA-XVI (2026)"
+          },
+          "current": true,
+          "rows": [
+            {
+              "stage": "apply",
+              "status": "confirmed",
+              "value": {
+                "en": "01.08.2026 to 21.08.2026 (closed)",
+                "hi": "01.08.2026 से 21.08.2026 तक (बंद)"
+              },
+              "source": "https://www.ibps.in/index.php/clerical-cadre-xvi/"
+            },
+            {
+              "stage": "result",
+              "status": "confirmed",
+              "value": {
+                "en": "Prelims result status posted on 17.12.2026",
+                "hi": "प्रीलिम्स रिज़ल्ट की स्थिति 17.12.2026 को आई"
+              },
+              "source": "https://www.ibps.in/index.php/clerical-cadre-xvi/"
+            },
+            {
+              "stage": "exam",
+              "status": "confirmed",
+              "value": {
+                "en": "Mains: December 2026 in the tentative schedule (no exact date on the IBPS page we read)",
+                "hi": "मेन्स: अस्थायी कार्यक्रम में दिसंबर 2026 (जो IBPS पेज हमने पढ़ा उसमें सही तारीख़ नहीं)"
+              },
+              "source": "https://www.ibps.in/index.php/clerical-cadre-xvi/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exam": "ibps-rrb-office-assistant",
+      "site": {
+        "name": {
+          "en": "Institute of Banking Personnel Selection, ibps.in",
+          "hi": "बैंकिंग कार्मिक चयन संस्थान (IBPS), ibps.in"
+        },
+        "url": "https://www.ibps.in/"
+      },
+      "cycles": [
+        {
+          "id": "ibps-rrb-office-assistant-xv",
+          "name": {
+            "en": "CRP RRBs-XV (2026)",
+            "hi": "CRP RRBs-XV (2026)"
+          },
+          "current": true,
+          "rows": [
+            {
+              "stage": "apply",
+              "status": "confirmed",
+              "value": {
+                "en": "Online registration opened on 01.09.2026",
+                "hi": "ऑनलाइन रजिस्ट्रेशन 01.09.2026 को खुला"
+              },
+              "source": "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf"
+            },
+            {
+              "stage": "exam",
+              "status": "confirmed",
+              "value": {
+                "en": "Tentative: prelims November/December 2026, main exam December 2026/January 2027 (no exact dates in the notice)",
+                "hi": "अस्थायी: प्रीलिम्स नवंबर/दिसंबर 2026, मुख्य परीक्षा दिसंबर 2026/जनवरी 2027 (नोटिस में सही तारीख़ें नहीं)"
+              },
+              "source": "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exam": "ibps-rrb-officer-scale-1",
+      "site": {
+        "name": {
+          "en": "Institute of Banking Personnel Selection, ibps.in",
+          "hi": "बैंकिंग कार्मिक चयन संस्थान (IBPS), ibps.in"
+        },
+        "url": "https://www.ibps.in/"
+      },
+      "cycles": [
+        {
+          "id": "ibps-rrb-officer-scale-1-xv",
+          "name": {
+            "en": "CRP RRBs-XV (2026)",
+            "hi": "CRP RRBs-XV (2026)"
+          },
+          "current": true,
+          "rows": [
+            {
+              "stage": "apply",
+              "status": "confirmed",
+              "value": {
+                "en": "Online registration opened on 01.09.2026",
+                "hi": "ऑनलाइन रजिस्ट्रेशन 01.09.2026 को खुला"
+              },
+              "source": "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf"
+            },
+            {
+              "stage": "exam",
+              "status": "confirmed",
+              "value": {
+                "en": "Tentative: prelims November/December 2026, main exam December 2026/January 2027 (no exact dates in the notice)",
+                "hi": "अस्थायी: प्रीलिम्स नवंबर/दिसंबर 2026, मुख्य परीक्षा दिसंबर 2026/जनवरी 2027 (नोटिस में सही तारीख़ें नहीं)"
+              },
+              "source": "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exam": "agniveervayu",
+      "site": {
+        "name": {
+          "en": "Indian Air Force recruitment portal, iafrecruitment.edcil.co.in",
+          "hi": "भारतीय वायु सेना भर्ती पोर्टल, iafrecruitment.edcil.co.in"
+        },
+        "url": "https://iafrecruitment.edcil.co.in/"
+      },
+      "cycles": [
+        {
+          "id": "agniveervayu-02-2027",
+          "name": {
+            "en": "Intake 02/2027",
+            "hi": "इनटेक 02/2027"
+          },
+          "current": true,
+          "rows": [
+            {
+              "stage": "apply",
+              "status": "confirmed",
+              "value": {
+                "en": "Registration 06 to 26 July 2026 (closed)",
+                "hi": "रजिस्ट्रेशन 06 से 26 जुलाई 2026 (बंद)"
+              },
+              "source": "https://kalahandi.odisha.gov.in/sites/default/files/2026-06/Intake%2002%202027-1.pdf_2.pdf"
+            },
+            {
+              "stage": "exam",
+              "status": "confirmed",
+              "value": {
+                "en": "Online test 22 to 23 September 2026 (held)",
+                "hi": "ऑनलाइन टेस्ट 22 से 23 सितंबर 2026 (हो चुका)"
+              },
+              "source": "https://kalahandi.odisha.gov.in/sites/default/files/2026-06/Intake%2002%202027-1.pdf_2.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exam": "icg-navik-gd",
+      "site": {
+        "name": {
+          "en": "Indian Coast Guard, indiancoastguard.gov.in",
+          "hi": "भारतीय तटरक्षक बल, indiancoastguard.gov.in"
+        },
+        "url": "https://indiancoastguard.gov.in/"
+      },
+      "cycles": [
+        {
+          "id": "icg-cgept-27",
+          "name": {
+            "en": "CGEPT-01/27 and CGEPT-02/27",
+            "hi": "CGEPT-01/27 और CGEPT-02/27"
+          },
+          "current": true,
+          "rows": [
+            {
+              "stage": "apply",
+              "status": "confirmed",
+              "value": {
+                "en": "Registration started on 06 Oct 2026, through ssc.gov.in",
+                "hi": "रजिस्ट्रेशन 06 अक्टूबर 2026 से शुरू, ssc.gov.in के ज़रिए"
+              },
+              "source": "https://indiancoastguard.gov.in/registration-process-cgept-0127-cgept-0227-batches-scheduled-commence-06-oct-26-all-candidates-are"
+            },
+            {
+              "stage": "exam",
+              "status": "notAnnounced",
+              "value": {
+                "en": "Not announced in the notice yet",
+                "hi": "नोटिस में अभी घोषित नहीं"
+              },
+              "source": "https://indiancoastguard.gov.in/registration-process-cgept-0127-cgept-0227-batches-scheduled-commence-06-oct-26-all-candidates-are"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exam": "maha-tet",
+      "site": {
+        "name": {
+          "en": "Maharashtra State Council of Examination, Pune, mahatet.in",
+          "hi": "महाराष्ट्र राज्य परीक्षा परिषद, पुणे, mahatet.in"
+        },
+        "url": "https://www.mahatet.in/"
+      },
+      "cycles": [
+        {
+          "id": "maha-tet-2026",
+          "name": {
+            "en": "MAHA TET 2026",
+            "hi": "MAHA TET 2026"
+          },
+          "current": true,
+          "rows": [
+            {
+              "stage": "apply",
+              "status": "confirmed",
+              "value": {
+                "en": "27-03-2026 to 16-04-2026 (closed)",
+                "hi": "27-03-2026 से 16-04-2026 तक (बंद)"
+              },
+              "source": "https://www.mahatet.in/Notices/Advertisement/ShowAdvertisement"
+            },
+            {
+              "stage": "exam",
+              "status": "confirmed",
+              "value": {
+                "en": "Postponed by the notice of 27-06-2026, with no new date given",
+                "hi": "27-06-2026 के नोटिस से स्थगित, कोई नई तारीख़ नहीं दी गई"
+              },
+              "source": "https://www.mahatet.in/Main/DownloadMedia?folderName=ImportantDocuments&fileName=CANCEL_PRAKATAN_TET%201_260627_130603.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exam": "rrb-alp",
+      "site": {
+        "name": {
+          "en": "Railway Recruitment Board Chandigarh, rrbcdg.gov.in (or your regional RRB website)",
+          "hi": "रेलवे भर्ती बोर्ड चंडीगढ़, rrbcdg.gov.in (या आपके क्षेत्र की RRB वेबसाइट)"
+        },
+        "url": "https://www.rrbcdg.gov.in/"
+      },
+      "cycles": [
+        {
+          "id": "rrb-alp-cen-01-2026",
+          "name": {
+            "en": "CEN 01/2026",
+            "hi": "CEN 01/2026"
+          },
+          "current": true,
+          "rows": [
+            {
+              "stage": "apply",
+              "status": "confirmed",
+              "value": {
+                "en": "15.05.2026 to 14.06.2026 (closed)",
+                "hi": "15.05.2026 से 14.06.2026 तक (बंद)"
+              },
+              "source": "https://www.rrbcdg.gov.in/uploads/2026/01-ALP/012026ALP-CEN.pdf"
+            },
+            {
+              "stage": "exam",
+              "status": "unconfirmed",
+              "value": {
+                "en": "We have not found the CBT date on an official RRB site yet.",
+                "hi": "हमें आधिकारिक RRB साइट पर अभी CBT की तारीख़ नहीं मिली।"
+              },
+              "source": "https://www.rrbcdg.gov.in/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exam": "rrb-section-controller",
+      "site": {
+        "name": {
+          "en": "Railway Recruitment Board Chandigarh, rrbcdg.gov.in (or your regional RRB website)",
+          "hi": "रेलवे भर्ती बोर्ड चंडीगढ़, rrbcdg.gov.in (या आपके क्षेत्र की RRB वेबसाइट)"
+        },
+        "url": "https://www.rrbcdg.gov.in/"
+      },
+      "cycles": [
+        {
+          "id": "rrb-sc-cen-03-2026",
+          "name": {
+            "en": "CEN 03/2026",
+            "hi": "CEN 03/2026"
+          },
+          "current": true,
+          "rows": [
+            {
+              "stage": "apply",
+              "status": "confirmed",
+              "value": {
+                "en": "15.07.2026 to 14.08.2026 (closed)",
+                "hi": "15.07.2026 से 14.08.2026 तक (बंद)"
+              },
+              "source": "https://rrbranchi.gov.in/upload/files/pdf/03_04_51pm8da0793f1e5d5a782468721df3738234.pdf"
+            },
+            {
+              "stage": "exam",
+              "status": "unconfirmed",
+              "value": {
+                "en": "We have not found the CBT date on an official RRB site yet.",
+                "hi": "हमें आधिकारिक RRB साइट पर अभी CBT की तारीख़ नहीं मिली।"
+              },
+              "source": "https://rrbranchi.gov.in/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exam": "upsc-cse-prelims",
+      "site": {
+        "name": {
+          "en": "Union Public Service Commission, upsc.gov.in",
+          "hi": "संघ लोक सेवा आयोग, upsc.gov.in"
+        },
+        "url": "https://upsc.gov.in/"
+      },
+      "cycles": [
+        {
+          "id": "cse-2026",
+          "name": {
+            "en": "Civil Services Examination 2026",
+            "hi": "सिविल सेवा परीक्षा 2026"
+          },
+          "current": false,
+          "rows": [
+            {
+              "stage": "exam",
+              "status": "confirmed",
+              "value": {
+                "en": "Prelims held on 24.05.2026",
+                "hi": "प्रीलिम्स 24.05.2026 को हुई"
+              },
+              "source": "https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exam": "capf-ac",
+      "site": {
+        "name": {
+          "en": "Union Public Service Commission, upsc.gov.in",
+          "hi": "संघ लोक सेवा आयोग, upsc.gov.in"
+        },
+        "url": "https://upsc.gov.in/"
+      },
+      "cycles": [
+        {
+          "id": "capf-ac-2026",
+          "name": {
+            "en": "CAPF (ACs) Examination 2026",
+            "hi": "CAPF (ACs) परीक्षा 2026"
+          },
+          "current": false,
+          "rows": [
+            {
+              "stage": "exam",
+              "status": "confirmed",
+              "value": {
+                "en": "Written exam held on 19.07.2026",
+                "hi": "लिखित परीक्षा 19.07.2026 को हुई"
+              },
+              "source": "https://upsc.gov.in/uploads/2026/05/Central-Armed-Police-Forces-ACs-Examination-2026-Notice-E.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exam": "rbi-assistant",
+      "site": {
+        "name": {
+          "en": "Reserve Bank of India, rbi.org.in",
+          "hi": "भारतीय रिज़र्व बैंक, rbi.org.in"
+        },
+        "url": "https://www.rbi.org.in/"
+      },
+      "cycles": [
+        {
+          "id": "rbi-assistant-2025",
+          "name": {
+            "en": "Assistant, Panel Year 2025",
+            "hi": "असिस्टेंट, पैनल वर्ष 2025"
+          },
+          "current": false,
+          "rows": [
+            {
+              "stage": "exam",
+              "status": "confirmed",
+              "value": {
+                "en": "Tentative dates in the notice: preliminary exam 11.04.2026, main exam 07.06.2026",
+                "hi": "नोटिस की अस्थायी तारीख़ें: प्रारंभिक परीक्षा 11.04.2026, मुख्य परीक्षा 07.06.2026"
+              },
+              "source": "https://www.rbi.org.in/Scripts/BS_ViewContent.aspx?Id=4912"
+            }
           ]
         }
       ]

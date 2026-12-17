@@ -6,7 +6,7 @@ import { pathFor } from './routes.js';
 const single = {
   practiceIndex: 'practiceTitle', daily: 'dailyTitle', marks: 'marksTitle', typing: 'typingTitle', dates: 'datesTitle',
   eligibility: 'eligTitle', gdPhysical: 'physTitle', scienceIndex: 'sciIndexShort', notesIndex: 'notesIndexShort',
-  mistakes: 'mistakesTitle', search: 'searchTitle',
+  mistakes: 'mistakesTitle', search: 'searchTitle', standards: 'stdTitle', normalisation: 'normTitle', cutoffIndex: 'cutIndexShort',
 };
 const infoTitles = { about: 'aboutTitle', 'how-we-check': 'howTitle', privacy: 'privacyTitle', contact: 'contactTitle' };
 
@@ -24,6 +24,7 @@ export function crumbsFor(r, data) {
     case 'set': return [home, under('practiceIndex', 'practiceTitle'), here(data.set.title)];
     case 'scienceTopic': return [home, under('scienceIndex', 'sciIndexShort'), here(data.topic.name)];
     case 'notesTopic': return [home, under('notesIndex', 'notesIndexShort'), here(data.topic.name)];
+    case 'cutoff': return [home, under('cutoffIndex', 'cutIndexShort'), here(t('cutTitle', { exam: data.exam.name }))];
     default: return single[r.kind] ? [home, here(t(single[r.kind]))] : [];
   }
 }

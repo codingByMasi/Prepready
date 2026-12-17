@@ -67,6 +67,7 @@ export function pageSeo(r, data, base) {
     case 'scienceTopic':
       return notesSeo(r, data, t);
     default:
-      return { ...fitTitle([base.title]), description: base.description };
+      // Plain pages may give shorter versions of their title and description on separate lines; the first that fits wins.
+      return { ...fitTitle(lines(base.title)), description: fitDescription(lines(base.description)) };
   }
 }

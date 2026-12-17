@@ -33,7 +33,11 @@ describe('UP Police Constable guide', () => {
     expect(text).toContain(lang === 'en' ? 'Not confirmed' : 'पुष्टि नहीं');
     const hrefs = links();
     expect(hrefs.some((h) => h.includes('mock-test'))).toBe(false);
-    expect(hrefs.some((h) => h.includes('exam-dates') || h.includes('eligibility') || h.includes('marks-calculator'))).toBe(false);
+    // The pattern is not confirmed, so no marks calculator; dates, eligibility and physical standards come from the 2026 notice.
+    expect(hrefs.some((h) => h.includes('marks-calculator'))).toBe(false);
+    expect(hrefs).toContain(`/in/${lang}/exam-dates/#up-police-constable`);
+    expect(hrefs).toContain(`/in/${lang}/eligibility/#up-police-constable`);
+    expect(hrefs).toContain(`/in/${lang}/physical-standards/#up-police-constable`);
     expect(hrefs.some((h) => h.startsWith('https://uppbpb.gov.in/'))).toBe(true);
     expect(hrefs).toContain(`/in/${lang}/practice/up-gk-set-1/`);
     expect(hrefs).toContain(`/in/${lang}/practice/hindi-vilom-set-1/`);

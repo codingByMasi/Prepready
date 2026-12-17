@@ -46,11 +46,12 @@ describe('tool pages in a browser', () => {
   it('marks calculator works out RRB Group D marks', () => {
     const { errors, root } = mount({ kind: 'marks', country: 'in', lang: 'en' });
     expect(errors).not.toHaveBeenCalled();
-    act(() => document.getElementById('tab-rrb-group-d').dispatchEvent(new MouseEvent('click', { bubbles: true })));
-    act(() => typeInto(document.getElementById('calc-right'), '70'));
-    act(() => typeInto(document.getElementById('calc-wrong'), '20'));
-    expect(document.querySelector('.calc-result').textContent).toContain('63.33');
-    act(() => typeInto(document.getElementById('calc-wrong'), '40'));
+    const pickExam = document.getElementById('calc-exam');
+    act(() => { Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype, 'value').set.call(pickExam, 'rrb-group-d'); pickExam.dispatchEvent(new Event('change', { bubbles: true })); });
+    act(() => typeInto(document.getElementById('calc-r-s2'), '30'));
+    act(() => typeInto(document.getElementById('calc-w-s0'), '3'));
+    expect(document.querySelector('.calc-result').textContent).toContain('29');
+    act(() => typeInto(document.getElementById('calc-w-s2'), '5'));
     expect(document.querySelector('.calc-result [role="alert"]')).not.toBeNull();
     act(() => root.unmount());
   });

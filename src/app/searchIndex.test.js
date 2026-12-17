@@ -16,7 +16,7 @@ describe('search index', () => {
         .filter((r) => r.lang === lang && (r.country === 'in' || r.kind === 'info') && !['country', 'search'].includes(r.kind))
         .map(pathFor);
       const got = index[lang].items.map((i) => i.u);
-      expect(got).toEqual(want);
+      expect([...got].sort()).toEqual([...want].sort());
       expect(new Set(got).size).toBe(got.length);
       expect(got).toContain(`/in/${lang}/mistakes/`);
       expect(got).not.toContain(`/in/${lang}/search/`);
@@ -77,5 +77,12 @@ describe('search index', () => {
   it('stops the build when one romanised word is in two rows', () => {
     expect(() => aliasMap([['ganit', ['maths']], ['ganith', ['science']]])).toThrow(/two rows/);
     expect(aliasMap([['ganit ganith', ['maths']]])).toEqual({ ganit: ['maths'] });
+  });
+
+  it('puts exam guides bigger guide first, then by address, whatever the order of the pack files', () => {
+    const exams = index.en.items.filter((i) => i.k === 'exam').map((i) => i.u.split('/')[3]);
+    const size = (id) => { const e = examsIn('in').find((x) => x.id === id); return (e.facts || []).length + (e.syllabus || []).length + (e.pay || []).length + (e.patternConfirmed === false || e.mock === false ? 0 : 3); };
+    const want = [...exams].sort((a, b) => size(b) - size(a) || a.localeCompare(b));
+    expect(exams).toEqual(want);
   });
 });

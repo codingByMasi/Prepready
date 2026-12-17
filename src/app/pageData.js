@@ -18,9 +18,12 @@ import { languageIn } from '../content/language.js';
 import { pedagogyGuides, pedagogyIn } from '../content/pedagogy.js';
 import { datesFor } from '../content/examDates.js';
 import { eligibilityFor } from '../content/eligibility.js';
-import { markingFor } from '../content/marking.js';
 import { bankUrl } from './questionBank.js';
 import { examGroupsFor } from './examGroupsData.js';
+import { cutoffExams, cutoffIndexData } from './cutoffData.js';
+import { standardsData } from './standardsData.js';
+import { calcExams } from '../content/calcExams.js';
+import { toolPageData } from './toolPageData.js';
 
 // True when any of these notes is for this exam or an exam it borrows practice from.
 const forPool = (e, list) => list.some((s) => poolOf(e).some((id) => s.exams.includes(id)));
@@ -42,6 +45,11 @@ export function allRoutes() {
       if (datesData(c.id, lang)) list.push({ kind: 'dates', country: c.id, lang });
       if (eligibilityData(c.id, lang)) list.push({ kind: 'eligibility', country: c.id, lang });
       if (physicalData(c.id, lang)) list.push({ kind: 'gdPhysical', country: c.id, lang });
+      if (standardsData(c.id, lang)) list.push({ kind: 'standards', country: c.id, lang });
+      // The normalisation explainer cites Indian exam boards only.
+      if (c.id === 'in') list.push({ kind: 'normalisation', country: c.id, lang });
+      if (cutoffIndexData(c.id, lang)) list.push({ kind: 'cutoffIndex', country: c.id, lang });
+      for (const exam of cutoffExams(c.id)) list.push({ kind: 'cutoff', country: c.id, lang, exam });
       if (scienceIn(c.id).length) list.push({ kind: 'scienceIndex', country: c.id, lang });
       for (const s of scienceIn(c.id)) list.push({ kind: 'scienceTopic', country: c.id, lang, topic: s.slug });
       if (notesPages(c.id).length) list.push({ kind: 'notesIndex', country: c.id, lang });
@@ -92,11 +100,13 @@ const localSet = (s, lang) => {
   };
 };
 
-// Which exam tools (dates, eligibility, marks calculator) carry this exam; only those are linked from its guide.
+// Which exam tools (dates, eligibility, marks calculator, cut-offs, physical standards) carry this exam; only those are linked from its guide.
 const examTools = (country, id) => ({
   dates: Boolean(datesFor(country)?.exams.some((x) => x.exam === id)),
   eligibility: Boolean(eligibilityFor(country)?.cycles.some((x) => x.exam === id)),
-  marks: Boolean(markingFor(country)?.exams.some((x) => x.exam === id)),
+  marks: calcExams(country).some((x) => x.id === id),
+  cutoff: cutoffExams(country).includes(id),
+  standards: Boolean(standardsData(country, 'en')?.entries.some((e) => e.exams.some((x) => x.id === id))),
 });
 
 // Returns { seo: { title, description }, ...data } or null if the page does not exist.
@@ -182,7 +192,9 @@ export function dataFor(r) {
       const key = { about: 'about', 'how-we-check': 'how', privacy: 'privacy', contact: 'contact' }[r.page];
       return key ? { seo: { title: t(`${key}Title`), description: t(`${key}SeoDesc`) }, key } : null;
     }
-    default:
-      return { seo: { title: t('nfTitle'), description: t('nfText') } };
+    default: {
+      const d = toolPageData(r, t);
+      return d !== undefined ? d : { seo: { title: t('nfTitle'), description: t('nfText') } };
+    }
   }
 }

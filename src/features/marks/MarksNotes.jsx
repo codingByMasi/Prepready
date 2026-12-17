@@ -1,19 +1,18 @@
-// The notes under each exam tab: whether the marking is confirmed, where it comes from, and that the board normalises.
+// The notes under the calculator: where the marking comes from, whether it is confirmed, and that boards may normalise marks.
 import { showDate } from '../../shared/lib/dates.js';
 
 export function MarksNotes({ exam, lang, t }) {
-  const n = exam.notice;
-  const link = <a href={n.url} rel="noopener">{t('marksNoticeLink', { no: n.no })}</a>;
+  const s = exam.source;
+  const link = <a href={s.url} rel="noopener">{s.name}</a>;
   return (
     <>
-      {exam.status !== 'confirmed' && <p className="notice-box">{t('marksUnconfirmed', { exam: exam.name })} {link}</p>}
+      {exam.status === 'unconfirmed' && <p className="notice-box">{t('marksUnconfirmed', { exam: exam.name })} {link}</p>}
+      {exam.status === 'secondary' && <p className="notice-box">{t('marksSecondary', { exam: exam.name })} {link}</p>}
+      {exam.note && <p className="small">{exam.note}</p>}
       <p className="small">
-        {t(n.para ? 'marksSource' : 'marksSourceNoPara', { para: n.para, date: showDate(n.checked, lang) })} {link}
+        {t(s.para ? 'marksSource' : 'marksSourceNoPara', { para: s.para, date: showDate(s.checked, lang) })} {exam.status === 'confirmed' && link}
       </p>
-      {exam.normalized && <p className="small">{t('marksNormNote', { board: exam.board })}</p>}
-      {exam.cutoff?.status === 'unconfirmed' && (
-        <p className="small">{t('marksCutoffUnconfirmed', { exam: exam.name, cycle: exam.cutoff.cycle })} <a href={exam.cutoff.url} rel="noopener">{t('marksResultsLink')}</a></p>
-      )}
+      <p className="small">{exam.normalized ? t('marksNormNote', { board: exam.board }) : t('marksNormMaybe')}</p>
     </>
   );
 }
