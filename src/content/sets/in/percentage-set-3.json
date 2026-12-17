@@ -1,0 +1,301 @@
+{
+  "slug": "percentage-set-3",
+  "subject": "maths",
+  "topic": "percentage",
+  "level": "hard",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd",
+    "up-police-constable"
+  ],
+  "title": {
+    "en": "Percentage practice set 3",
+    "hi": "प्रतिशत अभ्यास सेट 3"
+  },
+  "topicName": {
+    "en": "percentage",
+    "hi": "प्रतिशत"
+  },
+  "intro": {
+    "en": [
+      "This set is at exam level: changes on changes, election margins, spending that must stay fixed and mixtures. Always ask what the percent is \"of\", and take each new change on the new value."
+    ],
+    "hi": [
+      "यह सेट परीक्षा के स्तर का है: बदलाव पर बदलाव, चुनाव में जीत का अंतर, खर्च को बराबर रखना और मिश्रण। हमेशा देखें कि प्रतिशत \"किसका\" है, और हर नया बदलाव नए मान पर लगाएँ।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "pct3-01",
+      "q": {
+        "en": "A number is increased by 25% and then decreased by 20%. What is the overall change?",
+        "hi": "किसी संख्या को 25% बढ़ाकर फिर 20% घटाया जाता है। कुल बदलाव कितना है?"
+      },
+      "options": {
+        "en": [
+          "5% increase",
+          "No change",
+          "5% decrease",
+          "1% decrease"
+        ],
+        "hi": [
+          "5% की बढ़ोतरी",
+          "कोई बदलाव नहीं",
+          "5% की कमी",
+          "1% की कमी"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Start with 100. After +25%: 125. After −20%: 125 × 0.8 = 100.\nThe number is back to 100, so there is no change.",
+        "hi": "100 से शुरू करें। +25% के बाद: 125। −20% के बाद: 125 × 0.8 = 100।\nसंख्या फिर 100 है, इसलिए कोई बदलाव नहीं।"
+      },
+      "check": "100*1.25*0.8===100?'No change':'?'"
+    },
+    {
+      "id": "pct3-02",
+      "q": {
+        "en": "In an election between two candidates, 10% of the voters on the list did not vote. The winner got 60% of the votes cast and won by 2,160 votes. How many voters were on the list?",
+        "hi": "दो उम्मीदवारों के चुनाव में सूची के 10% मतदाताओं ने वोट नहीं दिया। विजेता को डाले गए वोटों का 60% मिला और वह 2,160 वोटों से जीता। सूची में कितने मतदाता थे?"
+      },
+      "options": {
+        "en": [
+          "10,800",
+          "13,500",
+          "12,000",
+          "11,000"
+        ],
+        "hi": [
+          "10,800",
+          "13,500",
+          "12,000",
+          "11,000"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The margin is 60% − 40% = 20% of the votes cast, so votes cast = 2,160 ÷ 0.2 = 10,800.\nVotes cast are 90% of the list: 10,800 ÷ 0.9 = 12,000.",
+        "hi": "जीत का अंतर डाले गए वोटों का 60% − 40% = 20% है, इसलिए डाले गए वोट = 2,160 ÷ 0.2 = 10,800।\nडाले गए वोट सूची का 90% हैं: 10,800 ÷ 0.9 = 12,000।"
+      },
+      "check": "2160/0.2/0.9"
+    },
+    {
+      "id": "pct3-03",
+      "q": {
+        "en": "The price of petrol rises by 20%. By what percent must a driver cut the petrol used so that the spending on petrol rises by only 8%?",
+        "hi": "पेट्रोल का दाम 20% बढ़ जाता है। चालक को पेट्रोल का उपयोग कितने प्रतिशत घटाना होगा ताकि पेट्रोल पर खर्च केवल 8% बढ़े?"
+      },
+      "options": {
+        "en": [
+          "10%",
+          "12%",
+          "8%",
+          "15%"
+        ],
+        "hi": [
+          "10%",
+          "12%",
+          "8%",
+          "15%"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Spending = price × use. New use = 1.08 ÷ 1.20 = 0.90 of the old use.\nSo the use must fall by 10%.",
+        "hi": "खर्च = दाम × उपयोग। नया उपयोग = 1.08 ÷ 1.20 = पुराने का 0.90।\nइसलिए उपयोग 10% घटाना होगा।"
+      },
+      "check": "(1-1.08/1.2)*100"
+    },
+    {
+      "id": "pct3-04",
+      "q": {
+        "en": "One student scores 30% and fails by 30 marks. Another scores 45% and gets 15 marks more than the pass mark. What are the maximum marks?",
+        "hi": "एक छात्र 30% अंक लाकर 30 अंकों से अनुत्तीर्ण होता है। दूसरा 45% अंक लाकर उत्तीर्णांक से 15 अंक अधिक पाता है। पूर्णांक कितने हैं?"
+      },
+      "options": {
+        "en": [
+          "250",
+          "350",
+          "400",
+          "300"
+        ],
+        "hi": [
+          "250",
+          "350",
+          "400",
+          "300"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The gap between the two scores is 30 + 15 = 45 marks, which is 45% − 30% = 15% of the maximum.\nMaximum = 45 × 100 ÷ 15 = 300.",
+        "hi": "दोनों अंकों का अंतर 30 + 15 = 45 अंक है, जो पूर्णांक का 45% − 30% = 15% है।\nपूर्णांक = 45 × 100 ÷ 15 = 300।"
+      },
+      "check": "(30+15)*100/(45-30)"
+    },
+    {
+      "id": "pct3-05",
+      "q": {
+        "en": "A town's population rises by 10% in one year and falls by 10% the next year. It is now 19,800. What was it two years ago?",
+        "hi": "एक कस्बे की जनसंख्या एक वर्ष में 10% बढ़ती है और अगले वर्ष 10% घटती है। अब यह 19,800 है। दो वर्ष पहले कितनी थी?"
+      },
+      "options": {
+        "en": [
+          "19,800",
+          "20,000",
+          "20,200",
+          "21,000"
+        ],
+        "hi": [
+          "19,800",
+          "20,000",
+          "20,200",
+          "21,000"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Two years ago × 1.1 × 0.9 = 19,800, so it was 19,800 ÷ 0.99.\n19,800 ÷ 0.99 = 20,000.",
+        "hi": "दो वर्ष पहले की जनसंख्या × 1.1 × 0.9 = 19,800, इसलिए वह 19,800 ÷ 0.99 थी।\n19,800 ÷ 0.99 = 20,000।"
+      },
+      "check": "19800/(1.1*0.9)"
+    },
+    {
+      "id": "pct3-06",
+      "q": {
+        "en": "A's income is 25% more than B's, and B's income is 20% more than C's. By what percent is A's income more than C's?",
+        "hi": "A की आय B से 25% अधिक है और B की आय C से 20% अधिक है। A की आय C से कितने प्रतिशत अधिक है?"
+      },
+      "options": {
+        "en": [
+          "45%",
+          "40%",
+          "50%",
+          "55%"
+        ],
+        "hi": [
+          "45%",
+          "40%",
+          "50%",
+          "55%"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Let C's income be 100. Then B = 120 and A = 120 × 1.25 = 150.\nA is 50% more than C. Adding 25% and 20% would be wrong.",
+        "hi": "C की आय 100 मानें। तब B = 120 और A = 120 × 1.25 = 150।\nA, C से 50% अधिक है। 25% और 20% जोड़ना गलत होगा।"
+      },
+      "check": "(1.25*1.2-1)*100"
+    },
+    {
+      "id": "pct3-07",
+      "q": {
+        "en": "20% of A is equal to 30% of B. B is what percent of A?",
+        "hi": "A का 20% और B का 30% बराबर हैं। B, A का कितना प्रतिशत है?"
+      },
+      "options": {
+        "en": [
+          "150%",
+          "60%",
+          "75%",
+          "66.67%"
+        ],
+        "hi": [
+          "150%",
+          "60%",
+          "75%",
+          "66.67%"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "0.2A = 0.3B, so B = 0.2A ÷ 0.3 = 2/3 of A.\n2/3 = 66.67%.",
+        "hi": "0.2A = 0.3B, इसलिए B = 0.2A ÷ 0.3 = A का 2/3।\n2/3 = 66.67%।"
+      },
+      "check": "20/30*100"
+    },
+    {
+      "id": "pct3-08",
+      "q": {
+        "en": "A man spends 30% of his income on rent, 20% of the rest on food and 25% of what is left after that on travel. He saves ₹ 8,400. What is his income?",
+        "hi": "एक व्यक्ति अपनी आय का 30% किराए पर, बची हुई का 20% भोजन पर और उसके बाद बची हुई का 25% यात्रा पर खर्च करता है। वह ₹ 8,400 बचाता है। उसकी आय कितनी है?"
+      },
+      "options": {
+        "en": [
+          "₹ 20,000",
+          "₹ 18,000",
+          "₹ 22,000",
+          "₹ 24,000"
+        ],
+        "hi": [
+          "₹ 20,000",
+          "₹ 18,000",
+          "₹ 22,000",
+          "₹ 24,000"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Savings = income × 0.70 × 0.80 × 0.75 = 0.42 × income.\nIncome = 8,400 ÷ 0.42 = ₹ 20,000.",
+        "hi": "बचत = आय × 0.70 × 0.80 × 0.75 = 0.42 × आय।\nआय = 8,400 ÷ 0.42 = ₹ 20,000।"
+      },
+      "check": "8400/(0.7*0.8*0.75)"
+    },
+    {
+      "id": "pct3-09",
+      "q": {
+        "en": "A shop's monthly sales fall from 1,250 units to 1,100 units. What is the percentage fall?",
+        "hi": "एक दुकान की मासिक बिक्री 1,250 इकाइयों से घटकर 1,100 इकाई रह जाती है। प्रतिशत कमी कितनी है?"
+      },
+      "options": {
+        "en": [
+          "13.64%",
+          "12%",
+          "15%",
+          "10%"
+        ],
+        "hi": [
+          "13.64%",
+          "12%",
+          "15%",
+          "10%"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The fall is 1,250 − 1,100 = 150 units. Divide by the old value.\n150 ÷ 1,250 × 100 = 12%.",
+        "hi": "कमी = 1,250 − 1,100 = 150 इकाई। पुराने मान से भाग दें।\n150 ÷ 1,250 × 100 = 12%।"
+      },
+      "check": "(1250-1100)/1250*100"
+    },
+    {
+      "id": "pct3-10",
+      "q": {
+        "en": "60 litres of salt water has 20% salt. How much plain water must be added to bring the salt down to 15%?",
+        "hi": "60 लीटर नमकीन पानी में 20% नमक है। नमक को 15% करने के लिए कितना सादा पानी मिलाना होगा?"
+      },
+      "options": {
+        "en": [
+          "15 litres",
+          "25 litres",
+          "30 litres",
+          "20 litres"
+        ],
+        "hi": [
+          "15 लीटर",
+          "25 लीटर",
+          "30 लीटर",
+          "20 लीटर"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Salt = 20% of 60 = 12 litres, and it does not change.\n12 litres must be 15% of the new total: 12 ÷ 0.15 = 80 litres. Water to add = 80 − 60 = 20 litres.",
+        "hi": "नमक = 60 का 20% = 12 लीटर, जो नहीं बदलता।\n12 लीटर नए कुल का 15% हो: 12 ÷ 0.15 = 80 लीटर। मिलाया जाने वाला पानी = 80 − 60 = 20 लीटर।"
+      },
+      "check": "60*0.2/0.15-60"
+    }
+  ]
+}

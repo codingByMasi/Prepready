@@ -1,0 +1,301 @@
+{
+  "slug": "number-system-set-3",
+  "subject": "maths",
+  "topic": "number-system",
+  "level": "hard",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd",
+    "up-police-constable"
+  ],
+  "title": {
+    "en": "Number system, HCF and LCM practice set 3",
+    "hi": "संख्या पद्धति, HCF और LCM अभ्यास सेट 3"
+  },
+  "topicName": {
+    "en": "number system, HCF and LCM",
+    "hi": "संख्या पद्धति, HCF और LCM"
+  },
+  "intro": {
+    "en": [
+      "This set is at exam level: HCF and LCM with extra conditions, unit digits of large powers, remainders, counting multiples and zeros at the end of a product. Break numbers into prime factors and look for the repeating pattern."
+    ],
+    "hi": [
+      "यह सेट परीक्षा के स्तर का है: अतिरिक्त शर्तों के साथ HCF और LCM, बड़ी घातों के इकाई अंक, शेषफल, गुणजों की गिनती और गुणनफल के अंत में शून्य। संख्याओं के अभाज्य गुणनखंड करें और दोहराता हुआ क्रम ढूँढें।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "ns-hcf3-01",
+      "q": {
+        "en": "The HCF of two numbers is 13 and their LCM is 1,092. One number is 91. What is the other?",
+        "hi": "दो संख्याओं का HCF 13 और LCM 1,092 है। एक संख्या 91 है। दूसरी संख्या कितनी है?"
+      },
+      "options": {
+        "en": [
+          "117",
+          "143",
+          "156",
+          "169"
+        ],
+        "hi": [
+          "117",
+          "143",
+          "156",
+          "169"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "HCF × LCM = product of the two numbers.\nOther = 13 × 1,092 ÷ 91 = 14,196 ÷ 91 = 156.",
+        "hi": "HCF × LCM = दोनों संख्याओं का गुणनफल।\nदूसरी = 13 × 1,092 ÷ 91 = 14,196 ÷ 91 = 156।"
+      },
+      "check": "13*1092/91"
+    },
+    {
+      "id": "ns-hcf3-02",
+      "q": {
+        "en": "What is the smallest number that leaves a remainder of 4 when divided by 12, 16, 18 or 30, and is also divisible by 7?",
+        "hi": "वह सबसे छोटी संख्या कौन सी है जिसे 12, 16, 18 या 30 से भाग देने पर शेष 4 बचे, और जो 7 से भी विभाज्य हो?"
+      },
+      "options": {
+        "en": [
+          "1,444",
+          "2,164",
+          "3,604",
+          "2,884"
+        ],
+        "hi": [
+          "1,444",
+          "2,164",
+          "3,604",
+          "2,884"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "LCM of 12, 16, 18 and 30 = 720, so the number is 720k + 4.\nTry k = 1, 2, 3, 4: 724, 1,444, 2,164, 2,884. Only 2,884 = 7 × 412 divides by 7.",
+        "hi": "12, 16, 18 और 30 का LCM = 720, इसलिए संख्या 720k + 4 है।\nk = 1, 2, 3, 4 रखें: 724, 1,444, 2,164, 2,884। केवल 2,884 = 7 × 412, 7 से विभाज्य है।"
+      },
+      "check": "(l=>[...Array(20).keys()].map(k=>l*k+4).find(n=>n>4&&n%7===0))((l=>l(l(l(12,16),18),30))((a,b)=>a*b/((a,b)=>{while(b){[a,b]=[b,a%b]}return a})(a,b)))"
+    },
+    {
+      "id": "ns-hcf3-03",
+      "q": {
+        "en": "What is the unit digit of 3⁶⁵ × 6⁵⁹ × 7⁷¹?",
+        "hi": "3⁶⁵ × 6⁵⁹ × 7⁷¹ का इकाई अंक क्या है?"
+      },
+      "options": {
+        "en": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "hi": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Unit digits of powers of 3 and 7 repeat every 4. 65 leaves 1 when divided by 4, so 3⁶⁵ ends in 3. 71 leaves 3, so 7⁷¹ ends in 3. 6 to any power ends in 6.\n3 × 6 × 3 = 54, so the unit digit is 4.",
+        "hi": "3 और 7 की घातों के इकाई अंक हर 4 पर दोहराते हैं। 65 को 4 से भाग देने पर शेष 1, इसलिए 3⁶⁵ का इकाई अंक 3। 71 से शेष 3, इसलिए 7⁷¹ का इकाई अंक 3। 6 की हर घात का इकाई अंक 6।\n3 × 6 × 3 = 54, इसलिए इकाई अंक 4 है।"
+      },
+      "check": "Number((3n**65n*6n**59n*7n**71n)%10n)"
+    },
+    {
+      "id": "ns-hcf3-04",
+      "q": {
+        "en": "What is the remainder when 2 raised to the power 31 is divided by 5?",
+        "hi": "2 की घात 31 को 5 से भाग देने पर शेषफल क्या है?"
+      },
+      "options": {
+        "en": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "hi": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Remainders of 2, 4, 8, 16 by 5 are 2, 4, 3, 1, and then they repeat every 4.\n31 leaves 3 when divided by 4, so the remainder is the third one: 3.",
+        "hi": "2, 4, 8, 16 को 5 से भाग देने पर शेष 2, 4, 3, 1 आते हैं, फिर हर 4 पर दोहराते हैं।\n31 को 4 से भाग देने पर शेष 3, इसलिए तीसरा शेष: 3।"
+      },
+      "check": "Number(2n**31n%5n)"
+    },
+    {
+      "id": "ns-hcf3-05",
+      "q": {
+        "en": "How many numbers between 100 and 300 are divisible by 7?",
+        "hi": "100 और 300 के बीच कितनी संख्याएँ 7 से विभाज्य हैं?"
+      },
+      "options": {
+        "en": [
+          "28",
+          "29",
+          "27",
+          "30"
+        ],
+        "hi": [
+          "28",
+          "29",
+          "27",
+          "30"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The first is 105 (7 × 15) and the last is 294 (7 × 42).\nCount = 42 − 15 + 1 = 28.",
+        "hi": "पहली 105 (7 × 15) और अंतिम 294 (7 × 42) है।\nगिनती = 42 − 15 + 1 = 28।"
+      },
+      "check": "[...Array(199).keys()].map(i=>i+101).filter(n=>n%7===0).length"
+    },
+    {
+      "id": "ns-hcf3-06",
+      "q": {
+        "en": "The sum of three consecutive multiples of 7 is 357. What is the largest of them?",
+        "hi": "7 के तीन लगातार गुणजों का योग 357 है। उनमें सबसे बड़ा कौन सा है?"
+      },
+      "options": {
+        "en": [
+          "119",
+          "126",
+          "133",
+          "112"
+        ],
+        "hi": [
+          "119",
+          "126",
+          "133",
+          "112"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The middle one is 357 ÷ 3 = 119.\nThe largest is 119 + 7 = 126.",
+        "hi": "बीच वाला = 357 ÷ 3 = 119।\nसबसे बड़ा = 119 + 7 = 126।"
+      },
+      "check": "357/3+7"
+    },
+    {
+      "id": "ns-hcf3-07",
+      "q": {
+        "en": "A number leaves a remainder of 36 when divided by 136. What remainder does it leave when divided by 17?",
+        "hi": "एक संख्या को 136 से भाग देने पर शेष 36 बचता है। उसी संख्या को 17 से भाग देने पर शेष क्या बचेगा?"
+      },
+      "options": {
+        "en": [
+          "0",
+          "2",
+          "4",
+          "19"
+        ],
+        "hi": [
+          "0",
+          "2",
+          "4",
+          "19"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "136 = 8 × 17, so the 136 part divides by 17 exactly.\nOnly 36 matters: 36 = 2 × 17 + 2, so the remainder is 2.",
+        "hi": "136 = 8 × 17, इसलिए 136 वाला भाग 17 से पूरा बँट जाता है।\nकेवल 36 देखें: 36 = 2 × 17 + 2, इसलिए शेष 2 है।"
+      },
+      "check": "(136*5+36)%17"
+    },
+    {
+      "id": "ns-hcf3-08",
+      "q": {
+        "en": "What is the largest number that divides 1,657 and 2,037 leaving remainders 6 and 5 respectively?",
+        "hi": "वह सबसे बड़ी संख्या कौन सी है जिससे 1,657 और 2,037 को भाग देने पर क्रमशः 6 और 5 शेष बचें?"
+      },
+      "options": {
+        "en": [
+          "123",
+          "127",
+          "235",
+          "305"
+        ],
+        "hi": [
+          "123",
+          "127",
+          "235",
+          "305"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Take away the remainders: 1,651 and 2,032. The answer is their HCF.\n2,032 − 1,651 = 381 = 3 × 127, and 1,651 = 13 × 127, 2,032 = 16 × 127. HCF = 127.",
+        "hi": "शेष घटाएँ: 1,651 और 2,032। उत्तर इनका HCF है।\n2,032 − 1,651 = 381 = 3 × 127, और 1,651 = 13 × 127, 2,032 = 16 × 127। HCF = 127।"
+      },
+      "check": "((a,b)=>{while(b){[a,b]=[b,a%b]}return a})(1657-6,2037-5)"
+    },
+    {
+      "id": "ns-hcf3-09",
+      "q": {
+        "en": "How many zeros are there at the end of 100! (the product 1 × 2 × 3 × ... × 100)?",
+        "hi": "100! (1 × 2 × 3 × ... × 100 का गुणनफल) के अंत में कितने शून्य हैं?"
+      },
+      "options": {
+        "en": [
+          "20",
+          "22",
+          "25",
+          "24"
+        ],
+        "hi": [
+          "20",
+          "22",
+          "25",
+          "24"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Each zero needs a 5 (there are more than enough 2s). Count the 5s: 100 ÷ 5 = 20, and 100 ÷ 25 = 4 more.\n20 + 4 = 24 zeros.",
+        "hi": "हर शून्य के लिए एक 5 चाहिए (2 पर्याप्त हैं)। 5 गिनें: 100 ÷ 5 = 20, और 100 ÷ 25 = 4 और।\n20 + 4 = 24 शून्य।"
+      },
+      "check": "Math.floor(100/5)+Math.floor(100/25)"
+    },
+    {
+      "id": "ns-hcf3-10",
+      "q": {
+        "en": "What is the LCM of 2/3, 4/9 and 5/6?",
+        "hi": "2/3, 4/9 और 5/6 का LCM क्या है?"
+      },
+      "options": {
+        "en": [
+          "10/3",
+          "20/9",
+          "20/3",
+          "40/3"
+        ],
+        "hi": [
+          "10/3",
+          "20/9",
+          "20/3",
+          "40/3"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "LCM of fractions = LCM of the numerators ÷ HCF of the denominators.\nLCM of 2, 4, 5 = 20. HCF of 3, 9, 6 = 3. Answer = 20/3.",
+        "hi": "भिन्नों का LCM = अंशों का LCM ÷ हरों का HCF।\n2, 4, 5 का LCM = 20। 3, 9, 6 का HCF = 3। उत्तर = 20/3।"
+      },
+      "check": "(g=>[2,4,5].reduce((a,b)=>a*b/g(a,b))+'/'+[3,9,6].reduce(g))((a,b)=>{while(b){[a,b]=[b,a%b]}return a})"
+    }
+  ]
+}

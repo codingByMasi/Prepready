@@ -1,0 +1,300 @@
+{
+  "slug": "clock-and-calendar-set-3",
+  "subject": "reasoning",
+  "topic": "clock-calendar",
+  "level": "hard",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Clock and calendar practice set 3",
+    "hi": "घड़ी और कैलेंडर अभ्यास सेट 3"
+  },
+  "topicName": {
+    "en": "clock and calendar",
+    "hi": "घड़ी और कैलेंडर"
+  },
+  "intro": {
+    "en": [
+      "This set is at exam level: angles at awkward times, when the hands meet, clocks that run fast, mirror times, odd days in a century and days far ahead. Clock: angle = |30H − 5.5M|. Calendar: move the weekday by the number of odd days."
+    ],
+    "hi": [
+      "यह सेट परीक्षा के स्तर का है: कठिन समय पर कोण, सुइयाँ कब मिलती हैं, तेज़ चलने वाली घड़ी, दर्पण में समय, एक शताब्दी के विषम दिन और बहुत आगे के दिन। घड़ी: कोण = |30H − 5.5M|। कैलेंडर: सप्ताह के दिन को विषम दिनों की संख्या जितना आगे बढ़ाएँ।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "cc3-01",
+      "q": {
+        "en": "What is the smaller angle between the hands of a clock at 3:25?",
+        "hi": "3:25 बजे घड़ी की सुइयों के बीच छोटा कोण कितना होता है?"
+      },
+      "options": {
+        "en": [
+          "45°",
+          "50°",
+          "47.5°",
+          "52.5°"
+        ],
+        "hi": [
+          "45°",
+          "50°",
+          "47.5°",
+          "52.5°"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "|30 × 3 − 5.5 × 25| = |90 − 137.5| = 47.5°.",
+        "hi": "|30 × 3 − 5.5 × 25| = |90 − 137.5| = 47.5°।"
+      },
+      "check": "((h,mm)=>{const a=Math.abs(30*h-5.5*mm);return a>180?360-a:a})(3,25)"
+    },
+    {
+      "id": "cc3-02",
+      "q": {
+        "en": "What is the smaller angle between the hands of a clock at 9:45?",
+        "hi": "9:45 बजे घड़ी की सुइयों के बीच छोटा कोण कितना होता है?"
+      },
+      "options": {
+        "en": [
+          "22.5°",
+          "15°",
+          "30°",
+          "37.5°"
+        ],
+        "hi": [
+          "22.5°",
+          "15°",
+          "30°",
+          "37.5°"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "|30 × 9 − 5.5 × 45| = |270 − 247.5| = 22.5°.\nThe hour hand has moved three quarters of the way from 9 to 10.",
+        "hi": "|30 × 9 − 5.5 × 45| = |270 − 247.5| = 22.5°।\nघंटे की सुई 9 से 10 के बीच तीन-चौथाई आगे जा चुकी है।"
+      },
+      "check": "((h,mm)=>{const a=Math.abs(30*h-5.5*mm);return a>180?360-a:a})(9,45)"
+    },
+    {
+      "id": "cc3-03",
+      "q": {
+        "en": "At how many minutes past 4 o'clock are the hands of a clock exactly together?",
+        "hi": "4 बजे के कितने मिनट बाद घड़ी की सुइयाँ ठीक एक साथ होती हैं?"
+      },
+      "options": {
+        "en": [
+          "20 minutes",
+          "21 9/11 minutes",
+          "22 2/11 minutes",
+          "21 7/11 minutes"
+        ],
+        "hi": [
+          "20 मिनट",
+          "21 9/11 मिनट",
+          "22 2/11 मिनट",
+          "21 7/11 मिनट"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "At 4:00 the hands are 120° apart. The minute hand gains 5.5° a minute.\n120 ÷ 5.5 = 240/11 = 21 9/11 minutes past 4.",
+        "hi": "4:00 बजे सुइयों के बीच 120° होता है। मिनट की सुई हर मिनट 5.5° आगे निकलती है।\n120 ÷ 5.5 = 240/11 = 4 बजकर 21 9/11 मिनट।"
+      },
+      "check": "(m=>Math.floor(m)+' '+Math.round(m%1*11)+'/11 minutes')(30*4/5.5)"
+    },
+    {
+      "id": "cc3-04",
+      "q": {
+        "en": "How many times are the hands of a clock at right angles in a day (24 hours)?",
+        "hi": "एक दिन (24 घंटे) में घड़ी की सुइयाँ कितनी बार समकोण पर होती हैं?"
+      },
+      "options": {
+        "en": [
+          "48",
+          "22",
+          "24",
+          "44"
+        ],
+        "hi": [
+          "48",
+          "22",
+          "24",
+          "44"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "In 12 hours the hands are at right angles 22 times (twice an hour, but only once in two of the hours, around 3 and 9).\nIn 24 hours: 22 × 2 = 44.",
+        "hi": "12 घंटों में सुइयाँ 22 बार समकोण पर होती हैं (हर घंटे दो बार, पर 3 और 9 के आसपास के दो घंटों में एक बार)।\n24 घंटों में: 22 × 2 = 44।"
+      },
+      "check": "2*(2*12-2)"
+    },
+    {
+      "id": "cc3-05",
+      "q": {
+        "en": "A clock gains 5 minutes every hour. It is set right at 8 AM. What time will it show at 2 PM the same day?",
+        "hi": "एक घड़ी हर घंटे 5 मिनट आगे हो जाती है। उसे सुबह 8 बजे सही किया जाता है। उसी दिन दोपहर 2 बजे वह क्या समय दिखाएगी?"
+      },
+      "options": {
+        "en": [
+          "2:30 PM",
+          "2:25 PM",
+          "2:35 PM",
+          "2:05 PM"
+        ],
+        "hi": [
+          "2:30 बजे",
+          "2:25 बजे",
+          "2:35 बजे",
+          "2:05 बजे"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "From 8 AM to 2 PM is 6 hours.\nIt gains 6 × 5 = 30 minutes, so it shows 2:30 PM.",
+        "hi": "सुबह 8 बजे से दोपहर 2 बजे तक 6 घंटे हैं।\nवह 6 × 5 = 30 मिनट आगे होगी, इसलिए 2:30 दिखाएगी।"
+      },
+      "check": "'2:'+(2+12-8)*5+' PM'"
+    },
+    {
+      "id": "cc3-06",
+      "q": {
+        "en": "In a mirror, a clock seems to show 4:20. What is the real time?",
+        "hi": "दर्पण में एक घड़ी 4:20 दिखाती लगती है। असली समय क्या है?"
+      },
+      "options": {
+        "en": [
+          "8:40",
+          "7:20",
+          "7:40",
+          "8:20"
+        ],
+        "hi": [
+          "8:40",
+          "7:20",
+          "7:40",
+          "8:20"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "For a mirror image, take the time away from 11:60.\n11:60 − 4:20 = 7:40.",
+        "hi": "दर्पण के प्रतिबिंब के लिए समय को 11:60 में से घटाएँ।\n11:60 − 4:20 = 7:40।"
+      },
+      "check": "(t=>Math.floor(t/60)+':'+String(t%60).padStart(2,'0'))(12*60-(4*60+20))"
+    },
+    {
+      "id": "cc3-07",
+      "q": {
+        "en": "If 1 January 2026 was a Thursday, what day of the week is 1 January 2027?",
+        "hi": "यदि 1 जनवरी 2026 को गुरुवार था, तो 1 जनवरी 2027 को सप्ताह का कौन सा दिन है?"
+      },
+      "options": {
+        "en": [
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "hi": [
+          "गुरुवार",
+          "शुक्रवार",
+          "शनिवार",
+          "रविवार"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "2026 is not a leap year, so it has 365 days = 52 weeks + 1 day.\nThursday + 1 = Friday.",
+        "hi": "2026 लीप वर्ष नहीं है, इसलिए इसमें 365 दिन = 52 सप्ताह + 1 दिन हैं।\nगुरुवार + 1 = शुक्रवार।"
+      },
+      "check": "['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][new Date(Date.UTC(2027,0,1)).getUTCDay()]"
+    },
+    {
+      "id": "cc3-08",
+      "q": {
+        "en": "What day of the week was 15 August 1947?",
+        "hi": "15 अगस्त 1947 को सप्ताह का कौन सा दिन था?"
+      },
+      "options": {
+        "en": [
+          "Thursday",
+          "Saturday",
+          "Friday",
+          "Monday"
+        ],
+        "hi": [
+          "गुरुवार",
+          "शनिवार",
+          "शुक्रवार",
+          "सोमवार"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Count odd days: 1600 years give 0, the next 300 years give 1, and 46 years (11 leap) give 46 + 11 = 57, which is 1.\nJanuary to 15 August 1947 is 227 days, which is 3 odd days. Total = 0 + 1 + 1 + 3 = 5, and 5 odd days means Friday.",
+        "hi": "विषम दिन गिनें: 1600 वर्षों के 0, अगले 300 वर्षों का 1, और 46 वर्षों (11 लीप) के 46 + 11 = 57, यानी 1।\n1 जनवरी से 15 अगस्त 1947 तक 227 दिन, यानी 3 विषम दिन। कुल = 0 + 1 + 1 + 3 = 5, और 5 विषम दिन का अर्थ शुक्रवार है।"
+      },
+      "check": "['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][new Date(Date.UTC(1947,7,15)).getUTCDay()]"
+    },
+    {
+      "id": "cc3-09",
+      "q": {
+        "en": "How many odd days are there in 100 years?",
+        "hi": "100 वर्षों में कितने विषम दिन होते हैं?"
+      },
+      "options": {
+        "en": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "hi": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "100 years have 24 leap years (the 100th year is not one) and 76 ordinary years.\nOdd days = 24 × 2 + 76 × 1 = 124 = 17 weeks + 5 days, so 5.",
+        "hi": "100 वर्षों में 24 लीप वर्ष (100वाँ वर्ष लीप नहीं) और 76 सामान्य वर्ष होते हैं।\nविषम दिन = 24 × 2 + 76 × 1 = 124 = 17 सप्ताह + 5 दिन, यानी 5।"
+      },
+      "check": "(100*365+24)%7"
+    },
+    {
+      "id": "cc3-10",
+      "q": {
+        "en": "Today is Wednesday. What day of the week will it be 100 days from today?",
+        "hi": "आज बुधवार है। आज से 100 दिन बाद सप्ताह का कौन सा दिन होगा?"
+      },
+      "options": {
+        "en": [
+          "Thursday",
+          "Saturday",
+          "Friday",
+          "Sunday"
+        ],
+        "hi": [
+          "गुरुवार",
+          "शनिवार",
+          "शुक्रवार",
+          "रविवार"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "100 days = 14 weeks + 2 days.\nWednesday + 2 = Friday.",
+        "hi": "100 दिन = 14 सप्ताह + 2 दिन।\nबुधवार + 2 = शुक्रवार।"
+      },
+      "check": "['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][(3+100)%7]"
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "slug": "problems-on-ages-set-3",
+  "subject": "maths",
+  "topic": "problems-on-ages",
+  "level": "hard",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Problems on ages practice set 3",
+    "hi": "आयु संबंधी प्रश्न अभ्यास सेट 3"
+  },
+  "topicName": {
+    "en": "problems on ages",
+    "hi": "आयु संबंधी प्रश्न"
+  },
+  "intro": {
+    "en": [
+      "This set is at exam level: two conditions at two different times, sums of ages, and ratios before and after. Write each person's age now as a letter, rewrite every \"years ago\" or \"years later\" in terms of it, then solve."
+    ],
+    "hi": [
+      "यह सेट परीक्षा के स्तर का है: दो अलग समय पर दो शर्तें, आयु का योग, और पहले और बाद के अनुपात। हर व्यक्ति की वर्तमान आयु को एक अक्षर मानें, हर \"वर्ष पहले\" या \"वर्ष बाद\" को उसी में लिखें, फिर हल करें।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "age3-01",
+      "q": {
+        "en": "The ratio of A's age to B's age is 4 : 3. A will be 26 years old after 6 years. How old is B now?",
+        "hi": "A और B की आयु का अनुपात 4 : 3 है। 6 वर्ष बाद A की आयु 26 वर्ष होगी। B की वर्तमान आयु कितनी है?"
+      },
+      "options": {
+        "en": [
+          "12 years",
+          "15 years",
+          "18 years",
+          "20 years"
+        ],
+        "hi": [
+          "12 वर्ष",
+          "15 वर्ष",
+          "18 वर्ष",
+          "20 वर्ष"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "A is 26 − 6 = 20 now, so 1 part = 20 ÷ 4 = 5.\nB = 3 × 5 = 15 years.",
+        "hi": "A अभी 26 − 6 = 20 वर्ष का है, इसलिए 1 भाग = 20 ÷ 4 = 5।\nB = 3 × 5 = 15 वर्ष।"
+      },
+      "check": "(26-6)/4*3"
+    },
+    {
+      "id": "age3-02",
+      "q": {
+        "en": "8 years ago, a father was 5 times as old as his son. Now he is 3 times as old. How old is the father now?",
+        "hi": "8 वर्ष पहले एक पिता अपने पुत्र से 5 गुना बड़ा था। अब वह 3 गुना बड़ा है। पिता की वर्तमान आयु कितनी है?"
+      },
+      "options": {
+        "en": [
+          "40 years",
+          "45 years",
+          "54 years",
+          "48 years"
+        ],
+        "hi": [
+          "40 वर्ष",
+          "45 वर्ष",
+          "54 वर्ष",
+          "48 वर्ष"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Let the son be s. 3s − 8 = 5(s − 8), so 3s − 8 = 5s − 40 and s = 16.\nFather = 3 × 16 = 48 years.",
+        "hi": "पुत्र की आयु s मानें। 3s − 8 = 5(s − 8), इसलिए 3s − 8 = 5s − 40 और s = 16।\nपिता = 3 × 16 = 48 वर्ष।"
+      },
+      "check": "3*((5*8-8)/(5-3))"
+    },
+    {
+      "id": "age3-03",
+      "q": {
+        "en": "The present ages of A, B and C are in the ratio 4 : 7 : 9. Eight years ago their ages added up to 56 years. What is C's present age?",
+        "hi": "A, B और C की वर्तमान आयु 4 : 7 : 9 के अनुपात में है। आठ वर्ष पहले उनकी आयु का योग 56 वर्ष था। C की वर्तमान आयु कितनी है?"
+      },
+      "options": {
+        "en": [
+          "28 years",
+          "32 years",
+          "36 years",
+          "40 years"
+        ],
+        "hi": [
+          "28 वर्ष",
+          "32 वर्ष",
+          "36 वर्ष",
+          "40 वर्ष"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Their ages now add up to 56 + 3 × 8 = 80. Parts = 4 + 7 + 9 = 20, so 1 part = 4.\nC = 9 × 4 = 36 years.",
+        "hi": "उनकी वर्तमान आयु का योग = 56 + 3 × 8 = 80। भाग = 4 + 7 + 9 = 20, इसलिए 1 भाग = 4।\nC = 9 × 4 = 36 वर्ष।"
+      },
+      "check": "9*(56+3*8)/(4+7+9)"
+    },
+    {
+      "id": "age3-04",
+      "q": {
+        "en": "A mother says to her daughter: \"5 years ago I was 7 times as old as you were, and 3 years from now I shall be 3 times as old as you.\" How old is the mother now?",
+        "hi": "एक माँ अपनी बेटी से कहती है: \"5 वर्ष पहले मैं तुमसे 7 गुना बड़ी थी, और 3 वर्ष बाद मैं तुमसे 3 गुना बड़ी हो जाऊँगी।\" माँ की वर्तमान आयु कितनी है?"
+      },
+      "options": {
+        "en": [
+          "30 years",
+          "33 years",
+          "36 years",
+          "39 years"
+        ],
+        "hi": [
+          "30 वर्ष",
+          "33 वर्ष",
+          "36 वर्ष",
+          "39 वर्ष"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Mother = 7(d − 5) + 5 = 7d − 30, and mother = 3(d + 3) − 3 = 3d + 6.\n7d − 30 = 3d + 6, so d = 9 and the mother is 3 × 9 + 6 = 33 years.",
+        "hi": "माँ = 7(d − 5) + 5 = 7d − 30, और माँ = 3(d + 3) − 3 = 3d + 6।\n7d − 30 = 3d + 6, इसलिए d = 9 और माँ = 3 × 9 + 6 = 33 वर्ष।"
+      },
+      "check": "3*((30+6)/(7-3))+6"
+    },
+    {
+      "id": "age3-05",
+      "q": {
+        "en": "The average age of a family of 5 is 24 years. The youngest member is 8 years old. What was the average age of the family when the youngest was born?",
+        "hi": "5 सदस्यों वाले परिवार की औसत आयु 24 वर्ष है। सबसे छोटा सदस्य 8 वर्ष का है। सबसे छोटे सदस्य के जन्म के समय परिवार की औसत आयु कितनी थी?"
+      },
+      "options": {
+        "en": [
+          "16 years",
+          "18 years",
+          "22 years",
+          "20 years"
+        ],
+        "hi": [
+          "16 वर्ष",
+          "18 वर्ष",
+          "22 वर्ष",
+          "20 वर्ष"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Total now = 5 × 24 = 120. Take away the youngest (8) and 8 years from each of the other 4: 120 − 8 − 32 = 80.\nThen there were 4 members: 80 ÷ 4 = 20 years.",
+        "hi": "अभी का योग = 5 × 24 = 120। सबसे छोटे (8) को और बाकी 4 में से हर एक के 8 वर्ष घटाएँ: 120 − 8 − 32 = 80।\nतब 4 सदस्य थे: 80 ÷ 4 = 20 वर्ष।"
+      },
+      "check": "(5*24-8-4*8)/4"
+    },
+    {
+      "id": "age3-06",
+      "q": {
+        "en": "10 years ago, A was 3 times as old as B. 10 years from now, A will be twice as old as B. How old is A now?",
+        "hi": "10 वर्ष पहले A, B से 3 गुना बड़ा था। 10 वर्ष बाद A, B से दोगुना बड़ा होगा। A की वर्तमान आयु कितनी है?"
+      },
+      "options": {
+        "en": [
+          "60 years",
+          "70 years",
+          "50 years",
+          "80 years"
+        ],
+        "hi": [
+          "60 वर्ष",
+          "70 वर्ष",
+          "50 वर्ष",
+          "80 वर्ष"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "A = 3(B − 10) + 10 = 3B − 20, and A = 2(B + 10) − 10 = 2B + 10.\n3B − 20 = 2B + 10, so B = 30 and A = 70 years.",
+        "hi": "A = 3(B − 10) + 10 = 3B − 20, और A = 2(B + 10) − 10 = 2B + 10।\n3B − 20 = 2B + 10, इसलिए B = 30 और A = 70 वर्ष।"
+      },
+      "check": "2*((10+20)/(3-2))+10"
+    },
+    {
+      "id": "age3-07",
+      "q": {
+        "en": "A father's age is 3 times the sum of his two sons' ages. 5 years from now, his age will be twice the sum of their ages. How old is the father now?",
+        "hi": "एक पिता की आयु उसके दो पुत्रों की आयु के योग की 3 गुना है। 5 वर्ष बाद उसकी आयु उनकी आयु के योग की दोगुनी होगी। पिता की वर्तमान आयु कितनी है?"
+      },
+      "options": {
+        "en": [
+          "45 years",
+          "40 years",
+          "50 years",
+          "55 years"
+        ],
+        "hi": [
+          "45 वर्ष",
+          "40 वर्ष",
+          "50 वर्ष",
+          "55 वर्ष"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Let the sons' total be S. In 5 years each son is 5 older, so their total grows by 10.\nFather: 3S + 5 = 2(S + 10), so S = 15 and the father is 3 × 15 = 45 years.",
+        "hi": "पुत्रों की आयु का योग S मानें। 5 वर्ष में हर पुत्र 5 वर्ष बड़ा होगा, इसलिए योग 10 बढ़ेगा।\nपिता: 3S + 5 = 2(S + 10), इसलिए S = 15 और पिता = 3 × 15 = 45 वर्ष।"
+      },
+      "check": "3*(2*10-5)"
+    },
+    {
+      "id": "age3-08",
+      "q": {
+        "en": "4 years ago, the ratio of A's age to B's age was 3 : 4. 4 years from now, it will be 5 : 6. How old is B now?",
+        "hi": "4 वर्ष पहले A और B की आयु का अनुपात 3 : 4 था। 4 वर्ष बाद यह 5 : 6 होगा। B की वर्तमान आयु कितनी है?"
+      },
+      "options": {
+        "en": [
+          "16 years",
+          "24 years",
+          "20 years",
+          "18 years"
+        ],
+        "hi": [
+          "16 वर्ष",
+          "24 वर्ष",
+          "20 वर्ष",
+          "18 वर्ष"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "4 years ago: A = 3k, B = 4k. 4 years from now: (3k + 8) ÷ (4k + 8) = 5 ÷ 6.\n18k + 48 = 20k + 40, so k = 4. B now = 4 × 4 + 4 = 20 years.",
+        "hi": "4 वर्ष पहले: A = 3k, B = 4k। 4 वर्ष बाद: (3k + 8) ÷ (4k + 8) = 5 ÷ 6।\n18k + 48 = 20k + 40, इसलिए k = 4। B की वर्तमान आयु = 4 × 4 + 4 = 20 वर्ष।"
+      },
+      "check": "4*((6*8-5*8)/(5*4-6*3))+4"
+    },
+    {
+      "id": "age3-09",
+      "q": {
+        "en": "Rita's age 6 years from now will be 5/3 of her age 6 years ago. How old is Rita now?",
+        "hi": "अब से 6 वर्ष बाद रीता की आयु, 6 वर्ष पहले की उसकी आयु की 5/3 होगी। रीता की वर्तमान आयु कितनी है?"
+      },
+      "options": {
+        "en": [
+          "18 years",
+          "21 years",
+          "30 years",
+          "24 years"
+        ],
+        "hi": [
+          "18 वर्ष",
+          "21 वर्ष",
+          "30 वर्ष",
+          "24 वर्ष"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "x + 6 = 5/3 × (x − 6), so 3x + 18 = 5x − 30.\n2x = 48 and x = 24 years.",
+        "hi": "x + 6 = 5/3 × (x − 6), इसलिए 3x + 18 = 5x − 30।\n2x = 48 और x = 24 वर्ष।"
+      },
+      "check": "(18+30)/(5-3)"
+    },
+    {
+      "id": "age3-10",
+      "q": {
+        "en": "A is twice as old as B was when A was as old as B is now. The sum of their present ages is 63 years. How old is A now?",
+        "hi": "A की आयु, B की उस समय की आयु से दोगुनी है जब A की आयु उतनी थी जितनी अब B की है। उनकी वर्तमान आयु का योग 63 वर्ष है। A की वर्तमान आयु कितनी है?"
+      },
+      "options": {
+        "en": [
+          "36 years",
+          "32 years",
+          "40 years",
+          "42 years"
+        ],
+        "hi": [
+          "36 वर्ष",
+          "32 वर्ष",
+          "40 वर्ष",
+          "42 वर्ष"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "A was as old as B is now (A − B) years ago. B was then B − (A − B) = 2B − A.\nA = 2(2B − A), so 3A = 4B and A : B = 4 : 3. A = 63 × 4 ÷ 7 = 36 years.",
+        "hi": "A की आयु (A − B) वर्ष पहले उतनी थी जितनी अब B की है। तब B की आयु B − (A − B) = 2B − A थी।\nA = 2(2B − A), इसलिए 3A = 4B और A : B = 4 : 3। A = 63 × 4 ÷ 7 = 36 वर्ष।"
+      },
+      "check": "63*4/(4+3)"
+    }
+  ]
+}

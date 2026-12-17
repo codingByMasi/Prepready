@@ -1,0 +1,301 @@
+{
+  "slug": "average-set-3",
+  "subject": "maths",
+  "topic": "average",
+  "level": "hard",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd",
+    "up-police-constable"
+  ],
+  "title": {
+    "en": "Average practice set 3",
+    "hi": "औसत अभ्यास सेट 3"
+  },
+  "topicName": {
+    "en": "average",
+    "hi": "औसत"
+  },
+  "intro": {
+    "en": [
+      "This set is at exam level: totals that change when someone joins or leaves, a wrong figure replaced, and an average speed over three equal distances. Work with totals (average × count), not with averages directly."
+    ],
+    "hi": [
+      "यह सेट परीक्षा के स्तर का है: किसी के जुड़ने या जाने पर बदलता योग, गलत लिखी संख्या को सुधारना, और तीन बराबर दूरियों पर औसत चाल। सीधे औसत से नहीं, योग (औसत × संख्या) से हल करें।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "avg3-01",
+      "q": {
+        "en": "The average of 6 numbers is 30. The average of the first four is 25 and the average of the last three is 35. What is the fourth number?",
+        "hi": "6 संख्याओं का औसत 30 है। पहली चार का औसत 25 और अंतिम तीन का औसत 35 है। चौथी संख्या कितनी है?"
+      },
+      "options": {
+        "en": [
+          "20",
+          "25",
+          "30",
+          "35"
+        ],
+        "hi": [
+          "20",
+          "25",
+          "30",
+          "35"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "First four total = 4 × 25 = 100. Last three total = 3 × 35 = 105.\nThe fourth number is counted in both: 100 + 105 − 6 × 30 = 205 − 180 = 25.",
+        "hi": "पहली चार का योग = 4 × 25 = 100। अंतिम तीन का योग = 3 × 35 = 105।\nचौथी संख्या दोनों में गिनी गई है: 100 + 105 − 6 × 30 = 205 − 180 = 25।"
+      },
+      "check": "4*25+3*35-6*30"
+    },
+    {
+      "id": "avg3-02",
+      "q": {
+        "en": "The average of 5 consecutive odd numbers is 61. What is the product of the smallest and the largest?",
+        "hi": "5 लगातार विषम संख्याओं का औसत 61 है। सबसे छोटी और सबसे बड़ी संख्या का गुणनफल कितना है?"
+      },
+      "options": {
+        "en": [
+          "3,721",
+          "3,645",
+          "3,705",
+          "3,825"
+        ],
+        "hi": [
+          "3,721",
+          "3,645",
+          "3,705",
+          "3,825"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The middle number is the average, 61. The numbers are 57, 59, 61, 63, 65.\n57 × 65 = 3,705.",
+        "hi": "बीच की संख्या औसत के बराबर, 61 है। संख्याएँ 57, 59, 61, 63, 65 हैं।\n57 × 65 = 3,705।"
+      },
+      "check": "(61-4)*(61+4)"
+    },
+    {
+      "id": "avg3-03",
+      "q": {
+        "en": "The average age of 40 students is 15 years. 10 new students with an average age of 12 years join. What is the new average age?",
+        "hi": "40 छात्रों की औसत आयु 15 वर्ष है। 12 वर्ष औसत आयु वाले 10 नए छात्र जुड़ते हैं। नई औसत आयु कितनी है?"
+      },
+      "options": {
+        "en": [
+          "14 years",
+          "14.4 years",
+          "13.6 years",
+          "14.8 years"
+        ],
+        "hi": [
+          "14 वर्ष",
+          "14.4 वर्ष",
+          "13.6 वर्ष",
+          "14.8 वर्ष"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Total age = 40 × 15 + 10 × 12 = 600 + 120 = 720 years.\nNew average = 720 ÷ 50 = 14.4 years.",
+        "hi": "कुल आयु = 40 × 15 + 10 × 12 = 600 + 120 = 720 वर्ष।\nनया औसत = 720 ÷ 50 = 14.4 वर्ष।"
+      },
+      "check": "(40*15+10*12)/50"
+    },
+    {
+      "id": "avg3-04",
+      "q": {
+        "en": "The average of 20 numbers is 35. If 15 is subtracted from each number and the result is then multiplied by 2, what is the new average?",
+        "hi": "20 संख्याओं का औसत 35 है। यदि हर संख्या में से 15 घटाकर परिणाम को 2 से गुणा करें, तो नया औसत कितना होगा?"
+      },
+      "options": {
+        "en": [
+          "25",
+          "55",
+          "30",
+          "40"
+        ],
+        "hi": [
+          "25",
+          "55",
+          "30",
+          "40"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Whatever is done to every number is done to the average.\n(35 − 15) × 2 = 40.",
+        "hi": "जो काम हर संख्या पर किया जाता है, वही औसत पर भी होता है।\n(35 − 15) × 2 = 40।"
+      },
+      "check": "(35-15)*2"
+    },
+    {
+      "id": "avg3-05",
+      "q": {
+        "en": "A batsman's average after 16 innings is 36. In the 17th innings he scores 87 runs. What is his new average?",
+        "hi": "16 पारियों के बाद एक बल्लेबाज़ का औसत 36 है। 17वीं पारी में वह 87 रन बनाता है। उसका नया औसत कितना है?"
+      },
+      "options": {
+        "en": [
+          "39",
+          "38",
+          "40",
+          "41"
+        ],
+        "hi": [
+          "39",
+          "38",
+          "40",
+          "41"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Runs after 16 innings = 16 × 36 = 576.\nNew average = (576 + 87) ÷ 17 = 663 ÷ 17 = 39.",
+        "hi": "16 पारियों के बाद रन = 16 × 36 = 576।\nनया औसत = (576 + 87) ÷ 17 = 663 ÷ 17 = 39।"
+      },
+      "check": "(16*36+87)/17"
+    },
+    {
+      "id": "avg3-06",
+      "q": {
+        "en": "The average salary of 20 workers is ₹ 12,000. When the manager's salary is added, the average rises by ₹ 1,500. What is the manager's salary?",
+        "hi": "20 कर्मचारियों का औसत वेतन ₹ 12,000 है। प्रबंधक का वेतन जोड़ने पर औसत ₹ 1,500 बढ़ जाता है। प्रबंधक का वेतन कितना है?"
+      },
+      "options": {
+        "en": [
+          "₹ 42,000",
+          "₹ 45,000",
+          "₹ 41,500",
+          "₹ 43,500"
+        ],
+        "hi": [
+          "₹ 42,000",
+          "₹ 45,000",
+          "₹ 41,500",
+          "₹ 43,500"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "New total = 21 × 13,500 = 2,83,500. Old total = 20 × 12,000 = 2,40,000.\nManager = 2,83,500 − 2,40,000 = ₹ 43,500.",
+        "hi": "नया योग = 21 × 13,500 = 2,83,500। पुराना योग = 20 × 12,000 = 2,40,000।\nप्रबंधक का वेतन = 2,83,500 − 2,40,000 = ₹ 43,500।"
+      },
+      "check": "21*(12000+1500)-20*12000"
+    },
+    {
+      "id": "avg3-07",
+      "q": {
+        "en": "The average weight of 24 students is 35 kg. When the teacher's weight is included, the average goes up by 400 g. What is the teacher's weight?",
+        "hi": "24 छात्रों का औसत भार 35 किग्रा है। अध्यापक का भार जोड़ने पर औसत 400 ग्राम बढ़ जाता है। अध्यापक का भार कितना है?"
+      },
+      "options": {
+        "en": [
+          "44 kg",
+          "45 kg",
+          "45.4 kg",
+          "46 kg"
+        ],
+        "hi": [
+          "44 किग्रा",
+          "45 किग्रा",
+          "45.4 किग्रा",
+          "46 किग्रा"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The new average is 35.4 kg for 25 people: 25 × 35.4 = 885 kg.\nTeacher = 885 − 24 × 35 = 885 − 840 = 45 kg.",
+        "hi": "25 लोगों का नया औसत 35.4 किग्रा है: 25 × 35.4 = 885 किग्रा।\nअध्यापक = 885 − 24 × 35 = 885 − 840 = 45 किग्रा।"
+      },
+      "check": "25*35.4-24*35"
+    },
+    {
+      "id": "avg3-08",
+      "q": {
+        "en": "What is the average of the first 50 even numbers?",
+        "hi": "पहली 50 सम संख्याओं का औसत कितना है?"
+      },
+      "options": {
+        "en": [
+          "50",
+          "52",
+          "51",
+          "101"
+        ],
+        "hi": [
+          "50",
+          "52",
+          "51",
+          "101"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The first 50 even numbers are 2, 4, …, 100.\nFor evenly spaced numbers, average = (first + last) ÷ 2 = (2 + 100) ÷ 2 = 51.",
+        "hi": "पहली 50 सम संख्याएँ 2, 4, …, 100 हैं।\nबराबर अंतर वाली संख्याओं का औसत = (पहली + अंतिम) ÷ 2 = (2 + 100) ÷ 2 = 51।"
+      },
+      "check": "(2+100)/2"
+    },
+    {
+      "id": "avg3-09",
+      "q": {
+        "en": "A car covers three equal distances at 30 km/h, 40 km/h and 60 km/h. What is its average speed for the whole trip?",
+        "hi": "एक कार तीन बराबर दूरियाँ 30 किमी/घंटा, 40 किमी/घंटा और 60 किमी/घंटा से तय करती है। पूरी यात्रा की औसत चाल कितनी है?"
+      },
+      "options": {
+        "en": [
+          "43.33 km/h",
+          "40 km/h",
+          "42 km/h",
+          "45 km/h"
+        ],
+        "hi": [
+          "43.33 किमी/घंटा",
+          "40 किमी/घंटा",
+          "42 किमी/घंटा",
+          "45 किमी/घंटा"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Take each distance as 120 km (the LCM). Time = 4 + 3 + 2 = 9 hours for 360 km.\nAverage speed = 360 ÷ 9 = 40 km/h. It is not (30 + 40 + 60) ÷ 3.",
+        "hi": "हर दूरी 120 किमी (LCM) मानें। 360 किमी का समय = 4 + 3 + 2 = 9 घंटे।\nऔसत चाल = 360 ÷ 9 = 40 किमी/घंटा। यह (30 + 40 + 60) ÷ 3 नहीं है।"
+      },
+      "check": "3/(1/30+1/40+1/60)"
+    },
+    {
+      "id": "avg3-10",
+      "q": {
+        "en": "The average of 11 numbers is 60. The average of the first six is 58 and the average of the last six is 63. What is the sixth number?",
+        "hi": "11 संख्याओं का औसत 60 है। पहली छह का औसत 58 और अंतिम छह का औसत 63 है। छठी संख्या कितनी है?"
+      },
+      "options": {
+        "en": [
+          "62",
+          "64",
+          "68",
+          "66"
+        ],
+        "hi": [
+          "62",
+          "64",
+          "68",
+          "66"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The sixth number is in both groups.\n6 × 58 + 6 × 63 − 11 × 60 = 348 + 378 − 660 = 66.",
+        "hi": "छठी संख्या दोनों समूहों में है।\n6 × 58 + 6 × 63 − 11 × 60 = 348 + 378 − 660 = 66।"
+      },
+      "check": "6*58+6*63-11*60"
+    }
+  ]
+}

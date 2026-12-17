@@ -1,0 +1,301 @@
+{
+  "slug": "simple-interest-set-3",
+  "subject": "maths",
+  "topic": "simple-interest",
+  "level": "hard",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd",
+    "up-police-constable"
+  ],
+  "title": {
+    "en": "Simple interest practice set 3",
+    "hi": "साधारण ब्याज अभ्यास सेट 3"
+  },
+  "topicName": {
+    "en": "simple interest",
+    "hi": "साधारण ब्याज"
+  },
+  "intro": {
+    "en": [
+      "This set is at exam level: amounts at two dates, a sum split two ways, rates that change over time and money lent again. Keep to one rule: interest = principal × rate × time ÷ 100, and work out the yearly interest first."
+    ],
+    "hi": [
+      "यह सेट परीक्षा के स्तर का है: दो समय पर मिश्रधन, दो भागों में बँटी राशि, समय के साथ बदलती दर और दोबारा उधार दिया गया धन। एक ही नियम रखें: ब्याज = मूलधन × दर × समय ÷ 100, और पहले एक वर्ष का ब्याज निकालें।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "si3-01",
+      "q": {
+        "en": "A sum at simple interest amounts to ₹ 7,920 in 4 years and to ₹ 8,880 in 6 years. What is the rate per year?",
+        "hi": "साधारण ब्याज पर एक राशि 4 वर्ष में ₹ 7,920 और 6 वर्ष में ₹ 8,880 हो जाती है। वार्षिक दर कितनी है?"
+      },
+      "options": {
+        "en": [
+          "6%",
+          "8%",
+          "10%",
+          "12%"
+        ],
+        "hi": [
+          "6%",
+          "8%",
+          "10%",
+          "12%"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "2 years of interest = 8,880 − 7,920 = 960, so 1 year = ₹ 480.\nPrincipal = 7,920 − 4 × 480 = ₹ 6,000. Rate = 480 × 100 ÷ 6,000 = 8%.",
+        "hi": "2 वर्ष का ब्याज = 8,880 − 7,920 = 960, इसलिए 1 वर्ष का = ₹ 480।\nमूलधन = 7,920 − 4 × 480 = ₹ 6,000। दर = 480 × 100 ÷ 6,000 = 8%।"
+      },
+      "check": "((8880-7920)/2)*100/(7920-4*(8880-7920)/2)"
+    },
+    {
+      "id": "si3-02",
+      "q": {
+        "en": "₹ 12,000 is split into two parts. The simple interest on the first part at 8% for 3 years equals the simple interest on the second part at 6% for 2 years. What is the first part?",
+        "hi": "₹ 12,000 को दो भागों में बाँटा जाता है। पहले भाग पर 8% दर से 3 वर्ष का साधारण ब्याज, दूसरे भाग पर 6% दर से 2 वर्ष के साधारण ब्याज के बराबर है। पहला भाग कितना है?"
+      },
+      "options": {
+        "en": [
+          "₹ 4,000",
+          "₹ 8,000",
+          "₹ 3,000",
+          "₹ 6,000"
+        ],
+        "hi": [
+          "₹ 4,000",
+          "₹ 8,000",
+          "₹ 3,000",
+          "₹ 6,000"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "First part × 24% = second part × 12%, so first : second = 12 : 24 = 1 : 2.\nFirst part = 12,000 × 1 ÷ 3 = ₹ 4,000.",
+        "hi": "पहला भाग × 24% = दूसरा भाग × 12%, इसलिए पहला : दूसरा = 12 : 24 = 1 : 2।\nपहला भाग = 12,000 × 1 ÷ 3 = ₹ 4,000।"
+      },
+      "check": "12000*(6*2)/(8*3+6*2)"
+    },
+    {
+      "id": "si3-03",
+      "q": {
+        "en": "A man borrows ₹ 15,000 at 10% simple interest a year. After 2 years he pays back ₹ 9,000. How much simple interest does he owe on the balance for the next 3 years at the same rate?",
+        "hi": "एक व्यक्ति 10% वार्षिक साधारण ब्याज पर ₹ 15,000 उधार लेता है। 2 वर्ष बाद वह ₹ 9,000 लौटाता है। शेष राशि पर उसी दर से अगले 3 वर्ष का साधारण ब्याज कितना होगा?"
+      },
+      "options": {
+        "en": [
+          "₹ 2,250",
+          "₹ 3,000",
+          "₹ 2,700",
+          "₹ 4,500"
+        ],
+        "hi": [
+          "₹ 2,250",
+          "₹ 3,000",
+          "₹ 2,700",
+          "₹ 4,500"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Amount after 2 years = 15,000 + 3,000 = ₹ 18,000. After paying ₹ 9,000, the balance is ₹ 9,000.\nInterest = 9,000 × 10 × 3 ÷ 100 = ₹ 2,700.",
+        "hi": "2 वर्ष बाद मिश्रधन = 15,000 + 3,000 = ₹ 18,000। ₹ 9,000 चुकाने पर शेष ₹ 9,000 है।\nब्याज = 9,000 × 10 × 3 ÷ 100 = ₹ 2,700।"
+      },
+      "check": "(15000+15000*10*2/100-9000)*10*3/100"
+    },
+    {
+      "id": "si3-04",
+      "q": {
+        "en": "Simple interest is charged at 6% a year for the first 2 years, 8% a year for the next 3 years and 10% a year after that. What is the interest on ₹ 5,000 for 7 years?",
+        "hi": "पहले 2 वर्ष 6% वार्षिक, अगले 3 वर्ष 8% वार्षिक और उसके बाद 10% वार्षिक साधारण ब्याज लगता है। ₹ 5,000 पर 7 वर्ष का ब्याज कितना है?"
+      },
+      "options": {
+        "en": [
+          "₹ 2,800",
+          "₹ 2,500",
+          "₹ 3,000",
+          "₹ 2,600"
+        ],
+        "hi": [
+          "₹ 2,800",
+          "₹ 2,500",
+          "₹ 3,000",
+          "₹ 2,600"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Total rate = 2 × 6 + 3 × 8 + 2 × 10 = 12 + 24 + 20 = 56%.\nInterest = 5,000 × 56 ÷ 100 = ₹ 2,800.",
+        "hi": "कुल दर = 2 × 6 + 3 × 8 + 2 × 10 = 12 + 24 + 20 = 56%।\nब्याज = 5,000 × 56 ÷ 100 = ₹ 2,800।"
+      },
+      "check": "5000*(2*6+3*8+2*10)/100"
+    },
+    {
+      "id": "si3-05",
+      "q": {
+        "en": "At what rate of simple interest a year will a sum become 2.5 times itself in 12 years?",
+        "hi": "साधारण ब्याज की किस वार्षिक दर पर कोई राशि 12 वर्ष में 2.5 गुना हो जाएगी?"
+      },
+      "options": {
+        "en": [
+          "10%",
+          "15%",
+          "12.5%",
+          "20%"
+        ],
+        "hi": [
+          "10%",
+          "15%",
+          "12.5%",
+          "20%"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The interest is 2.5 − 1 = 1.5 times the sum, which is 150%.\nRate = 150 ÷ 12 = 12.5% a year.",
+        "hi": "ब्याज राशि का 2.5 − 1 = 1.5 गुना, यानी 150% है।\nदर = 150 ÷ 12 = 12.5% वार्षिक।"
+      },
+      "check": "(2.5-1)*100/12"
+    },
+    {
+      "id": "si3-06",
+      "q": {
+        "en": "Ram lends ₹ 4,000 to Shyam for 2 years and ₹ 2,000 to Mohan for 4 years, both at the same rate of simple interest. He gets ₹ 2,200 as interest in all. What is the rate?",
+        "hi": "राम, श्याम को 2 वर्ष के लिए ₹ 4,000 और मोहन को 4 वर्ष के लिए ₹ 2,000 एक ही साधारण ब्याज दर पर उधार देता है। उसे कुल ₹ 2,200 ब्याज मिलता है। दर कितनी है?"
+      },
+      "options": {
+        "en": [
+          "12.5%",
+          "13.75%",
+          "11%",
+          "14.5%"
+        ],
+        "hi": [
+          "12.5%",
+          "13.75%",
+          "11%",
+          "14.5%"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "4,000 × 2 + 2,000 × 4 = 16,000. Interest = 16,000 × rate ÷ 100 = 2,200.\nRate = 2,200 × 100 ÷ 16,000 = 13.75%.",
+        "hi": "4,000 × 2 + 2,000 × 4 = 16,000। ब्याज = 16,000 × दर ÷ 100 = 2,200।\nदर = 2,200 × 100 ÷ 16,000 = 13.75%।"
+      },
+      "check": "2200*100/(4000*2+2000*4)"
+    },
+    {
+      "id": "si3-07",
+      "q": {
+        "en": "The simple interest on a sum for 3 years at 12% a year is ₹ 1,440 more than the simple interest on the same sum for 3 years at 9% a year. What is the sum?",
+        "hi": "किसी राशि पर 12% वार्षिक दर से 3 वर्ष का साधारण ब्याज, उसी राशि पर 9% वार्षिक दर से 3 वर्ष के साधारण ब्याज से ₹ 1,440 अधिक है। राशि कितनी है?"
+      },
+      "options": {
+        "en": [
+          "₹ 12,000",
+          "₹ 18,000",
+          "₹ 14,400",
+          "₹ 16,000"
+        ],
+        "hi": [
+          "₹ 12,000",
+          "₹ 18,000",
+          "₹ 14,400",
+          "₹ 16,000"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The extra interest is (12 − 9) × 3 = 9% of the sum.\nSum = 1,440 × 100 ÷ 9 = ₹ 16,000.",
+        "hi": "अतिरिक्त ब्याज राशि का (12 − 9) × 3 = 9% है।\nराशि = 1,440 × 100 ÷ 9 = ₹ 16,000।"
+      },
+      "check": "1440*100/((12-9)*3)"
+    },
+    {
+      "id": "si3-08",
+      "q": {
+        "en": "In how much time will ₹ 3,250 earn ₹ 975 simple interest at 12% a year?",
+        "hi": "₹ 3,250 पर 12% वार्षिक दर से ₹ 975 साधारण ब्याज कितने समय में मिलेगा?"
+      },
+      "options": {
+        "en": [
+          "2 years",
+          "3 years",
+          "3.5 years",
+          "2.5 years"
+        ],
+        "hi": [
+          "2 वर्ष",
+          "3 वर्ष",
+          "3.5 वर्ष",
+          "2.5 वर्ष"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Time = interest × 100 ÷ (principal × rate) = 975 × 100 ÷ (3,250 × 12).\n97,500 ÷ 39,000 = 2.5 years, which is 2 years 6 months.",
+        "hi": "समय = ब्याज × 100 ÷ (मूलधन × दर) = 975 × 100 ÷ (3,250 × 12)।\n97,500 ÷ 39,000 = 2.5 वर्ष, यानी 2 वर्ष 6 महीने।"
+      },
+      "check": "975*100/(3250*12)"
+    },
+    {
+      "id": "si3-09",
+      "q": {
+        "en": "The simple interest on ₹ 2,500 for 4 years and on ₹ 3,000 for 3 years, both at the same rate, adds up to ₹ 2,280. What is the rate per year?",
+        "hi": "एक ही दर पर ₹ 2,500 का 4 वर्ष का और ₹ 3,000 का 3 वर्ष का साधारण ब्याज मिलाकर ₹ 2,280 है। वार्षिक दर कितनी है?"
+      },
+      "options": {
+        "en": [
+          "10%",
+          "12%",
+          "15%",
+          "8%"
+        ],
+        "hi": [
+          "10%",
+          "12%",
+          "15%",
+          "8%"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "2,500 × 4 + 3,000 × 3 = 10,000 + 9,000 = 19,000.\nRate = 2,280 × 100 ÷ 19,000 = 12%.",
+        "hi": "2,500 × 4 + 3,000 × 3 = 10,000 + 9,000 = 19,000।\nदर = 2,280 × 100 ÷ 19,000 = 12%।"
+      },
+      "check": "2280*100/(2500*4+3000*3)"
+    },
+    {
+      "id": "si3-10",
+      "q": {
+        "en": "A lends ₹ 5,000 at 6% simple interest a year for 2 years. He then lends the whole amount he gets back at 10% simple interest a year for 3 years. How much interest does he earn in all?",
+        "hi": "A, ₹ 5,000 को 6% वार्षिक साधारण ब्याज पर 2 वर्ष के लिए उधार देता है। फिर वापस मिली पूरी राशि को 10% वार्षिक साधारण ब्याज पर 3 वर्ष के लिए उधार देता है। उसे कुल कितना ब्याज मिलता है?"
+      },
+      "options": {
+        "en": [
+          "₹ 2,100",
+          "₹ 2,280",
+          "₹ 1,680",
+          "₹ 2,400"
+        ],
+        "hi": [
+          "₹ 2,100",
+          "₹ 2,280",
+          "₹ 1,680",
+          "₹ 2,400"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "First interest = 5,000 × 6 × 2 ÷ 100 = ₹ 600, so he gets back ₹ 5,600.\nSecond interest = 5,600 × 10 × 3 ÷ 100 = ₹ 1,680. Total = 600 + 1,680 = ₹ 2,280.",
+        "hi": "पहला ब्याज = 5,000 × 6 × 2 ÷ 100 = ₹ 600, इसलिए उसे ₹ 5,600 वापस मिलते हैं।\nदूसरा ब्याज = 5,600 × 10 × 3 ÷ 100 = ₹ 1,680। कुल = 600 + 1,680 = ₹ 2,280।"
+      },
+      "check": "5000*6*2/100+(5000+5000*6*2/100)*10*3/100"
+    }
+  ]
+}
