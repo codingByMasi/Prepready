@@ -48,6 +48,8 @@ export function allRoutes() {
   return list;
 }
 
+// General awareness notes written for this one exam only (such as computer basics for NTPC), linked straight from its guide.
+const gaOwnFor = (country, exam, lang) => awarenessIn(country).filter((s) => s.exams.length === 1 && s.exams[0] === exam).map((s) => ({ slug: s.slug, name: pick(s.name, lang) }));
 const setSummary = (s, lang) => ({ slug: s.slug, title: pick(s.title, lang), subject: s.subject, level: s.level, count: s.questions.length });
 
 const examSummary = (e, lang) => ({
@@ -101,7 +103,7 @@ export function dataFor(r) {
       const e = examById(r.country, r.exam);
       if (!e) return null;
       const name = pick(e.name, lang);
-      return { seo: { title: t('examSeoTitle', { exam: name }), description: t('examSeoDesc', { exam: name }) }, exam: localExam(e, lang), sets: setsForExam(e).map((s) => setSummary(s, lang)), mocks: mocksFor(e), tools: examTools(r.country, e.id), science: scienceIn(r.country).some((s) => s.exams.includes(e.id)), notes: notesIn(r.country).some((s) => s.exams.includes(e.id)), gaNotes: awarenessIn(r.country).some((s) => s.exams.includes(e.id)), langNotes: languageIn(r.country).some((s) => s.exams.includes(e.id)) };
+      return { seo: { title: t('examSeoTitle', { exam: name }), description: t('examSeoDesc', { exam: name }) }, exam: localExam(e, lang), sets: setsForExam(e).map((s) => setSummary(s, lang)), mocks: mocksFor(e), tools: examTools(r.country, e.id), science: scienceIn(r.country).some((s) => s.exams.includes(e.id)), notes: notesIn(r.country).some((s) => s.exams.includes(e.id)), gaNotes: awarenessIn(r.country).some((s) => s.exams.includes(e.id)), langNotes: languageIn(r.country).some((s) => s.exams.includes(e.id)), gaOwn: gaOwnFor(r.country, e.id, lang) };
     }
     case 'set': {
       const s = setBySlug(r.country, r.set);

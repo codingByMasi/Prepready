@@ -29,6 +29,7 @@
 - [x] General science topic notes with practice: 6 topics (motion and force, light, electricity, acids bases and salts, human body systems, environment), notes, key facts and 10 hand-checked questions each, Hindi and English
 - [x] Maths and reasoning topic notes: 8 topics (percentage, ratio and proportion, simple and compound interest, time and work, speed and distance, simplification (BODMAS), number series, direction sense), notes, formula box and 3 worked examples each, checked by a test, linked both ways with the practice sets, Hindi and English
 - [x] General awareness notes: 8 topics (Indian Constitution, history milestones, geography, economy basics, Indian Railways, sports and awards, national symbols and days, science and technology in India), notes, quick facts and 15 hand-checked practice questions each, linked both ways with the polity, history and geography sets, Hindi and English
+- [x] Computer basics for RRB NTPC: notes page with a 15-question quiz, plus practice set 1 (15 questions), Hindi and English, linked from the NTPC guide (the official NTPC notice could not be opened, so the syllabus line is not confirmed)
 - [x] English and Hindi language notes for SSC GD: 12 topics (6 English, 6 Hindi), notes, quick facts and 15 hand-checked practice questions each, linked both ways with the language sets and the SSC GD guide, Hindi and English
 - [ ] Search launch: Search Console, Bing, links from pdfshortener.com
 - [x] Re-check 10% of answers by hand (118 of 1,185, all correct; docs/07-answer-recheck.md)

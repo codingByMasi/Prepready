@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.17.0 (not released)
+- Computer basics for RRB NTPC: a new general awareness notes page in English and Hindi at /<country>/<lang>/notes/computer-basics/ (CPU, RAM and ROM, bits and bytes, binary and hexadecimal, input and output devices, operating systems and Office files, the web, email and Windows shortcuts). It has about 590 words of original notes, a quick facts box and a 15-question quiz with explanations, all checked by hand against named Wikipedia pages (each question has a note naming the page and the line read).
+- New practice set "Computer basics set 1" (15 questions): 7 number questions proven by a check that works them out (binary, hexadecimal, bytes), and 8 checked by hand. The notes page links the set and the set page links back.
+- The RRB NTPC guide now links straight to the computer basics notes (a notes page written for one exam only is linked from that exam's guide). The topic is also listed in the General Awareness section of the notes index. 4 new pages in the sitemap.
+- The official RRB NTPC notice (CEN 06/2025 and 07/2025) could not be opened on any RRB site from here, so the page says plainly that it is not confirmed whether the notice names computer basics. No coaching site's list was used as the syllabus. No ad slot.
+- General awareness and language notes pages now list only the official notices of the exams they are for, so the NTPC-only page does not show the Group D notice. The other pages show the same notices as before.
+
 ## 0.16.0 (not released)
 - 30 questions in the second practice sets were the same as a first-set question (same numbers or same pairs, only reworded). They are replaced with new, original questions in English and Hindi, keeping their ids: alphabet series (4), analogy (3, checked by hand with a note), average (3), classification (1), clock and calendar (2), direction sense (2), mensuration (2), number series (4), number system (1), percentage (1), problems on ages (1), profit and loss (2), ratio and proportion (1), simple interest (1), time and work (2). Every non-analogy answer is recomputed by the test. A script check finds no question in sets 1 and 2 that repeats another with the same numbers and the same sum.
 

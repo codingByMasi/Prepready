@@ -35,6 +35,7 @@ export function awarenessTopicData(country, slug, lang) {
     quiz: { slug: awarenessQuizSlug(s.slug), title: pick(s.name, lang), questions: s.questions.map((q) => question(q, lang)), next: related[0] || null },
     related,
     nextTopic: after && after !== s ? awarenessSummary(after, lang) : null,
-    syllabus: syllabus.map((n) => ({ ...n, exam: pick(examById(country, n.exam)?.name, lang) })),
+    // Only the notices of the exams this page is for, so a page written for NTPC alone does not show the Group D notice.
+    syllabus: syllabus.filter((n) => s.exams.includes(n.exam)).map((n) => ({ ...n, exam: pick(examById(country, n.exam)?.name, lang) })),
   };
 }

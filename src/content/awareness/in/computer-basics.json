@@ -1,0 +1,552 @@
+{
+  "slug": "computer-basics",
+  "order": 9,
+  "area": "awareness",
+  "syllabusItem": {
+    "en": "RRB NTPC general awareness. Whether the official notice names computer basics is not confirmed here, because its CEN 06/2025 and 07/2025 notice could not be opened on an official RRB site.",
+    "hi": "RRB NTPC सामान्य जागरूकता। आधिकारिक नोटिस में कंप्यूटर की बुनियादी बातें लिखी हैं या नहीं, यह यहाँ पक्का नहीं है, क्योंकि इसका CEN 06/2025 और 07/2025 नोटिस किसी आधिकारिक RRB साइट पर नहीं खुल सका।"
+  },
+  "exams": [
+    "rrb-ntpc"
+  ],
+  "related": [
+    "computer-basics-set-1"
+  ],
+  "name": {
+    "en": "Computer basics",
+    "hi": "कंप्यूटर की बुनियादी बातें"
+  },
+  "summary": {
+    "en": "The CPU, memory, bits and bytes, binary and hexadecimal numbers, input and output devices, the internet, email and keyboard shortcuts, with 15 practice questions.",
+    "hi": "CPU, मेमोरी, बिट और बाइट, बाइनरी और हेक्साडेसिमल संख्याएँ, इनपुट और आउटपुट डिवाइस, इंटरनेट, ईमेल और कीबोर्ड शॉर्टकट, साथ में 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    {
+      "name": "Wikipedia: Central processing unit",
+      "url": "https://en.wikipedia.org/wiki/Central_processing_unit"
+    },
+    {
+      "name": "Wikipedia: Random-access memory",
+      "url": "https://en.wikipedia.org/wiki/Random-access_memory"
+    },
+    {
+      "name": "Wikipedia: Read-only memory",
+      "url": "https://en.wikipedia.org/wiki/Read-only_memory"
+    },
+    {
+      "name": "Wikipedia: Byte",
+      "url": "https://en.wikipedia.org/wiki/Byte"
+    },
+    {
+      "name": "Wikipedia: Kilobyte",
+      "url": "https://en.wikipedia.org/wiki/Kilobyte"
+    },
+    {
+      "name": "Wikipedia: Binary number",
+      "url": "https://en.wikipedia.org/wiki/Binary_number"
+    },
+    {
+      "name": "Wikipedia: Hexadecimal",
+      "url": "https://en.wikipedia.org/wiki/Hexadecimal"
+    },
+    {
+      "name": "Wikipedia: Input device",
+      "url": "https://en.wikipedia.org/wiki/Input_device"
+    },
+    {
+      "name": "Wikipedia: Output device",
+      "url": "https://en.wikipedia.org/wiki/Output_device"
+    },
+    {
+      "name": "Wikipedia: Operating system",
+      "url": "https://en.wikipedia.org/wiki/Operating_system"
+    },
+    {
+      "name": "Wikipedia: Office Open XML",
+      "url": "https://en.wikipedia.org/wiki/Office_Open_XML"
+    },
+    {
+      "name": "Wikipedia: World Wide Web",
+      "url": "https://en.wikipedia.org/wiki/World_Wide_Web"
+    },
+    {
+      "name": "Wikipedia: Email address",
+      "url": "https://en.wikipedia.org/wiki/Email_address"
+    },
+    {
+      "name": "Wikipedia: Blind carbon copy",
+      "url": "https://en.wikipedia.org/wiki/Blind_carbon_copy"
+    },
+    {
+      "name": "Wikipedia: Table of keyboard shortcuts",
+      "url": "https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts"
+    }
+  ],
+  "notes": {
+    "en": [
+      "Computer basics questions ask about full forms, the parts of a computer, memory, units of data, the internet, email and simple keyboard shortcuts. This page sticks to facts you can check against the sources listed below. The official RRB NTPC notice could not be opened here, so we could not confirm that it names computer basics. Treat this page as extra practice for the general awareness section, not as a confirmed syllabus line.",
+      "The CPU, or central processing unit, is the main processor that carries out the instructions of a program. Inside it, the arithmetic logic unit (ALU) does arithmetic and logic work, such as adding two numbers or comparing them. The control unit (CU) directs the work of the processor: it tells the other parts what to do and in what order.",
+      "Memory holds data while the computer works. RAM (random-access memory) is normally volatile, which means what it stores is lost when the power goes off. ROM (read-only memory) is non-volatile, so it keeps its data even after the computer is switched off. That is why the small start-up program of a computer, called the BIOS on IBM-compatible PCs, has traditionally been kept in ROM.",
+      "The basic unit of data is the bit, short for binary digit, which is either 0 or 1. A byte is commonly 8 bits, and 4 bits are called a nibble. Bigger units go in the order kilobyte (KB), megabyte (MB), gigabyte (GB) and terabyte (TB). In everyday computer use, 1 KB often means 1,024 bytes, because 1,024 is 2 to the power 10. Strictly, in the SI system 1 kilobyte is 1,000 bytes, and 1,024 bytes is called a kibibyte. If a question says which one it means, follow the question.",
+      "Computers work in binary, the base 2 system, which uses only the digits 0 and 1. To turn binary into decimal, give each place a value that doubles from right to left: 1, 2, 4, 8 and so on. So binary 1010 is 8 + 0 + 2 + 0 = 10. The hexadecimal system is base 16. It uses the digits 0 to 9 and the letters A to F, where A stands for 10 and F stands for 15.",
+      "Input devices send data into the computer: the keyboard, mouse, scanner, camera, joystick and microphone are examples. Output devices bring results out: the monitor, printer and speaker are examples. The operating system is the software that manages the hardware and runs other programs. Windows, macOS and Linux are operating systems for desktop computers, while Android and iOS run on phones. Microsoft Word, Excel and PowerPoint are application programs: Excel is a spreadsheet of rows and columns, and PowerPoint makes presentations made of slides. Their files usually end in .docx, .xlsx and .pptx.",
+      "The World Wide Web was invented by Tim Berners-Lee at CERN in 1989. A web page is found by its URL, the uniform resource locator, and is sent over HTTP, the Hypertext Transfer Protocol. A web browser such as Chrome, Firefox, Safari or Edge opens web pages. An email address has the form local-part@domain, for example name@example.com. In an email, Cc means carbon copy and Bcc means blind carbon copy: people in To and Cc cannot see who was added in Bcc.",
+      "On Windows, Ctrl + C copies, Ctrl + X cuts, Ctrl + V pastes, Ctrl + Z undoes the last action, Ctrl + A selects all, Ctrl + P prints and Ctrl + F finds text. F5 refreshes the page and Alt + F4 closes the window you are using."
+    ],
+    "hi": [
+      "कंप्यूटर की बुनियादी बातों वाले प्रश्न पूरे नाम (फुल फॉर्म), कंप्यूटर के हिस्सों, मेमोरी, डेटा की इकाइयों, इंटरनेट, ईमेल और आसान कीबोर्ड शॉर्टकट के बारे में पूछते हैं। यह पेज केवल वे तथ्य देता है जिन्हें नीचे दिए स्रोतों से जाँचा जा सकता है। RRB NTPC का आधिकारिक नोटिस यहाँ नहीं खुल सका, इसलिए हम पक्का नहीं कर सके कि उसमें कंप्यूटर की बुनियादी बातें लिखी हैं। इस पेज को सामान्य जागरूकता खंड का अतिरिक्त अभ्यास मानें, पक्की सिलेबस पंक्ति नहीं।",
+      "CPU यानी सेंट्रल प्रोसेसिंग यूनिट वह मुख्य प्रोसेसर है जो किसी प्रोग्राम के निर्देशों को पूरा करता है। इसके अंदर अरिथमेटिक लॉजिक यूनिट (ALU) गणित और तर्क का काम करती है, जैसे दो संख्याएँ जोड़ना या उनकी तुलना करना। कंट्रोल यूनिट (CU) प्रोसेसर के काम को निर्देशित करती है: यह बाकी हिस्सों को बताती है कि क्या करना है और किस क्रम में।",
+      "कंप्यूटर के काम करते समय मेमोरी डेटा रखती है। RAM (रैंडम-एक्सेस मेमोरी) आमतौर पर वोलेटाइल (अस्थायी) होती है, यानी बिजली जाने पर इसमें रखा डेटा मिट जाता है। ROM (रीड-ओनली मेमोरी) नॉन-वोलेटाइल होती है, इसलिए कंप्यूटर बंद होने के बाद भी इसका डेटा बना रहता है। इसी कारण कंप्यूटर को चालू करने वाला छोटा प्रोग्राम, जिसे IBM-संगत PC में BIOS कहते हैं, पारंपरिक रूप से ROM में रखा जाता रहा है।",
+      "डेटा की मूल इकाई बिट है, यानी बाइनरी डिजिट, जो 0 या 1 होती है। एक बाइट में आमतौर पर 8 बिट होते हैं, और 4 बिट को निबल कहते हैं। बड़ी इकाइयाँ इस क्रम में हैं: किलोबाइट (KB), मेगाबाइट (MB), गीगाबाइट (GB) और टेराबाइट (TB)। रोज़ के कंप्यूटर उपयोग में 1 KB का मतलब अक्सर 1,024 बाइट होता है, क्योंकि 1,024 का मान 2 की घात 10 है। सख्ती से देखें तो SI प्रणाली में 1 किलोबाइट 1,000 बाइट होता है, और 1,024 बाइट को किबिबाइट कहते हैं। अगर प्रश्न बताए कि उसका मतलब कौन-सा है, तो प्रश्न के अनुसार चलें।",
+      "कंप्यूटर बाइनरी में काम करते हैं, यानी आधार 2 की प्रणाली, जिसमें केवल 0 और 1 अंक होते हैं। बाइनरी को दशमलव में बदलने के लिए हर स्थान को एक मान दें जो दाएँ से बाएँ दोगुना होता जाता है: 1, 2, 4, 8 और आगे। इस तरह बाइनरी 1010 = 8 + 0 + 2 + 0 = 10 है। हेक्साडेसिमल प्रणाली आधार 16 की है। इसमें 0 से 9 तक के अंक और A से F तक के अक्षर होते हैं, जहाँ A का मान 10 और F का मान 15 है।",
+      "इनपुट डिवाइस कंप्यूटर में डेटा भेजते हैं: कीबोर्ड, माउस, स्कैनर, कैमरा, जॉयस्टिक और माइक्रोफ़ोन इसके उदाहरण हैं। आउटपुट डिवाइस नतीजे बाहर लाते हैं: मॉनिटर, प्रिंटर और स्पीकर इसके उदाहरण हैं। ऑपरेटिंग सिस्टम वह सॉफ़्टवेयर है जो हार्डवेयर को संभालता है और दूसरे प्रोग्राम चलाता है। Windows, macOS और Linux डेस्कटॉप कंप्यूटर के ऑपरेटिंग सिस्टम हैं, जबकि Android और iOS फ़ोन पर चलते हैं। Microsoft Word, Excel और PowerPoint एप्लिकेशन प्रोग्राम हैं: Excel पंक्तियों और कॉलमों वाली स्प्रेडशीट है, और PowerPoint स्लाइडों वाली प्रस्तुतियाँ बनाता है। इनकी फ़ाइलें आमतौर पर .docx, .xlsx और .pptx पर खत्म होती हैं।",
+      "वर्ल्ड वाइड वेब का आविष्कार टिम बर्नर्स-ली ने 1989 में CERN में किया। किसी वेब पेज को उसके URL यानी यूनिफ़ॉर्म रिसोर्स लोकेटर से ढूँढा जाता है, और वह HTTP यानी हाइपरटेक्स्ट ट्रांसफ़र प्रोटोकॉल से भेजा जाता है। Chrome, Firefox, Safari या Edge जैसा वेब ब्राउज़र वेब पेज खोलता है। ईमेल पते का रूप local-part@domain होता है, जैसे name@example.com। ईमेल में Cc का मतलब कार्बन कॉपी और Bcc का मतलब ब्लाइंड कार्बन कॉपी है: To और Cc वाले लोग नहीं देख सकते कि Bcc में किसे जोड़ा गया।",
+      "Windows में Ctrl + C कॉपी करता है, Ctrl + X काटता (कट) है, Ctrl + V चिपकाता (पेस्ट) है, Ctrl + Z पिछला काम वापस लेता (अनडू) है, Ctrl + A सब चुनता है, Ctrl + P प्रिंट करता है और Ctrl + F टेक्स्ट ढूँढता है। F5 पेज को रीफ़्रेश करता है और Alt + F4 उस विंडो को बंद करता है जिसका आप उपयोग कर रहे हैं।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "CPU: central processing unit; the ALU does arithmetic and logic, the CU controls the work",
+      "RAM loses its data when the power goes off; ROM keeps it",
+      "1 byte = 8 bits; 4 bits = 1 nibble",
+      "1 KB is often taken as 1,024 bytes (2 to the power 10); in SI it is 1,000 bytes",
+      "Binary is base 2 (digits 0 and 1); hexadecimal is base 16 (0 to 9, then A to F)",
+      "World Wide Web: Tim Berners-Lee, at CERN, 1989",
+      "HTTP: Hypertext Transfer Protocol; URL: uniform resource locator; Bcc: blind carbon copy",
+      "Ctrl + C copy, Ctrl + X cut, Ctrl + V paste, Ctrl + Z undo, Alt + F4 close"
+    ],
+    "hi": [
+      "CPU: सेंट्रल प्रोसेसिंग यूनिट; ALU गणित और तर्क का काम करती है, CU काम को नियंत्रित करती है",
+      "बिजली जाने पर RAM का डेटा मिट जाता है; ROM का डेटा बना रहता है",
+      "1 बाइट = 8 बिट; 4 बिट = 1 निबल",
+      "1 KB को अक्सर 1,024 बाइट माना जाता है (2 की घात 10); SI में यह 1,000 बाइट है",
+      "बाइनरी आधार 2 की है (अंक 0 और 1); हेक्साडेसिमल आधार 16 की है (0 से 9, फिर A से F)",
+      "वर्ल्ड वाइड वेब: टिम बर्नर्स-ली, CERN में, 1989",
+      "HTTP: हाइपरटेक्स्ट ट्रांसफ़र प्रोटोकॉल; URL: यूनिफ़ॉर्म रिसोर्स लोकेटर; Bcc: ब्लाइंड कार्बन कॉपी",
+      "Ctrl + C कॉपी, Ctrl + X कट, Ctrl + V पेस्ट, Ctrl + Z अनडू, Alt + F4 बंद"
+    ]
+  },
+  "questions": [
+    {
+      "id": "ga-cmp-01",
+      "q": {
+        "en": "What is the full form of CPU?",
+        "hi": "CPU का पूरा नाम क्या है?"
+      },
+      "options": {
+        "en": [
+          "Central Program Utility",
+          "Central Processing Unit",
+          "Computer Personal Unit",
+          "Control Processing Unit"
+        ],
+        "hi": [
+          "सेंट्रल प्रोग्राम यूटिलिटी",
+          "सेंट्रल प्रोसेसिंग यूनिट",
+          "कंप्यूटर पर्सनल यूनिट",
+          "कंट्रोल प्रोसेसिंग यूनिट"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "CPU stands for central processing unit, the main processor that carries out the instructions of a program.",
+        "hi": "CPU का अर्थ सेंट्रल प्रोसेसिंग यूनिट है, यह मुख्य प्रोसेसर है जो प्रोग्राम के निर्देश पूरे करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Central processing unit (https://en.wikipedia.org/wiki/Central_processing_unit, read 17 Dec 2026): 'central processing unit (CPU)'; 'The arithmetic logic unit (ALU) is a digital circuit within the processor that performs integer arithmetic'; 'The control unit (CU) is a component of the CPU that directs the operation of the processor'."
+    },
+    {
+      "id": "ga-cmp-02",
+      "q": {
+        "en": "Which part of the CPU does arithmetic and logic work?",
+        "hi": "CPU का कौन-सा हिस्सा गणित और तर्क का काम करता है?"
+      },
+      "options": {
+        "en": [
+          "Control unit (CU)",
+          "RAM",
+          "Arithmetic logic unit (ALU)",
+          "ROM"
+        ],
+        "hi": [
+          "कंट्रोल यूनिट (CU)",
+          "RAM",
+          "अरिथमेटिक लॉजिक यूनिट (ALU)",
+          "ROM"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The ALU does arithmetic and logic work. The control unit directs the processor, and RAM and ROM are memory, not parts that calculate.",
+        "hi": "ALU गणित और तर्क का काम करती है। कंट्रोल यूनिट प्रोसेसर को निर्देश देती है, और RAM व ROM मेमोरी हैं, गणना करने वाले हिस्से नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Central processing unit (https://en.wikipedia.org/wiki/Central_processing_unit, read 17 Dec 2026): 'central processing unit (CPU)'; 'The arithmetic logic unit (ALU) is a digital circuit within the processor that performs integer arithmetic'; 'The control unit (CU) is a component of the CPU that directs the operation of the processor'."
+    },
+    {
+      "id": "ga-cmp-03",
+      "q": {
+        "en": "Which memory loses its data when the power goes off?",
+        "hi": "बिजली जाने पर किस मेमोरी का डेटा मिट जाता है?"
+      },
+      "options": {
+        "en": [
+          "ROM",
+          "RAM",
+          "Both RAM and ROM",
+          "Neither RAM nor ROM"
+        ],
+        "hi": [
+          "ROM",
+          "RAM",
+          "RAM और ROM दोनों",
+          "न RAM, न ROM"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "RAM is volatile, so its data is lost without power. ROM is non-volatile and keeps its data after the computer is switched off.",
+        "hi": "RAM वोलेटाइल है, इसलिए बिजली के बिना उसका डेटा मिट जाता है। ROM नॉन-वोलेटाइल है और कंप्यूटर बंद होने पर भी डेटा रखती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Random-access memory (https://en.wikipedia.org/wiki/Random-access_memory, read 17 Dec 2026): 'RAM is normally associated with volatile types of memory where stored information is lost if power is removed.' Also Wikipedia: Read-only memory (https://en.wikipedia.org/wiki/Read-only_memory, read 17 Dec 2026): 'ROM, being non-volatile, preserves its data even after the computer is switched off'."
+    },
+    {
+      "id": "ga-cmp-04",
+      "q": {
+        "en": "How many bits make one byte, in common use?",
+        "hi": "आम उपयोग में एक बाइट में कितने बिट होते हैं?"
+      },
+      "options": {
+        "en": [
+          "4",
+          "16",
+          "8",
+          "2"
+        ],
+        "hi": [
+          "4",
+          "16",
+          "8",
+          "2"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "A byte is commonly 8 bits. Half of that, 4 bits, is called a nibble.",
+        "hi": "एक बाइट में आमतौर पर 8 बिट होते हैं। उसका आधा, यानी 4 बिट, निबल कहलाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Byte (https://en.wikipedia.org/wiki/Byte, read 17 Dec 2026): a byte 'commonly consists of eight bits'; a four-bit quantity is 'often called a nibble'; units listed in the order kB, MB, GB, TB."
+    },
+    {
+      "id": "ga-cmp-05",
+      "q": {
+        "en": "What is a group of 4 bits called?",
+        "hi": "4 बिट के समूह को क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Nibble",
+          "Byte",
+          "Kilobit",
+          "Megabyte"
+        ],
+        "hi": [
+          "निबल",
+          "बाइट",
+          "किलोबिट",
+          "मेगाबाइट"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Four bits make a nibble, and 8 bits make a byte.",
+        "hi": "चार बिट से एक निबल बनता है, और 8 बिट से एक बाइट।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Byte (https://en.wikipedia.org/wiki/Byte, read 17 Dec 2026): a byte 'commonly consists of eight bits'; a four-bit quantity is 'often called a nibble'; units listed in the order kB, MB, GB, TB."
+    },
+    {
+      "id": "ga-cmp-06",
+      "q": {
+        "en": "Which of these is the largest unit of data?",
+        "hi": "इनमें से डेटा की सबसे बड़ी इकाई कौन-सी है?"
+      },
+      "options": {
+        "en": [
+          "Gigabyte (GB)",
+          "Megabyte (MB)",
+          "Kilobyte (KB)",
+          "Terabyte (TB)"
+        ],
+        "hi": [
+          "गीगाबाइट (GB)",
+          "मेगाबाइट (MB)",
+          "किलोबाइट (KB)",
+          "टेराबाइट (TB)"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The order from small to large is kilobyte, megabyte, gigabyte, terabyte. So the terabyte is the largest here.",
+        "hi": "छोटे से बड़े का क्रम है: किलोबाइट, मेगाबाइट, गीगाबाइट, टेराबाइट। इसलिए यहाँ टेराबाइट सबसे बड़ी है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Byte (https://en.wikipedia.org/wiki/Byte, read 17 Dec 2026): a byte 'commonly consists of eight bits'; a four-bit quantity is 'often called a nibble'; units listed in the order kB, MB, GB, TB."
+    },
+    {
+      "id": "ga-cmp-07",
+      "q": {
+        "en": "Who invented the World Wide Web?",
+        "hi": "वर्ल्ड वाइड वेब का आविष्कार किसने किया?"
+      },
+      "options": {
+        "en": [
+          "Charles Babbage",
+          "Bill Gates",
+          "Tim Berners-Lee",
+          "Steve Jobs"
+        ],
+        "hi": [
+          "चार्ल्स बैबेज",
+          "बिल गेट्स",
+          "टिम बर्नर्स-ली",
+          "स्टीव जॉब्स"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Tim Berners-Lee invented the World Wide Web while working at CERN in 1989.",
+        "hi": "टिम बर्नर्स-ली ने 1989 में CERN में काम करते हुए वर्ल्ड वाइड वेब का आविष्कार किया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: World Wide Web (https://en.wikipedia.org/wiki/World_Wide_Web, read 17 Dec 2026): 'The Web was invented by English computer scientist Tim Berners-Lee while at CERN in 1989'; HTTP is 'Hypertext Transfer Protocol'; URL is 'uniform resource locator'."
+    },
+    {
+      "id": "ga-cmp-08",
+      "q": {
+        "en": "What is the full form of HTTP?",
+        "hi": "HTTP का पूरा नाम क्या है?"
+      },
+      "options": {
+        "en": [
+          "Hypertext Transfer Protocol",
+          "High Text Transfer Program",
+          "Hypertext Transmission Process",
+          "Home Tool Transfer Protocol"
+        ],
+        "hi": [
+          "हाइपरटेक्स्ट ट्रांसफ़र प्रोटोकॉल",
+          "हाई टेक्स्ट ट्रांसफ़र प्रोग्राम",
+          "हाइपरटेक्स्ट ट्रांसमिशन प्रोसेस",
+          "होम टूल ट्रांसफ़र प्रोटोकॉल"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "HTTP is the Hypertext Transfer Protocol, the set of rules used to send web pages.",
+        "hi": "HTTP का अर्थ हाइपरटेक्स्ट ट्रांसफ़र प्रोटोकॉल है, यानी वेब पेज भेजने के नियम।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: World Wide Web (https://en.wikipedia.org/wiki/World_Wide_Web, read 17 Dec 2026): 'The Web was invented by English computer scientist Tim Berners-Lee while at CERN in 1989'; HTTP is 'Hypertext Transfer Protocol'; URL is 'uniform resource locator'."
+    },
+    {
+      "id": "ga-cmp-09",
+      "q": {
+        "en": "What does URL stand for?",
+        "hi": "URL का पूरा नाम क्या है?"
+      },
+      "options": {
+        "en": [
+          "Universal Record Link",
+          "Uniform Resource Locator",
+          "Unique Resource Line",
+          "Uniform Remote Login"
+        ],
+        "hi": [
+          "यूनिवर्सल रिकॉर्ड लिंक",
+          "यूनिफ़ॉर्म रिसोर्स लोकेटर",
+          "यूनीक रिसोर्स लाइन",
+          "यूनिफ़ॉर्म रिमोट लॉगिन"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "URL means uniform resource locator. It is the address used to find a page on the web.",
+        "hi": "URL का अर्थ यूनिफ़ॉर्म रिसोर्स लोकेटर है। यह वेब पर किसी पेज को ढूँढने का पता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: World Wide Web (https://en.wikipedia.org/wiki/World_Wide_Web, read 17 Dec 2026): 'The Web was invented by English computer scientist Tim Berners-Lee while at CERN in 1989'; HTTP is 'Hypertext Transfer Protocol'; URL is 'uniform resource locator'."
+    },
+    {
+      "id": "ga-cmp-10",
+      "q": {
+        "en": "In an email, what does Bcc mean?",
+        "hi": "ईमेल में Bcc का क्या मतलब है?"
+      },
+      "options": {
+        "en": [
+          "Blind carbon copy",
+          "Basic carbon copy",
+          "Blind computer code",
+          "Back carbon copy"
+        ],
+        "hi": [
+          "ब्लाइंड कार्बन कॉपी",
+          "बेसिक कार्बन कॉपी",
+          "ब्लाइंड कंप्यूटर कोड",
+          "बैक कार्बन कॉपी"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Bcc means blind carbon copy. People in the To and Cc lines cannot see who was added in Bcc.",
+        "hi": "Bcc का अर्थ ब्लाइंड कार्बन कॉपी है। To और Cc वाले लोग नहीं देख सकते कि Bcc में किसे जोड़ा गया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Blind carbon copy (https://en.wikipedia.org/wiki/Blind_carbon_copy, read 17 Dec 2026): Bcc means 'blind carbon copy'; 'The primary and secondary recipients cannot see the tertiary recipients.'"
+    },
+    {
+      "id": "ga-cmp-11",
+      "q": {
+        "en": "On Windows, which keyboard shortcut copies the selected text?",
+        "hi": "Windows में चुने हुए टेक्स्ट को कॉपी करने का कीबोर्ड शॉर्टकट कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Ctrl + V",
+          "Ctrl + X",
+          "Ctrl + Z",
+          "Ctrl + C"
+        ],
+        "hi": [
+          "Ctrl + V",
+          "Ctrl + X",
+          "Ctrl + Z",
+          "Ctrl + C"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Ctrl + C copies. Ctrl + V pastes, Ctrl + X cuts and Ctrl + Z undoes.",
+        "hi": "Ctrl + C कॉपी करता है। Ctrl + V पेस्ट करता है, Ctrl + X कट करता है और Ctrl + Z अनडू करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Table of keyboard shortcuts (https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts, read 17 Dec 2026): Windows column: Copy Ctrl+C, Cut Ctrl+X, Paste Ctrl+V, Undo Ctrl+Z, Select all Ctrl+A, Find Ctrl+F, Refresh F5, Close Alt+F4."
+    },
+    {
+      "id": "ga-cmp-12",
+      "q": {
+        "en": "On Windows, what does Ctrl + Z do?",
+        "hi": "Windows में Ctrl + Z क्या करता है?"
+      },
+      "options": {
+        "en": [
+          "Saves the file",
+          "Undoes the last action",
+          "Selects all",
+          "Closes the window"
+        ],
+        "hi": [
+          "फ़ाइल सेव करता है",
+          "पिछला काम वापस लेता (अनडू) है",
+          "सब चुनता है",
+          "विंडो बंद करता है"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Ctrl + Z is undo. Ctrl + A selects all, and Alt + F4 closes the window.",
+        "hi": "Ctrl + Z अनडू है। Ctrl + A सब चुनता है, और Alt + F4 विंडो बंद करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Table of keyboard shortcuts (https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts, read 17 Dec 2026): Windows column: Copy Ctrl+C, Cut Ctrl+X, Paste Ctrl+V, Undo Ctrl+Z, Select all Ctrl+A, Find Ctrl+F, Refresh F5, Close Alt+F4."
+    },
+    {
+      "id": "ga-cmp-13",
+      "q": {
+        "en": "Which of these is an input device?",
+        "hi": "इनमें से कौन-सा इनपुट डिवाइस है?"
+      },
+      "options": {
+        "en": [
+          "Monitor",
+          "Printer",
+          "Scanner",
+          "Speaker"
+        ],
+        "hi": [
+          "मॉनिटर",
+          "प्रिंटर",
+          "स्कैनर",
+          "स्पीकर"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "A scanner sends a picture of a page into the computer, so it is an input device. The monitor, printer and speaker are output devices.",
+        "hi": "स्कैनर किसी पेज की तस्वीर कंप्यूटर में भेजता है, इसलिए यह इनपुट डिवाइस है। मॉनिटर, प्रिंटर और स्पीकर आउटपुट डिवाइस हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Input device (https://en.wikipedia.org/wiki/Input_device, read 17 Dec 2026): 'Examples of input devices include keyboards, computer mice, scanners, cameras, joysticks, and microphones.' Also Wikipedia: Output device (https://en.wikipedia.org/wiki/Output_device, read 17 Dec 2026): 'Examples include monitors, printers and sound cards'; 'A speaker is an output device that produces sound.'"
+    },
+    {
+      "id": "ga-cmp-14",
+      "q": {
+        "en": "Microsoft Excel is mainly a:",
+        "hi": "Microsoft Excel मुख्य रूप से क्या है?"
+      },
+      "options": {
+        "en": [
+          "Spreadsheet program",
+          "Presentation program",
+          "Operating system",
+          "Web browser"
+        ],
+        "hi": [
+          "स्प्रेडशीट प्रोग्राम",
+          "प्रस्तुति (प्रेज़ेंटेशन) प्रोग्राम",
+          "ऑपरेटिंग सिस्टम",
+          "वेब ब्राउज़र"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Excel is a spreadsheet of cells in rows and columns. PowerPoint is the presentation program, and Windows is an operating system.",
+        "hi": "Excel पंक्तियों और कॉलमों के खानों वाली स्प्रेडशीट है। PowerPoint प्रस्तुति प्रोग्राम है, और Windows एक ऑपरेटिंग सिस्टम है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Microsoft Excel (https://en.wikipedia.org/wiki/Microsoft_Excel, read 17 Dec 2026): 'spreadsheet editor' with a 'grid of cells arranged in numbered rows and letter-named columns'. Also Wikipedia: Microsoft PowerPoint (https://en.wikipedia.org/wiki/Microsoft_PowerPoint, read 17 Dec 2026): 'a presentation program'. and Wikipedia: Operating system (https://en.wikipedia.org/wiki/Operating_system, read 17 Dec 2026): 'Windows, macOS, and Linux are for desktop computers'."
+    },
+    {
+      "id": "ga-cmp-15",
+      "q": {
+        "en": "Which of these is an operating system?",
+        "hi": "इनमें से कौन-सा ऑपरेटिंग सिस्टम है?"
+      },
+      "options": {
+        "en": [
+          "Firefox",
+          "Linux",
+          "PowerPoint",
+          "Excel"
+        ],
+        "hi": [
+          "Firefox",
+          "Linux",
+          "PowerPoint",
+          "Excel"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Linux is an operating system for desktop computers, like Windows and macOS. Firefox is a web browser, and PowerPoint and Excel are application programs.",
+        "hi": "Linux, Windows और macOS की तरह डेस्कटॉप कंप्यूटर का ऑपरेटिंग सिस्टम है। Firefox वेब ब्राउज़र है, और PowerPoint व Excel एप्लिकेशन प्रोग्राम हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Operating system (https://en.wikipedia.org/wiki/Operating_system, read 17 Dec 2026): 'system software that manages computer hardware and software resources'; 'Android, iOS, and iPadOS are operating systems for mobile devices…while Windows, macOS, and Linux are for desktop computers.' Also Wikipedia: Web browser (https://en.wikipedia.org/wiki/Web_browser, read 17 Dec 2026): Chrome, Safari, Edge and Firefox are named as browsers."
+    }
+  ]
+}

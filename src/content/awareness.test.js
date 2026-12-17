@@ -13,10 +13,11 @@ const sameNumbers = (en, hi, what) => expect(numbersIn(hi), what).toEqual(number
 const SOURCE = /^https:\/\/([a-z0-9-]+\.)*(gov\.in|nic\.in|rbi\.org\.in|wikipedia\.org)\//;
 
 describe('general awareness notes', () => {
-  it('cover the eight topics of the spec, in order', () => {
+  it('cover the eight topics of the spec, then computer basics, in order', () => {
     expect(awarenessTopics.filter((s) => s.country === 'in').map((s) => s.slug)).toEqual([
       'indian-constitution', 'indian-history-milestones', 'indian-geography', 'economy-basics',
       'indian-railways', 'sports-and-awards', 'national-symbols-and-days', 'science-and-technology-in-india',
+      'computer-basics',
     ]);
   });
 
