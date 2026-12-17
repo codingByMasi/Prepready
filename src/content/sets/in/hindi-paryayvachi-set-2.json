@@ -1,0 +1,310 @@
+{
+  "slug": "hindi-paryayvachi-set-2",
+  "subject": "hindi",
+  "topic": "paryayvachi",
+  "level": "easy",
+  "exams": [
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Hindi language: synonyms (पर्यायवाची) set 2",
+    "hi": "हिंदी भाषा: पर्यायवाची शब्द सेट 2"
+  },
+  "topicName": {
+    "en": "Hindi synonyms",
+    "hi": "पर्यायवाची शब्द"
+  },
+  "intro": {
+    "en": [
+      "Ten more synonym pairs. Many pairs join a Sanskrit word with an everyday or Urdu word, such as अपराध and जुर्म. Watch for options that are the opposite of the given word.",
+      "Every pair here comes from the Hindi course material of the government's Rajbhasha (official language) teaching scheme, and the wrong options were chosen so that only one fits."
+    ],
+    "hi": [
+      "दस और पर्यायवाची जोड़े। कई जोड़ों में एक संस्कृत शब्द और एक रोज़ का या उर्दू शब्द होता है, जैसे अपराध और जुर्म। उन विकल्पों से बचें जो दिए गए शब्द के उल्टे हैं।",
+      "यहाँ हर जोड़ा सरकार की राजभाषा हिंदी शिक्षण योजना की पाठ्य सामग्री से लिया गया है, और गलत विकल्प ऐसे रखे गए हैं कि सिर्फ़ एक सही बैठे।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "hin4-01",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"अमूल्य\".",
+        "hi": "\"अमूल्य\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "सस्ता",
+          "अनमोल",
+          "पुराना",
+          "भारी"
+        ],
+        "hi": [
+          "सस्ता",
+          "अनमोल",
+          "पुराना",
+          "भारी"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"अमूल्य\" and \"अनमोल\" have the same meaning. \"सस्ता\" means cheap, which is nearly the opposite.",
+        "hi": "\"अमूल्य\" और \"अनमोल\" का अर्थ एक ही है। \"सस्ता\" का अर्थ कम दाम वाला है, जो लगभग उल्टा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list entry 24 gives अमूल्य = अनमोल; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin4-02",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"मदद\".",
+        "hi": "\"मदद\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "रुकावट",
+          "सलाह",
+          "सहायता",
+          "मज़दूरी"
+        ],
+        "hi": [
+          "रुकावट",
+          "सलाह",
+          "सहायता",
+          "मज़दूरी"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"मदद\" and \"सहायता\" have the same meaning. \"सलाह\" means advice, not help.",
+        "hi": "\"मदद\" और \"सहायता\" का अर्थ एक ही है। \"सलाह\" का अर्थ राय देना है, मदद करना नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list entry 30 gives मदद = सहायता; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin4-03",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"भवन\".",
+        "hi": "\"भवन\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "इमारत",
+          "सड़क",
+          "बगीचा",
+          "मैदान"
+        ],
+        "hi": [
+          "इमारत",
+          "सड़क",
+          "बगीचा",
+          "मैदान"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"भवन\" and \"इमारत\" have the same meaning. \"मैदान\" is an open ground, not a building.",
+        "hi": "\"भवन\" और \"इमारत\" का अर्थ एक ही है। \"मैदान\" खुली जगह है, बनी हुई इमारत नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list entry 31 gives भवन = इमारत; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin4-04",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"अपराध\".",
+        "hi": "\"अपराध\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "इनाम",
+          "गवाह",
+          "थाना",
+          "जुर्म"
+        ],
+        "hi": [
+          "इनाम",
+          "गवाह",
+          "थाना",
+          "जुर्म"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"अपराध\" and \"जुर्म\" have the same meaning. \"थाना\" is a police station, a place, not the crime itself.",
+        "hi": "\"अपराध\" और \"जुर्म\" का अर्थ एक ही है। \"थाना\" पुलिस की जगह है, अपराध नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list entry 38 gives अपराध = जुर्म; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin4-05",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"प्रत्याशी\".",
+        "hi": "\"प्रत्याशी\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "मतदाता",
+          "उम्मीदवार",
+          "अधिकारी",
+          "दर्शक"
+        ],
+        "hi": [
+          "मतदाता",
+          "उम्मीदवार",
+          "अधिकारी",
+          "दर्शक"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"प्रत्याशी\" and \"उम्मीदवार\" have the same meaning. \"मतदाता\" is the voter, the person who votes for the candidate.",
+        "hi": "\"प्रत्याशी\" और \"उम्मीदवार\" का अर्थ एक ही है। \"मतदाता\" वोट देने वाला है, चुनाव लड़ने वाला नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list entry 36 gives प्रत्याशी = उम्मीदवार; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin4-06",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"इंतज़ार\".",
+        "hi": "\"इंतज़ार\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "प्रतीक्षा",
+          "जल्दी",
+          "तैयारी",
+          "नाराज़गी"
+        ],
+        "hi": [
+          "प्रतीक्षा",
+          "जल्दी",
+          "तैयारी",
+          "नाराज़गी"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"इंतज़ार\" and \"प्रतीक्षा\" have the same meaning. \"जल्दी\" means hurry, the opposite of waiting.",
+        "hi": "\"इंतज़ार\" और \"प्रतीक्षा\" का अर्थ एक ही है। \"जल्दी\" का अर्थ शीघ्रता है, जो इंतज़ार के उल्टा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list entry 50 gives इंतज़ार = प्रतीक्षा; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin4-07",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"आंतरिक\".",
+        "hi": "\"आंतरिक\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "बाहरी",
+          "ऊपरी",
+          "भीतरी",
+          "विदेशी"
+        ],
+        "hi": [
+          "बाहरी",
+          "ऊपरी",
+          "भीतरी",
+          "विदेशी"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"आंतरिक\" and \"भीतरी\" have the same meaning. \"बाहरी\" means outer, which is the opposite.",
+        "hi": "\"आंतरिक\" और \"भीतरी\" का अर्थ एक ही है। \"बाहरी\" का अर्थ बाहर का है, जो उल्टा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list entry 41 gives आंतरिक = भीतरी; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin4-08",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"प्रजा\".",
+        "hi": "\"प्रजा\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "राजा",
+          "सेना",
+          "मंत्री",
+          "जनता"
+        ],
+        "hi": [
+          "राजा",
+          "सेना",
+          "मंत्री",
+          "जनता"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "\"प्रजा\" and \"जनता\" have the same meaning. \"राजा\" is the ruler, not the people.",
+        "hi": "\"प्रजा\" और \"जनता\" का अर्थ एक ही है। \"राजा\" शासन करने वाला है, जनता नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list entry 28 gives प्रजा = जनता; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin4-09",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"बातचीत\".",
+        "hi": "\"बातचीत\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "झगड़ा",
+          "वार्तालाप",
+          "पत्र",
+          "गीत"
+        ],
+        "hi": [
+          "झगड़ा",
+          "वार्तालाप",
+          "पत्र",
+          "गीत"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"बातचीत\" and \"वार्तालाप\" have the same meaning. \"पत्र\" is a written letter, not a talk.",
+        "hi": "\"बातचीत\" और \"वार्तालाप\" का अर्थ एक ही है। \"पत्र\" लिखी हुई चिट्ठी है, आपस की बात नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list entry 35 gives बातचीत = वार्तालाप; the other options are not its synonyms (read 17 Dec 2026)"
+    },
+    {
+      "id": "hin4-10",
+      "q": {
+        "en": "Choose the synonym (पर्यायवाची) of \"आपदा\".",
+        "hi": "\"आपदा\" का पर्यायवाची शब्द चुनें।"
+      },
+      "options": {
+        "en": [
+          "उत्सव",
+          "सुविधा",
+          "विपदा",
+          "अवसर"
+        ],
+        "hi": [
+          "उत्सव",
+          "सुविधा",
+          "विपदा",
+          "अवसर"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"आपदा\" and \"विपदा\" have the same meaning. \"उत्सव\" is a celebration, nearly the opposite of a disaster.",
+        "hi": "\"आपदा\" और \"विपदा\" का अर्थ एक ही है। \"उत्सव\" खुशी का मौका है, संकट नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf): पर्यायवाची list entry 40 gives आपदा = विपदा; the other options are not its synonyms (read 17 Dec 2026)"
+    }
+  ]
+}

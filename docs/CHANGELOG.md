@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.0 (not released)
+- A second practice set (10 questions each, 60 new questions) for the six SSC GD part D language topics: English grammar, error spotting and vocabulary, and Hindi पर्यायवाची, विलोम and लिंग और वचन. Set 1 of each topic now leads to set 2 on the result screen.
+- New words and sentences only, none repeated from set 1. All 60 answers are checked by hand and each checkNote names the page read: British Council LearnEnglish grammar pages and Merriam-Webster entries for English, the Southern Railway Rajbhasha Hindi Praveen course help literature (with list entry numbers) for पर्यायवाची and विलोम, and the e-PG Pathshala (INFLIBNET) Hindi grammar chapter for लिंग और वचन.
+- Bank now 64 sets and 805 questions.
+
 ## 0.4.0 (not released)
 - General science notes at /<country>/<lang>/science/ and one page per topic: motion and force, light, electricity, acids bases and salts, human body systems, environment. Each page has about 600 words of original Class 10 level notes, a key facts box, and 10 questions in the practice format with full explanations, in English and Hindi. Topic list from RRB CEN 09/2025 para 14.1(c). Answers checked by hand against OpenStax books and Wikipedia, named in each question; the 18 sums are also worked out again by the test. No ad slot on these pages. Linked from the RRB Group D and NTPC guides, the home page tools, and the science sections of the home and practice pages; all 14 pages are in the sitemap.
 - Question checks moved into src/content/questionProblems.js so practice sets and science pages use the same test.
