@@ -1,0 +1,98 @@
+// Build time: lists every page and picks only the data each page needs (plus its title and description).
+import { countries, examById, examsIn, setBySlug, setsForExam, setsIn } from '../content/catalog.js';
+import { makeT, pick } from '../shared/i18n/i18n.js';
+import { infoPages, mockNumbers } from './routes.js';
+import { dailyData, marksData, mockData, typingData } from './toolData.js';
+import { siteLangs } from '../content/countries.js';
+
+export function allRoutes() {
+  const list = [{ kind: 'world' }];
+  for (const c of countries) {
+    for (const lang of c.langs) {
+      list.push({ kind: 'country', country: c.id, lang });
+      list.push({ kind: 'practiceIndex', country: c.id, lang });
+      list.push({ kind: 'daily', country: c.id, lang });
+      list.push({ kind: 'marks', country: c.id, lang });
+      list.push({ kind: 'typing', country: c.id, lang });
+      for (const e of examsIn(c.id)) {
+        list.push({ kind: 'exam', country: c.id, lang, exam: e.id });
+        for (const mock of mockNumbers) list.push({ kind: 'mock', country: c.id, lang, exam: e.id, mock });
+      }
+      for (const s of setsIn(c.id)) list.push({ kind: 'set', country: c.id, lang, set: s.slug });
+    }
+  }
+  for (const lang of siteLangs) for (const page of infoPages) list.push({ kind: 'info', lang, page });
+  return list;
+}
+
+const setSummary = (s, lang) => ({ slug: s.slug, title: pick(s.title, lang), subject: s.subject, level: s.level, count: s.questions.length });
+
+const examSummary = (e, lang) => ({
+  id: e.id, name: pick(e.name, lang), minutes: e.minutes, neg: pick(e.negative.label, lang),
+  questions: e.sections.reduce((n, s) => n + s.questions, 0),
+});
+
+const localExam = (e, lang) => ({
+  ...examSummary(e, lang), fullName: pick(e.fullName, lang), marksPerQuestion: e.marksPerQuestion,
+  sections: e.sections.map((s) => ({ name: pick(s.name, lang), questions: s.questions })),
+  source: e.source, official: { name: pick(e.official.name, lang), url: e.official.url },
+  lastChecked: e.lastChecked, intro: pick(e.intro, lang), prepTips: pick(e.prepTips, lang),
+});
+
+const localSet = (s, lang) => {
+  const all = setsIn(s.country);
+  const next = all[(all.indexOf(s) + 1) % all.length];
+  return {
+    ...setSummary(s, lang), intro: pick(s.intro, lang), lastChecked: s.lastChecked,
+    exams: s.exams.map((id) => ({ id, name: pick(examById(s.country, id)?.name, lang) })),
+    questions: s.questions.map((q) => ({ id: q.id, q: pick(q.q, lang), options: pick(q.options, lang), answer: q.answer, explain: pick(q.explain, lang) })),
+    next: next && next !== s ? setSummary(next, lang) : null,
+  };
+};
+
+// Returns { seo: { title, description }, ...data } or null if the page does not exist.
+export function dataFor(r) {
+  const t = makeT(r.lang || 'en');
+  const lang = r.lang;
+  switch (r.kind) {
+    case 'world':
+      return { seo: { title: t('worldSeoTitle'), description: t('worldSeoDesc') }, countries };
+    case 'country':
+      return {
+        seo: { title: t('countrySeoTitle'), description: t('countrySeoDesc') },
+        exams: examsIn(r.country).map((e) => examSummary(e, lang)), sets: setsIn(r.country).map((s) => setSummary(s, lang)), mocks: mockNumbers,
+      };
+    case 'practiceIndex':
+      return { seo: { title: t('practiceSeoTitle'), description: t('practiceSeoDesc') }, sets: setsIn(r.country).map((s) => setSummary(s, lang)) };
+    case 'exam': {
+      const e = examById(r.country, r.exam);
+      if (!e) return null;
+      const name = pick(e.name, lang);
+      return { seo: { title: t('examSeoTitle', { exam: name }), description: t('examSeoDesc', { exam: name }) }, exam: localExam(e, lang), sets: setsForExam(e).map((s) => setSummary(s, lang)), mocks: mockNumbers };
+    }
+    case 'set': {
+      const s = setBySlug(r.country, r.set);
+      if (!s) return null;
+      const title = pick(s.title, lang);
+      return { seo: { title: t('setSeoTitle', { title }), description: t('setSeoDesc', { n: s.questions.length, topic: pick(s.topicName, lang) }) }, set: localSet(s, lang) };
+    }
+    case 'daily':
+      return { seo: { title: t('dailySeoTitle'), description: t('dailySeoDesc') }, ...dailyData(r.country, lang) };
+    case 'marks':
+      return { seo: { title: t('marksSeoTitle'), description: t('marksSeoDesc') }, ...marksData(r.country, lang) };
+    case 'typing':
+      return { seo: { title: t('typingSeoTitle'), description: t('typingSeoDesc') }, ...typingData() };
+    case 'mock': {
+      const m = mockNumbers.includes(r.mock) ? mockData(r.country, r.exam, r.mock, lang) : null;
+      if (!m) return null;
+      const vars = { exam: m.exam.name, n: r.mock };
+      return { seo: { title: t('mockSeoTitle', vars), description: t('mockSeoDesc', { ...vars, q: m.count, min: m.minutes }) }, mock: m, mocks: mockNumbers };
+    }
+    case 'info': {
+      const key = { about: 'about', 'how-we-check': 'how', privacy: 'privacy', contact: 'contact' }[r.page];
+      return key ? { seo: { title: t(`${key}Title`), description: t(`${key}SeoDesc`) }, key } : null;
+    }
+    default:
+      return { seo: { title: t('nfTitle'), description: t('nfText') } };
+  }
+}

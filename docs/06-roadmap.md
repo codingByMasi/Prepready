@@ -1,0 +1,27 @@
+# 06 Roadmap (tick when merged)
+
+## Step 1: foundation (this PR)
+- [x] Build guide (CLAUDE.md, docs) and screen sketches
+- [x] Site shell: world home, India home in Hindi and English, exam guides, practice list, About, How we check, Privacy, Contact, 404
+- [x] Exam packs: RRB Group D, RRB NTPC (CBT 1), SSC GD, with source and date
+- [x] Practice engine: tap an answer, see right or wrong and the solution, running score, result card, progress saved on the phone
+- [x] First checked practice sets (maths and reasoning)
+- [x] Prerendered pages, hreflang, sitemap, security headers
+
+## Step 2: question bank
+- [x] 20 sets / 300 checked maths and reasoning questions (26 sets, 391 questions)
+- [x] General science and general awareness sets (hand-checked, with NCERT chapter or official page as source)
+
+## Step 3 to 8 (from the plan)
+- [x] Daily 10-question quiz with a shareable score card
+- [x] Marks calculator for Group D, NTPC, SSC GD
+- [x] Two full mocks per exam with timer and negative marking (SSC GD mock leaves out the language section for now)
+- [x] Typing test, English and Hindi (Hindi uses the device's own keyboard)
+- [ ] Built-in Hindi Inscript and Remington GAIL key layouts for the typing test
+- [ ] English and Hindi language sets, so the SSC GD mock can include its language section
+- [ ] Search launch: Search Console, Bing, links from pdfshortener.com
+- [ ] Review on real phones, re-check 10% of answers by hand, then AdSense
+
+## From week 9
+- [ ] New checked sets daily; UP Police, SSC CGL/CHSL
+- [ ] Worldwide: US citizenship civics test first, then US driving permit tests, Canada and Australia citizenship

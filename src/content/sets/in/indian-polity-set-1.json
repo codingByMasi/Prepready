@@ -1,0 +1,452 @@
+{
+  "slug": "indian-polity-set-1",
+  "subject": "awareness",
+  "topic": "polity",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "General awareness: Indian polity set 1",
+    "hi": "सामान्य जागरूकता: भारतीय राजव्यवस्था सेट 1"
+  },
+  "topicName": {
+    "en": "Indian polity",
+    "hi": "भारतीय राजव्यवस्था"
+  },
+  "intro": {
+    "en": [
+      "These questions cover the Constitution and Parliament: key dates, Parts and Articles, and the age rules for office. Each answer was checked against the Constitution's official text and a second official or NCERT source.",
+      "Polity facts do not change often, but amendments do happen. When a question names an Article, learn the Article number together with what it says."
+    ],
+    "hi": [
+      "ये प्रश्न संविधान और संसद पर हैं: मुख्य तिथियाँ, भाग और अनुच्छेद, तथा पद के लिए आयु के नियम। हर उत्तर संविधान के आधिकारिक पाठ और एक दूसरे आधिकारिक या NCERT स्रोत से जाँचा गया है।",
+      "राजव्यवस्था के तथ्य जल्दी नहीं बदलते, पर संशोधन होते रहते हैं। जब प्रश्न में अनुच्छेद हो, तो अनुच्छेद संख्या उसके विषय के साथ याद करें।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "pol1-01",
+      "q": {
+        "en": "On which date did the Constituent Assembly adopt the Constitution of India?",
+        "hi": "संविधान सभा ने भारत का संविधान किस तिथि को अपनाया?"
+      },
+      "options": {
+        "en": [
+          "26 January 1950",
+          "26 November 1949",
+          "15 August 1947",
+          "9 December 1946"
+        ],
+        "hi": [
+          "26 जनवरी 1950",
+          "26 नवंबर 1949",
+          "15 अगस्त 1947",
+          "9 दिसंबर 1946"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Constitution was adopted on 26 November 1949 (now Constitution Day). It came into force on 26 January 1950.",
+        "hi": "संविधान 26 नवंबर 1949 को अपनाया गया (अब संविधान दिवस)। यह 26 जनवरी 1950 को लागू हुआ।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Political Science, Indian Constitution at Work, ch. 1 (ncert.nic.in/textbook/pdf/keps201.pdf, read 16 Dec 2026): 'The Constitution was adopted on 26 November 1949.' Preamble in Constitution of India, official text from legislative.gov.in (read 16 Dec 2026): 'this twenty-sixth day of November, 1949'."
+    },
+    {
+      "id": "pol1-02",
+      "q": {
+        "en": "On which date did the Constitution of India come into force?",
+        "hi": "भारत का संविधान किस तिथि को लागू हुआ?"
+      },
+      "options": {
+        "en": [
+          "26 November 1949",
+          "15 August 1950",
+          "26 January 1949",
+          "26 January 1950"
+        ],
+        "hi": [
+          "26 नवंबर 1949",
+          "15 अगस्त 1950",
+          "26 जनवरी 1949",
+          "26 जनवरी 1950"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The Constitution came into force on 26 January 1950, celebrated as Republic Day.",
+        "hi": "संविधान 26 जनवरी 1950 को लागू हुआ, जिसे गणतंत्र दिवस के रूप में मनाया जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Political Science, Indian Constitution at Work, ch. 1 (ncert.nic.in/textbook/pdf/keps201.pdf, read 16 Dec 2026): 'came into force on 26 January 1950.'"
+    },
+    {
+      "id": "pol1-03",
+      "q": {
+        "en": "Who was the Chairman of the Drafting Committee of the Constitution?",
+        "hi": "संविधान की प्रारूप समिति के अध्यक्ष कौन थे?"
+      },
+      "options": {
+        "en": [
+          "Dr B.R. Ambedkar",
+          "Dr Rajendra Prasad",
+          "Jawaharlal Nehru",
+          "Sardar Vallabhbhai Patel"
+        ],
+        "hi": [
+          "डॉ. बी.आर. आंबेडकर",
+          "डॉ. राजेंद्र प्रसाद",
+          "जवाहरलाल नेहरू",
+          "सरदार वल्लभभाई पटेल"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Dr B.R. Ambedkar chaired the Drafting Committee.",
+        "hi": "डॉ. बी.आर. आंबेडकर प्रारूप समिति के अध्यक्ष थे।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Political Science, Indian Constitution at Work, ch. 1 (ncert.nic.in/textbook/pdf/keps201.pdf, read 16 Dec 2026): 'the Chairman of the Drafting Committee, Dr. B.R. Ambedkar'."
+    },
+    {
+      "id": "pol1-04",
+      "q": {
+        "en": "Who was the President of the Constituent Assembly?",
+        "hi": "संविधान सभा के अध्यक्ष कौन थे?"
+      },
+      "options": {
+        "en": [
+          "Dr B.R. Ambedkar",
+          "Maulana Abul Kalam Azad",
+          "Dr Rajendra Prasad",
+          "C. Rajagopalachari"
+        ],
+        "hi": [
+          "डॉ. बी.आर. आंबेडकर",
+          "मौलाना अबुल कलाम आज़ाद",
+          "डॉ. राजेंद्र प्रसाद",
+          "सी. राजगोपालाचारी"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Dr Rajendra Prasad presided over the Constituent Assembly and later became India's first President.",
+        "hi": "डॉ. राजेंद्र प्रसाद संविधान सभा के अध्यक्ष थे और बाद में भारत के पहले राष्ट्रपति बने।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Political Science, Indian Constitution at Work, ch. 1 (ncert.nic.in/textbook/pdf/keps201.pdf, read 16 Dec 2026): 'The President of the Constituent Assembly, Dr. Rajendra Prasad'."
+    },
+    {
+      "id": "pol1-05",
+      "q": {
+        "en": "Which Part of the Constitution contains the Fundamental Rights?",
+        "hi": "संविधान के किस भाग में मौलिक अधिकार हैं?"
+      },
+      "options": {
+        "en": [
+          "Part IV",
+          "Part IVA",
+          "Part III",
+          "Part II"
+        ],
+        "hi": [
+          "भाग IV",
+          "भाग IVA",
+          "भाग III",
+          "भाग II"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Part III is Fundamental Rights. Part IV is Directive Principles of State Policy and Part IVA is Fundamental Duties.",
+        "hi": "भाग III मौलिक अधिकार है। भाग IV राज्य के नीति निदेशक तत्व और भाग IVA मौलिक कर्तव्य है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Constitution of India, official text from legislative.gov.in (read 16 Dec 2026): Part III heading 'FUNDAMENTAL RIGHTS'; Part IV 'DIRECTIVE PRINCIPLES OF STATE POLICY'; Part IVA 'FUNDAMENTAL DUTIES'."
+    },
+    {
+      "id": "pol1-06",
+      "q": {
+        "en": "Which Part of the Constitution contains the Directive Principles of State Policy?",
+        "hi": "संविधान के किस भाग में राज्य के नीति निदेशक तत्व हैं?"
+      },
+      "options": {
+        "en": [
+          "Part IV",
+          "Part III",
+          "Part V",
+          "Part IVA"
+        ],
+        "hi": [
+          "भाग IV",
+          "भाग III",
+          "भाग V",
+          "भाग IVA"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Directive Principles of State Policy are in Part IV.",
+        "hi": "राज्य के नीति निदेशक तत्व भाग IV में हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Constitution of India, official text from legislative.gov.in (read 16 Dec 2026): Part IV heading 'DIRECTIVE PRINCIPLES OF STATE POLICY'."
+    },
+    {
+      "id": "pol1-07",
+      "q": {
+        "en": "Which Article of the Constitution lists the Fundamental Duties of citizens?",
+        "hi": "संविधान का कौन सा अनुच्छेद नागरिकों के मौलिक कर्तव्य बताता है?"
+      },
+      "options": {
+        "en": [
+          "Article 21A",
+          "Article 32",
+          "Article 17",
+          "Article 51A"
+        ],
+        "hi": [
+          "अनुच्छेद 21A",
+          "अनुच्छेद 32",
+          "अनुच्छेद 17",
+          "अनुच्छेद 51A"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Article 51A, in Part IVA, begins: 'It shall be the duty of every citizen of India'.",
+        "hi": "भाग IVA का अनुच्छेद 51A शुरू होता है: 'भारत के प्रत्येक नागरिक का यह कर्तव्य होगा'।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Constitution of India, official text from legislative.gov.in (read 16 Dec 2026): Article 51A opens 'It shall be the duty of every citizen of India—' under Part IVA."
+    },
+    {
+      "id": "pol1-08",
+      "q": {
+        "en": "Which Article abolishes untouchability?",
+        "hi": "कौन सा अनुच्छेद अस्पृश्यता का अंत करता है?"
+      },
+      "options": {
+        "en": [
+          "Article 14",
+          "Article 17",
+          "Article 21",
+          "Article 25"
+        ],
+        "hi": [
+          "अनुच्छेद 14",
+          "अनुच्छेद 17",
+          "अनुच्छेद 21",
+          "अनुच्छेद 25"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Article 17 says untouchability is abolished and its practice in any form is forbidden.",
+        "hi": "अनुच्छेद 17 कहता है कि अस्पृश्यता का अंत किया जाता है और उसका किसी भी रूप में आचरण निषिद्ध है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Constitution of India, official text from legislative.gov.in (read 16 Dec 2026): Article 17: 'Untouchability is abolished and its practice in any form is forbidden.'"
+    },
+    {
+      "id": "pol1-09",
+      "q": {
+        "en": "Article 21A gives free and compulsory education to children of which age group?",
+        "hi": "अनुच्छेद 21A किस आयु वर्ग के बच्चों को निःशुल्क और अनिवार्य शिक्षा देता है?"
+      },
+      "options": {
+        "en": [
+          "6 to 14 years",
+          "5 to 15 years",
+          "3 to 10 years",
+          "6 to 18 years"
+        ],
+        "hi": [
+          "6 से 14 वर्ष",
+          "5 से 15 वर्ष",
+          "3 से 10 वर्ष",
+          "6 से 18 वर्ष"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Article 21A: the State shall provide free and compulsory education to all children aged six to fourteen.",
+        "hi": "अनुच्छेद 21A: राज्य छह से चौदह वर्ष के सभी बच्चों को निःशुल्क और अनिवार्य शिक्षा देगा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Constitution of India, official text from legislative.gov.in (read 16 Dec 2026): Article 21A: 'free and compulsory education to all children of the age of six to fourteen years'."
+    },
+    {
+      "id": "pol1-10",
+      "q": {
+        "en": "What is the minimum age to become the President of India?",
+        "hi": "भारत का राष्ट्रपति बनने की न्यूनतम आयु क्या है?"
+      },
+      "options": {
+        "en": [
+          "25 years",
+          "30 years",
+          "35 years",
+          "40 years"
+        ],
+        "hi": [
+          "25 वर्ष",
+          "30 वर्ष",
+          "35 वर्ष",
+          "40 वर्ष"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Article 58 requires the President to have completed 35 years of age.",
+        "hi": "अनुच्छेद 58 के अनुसार राष्ट्रपति की आयु 35 वर्ष पूरी होनी चाहिए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Constitution of India, official text from legislative.gov.in (read 16 Dec 2026): Article 58(1)(b) 'has completed the age of thirty-five years'."
+    },
+    {
+      "id": "pol1-11",
+      "q": {
+        "en": "What is the minimum age to be a member of the Lok Sabha?",
+        "hi": "लोकसभा का सदस्य बनने की न्यूनतम आयु क्या है?"
+      },
+      "options": {
+        "en": [
+          "18 years",
+          "25 years",
+          "30 years",
+          "35 years"
+        ],
+        "hi": [
+          "18 वर्ष",
+          "25 वर्ष",
+          "30 वर्ष",
+          "35 वर्ष"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Under Article 84, a Lok Sabha member must be at least 25. For the Rajya Sabha it is 30.",
+        "hi": "अनुच्छेद 84 के अनुसार लोकसभा सदस्य की आयु कम से कम 25 वर्ष होनी चाहिए। राज्यसभा के लिए यह 30 है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Election Commission of India nomination guide quoting Article 84 (eci.gov.in, read 16 Dec 2026): Lok Sabha 'not less than twenty-five years of age'."
+    },
+    {
+      "id": "pol1-12",
+      "q": {
+        "en": "What is the minimum age to be a member of the Rajya Sabha?",
+        "hi": "राज्यसभा का सदस्य बनने की न्यूनतम आयु क्या है?"
+      },
+      "options": {
+        "en": [
+          "25 years",
+          "35 years",
+          "21 years",
+          "30 years"
+        ],
+        "hi": [
+          "25 वर्ष",
+          "35 वर्ष",
+          "21 वर्ष",
+          "30 वर्ष"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "A Rajya Sabha member must be at least 30 years old.",
+        "hi": "राज्यसभा सदस्य की आयु कम से कम 30 वर्ष होनी चाहिए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajya Sabha FAQ on Parliament (cms.rajyasabha.nic.in, read 16 Dec 2026): 'not less than 30 years of age'. Also Election Commission of India nomination guide quoting Article 84 (eci.gov.in, read 16 Dec 2026)."
+    },
+    {
+      "id": "pol1-13",
+      "q": {
+        "en": "Who is the ex officio Chairman of the Rajya Sabha?",
+        "hi": "राज्यसभा का पदेन सभापति कौन होता है?"
+      },
+      "options": {
+        "en": [
+          "The President",
+          "The Prime Minister",
+          "The Speaker",
+          "The Vice-President"
+        ],
+        "hi": [
+          "राष्ट्रपति",
+          "प्रधानमंत्री",
+          "लोकसभा अध्यक्ष",
+          "उपराष्ट्रपति"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The Vice-President of India is the ex officio Chairman of the Rajya Sabha. The Speaker presides over the Lok Sabha.",
+        "hi": "भारत का उपराष्ट्रपति राज्यसभा का पदेन सभापति होता है। लोकसभा की अध्यक्षता अध्यक्ष (स्पीकर) करते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Constitution of India, official text from legislative.gov.in (read 16 Dec 2026): Article 64 'The Vice-President shall be ex officio Chairman of the Council of the States'. Also Rajya Sabha FAQ on Parliament (cms.rajyasabha.nic.in, read 16 Dec 2026)."
+    },
+    {
+      "id": "pol1-14",
+      "q": {
+        "en": "In which House can a Money Bill be introduced?",
+        "hi": "धन विधेयक किस सदन में पेश किया जा सकता है?"
+      },
+      "options": {
+        "en": [
+          "Only in the Rajya Sabha",
+          "Only in the Lok Sabha",
+          "In either House",
+          "In a joint sitting"
+        ],
+        "hi": [
+          "केवल राज्यसभा में",
+          "केवल लोकसभा में",
+          "किसी भी सदन में",
+          "संयुक्त बैठक में"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "A Money Bill can be introduced only in the Lok Sabha.",
+        "hi": "धन विधेयक केवल लोकसभा में पेश किया जा सकता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rajya Sabha FAQ on Parliament (cms.rajyasabha.nic.in, read 16 Dec 2026): a Money Bill 'has to be introduced only in Lok Sabha'."
+    },
+    {
+      "id": "pol1-15",
+      "q": {
+        "en": "What is the minimum age to register as a voter in India?",
+        "hi": "भारत में मतदाता के रूप में पंजीकरण की न्यूनतम आयु क्या है?"
+      },
+      "options": {
+        "en": [
+          "18 years",
+          "21 years",
+          "16 years",
+          "25 years"
+        ],
+        "hi": [
+          "18 वर्ष",
+          "21 वर्ष",
+          "16 वर्ष",
+          "25 वर्ष"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "A citizen who is 18 on the qualifying date can be enrolled as a voter.",
+        "hi": "जो नागरिक अर्हता तिथि पर 18 वर्ष का हो, वह मतदाता बन सकता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Election Commission of India FAQ, How to register (eci.gov.in, read 16 Dec 2026): 'have attained the age of 18 years on the qualifying date'."
+    }
+  ]
+}

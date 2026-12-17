@@ -1,0 +1,437 @@
+{
+  "slug": "mensuration-set-1",
+  "subject": "maths",
+  "topic": "mensuration",
+  "level": "medium",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Mensuration (area and volume) practice set 1",
+    "hi": "क्षेत्रमिति (क्षेत्रफल और आयतन) अभ्यास सेट 1"
+  },
+  "topicName": {
+    "en": "mensuration",
+    "hi": "क्षेत्रमिति"
+  },
+  "intro": {
+    "en": [
+      "Key 2-D formulas: rectangle area = l × b, perimeter = 2(l + b); square area = a²; triangle area = ½ × base × height; circle area = πr², circumference = 2πr.",
+      "Key 3-D formulas: cube volume = a³; cuboid volume = l × b × h; cylinder volume = πr²h; cone volume = ⅓πr²h; sphere volume = (4/3)πr³. Use π = 22/7 unless told otherwise."
+    ],
+    "hi": [
+      "मुख्य 2-D सूत्र: आयत का क्षेत्रफल = l × b, परिमाप = 2(l + b); वर्ग का क्षेत्रफल = a²; त्रिभुज का क्षेत्रफल = ½ × आधार × ऊँचाई; वृत्त का क्षेत्रफल = πr², परिधि = 2πr।",
+      "मुख्य 3-D सूत्र: घन का आयतन = a³; घनाभ का आयतन = l × b × h; बेलन का आयतन = πr²h; शंकु का आयतन = ⅓πr²h; गोले का आयतन = (4/3)πr³। जब तक कुछ और न कहा जाए, π = 22/7 लें।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "mens1-01",
+      "q": {
+        "en": "What is the area of a rectangle 18 m long and 12 m wide?",
+        "hi": "18 m लंबे और 12 m चौड़े आयत का क्षेत्रफल क्या है?"
+      },
+      "options": {
+        "en": [
+          "60 m²",
+          "216 m²",
+          "196 m²",
+          "226 m²"
+        ],
+        "hi": [
+          "60 m²",
+          "216 m²",
+          "196 m²",
+          "226 m²"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Area = 18 × 12 = 216 m².\n(60 is the perimeter.)",
+        "hi": "क्षेत्रफल = 18 × 12 = 216 m²।\n(60 परिमाप है।)"
+      },
+      "check": "18*12"
+    },
+    {
+      "id": "mens1-02",
+      "q": {
+        "en": "The perimeter of a square is 48 cm. What is its area?",
+        "hi": "एक वर्ग का परिमाप 48 cm है। उसका क्षेत्रफल क्या है?"
+      },
+      "options": {
+        "en": [
+          "48 cm²",
+          "196 cm²",
+          "2,304 cm²",
+          "144 cm²"
+        ],
+        "hi": [
+          "48 cm²",
+          "196 cm²",
+          "2,304 cm²",
+          "144 cm²"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Side = 48 ÷ 4 = 12 cm. Area = 12 × 12 = 144 cm².",
+        "hi": "भुजा = 48 ÷ 4 = 12 cm। क्षेत्रफल = 12 × 12 = 144 cm²।"
+      },
+      "check": "(48/4)**2"
+    },
+    {
+      "id": "mens1-03",
+      "q": {
+        "en": "What is the area of a circle of radius 14 cm? (π = 22/7)",
+        "hi": "14 cm त्रिज्या वाले वृत्त का क्षेत्रफल क्या है? (π = 22/7)"
+      },
+      "options": {
+        "en": [
+          "616 cm²",
+          "88 cm²",
+          "308 cm²",
+          "1,232 cm²"
+        ],
+        "hi": [
+          "616 cm²",
+          "88 cm²",
+          "308 cm²",
+          "1,232 cm²"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Area = πr² = 22/7 × 14 × 14 = 22 × 2 × 14 = 616 cm².\n(88 is the circumference.)",
+        "hi": "क्षेत्रफल = πr² = 22/7 × 14 × 14 = 22 × 2 × 14 = 616 cm²।\n(88 परिधि है।)"
+      },
+      "check": "22/7*14*14"
+    },
+    {
+      "id": "mens1-04",
+      "q": {
+        "en": "What is the circumference of a circle of diameter 21 cm? (π = 22/7)",
+        "hi": "21 cm व्यास वाले वृत्त की परिधि क्या है? (π = 22/7)"
+      },
+      "options": {
+        "en": [
+          "132 cm",
+          "33 cm",
+          "66 cm",
+          "346.5 cm"
+        ],
+        "hi": [
+          "132 cm",
+          "33 cm",
+          "66 cm",
+          "346.5 cm"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Circumference = πd = 22/7 × 21 = 66 cm.",
+        "hi": "परिधि = πd = 22/7 × 21 = 66 cm।"
+      },
+      "check": "22/7*21"
+    },
+    {
+      "id": "mens1-05",
+      "q": {
+        "en": "What is the area of a triangle with base 16 cm and height 9 cm?",
+        "hi": "16 cm आधार और 9 cm ऊँचाई वाले त्रिभुज का क्षेत्रफल क्या है?"
+      },
+      "options": {
+        "en": [
+          "144 cm²",
+          "25 cm²",
+          "72 cm²",
+          "36 cm²"
+        ],
+        "hi": [
+          "144 cm²",
+          "25 cm²",
+          "72 cm²",
+          "36 cm²"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Area = ½ × 16 × 9 = 72 cm².",
+        "hi": "क्षेत्रफल = ½ × 16 × 9 = 72 cm²।"
+      },
+      "check": "16*9/2"
+    },
+    {
+      "id": "mens1-06",
+      "q": {
+        "en": "What is the volume of a cube with edge 6 cm?",
+        "hi": "6 cm भुजा वाले घन का आयतन क्या है?"
+      },
+      "options": {
+        "en": [
+          "216 cm³",
+          "36 cm³",
+          "144 cm³",
+          "18 cm³"
+        ],
+        "hi": [
+          "216 cm³",
+          "36 cm³",
+          "144 cm³",
+          "18 cm³"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Volume = 6 × 6 × 6 = 216 cm³.",
+        "hi": "आयतन = 6 × 6 × 6 = 216 cm³।"
+      },
+      "check": "6**3"
+    },
+    {
+      "id": "mens1-07",
+      "q": {
+        "en": "What is the volume of a cylinder of radius 7 cm and height 10 cm? (π = 22/7)",
+        "hi": "7 cm त्रिज्या और 10 cm ऊँचाई वाले बेलन का आयतन क्या है? (π = 22/7)"
+      },
+      "options": {
+        "en": [
+          "440 cm³",
+          "2,200 cm³",
+          "1,450 cm³",
+          "1,540 cm³"
+        ],
+        "hi": [
+          "440 cm³",
+          "2,200 cm³",
+          "1,450 cm³",
+          "1,540 cm³"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Volume = πr²h = 22/7 × 7 × 7 × 10 = 22 × 7 × 10 = 1,540 cm³.",
+        "hi": "आयतन = πr²h = 22/7 × 7 × 7 × 10 = 22 × 7 × 10 = 1,540 cm³।"
+      },
+      "check": "22/7*7*7*10"
+    },
+    {
+      "id": "mens1-08",
+      "q": {
+        "en": "The sides of a right triangle are 6 cm and 8 cm. What is the hypotenuse?",
+        "hi": "एक समकोण त्रिभुज की भुजाएँ 6 cm और 8 cm हैं। कर्ण कितना है?"
+      },
+      "options": {
+        "en": [
+          "14 cm",
+          "10 cm",
+          "12 cm",
+          "9 cm"
+        ],
+        "hi": [
+          "14 cm",
+          "10 cm",
+          "12 cm",
+          "9 cm"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Hypotenuse = √(6² + 8²) = √(36 + 64) = √100 = 10 cm.",
+        "hi": "कर्ण = √(6² + 8²) = √(36 + 64) = √100 = 10 cm।"
+      },
+      "check": "Math.hypot(6,8)"
+    },
+    {
+      "id": "mens1-09",
+      "q": {
+        "en": "A room is 10 m long, 8 m wide and 4 m high. What is the area of its four walls?",
+        "hi": "एक कमरा 10 m लंबा, 8 m चौड़ा और 4 m ऊँचा है। उसकी चारों दीवारों का क्षेत्रफल क्या है?"
+      },
+      "options": {
+        "en": [
+          "144 m²",
+          "320 m²",
+          "80 m²",
+          "224 m²"
+        ],
+        "hi": [
+          "144 m²",
+          "320 m²",
+          "80 m²",
+          "224 m²"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Area of four walls = 2(l + b) × h = 2 × 18 × 4 = 144 m².",
+        "hi": "चारों दीवारों का क्षेत्रफल = 2(l + b) × h = 2 × 18 × 4 = 144 m²।"
+      },
+      "check": "2*(10+8)*4"
+    },
+    {
+      "id": "mens1-10",
+      "q": {
+        "en": "If the side of a square is doubled, how many times does its area become?",
+        "hi": "यदि किसी वर्ग की भुजा दोगुनी कर दी जाए, तो उसका क्षेत्रफल कितने गुना हो जाता है?"
+      },
+      "options": {
+        "en": [
+          "2 times",
+          "8 times",
+          "4 times",
+          "3 times"
+        ],
+        "hi": [
+          "2 गुना",
+          "8 गुना",
+          "4 गुना",
+          "3 गुना"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Area = a². With side 2a, area = 4a², which is 4 times.",
+        "hi": "क्षेत्रफल = a²। भुजा 2a होने पर क्षेत्रफल = 4a², यानी 4 गुना।"
+      },
+      "check": "2*2"
+    },
+    {
+      "id": "mens1-11",
+      "q": {
+        "en": "What is the volume of a sphere of radius 3 cm? (Take π = 3.14)",
+        "hi": "3 cm त्रिज्या वाले गोले का आयतन क्या है? (π = 3.14 लें)"
+      },
+      "options": {
+        "en": [
+          "37.68 cm³",
+          "113.04 cm³",
+          "28.26 cm³",
+          "84.78 cm³"
+        ],
+        "hi": [
+          "37.68 cm³",
+          "113.04 cm³",
+          "28.26 cm³",
+          "84.78 cm³"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Volume = (4/3)πr³ = 4/3 × 3.14 × 27 = 4 × 3.14 × 9 = 113.04 cm³.",
+        "hi": "आयतन = (4/3)πr³ = 4/3 × 3.14 × 27 = 4 × 3.14 × 9 = 113.04 cm³।"
+      },
+      "check": "4/3*3.14*27"
+    },
+    {
+      "id": "mens1-12",
+      "q": {
+        "en": "A wheel of radius 35 cm makes how many full turns to cover 220 m? (π = 22/7)",
+        "hi": "35 cm त्रिज्या वाला एक पहिया 220 m चलने में कितने पूरे चक्कर लगाएगा? (π = 22/7)"
+      },
+      "options": {
+        "en": [
+          "200",
+          "50",
+          "110",
+          "100"
+        ],
+        "hi": [
+          "200",
+          "50",
+          "110",
+          "100"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Circumference = 2 × 22/7 × 35 = 220 cm = 2.2 m.\nTurns = 220 ÷ 2.2 = 100.",
+        "hi": "परिधि = 2 × 22/7 × 35 = 220 cm = 2.2 m।\nचक्कर = 220 ÷ 2.2 = 100।"
+      },
+      "check": "22000/(2*22/7*35)"
+    },
+    {
+      "id": "mens1-13",
+      "q": {
+        "en": "The length of a rectangle is 3 times its width and its perimeter is 64 cm. What is its area?",
+        "hi": "एक आयत की लंबाई उसकी चौड़ाई की 3 गुनी है और उसका परिमाप 64 cm है। उसका क्षेत्रफल क्या है?"
+      },
+      "options": {
+        "en": [
+          "256 cm²",
+          "144 cm²",
+          "96 cm²",
+          "192 cm²"
+        ],
+        "hi": [
+          "256 cm²",
+          "144 cm²",
+          "96 cm²",
+          "192 cm²"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "2(3w + w) = 64, so 8w = 64 and w = 8 cm, length = 24 cm.\nArea = 24 × 8 = 192 cm².",
+        "hi": "2(3w + w) = 64, तो 8w = 64 और w = 8 cm, लंबाई = 24 cm।\nक्षेत्रफल = 24 × 8 = 192 cm²।"
+      },
+      "check": "24*8"
+    },
+    {
+      "id": "mens1-14",
+      "q": {
+        "en": "What is the volume of a cone of radius 3 cm and height 7 cm? (π = 22/7)",
+        "hi": "3 cm त्रिज्या और 7 cm ऊँचाई वाले शंकु का आयतन क्या है? (π = 22/7)"
+      },
+      "options": {
+        "en": [
+          "198 cm³",
+          "66 cm³",
+          "132 cm³",
+          "22 cm³"
+        ],
+        "hi": [
+          "198 cm³",
+          "66 cm³",
+          "132 cm³",
+          "22 cm³"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Volume = ⅓πr²h = ⅓ × 22/7 × 9 × 7 = 22 × 3 = 66 cm³.\n(198 forgets the ⅓.)",
+        "hi": "आयतन = ⅓πr²h = ⅓ × 22/7 × 9 × 7 = 22 × 3 = 66 cm³।\n(198 में ⅓ भूल गए हैं।)"
+      },
+      "check": "22/7*9*7/3"
+    },
+    {
+      "id": "mens1-15",
+      "q": {
+        "en": "A rhombus has diagonals 12 cm and 16 cm. What is its area?",
+        "hi": "एक समचतुर्भुज के विकर्ण 12 cm और 16 cm हैं। उसका क्षेत्रफल क्या है?"
+      },
+      "options": {
+        "en": [
+          "96 cm²",
+          "192 cm²",
+          "48 cm²",
+          "100 cm²"
+        ],
+        "hi": [
+          "96 cm²",
+          "192 cm²",
+          "48 cm²",
+          "100 cm²"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Area of a rhombus = ½ × d₁ × d₂ = ½ × 12 × 16 = 96 cm².",
+        "hi": "समचतुर्भुज का क्षेत्रफल = ½ × d₁ × d₂ = ½ × 12 × 16 = 96 cm²।"
+      },
+      "check": "12*16/2"
+    }
+  ]
+}

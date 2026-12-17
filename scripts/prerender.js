@@ -1,0 +1,25 @@
+// After the build: writes one finished HTML file per address, plus 404.html, sitemap.xml and robots.txt.
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { fillTemplate } from './fillTemplate.js';
+import { buildRobots, buildSitemap } from './sitemap.js';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const dist = join(root, 'dist');
+const ssr = await import(pathToFileURL(join(root, 'dist-ssr', 'entryServer.js')).href);
+const template = readFileSync(join(dist, 'index.html'), 'utf8');
+
+let count = 0;
+for (const route of ssr.allRoutes()) {
+  // "/in/hi/" becomes in/hi/index.html. Cloudflare Pages serves it at the folder address.
+  const file = join(dist, ssr.pathFor(route), 'index.html');
+  mkdirSync(dirname(file), { recursive: true });
+  writeFileSync(file, fillTemplate(template, ssr.renderPage(route)));
+  count += 1;
+}
+writeFileSync(join(dist, '404.html'), fillTemplate(template, ssr.renderPage({ kind: 'notFound' })));
+writeFileSync(join(dist, 'sitemap.xml'), buildSitemap(ssr, new Date().toISOString().slice(0, 10)));
+writeFileSync(join(dist, 'robots.txt'), buildRobots(ssr.config.siteUrl));
+rmSync(join(root, 'dist-ssr'), { recursive: true, force: true });
+console.log(`Prerendered ${count} pages and 404.html`);

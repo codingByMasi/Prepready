@@ -1,0 +1,452 @@
+{
+  "slug": "chemistry-basics-set-1",
+  "subject": "science",
+  "topic": "chemistry",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "General science: chemistry set 1",
+    "hi": "सामान्य विज्ञान: रसायन विज्ञान सेट 1"
+  },
+  "topicName": {
+    "en": "chemistry",
+    "hi": "रसायन विज्ञान"
+  },
+  "intro": {
+    "en": [
+      "These questions follow the NCERT Class 10 Science book: acids, bases and salts, and metals and non-metals. Each answer was checked against the NCERT chapter.",
+      "Railway exams often ask chemical names and formulas of common things (baking soda, washing soda, plaster of Paris) and which acid is in which food. Make a small table of these and revise it."
+    ],
+    "hi": [
+      "ये प्रश्न NCERT कक्षा 10 विज्ञान की पुस्तक पर आधारित हैं: अम्ल, क्षारक और लवण, तथा धातु और अधातु। हर उत्तर NCERT अध्याय से जाँचा गया है।",
+      "रेलवे परीक्षाओं में अक्सर आम चीज़ों के रासायनिक नाम और सूत्र (बेकिंग सोडा, धोने का सोडा, प्लास्टर ऑफ़ पेरिस) और कौन सा अम्ल किस भोजन में है, पूछा जाता है। इनकी एक छोटी तालिका बनाकर दोहराएँ।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "chem1-01",
+      "q": {
+        "en": "What is the pH of a neutral solution such as pure water?",
+        "hi": "शुद्ध जल जैसे उदासीन विलयन का pH कितना होता है?"
+      },
+      "options": {
+        "en": [
+          "0",
+          "7",
+          "14",
+          "1"
+        ],
+        "hi": [
+          "0",
+          "7",
+          "14",
+          "1"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "pH 7 is neutral. Below 7 is acidic, above 7 is basic.",
+        "hi": "pH 7 उदासीन है। 7 से कम अम्लीय, 7 से अधिक क्षारीय।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 2 Acids, Bases and Salts (ncert.nic.in/textbook/pdf/jesc102.pdf, read 16 Dec 2026): 'The pH of a neutral solution is 7.'"
+    },
+    {
+      "id": "chem1-02",
+      "q": {
+        "en": "What is the chemical name of baking soda?",
+        "hi": "बेकिंग सोडा का रासायनिक नाम क्या है?"
+      },
+      "options": {
+        "en": [
+          "Sodium carbonate",
+          "Calcium carbonate",
+          "Sodium chloride",
+          "Sodium hydrogencarbonate"
+        ],
+        "hi": [
+          "सोडियम कार्बोनेट",
+          "कैल्शियम कार्बोनेट",
+          "सोडियम क्लोराइड",
+          "सोडियम हाइड्रोजनकार्बोनेट"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Baking soda is sodium hydrogencarbonate, NaHCO₃. Sodium carbonate is washing soda.",
+        "hi": "बेकिंग सोडा सोडियम हाइड्रोजनकार्बोनेट, NaHCO₃ है। सोडियम कार्बोनेट धोने का सोडा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 2 Acids, Bases and Salts (ncert.nic.in/textbook/pdf/jesc102.pdf, read 16 Dec 2026): 'The chemical name of the compound is sodium hydrogencarbonate (NaHCO3).'"
+    },
+    {
+      "id": "chem1-03",
+      "q": {
+        "en": "What is the chemical formula of washing soda?",
+        "hi": "धोने के सोडे का रासायनिक सूत्र क्या है?"
+      },
+      "options": {
+        "en": [
+          "Na₂CO₃·10H₂O",
+          "NaHCO₃",
+          "CaSO₄·½H₂O",
+          "NaCl"
+        ],
+        "hi": [
+          "Na₂CO₃·10H₂O",
+          "NaHCO₃",
+          "CaSO₄·½H₂O",
+          "NaCl"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Washing soda is sodium carbonate with ten water molecules: Na₂CO₃·10H₂O.",
+        "hi": "धोने का सोडा दस जल अणुओं के साथ सोडियम कार्बोनेट है: Na₂CO₃·10H₂O।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 2 Acids, Bases and Salts (ncert.nic.in/textbook/pdf/jesc102.pdf, read 16 Dec 2026): 'Na2CO3.10H2O (washing soda)'."
+    },
+    {
+      "id": "chem1-04",
+      "q": {
+        "en": "Which acid is found in vinegar?",
+        "hi": "सिरके में कौन सा अम्ल पाया जाता है?"
+      },
+      "options": {
+        "en": [
+          "Citric acid",
+          "Lactic acid",
+          "Acetic acid",
+          "Oxalic acid"
+        ],
+        "hi": [
+          "साइट्रिक अम्ल",
+          "लैक्टिक अम्ल",
+          "ऐसीटिक अम्ल",
+          "ऑक्सैलिक अम्ल"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Vinegar contains acetic acid. Lemon has citric acid, curd has lactic acid and tomato has oxalic acid.",
+        "hi": "सिरके में ऐसीटिक अम्ल होता है। नींबू में साइट्रिक, दही में लैक्टिक और टमाटर में ऑक्सैलिक अम्ल होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 2 Acids, Bases and Salts (ncert.nic.in/textbook/pdf/jesc102.pdf, read 16 Dec 2026): Table 2.3: Vinegar – Acetic acid; Lemon – Citric acid; Sour milk (curd) – Lactic acid; Tomato – Oxalic acid."
+    },
+    {
+      "id": "chem1-05",
+      "q": {
+        "en": "Which acid is found in tamarind?",
+        "hi": "इमली में कौन सा अम्ल पाया जाता है?"
+      },
+      "options": {
+        "en": [
+          "Acetic acid",
+          "Methanoic acid",
+          "Tartaric acid",
+          "Citric acid"
+        ],
+        "hi": [
+          "ऐसीटिक अम्ल",
+          "मेथेनॉइक अम्ल",
+          "टार्टरिक अम्ल",
+          "साइट्रिक अम्ल"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Tamarind contains tartaric acid.",
+        "hi": "इमली में टार्टरिक अम्ल होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 2 Acids, Bases and Salts (ncert.nic.in/textbook/pdf/jesc102.pdf, read 16 Dec 2026): Table 2.3: Tamarind – Tartaric acid."
+    },
+    {
+      "id": "chem1-06",
+      "q": {
+        "en": "Which acid does an ant sting inject?",
+        "hi": "चींटी के डंक में कौन सा अम्ल होता है?"
+      },
+      "options": {
+        "en": [
+          "Methanoic acid",
+          "Hydrochloric acid",
+          "Lactic acid",
+          "Tartaric acid"
+        ],
+        "hi": [
+          "मेथेनॉइक अम्ल",
+          "हाइड्रोक्लोरिक अम्ल",
+          "लैक्टिक अम्ल",
+          "टार्टरिक अम्ल"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "An ant sting injects methanoic acid (also called formic acid).",
+        "hi": "चींटी का डंक मेथेनॉइक अम्ल (जिसे फ़ॉर्मिक अम्ल भी कहते हैं) छोड़ता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 2 Acids, Bases and Salts (ncert.nic.in/textbook/pdf/jesc102.pdf, read 16 Dec 2026): Table 2.3: Ant sting – Methanoic acid."
+    },
+    {
+      "id": "chem1-07",
+      "q": {
+        "en": "Which acid does the human stomach produce?",
+        "hi": "मानव आमाशय कौन सा अम्ल बनाता है?"
+      },
+      "options": {
+        "en": [
+          "Sulphuric acid",
+          "Nitric acid",
+          "Citric acid",
+          "Hydrochloric acid"
+        ],
+        "hi": [
+          "सल्फ़्यूरिक अम्ल",
+          "नाइट्रिक अम्ल",
+          "साइट्रिक अम्ल",
+          "हाइड्रोक्लोरिक अम्ल"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The stomach produces hydrochloric acid, which helps digestion.",
+        "hi": "आमाशय हाइड्रोक्लोरिक अम्ल बनाता है, जो पाचन में मदद करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 2 Acids, Bases and Salts (ncert.nic.in/textbook/pdf/jesc102.pdf, read 16 Dec 2026): 'our stomach produces hydrochloric acid.' Also ch. 5 Life Processes."
+    },
+    {
+      "id": "chem1-08",
+      "q": {
+        "en": "Tooth decay starts when the pH in the mouth falls below:",
+        "hi": "मुँह का pH किस मान से नीचे जाने पर दाँतों में सड़न शुरू होती है?"
+      },
+      "options": {
+        "en": [
+          "7.5",
+          "5.5",
+          "8",
+          "3"
+        ],
+        "hi": [
+          "7.5",
+          "5.5",
+          "8",
+          "3"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Tooth decay starts when the mouth's pH falls below 5.5. Toothpastes are basic to neutralise the acid.",
+        "hi": "मुँह का pH 5.5 से नीचे जाने पर दाँतों में सड़न शुरू होती है। टूथपेस्ट क्षारीय होते हैं ताकि अम्ल को उदासीन करें।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 2 Acids, Bases and Salts (ncert.nic.in/textbook/pdf/jesc102.pdf, read 16 Dec 2026): 'Tooth decay starts when the pH of the mouth is lower than 5.5.'"
+    },
+    {
+      "id": "chem1-09",
+      "q": {
+        "en": "What colour does blue litmus turn in an acid?",
+        "hi": "अम्ल में नीला लिटमस किस रंग का हो जाता है?"
+      },
+      "options": {
+        "en": [
+          "Red",
+          "Green",
+          "Yellow",
+          "It stays blue"
+        ],
+        "hi": [
+          "लाल",
+          "हरा",
+          "पीला",
+          "नीला ही रहता है"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Acids turn blue litmus red. Bases turn red litmus blue.",
+        "hi": "अम्ल नीले लिटमस को लाल कर देते हैं। क्षारक लाल लिटमस को नीला करते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 2 Acids, Bases and Salts (ncert.nic.in/textbook/pdf/jesc102.pdf, read 16 Dec 2026): acids 'change the colour of blue litmus to red.'"
+    },
+    {
+      "id": "chem1-10",
+      "q": {
+        "en": "Which metal is a liquid at room temperature?",
+        "hi": "कौन सी धातु कमरे के तापमान पर द्रव होती है?"
+      },
+      "options": {
+        "en": [
+          "Sodium",
+          "Zinc",
+          "Mercury",
+          "Lead"
+        ],
+        "hi": [
+          "सोडियम",
+          "जस्ता",
+          "पारा",
+          "सीसा"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Metals are solids at room temperature, except mercury, which is a liquid.",
+        "hi": "धातुएँ कमरे के तापमान पर ठोस होती हैं, केवल पारा द्रव होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 3 Metals and Non-metals (ncert.nic.in/textbook/pdf/jesc103.pdf, read 16 Dec 2026): 'They are solids at room temperature, except mercury which is a liquid.'"
+    },
+    {
+      "id": "chem1-11",
+      "q": {
+        "en": "Which non-metal is a good conductor of electricity?",
+        "hi": "कौन सी अधातु विद्युत की अच्छी चालक है?"
+      },
+      "options": {
+        "en": [
+          "Sulphur",
+          "Graphite",
+          "Iodine",
+          "Diamond"
+        ],
+        "hi": [
+          "सल्फ़र",
+          "ग्रेफ़ाइट",
+          "आयोडीन",
+          "हीरा"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Graphite, a form of carbon, conducts electricity. Diamond, another form of carbon, does not.",
+        "hi": "ग्रेफ़ाइट, कार्बन का एक रूप, विद्युत का चालक है। हीरा, कार्बन का दूसरा रूप, नहीं है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 3 Metals and Non-metals (ncert.nic.in/textbook/pdf/jesc103.pdf, read 16 Dec 2026): 'Graphite, another allotrope of carbon, is a conductor of electricity.'"
+    },
+    {
+      "id": "chem1-12",
+      "q": {
+        "en": "Which metals are stored in kerosene oil to stop them catching fire?",
+        "hi": "किन धातुओं को आग पकड़ने से रोकने के लिए मिट्टी के तेल में रखा जाता है?"
+      },
+      "options": {
+        "en": [
+          "Iron and copper",
+          "Gold and silver",
+          "Zinc and lead",
+          "Sodium and potassium"
+        ],
+        "hi": [
+          "लोहा और ताँबा",
+          "सोना और चाँदी",
+          "जस्ता और सीसा",
+          "सोडियम और पोटैशियम"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Sodium and potassium react so strongly with air that they can catch fire, so they are kept under kerosene.",
+        "hi": "सोडियम और पोटैशियम हवा से इतनी तेज़ी से क्रिया करते हैं कि आग पकड़ सकते हैं, इसलिए इन्हें मिट्टी के तेल में रखा जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 3 Metals and Non-metals (ncert.nic.in/textbook/pdf/jesc103.pdf, read 16 Dec 2026): sodium and potassium 'are kept immersed in kerosene oil.'"
+    },
+    {
+      "id": "chem1-13",
+      "q": {
+        "en": "Brass is an alloy of which two metals?",
+        "hi": "पीतल किन दो धातुओं की मिश्रधातु है?"
+      },
+      "options": {
+        "en": [
+          "Copper and tin",
+          "Iron and carbon",
+          "Lead and tin",
+          "Copper and zinc"
+        ],
+        "hi": [
+          "ताँबा और टिन",
+          "लोहा और कार्बन",
+          "सीसा और टिन",
+          "ताँबा और जस्ता"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Brass is copper and zinc. Bronze is copper and tin.",
+        "hi": "पीतल ताँबा और जस्ता है। काँसा ताँबा और टिन है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 3 Metals and Non-metals (ncert.nic.in/textbook/pdf/jesc103.pdf, read 16 Dec 2026): brass is 'an alloy of copper and zinc'; bronze is 'an alloy of copper and tin'."
+    },
+    {
+      "id": "chem1-14",
+      "q": {
+        "en": "In galvanisation, iron is coated with a thin layer of which metal?",
+        "hi": "यशदलेपन (गैल्वनीकरण) में लोहे पर किस धातु की पतली परत चढ़ाई जाती है?"
+      },
+      "options": {
+        "en": [
+          "Tin",
+          "Zinc",
+          "Copper",
+          "Chromium"
+        ],
+        "hi": [
+          "टिन",
+          "जस्ता",
+          "ताँबा",
+          "क्रोमियम"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Galvanisation protects iron and steel from rusting by coating them with zinc.",
+        "hi": "गैल्वनीकरण में लोहे और इस्पात पर जस्ते की परत चढ़ाकर उन्हें जंग से बचाया जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 3 Metals and Non-metals (ncert.nic.in/textbook/pdf/jesc103.pdf, read 16 Dec 2026): galvanisation protects iron by 'coating them with a thin layer of zinc.'"
+    },
+    {
+      "id": "chem1-15",
+      "q": {
+        "en": "Which is the hardest natural substance known?",
+        "hi": "ज्ञात सबसे कठोर प्राकृतिक पदार्थ कौन सा है?"
+      },
+      "options": {
+        "en": [
+          "Diamond",
+          "Graphite",
+          "Iron",
+          "Quartz"
+        ],
+        "hi": [
+          "हीरा",
+          "ग्रेफ़ाइट",
+          "लोहा",
+          "क्वार्ट्ज़"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Diamond, a form of carbon, is the hardest natural substance known.",
+        "hi": "हीरा, कार्बन का एक रूप, ज्ञात सबसे कठोर प्राकृतिक पदार्थ है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 3 Metals and Non-metals (ncert.nic.in/textbook/pdf/jesc103.pdf, read 16 Dec 2026): 'Diamond, an allotrope of carbon, is the hardest natural substance known.'"
+    }
+  ]
+}

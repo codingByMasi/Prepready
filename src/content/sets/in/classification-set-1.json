@@ -1,0 +1,470 @@
+{
+  "slug": "classification-set-1",
+  "subject": "reasoning",
+  "topic": "classification",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Odd one out practice set 1",
+    "hi": "वर्गीकरण (विषम चुनें) अभ्यास सेट 1"
+  },
+  "topicName": {
+    "en": "odd one out",
+    "hi": "वर्गीकरण"
+  },
+  "intro": {
+    "en": [
+      "In odd-one-out questions, three options share something and one does not. Find what the three have in common: a group (fruits, metals), a number rule (all even, all squares) or a letter rule (all vowels, same gap between letters).",
+      "Pick the rule that fits exactly three options. If a rule fits two or four, it is not the one the question wants."
+    ],
+    "hi": [
+      "विषम चुनने वाले प्रश्नों में तीन विकल्पों में कुछ समान होता है और एक में नहीं। देखें कि तीनों में क्या समान है: एक समूह (फल, धातु), संख्या का नियम (सभी सम, सभी वर्ग) या अक्षरों का नियम (सभी स्वर, अक्षरों में बराबर अंतर)।",
+      "वह नियम चुनें जो ठीक तीन विकल्पों पर लागू हो। यदि नियम दो या चार पर लागू हो, तो वह प्रश्न का नियम नहीं है।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "cl1-01",
+      "q": {
+        "en": "Choose the odd one out. 16, 25, 36, 50",
+        "hi": "विषम को चुनें। 16, 25, 36, 50"
+      },
+      "options": {
+        "en": [
+          "16",
+          "50",
+          "25",
+          "36"
+        ],
+        "hi": [
+          "16",
+          "50",
+          "25",
+          "36"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "16, 25 and 36 are perfect squares (4², 5², 6²). 50 is not a square.",
+        "hi": "16, 25 और 36 पूर्ण वर्ग हैं (4², 5², 6²)। 50 वर्ग नहीं है।"
+      },
+      "check": "[16,25,36,50].find(n=>!Number.isInteger(Math.sqrt(n)))"
+    },
+    {
+      "id": "cl1-02",
+      "q": {
+        "en": "Choose the odd one out. 3, 5, 7, 9",
+        "hi": "विषम को चुनें। 3, 5, 7, 9"
+      },
+      "options": {
+        "en": [
+          "3",
+          "5",
+          "7",
+          "9"
+        ],
+        "hi": [
+          "3",
+          "5",
+          "7",
+          "9"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "3, 5 and 7 are prime numbers. 9 = 3 × 3 is not prime.",
+        "hi": "3, 5 और 7 अभाज्य संख्याएँ हैं। 9 = 3 × 3 अभाज्य नहीं है।"
+      },
+      "check": "[3,5,7,9].find(n=>[2,3,4,5,6,7,8].some(d=>d<n&&n%d===0))"
+    },
+    {
+      "id": "cl1-03",
+      "q": {
+        "en": "Choose the odd one out.",
+        "hi": "विषम को चुनें।"
+      },
+      "options": {
+        "en": [
+          "Iron",
+          "Mango",
+          "Apple",
+          "Banana"
+        ],
+        "hi": [
+          "लोहा",
+          "आम",
+          "सेब",
+          "केला"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Mango, apple and banana are fruits. Iron is a metal.",
+        "hi": "आम, सेब और केला फल हैं। लोहा एक धातु है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Three fruits and one metal; no other grouping fits three."
+    },
+    {
+      "id": "cl1-04",
+      "q": {
+        "en": "Choose the odd one out.",
+        "hi": "विषम को चुनें।"
+      },
+      "options": {
+        "en": [
+          "Rose",
+          "Lily",
+          "Cow",
+          "Lotus"
+        ],
+        "hi": [
+          "गुलाब",
+          "लिली",
+          "गाय",
+          "कमल"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Rose, lily and lotus are flowers. Cow is an animal.",
+        "hi": "गुलाब, कुमुद (लिली) और कमल फूल हैं। गाय एक जानवर है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Three flowers and one animal."
+    },
+    {
+      "id": "cl1-05",
+      "q": {
+        "en": "Choose the odd one out. 12, 18, 24, 29",
+        "hi": "विषम को चुनें। 12, 18, 24, 29"
+      },
+      "options": {
+        "en": [
+          "12",
+          "18",
+          "29",
+          "24"
+        ],
+        "hi": [
+          "12",
+          "18",
+          "29",
+          "24"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "12, 18 and 24 are multiples of 6. 29 is not (it is prime).",
+        "hi": "12, 18 और 24, 6 के गुणज हैं। 29 नहीं है (यह अभाज्य है)।"
+      },
+      "check": "[12,18,24,29].find(n=>n%6!==0)"
+    },
+    {
+      "id": "cl1-06",
+      "q": {
+        "en": "Choose the odd one out.",
+        "hi": "विषम को चुनें।"
+      },
+      "options": {
+        "en": [
+          "Chess",
+          "Hockey",
+          "Cricket",
+          "Football"
+        ],
+        "hi": [
+          "शतरंज",
+          "हॉकी",
+          "क्रिकेट",
+          "फ़ुटबॉल"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Hockey, cricket and football are played on a field with a ball. Chess is a board game with no ball.",
+        "hi": "हॉकी, क्रिकेट और फ़ुटबॉल मैदान पर गेंद से खेले जाते हैं। शतरंज बिना गेंद का बोर्ड खेल है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Three outdoor ball games and one board game."
+    },
+    {
+      "id": "cl1-07",
+      "q": {
+        "en": "Choose the odd one out.",
+        "hi": "विषम को चुनें।"
+      },
+      "options": {
+        "en": [
+          "ACE",
+          "GIK",
+          "BDF",
+          "MOR"
+        ],
+        "hi": [
+          "ACE",
+          "GIK",
+          "BDF",
+          "MOR"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "In ACE, GIK and BDF each letter is 2 places after the one before (+2, +2). In MOR the gaps are +2 and +3.",
+        "hi": "ACE, GIK और BDF में हर अक्षर पिछले से 2 स्थान आगे है (+2, +2)। MOR में अंतर +2 और +3 है।"
+      },
+      "check": "['MOR','ACE','GIK','BDF'].find(w=>!(w=>pos(w[1])-pos(w[0])===pos(w[2])-pos(w[1]))(w))"
+    },
+    {
+      "id": "cl1-08",
+      "q": {
+        "en": "Choose the odd one out. 27, 64, 125, 144",
+        "hi": "विषम को चुनें। 27, 64, 125, 144"
+      },
+      "options": {
+        "en": [
+          "27",
+          "144",
+          "64",
+          "125"
+        ],
+        "hi": [
+          "27",
+          "144",
+          "64",
+          "125"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "27, 64 and 125 are cubes (3³, 4³, 5³). 144 is 12², a square, not a cube.",
+        "hi": "27, 64 और 125 घन हैं (3³, 4³, 5³)। 144 = 12² वर्ग है, घन नहीं।"
+      },
+      "check": "[27,64,125,144].find(n=>Math.round(Math.cbrt(n))**3!==n)"
+    },
+    {
+      "id": "cl1-09",
+      "q": {
+        "en": "Choose the odd one out.",
+        "hi": "विषम को चुनें।"
+      },
+      "options": {
+        "en": [
+          "Pen",
+          "Sparrow",
+          "Crow",
+          "Parrot"
+        ],
+        "hi": [
+          "कलम",
+          "गौरैया",
+          "कौआ",
+          "तोता"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Sparrow, crow and parrot are birds. A pen is a thing we write with.",
+        "hi": "गौरैया, कौआ और तोता पक्षी हैं। कलम लिखने की वस्तु है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Three birds and one object."
+    },
+    {
+      "id": "cl1-10",
+      "q": {
+        "en": "Choose the odd one out.",
+        "hi": "विषम को चुनें।"
+      },
+      "options": {
+        "en": [
+          "B",
+          "C",
+          "E",
+          "D"
+        ],
+        "hi": [
+          "B",
+          "C",
+          "E",
+          "D"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "B, C and D are consonants. E is a vowel.",
+        "hi": "B, C और D व्यंजन हैं। E एक स्वर है।"
+      },
+      "check": "['E','B','C','D'].find(c=>'AEIOU'.includes(c))"
+    },
+    {
+      "id": "cl1-11",
+      "q": {
+        "en": "Choose the odd one out. 11, 13, 17, 21",
+        "hi": "विषम को चुनें। 11, 13, 17, 21"
+      },
+      "options": {
+        "en": [
+          "11",
+          "21",
+          "13",
+          "17"
+        ],
+        "hi": [
+          "11",
+          "21",
+          "13",
+          "17"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "11, 13 and 17 are prime. 21 = 3 × 7.",
+        "hi": "11, 13 और 17 अभाज्य हैं। 21 = 3 × 7।"
+      },
+      "check": "[11,13,17,21].find(n=>[2,3,5,7].some(d=>n%d===0))"
+    },
+    {
+      "id": "cl1-12",
+      "q": {
+        "en": "Choose the odd one out.",
+        "hi": "विषम को चुनें।"
+      },
+      "options": {
+        "en": [
+          "Ganga",
+          "Yamuna",
+          "Godavari",
+          "Copper"
+        ],
+        "hi": [
+          "गंगा",
+          "यमुना",
+          "गोदावरी",
+          "ताँबा"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Ganga, Yamuna and Godavari are rivers of India. Copper is a metal.",
+        "hi": "गंगा, यमुना और गोदावरी भारत की नदियाँ हैं। ताँबा एक धातु है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Three Indian rivers and one metal."
+    },
+    {
+      "id": "cl1-13",
+      "q": {
+        "en": "Choose the odd one out. 2, 8, 14, 21",
+        "hi": "विषम को चुनें। 2, 8, 14, 21"
+      },
+      "options": {
+        "en": [
+          "2",
+          "8",
+          "14",
+          "21"
+        ],
+        "hi": [
+          "2",
+          "8",
+          "14",
+          "21"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "2, 8 and 14 are even numbers. 21 is odd.",
+        "hi": "2, 8 और 14 सम संख्याएँ हैं। 21 विषम है।"
+      },
+      "check": "[2,8,14,21].find(n=>n%2)"
+    },
+    {
+      "id": "cl1-14",
+      "q": {
+        "en": "Choose the odd one out.",
+        "hi": "विषम को चुनें।"
+      },
+      "options": {
+        "en": [
+          "Snake",
+          "Eagle",
+          "Lizard",
+          "Crocodile"
+        ],
+        "hi": [
+          "साँप",
+          "चील",
+          "छिपकली",
+          "मगरमच्छ"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Snake, lizard and crocodile are reptiles. The eagle is a bird.",
+        "hi": "साँप, छिपकली और मगरमच्छ सरीसृप हैं। चील (ईगल) एक पक्षी है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, diversity in living organisms: snakes, lizards and crocodiles are reptiles; eagles are birds (Aves)."
+    },
+    {
+      "id": "cl1-15",
+      "q": {
+        "en": "Choose the odd one out.",
+        "hi": "विषम को चुनें।"
+      },
+      "options": {
+        "en": [
+          "PQS",
+          "JKL",
+          "STU",
+          "CDE"
+        ],
+        "hi": [
+          "PQS",
+          "JKL",
+          "STU",
+          "CDE"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "JKL, STU and CDE are three letters in a row (+1, +1). PQS has gaps +1 and +2.",
+        "hi": "JKL, STU और CDE लगातार तीन अक्षर हैं (+1, +1)। PQS में अंतर +1 और +2 है।"
+      },
+      "check": "['PQS','JKL','STU','CDE'].find(w=>!(w=>pos(w[1])-pos(w[0])===pos(w[2])-pos(w[1]))(w))"
+    },
+    {
+      "id": "cl1-16",
+      "q": {
+        "en": "Choose the odd one out. 35, 49, 63, 72",
+        "hi": "विषम को चुनें। 35, 49, 63, 72"
+      },
+      "options": {
+        "en": [
+          "35",
+          "49",
+          "72",
+          "63"
+        ],
+        "hi": [
+          "35",
+          "49",
+          "72",
+          "63"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "35, 49 and 63 are multiples of 7. 72 is not (7 × 10 = 70, 7 × 11 = 77).",
+        "hi": "35, 49 और 63, 7 के गुणज हैं। 72 नहीं है (7 × 10 = 70, 7 × 11 = 77)।"
+      },
+      "check": "[35,49,63,72].find(n=>n%7)"
+    }
+  ]
+}

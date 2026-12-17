@@ -1,0 +1,25 @@
+// Loads every exam pack and practice set (build time only; the browser bundle never imports this).
+import { countries, countryById } from './countries.js';
+
+const examModules = import.meta.glob('./exams/*/*.js', { eager: true, import: 'default' });
+const setModules = import.meta.glob('./sets/*/*.json', { eager: true, import: 'default' });
+
+const subjectOrder = ['maths', 'reasoning', 'science', 'awareness'];
+const levelOrder = ['easy', 'medium', 'hard'];
+
+export const exams = Object.values(examModules);
+
+export const sets = Object.entries(setModules)
+  .map(([path, set]) => ({ ...set, country: path.split('/')[2] }))
+  .sort((a, b) => subjectOrder.indexOf(a.subject) - subjectOrder.indexOf(b.subject)
+    || a.topic.localeCompare(b.topic)
+    || levelOrder.indexOf(a.level) - levelOrder.indexOf(b.level)
+    || a.slug.localeCompare(b.slug));
+
+export const examsIn = (country) => exams.filter((e) => e.country === country);
+export const examById = (country, id) => exams.find((e) => e.country === country && e.id === id);
+export const setsIn = (country) => sets.filter((s) => s.country === country);
+export const setBySlug = (country, slug) => sets.find((s) => s.country === country && s.slug === slug);
+export const setsForExam = (exam) => sets.filter((s) => s.country === exam.country && s.exams.includes(exam.id));
+
+export { countries, countryById };

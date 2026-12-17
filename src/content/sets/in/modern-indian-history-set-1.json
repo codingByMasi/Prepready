@@ -1,0 +1,452 @@
+{
+  "slug": "modern-indian-history-set-1",
+  "subject": "awareness",
+  "topic": "history",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "General awareness: modern Indian history set 1",
+    "hi": "सामान्य जागरूकता: आधुनिक भारत का इतिहास सेट 1"
+  },
+  "topicName": {
+    "en": "modern Indian history",
+    "hi": "आधुनिक भारत का इतिहास"
+  },
+  "intro": {
+    "en": [
+      "These questions cover British rule and the freedom struggle, from Plassey (1757) to Quit India (1942). Each answer was checked against NCERT history books for Class 8 and Class 10; several against both.",
+      "History questions in these exams mostly ask a year, a place or a leader. Make a short timeline in your notebook and add each new event to it."
+    ],
+    "hi": [
+      "ये प्रश्न ब्रिटिश शासन और स्वतंत्रता संग्राम पर हैं, प्लासी (1757) से भारत छोड़ो (1942) तक। हर उत्तर कक्षा 8 और कक्षा 10 की NCERT इतिहास पुस्तकों से जाँचा गया है; कई दोनों से।",
+      "इन परीक्षाओं में इतिहास के प्रश्न ज़्यादातर वर्ष, स्थान या नेता पूछते हैं। अपनी कॉपी में एक छोटी समय-रेखा बनाएँ और हर नई घटना उसमें जोड़ें।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "his1-01",
+      "q": {
+        "en": "In which year was the Battle of Plassey fought?",
+        "hi": "प्लासी का युद्ध किस वर्ष लड़ा गया?"
+      },
+      "options": {
+        "en": [
+          "1764",
+          "1757",
+          "1857",
+          "1707"
+        ],
+        "hi": [
+          "1764",
+          "1757",
+          "1857",
+          "1707"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "In 1757 Robert Clive led the Company's army against Nawab Sirajuddaulah at Plassey. Buxar was in 1764.",
+        "hi": "1757 में रॉबर्ट क्लाइव ने प्लासी में नवाब सिराजुद्दौला के विरुद्ध कंपनी की सेना का नेतृत्व किया। बक्सर का युद्ध 1764 में हुआ।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 History, ch. From Trade to Territory (ncert.nic.in/textbook/pdf/hess202.pdf, read 16 Dec 2026): 'in 1757, Robert Clive led the Company's army against Sirajuddaulah at Plassey.' Buxar dated 1764 in the same chapter."
+    },
+    {
+      "id": "his1-02",
+      "q": {
+        "en": "At Plassey, which commander of Sirajuddaulah did not fight because Clive had promised to make him Nawab?",
+        "hi": "प्लासी में सिराजुद्दौला के किस सेनापति ने युद्ध नहीं लड़ा, क्योंकि क्लाइव ने उसे नवाब बनाने का वादा किया था?"
+      },
+      "options": {
+        "en": [
+          "Mir Qasim",
+          "Tipu Sultan",
+          "Haidar Ali",
+          "Mir Jafar"
+        ],
+        "hi": [
+          "मीर क़ासिम",
+          "टीपू सुल्तान",
+          "हैदर अली",
+          "मीर जाफ़र"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Mir Jafar's forces never fought, because Clive had promised to make him Nawab.",
+        "hi": "मीर जाफ़र की सेना ने युद्ध ही नहीं किया, क्योंकि क्लाइव ने उसे नवाब बनाने का वादा किया था।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 History, ch. From Trade to Territory (ncert.nic.in/textbook/pdf/hess202.pdf, read 16 Dec 2026): 'The forces led by Mir Jafar ... never fought the battle'; Clive promised 'to make him nawab'."
+    },
+    {
+      "id": "his1-03",
+      "q": {
+        "en": "Which Governor-General brought in the Doctrine of Lapse?",
+        "hi": "व्यपगत का सिद्धांत (डॉक्ट्रिन ऑफ़ लैप्स) किस गवर्नर-जनरल ने लागू किया?"
+      },
+      "options": {
+        "en": [
+          "Lord Dalhousie",
+          "Lord Wellesley",
+          "Lord Curzon",
+          "Lord Cornwallis"
+        ],
+        "hi": [
+          "लॉर्ड डलहौज़ी",
+          "लॉर्ड वेलेज़ली",
+          "लॉर्ड कर्ज़न",
+          "लॉर्ड कॉर्नवालिस"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Lord Dalhousie, Governor-General from 1848 to 1856, devised the Doctrine of Lapse. Wellesley is linked with the subsidiary alliance.",
+        "hi": "1848 से 1856 तक गवर्नर-जनरल रहे लॉर्ड डलहौज़ी ने व्यपगत का सिद्धांत बनाया। वेलेज़ली सहायक संधि से जुड़े हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 History, ch. From Trade to Territory (ncert.nic.in/textbook/pdf/hess202.pdf, read 16 Dec 2026): Lord Dalhousie 'devised a policy that came to be known as the Doctrine of Lapse'."
+    },
+    {
+      "id": "his1-04",
+      "q": {
+        "en": "From where did the sepoys ride to Delhi on the night of 10 May 1857?",
+        "hi": "10 मई 1857 की रात सिपाही कहाँ से दिल्ली की ओर चले?"
+      },
+      "options": {
+        "en": [
+          "Barrackpore",
+          "Kanpur",
+          "Meerut",
+          "Lucknow"
+        ],
+        "hi": [
+          "बैरकपुर",
+          "कानपुर",
+          "मेरठ",
+          "लखनऊ"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The sepoys of Meerut rode through the night of 10 May and reached Delhi the next morning.",
+        "hi": "मेरठ के सिपाही 10 मई की रात भर चलकर अगली सुबह दिल्ली पहुँचे।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 History, ch. When People Revolt: 1857 and After (ncert.nic.in/textbook/pdf/hess205.pdf, read 16 Dec 2026): 'The sepoys of Meerut rode all night of 10 May to reach Delhi'."
+    },
+    {
+      "id": "his1-05",
+      "q": {
+        "en": "Whom did the rebels of 1857 proclaim as their leader in Delhi?",
+        "hi": "1857 के विद्रोहियों ने दिल्ली में किसे अपना नेता घोषित किया?"
+      },
+      "options": {
+        "en": [
+          "Nana Saheb",
+          "Tantia Tope",
+          "Bahadur Shah Zafar",
+          "Kunwar Singh"
+        ],
+        "hi": [
+          "नाना साहब",
+          "तात्या टोपे",
+          "बहादुर शाह ज़फ़र",
+          "कुँवर सिंह"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The rebels entered the Red Fort palace and proclaimed the Mughal emperor Bahadur Shah Zafar as their leader.",
+        "hi": "विद्रोहियों ने लाल किले के महल में घुसकर मुग़ल बादशाह बहादुर शाह ज़फ़र को अपना नेता घोषित किया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 History, ch. When People Revolt: 1857 and After (ncert.nic.in/textbook/pdf/hess205.pdf, read 16 Dec 2026): they 'proclaimed Bahadur Shah Zafar as their leader.'"
+    },
+    {
+      "id": "his1-06",
+      "q": {
+        "en": "In which year did the British Parliament pass the Act that transferred the East India Company's powers to the British Crown?",
+        "hi": "ब्रिटिश संसद ने किस वर्ष वह अधिनियम पारित किया जिससे ईस्ट इंडिया कंपनी की शक्तियाँ ब्रिटिश ताज को मिल गईं?"
+      },
+      "options": {
+        "en": [
+          "1858",
+          "1857",
+          "1861",
+          "1947"
+        ],
+        "hi": [
+          "1858",
+          "1857",
+          "1861",
+          "1947"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "After the revolt, the Act of 1858 transferred the Company's powers to the British Crown.",
+        "hi": "विद्रोह के बाद 1858 के अधिनियम से कंपनी की शक्तियाँ ब्रिटिश ताज को दे दी गईं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 History, ch. When People Revolt: 1857 and After (ncert.nic.in/textbook/pdf/hess205.pdf, read 16 Dec 2026): 'The British Parliament passed a new Act in 1858 and transferred the powers of the East India Company to the British Crown.'"
+    },
+    {
+      "id": "his1-07",
+      "q": {
+        "en": "When and where was the Indian National Congress founded?",
+        "hi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना कब और कहाँ हुई?"
+      },
+      "options": {
+        "en": [
+          "December 1886, Calcutta",
+          "1905, Calcutta",
+          "1929, Lahore",
+          "December 1885, Bombay"
+        ],
+        "hi": [
+          "दिसंबर 1886, कलकत्ता",
+          "1905, कलकत्ता",
+          "1929, लाहौर",
+          "दिसंबर 1885, बंबई"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "72 delegates met at Bombay in December 1885 to found the Congress.",
+        "hi": "दिसंबर 1885 में बंबई में 72 प्रतिनिधियों ने मिलकर कांग्रेस की स्थापना की।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 History, ch. The Making of the National Movement (ncert.nic.in/textbook/pdf/hess208.pdf, read 16 Dec 2026): 'The Indian National Congress was established when 72 delegates from all over the country met at Bombay in December 1885.'"
+    },
+    {
+      "id": "his1-08",
+      "q": {
+        "en": "Which Viceroy partitioned Bengal in 1905?",
+        "hi": "1905 में बंगाल का विभाजन किस वायसराय ने किया?"
+      },
+      "options": {
+        "en": [
+          "Lord Dalhousie",
+          "Lord Curzon",
+          "Lord Ripon",
+          "Lord Mountbatten"
+        ],
+        "hi": [
+          "लॉर्ड डलहौज़ी",
+          "लॉर्ड कर्ज़न",
+          "लॉर्ड रिपन",
+          "लॉर्ड माउंटबेटन"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Viceroy Curzon partitioned Bengal in 1905.",
+        "hi": "1905 में वायसराय कर्ज़न ने बंगाल का विभाजन किया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 History, ch. The Making of the National Movement (ncert.nic.in/textbook/pdf/hess208.pdf, read 16 Dec 2026): 'In 1905, Viceroy Curzon partitioned Bengal.'"
+    },
+    {
+      "id": "his1-09",
+      "q": {
+        "en": "When did Mahatma Gandhi return to India from South Africa?",
+        "hi": "महात्मा गांधी दक्षिण अफ़्रीका से भारत कब लौटे?"
+      },
+      "options": {
+        "en": [
+          "January 1915",
+          "January 1920",
+          "August 1914",
+          "March 1930"
+        ],
+        "hi": [
+          "जनवरी 1915",
+          "जनवरी 1920",
+          "अगस्त 1914",
+          "मार्च 1930"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Gandhi returned to India in January 1915. In 1917 he went to Champaran in Bihar.",
+        "hi": "गांधी जनवरी 1915 में भारत लौटे। 1917 में वे बिहार के चंपारण गए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 History, ch. Nationalism in India (ncert.nic.in/textbook/pdf/jess302.pdf, read 16 Dec 2026): 'Mahatma Gandhi returned to India in January 1915.'"
+    },
+    {
+      "id": "his1-10",
+      "q": {
+        "en": "In 1917, Gandhi went to Champaran to support peasants against which system?",
+        "hi": "1917 में गांधी किस व्यवस्था के विरुद्ध किसानों का साथ देने चंपारण गए?"
+      },
+      "options": {
+        "en": [
+          "The salt tax",
+          "The Rowlatt Act",
+          "The oppressive plantation system",
+          "The partition of Bengal"
+        ],
+        "hi": [
+          "नमक कर",
+          "रौलट एक्ट",
+          "दमनकारी बागान व्यवस्था",
+          "बंगाल विभाजन"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "In 1917 he travelled to Champaran in Bihar to inspire peasants to struggle against the oppressive plantation system.",
+        "hi": "1917 में वे बिहार के चंपारण गए ताकि किसानों को दमनकारी बागान व्यवस्था के विरुद्ध संघर्ष के लिए प्रेरित करें।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 History, ch. Nationalism in India (ncert.nic.in/textbook/pdf/jess302.pdf, read 16 Dec 2026): 'In 1917 he travelled to Champaran in Bihar to inspire the peasants to struggle against the oppressive plantation system.'"
+    },
+    {
+      "id": "his1-11",
+      "q": {
+        "en": "On which date did the Jallianwala Bagh massacre take place in Amritsar?",
+        "hi": "अमृतसर में जलियाँवाला बाग़ हत्याकांड किस तिथि को हुआ?"
+      },
+      "options": {
+        "en": [
+          "13 April 1920",
+          "13 April 1919",
+          "26 January 1930",
+          "8 August 1942"
+        ],
+        "hi": [
+          "13 अप्रैल 1920",
+          "13 अप्रैल 1919",
+          "26 जनवरी 1930",
+          "8 अगस्त 1942"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "On 13 April 1919, Baisakhi day, General Dyer's troops fired on a crowd at Jallianwala Bagh.",
+        "hi": "13 अप्रैल 1919, बैसाखी के दिन, जनरल डायर की सेना ने जलियाँवाला बाग़ में भीड़ पर गोलियाँ चलाईं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 History, ch. Nationalism in India (ncert.nic.in/textbook/pdf/jess302.pdf, read 16 Dec 2026): 'On 13 April the infamous Jallianwalla Bagh incident took place' (in the 1919 Rowlatt satyagraha section). Also NCERT Class 8 History, ch. The Making of the National Movement (ncert.nic.in/textbook/pdf/hess208.pdf, read 16 Dec 2026): 'Jallianwala Bagh atrocities, inflicted by General Dyer in Amritsar on Baisakhi day (13 April)'."
+    },
+    {
+      "id": "his1-12",
+      "q": {
+        "en": "Gandhi called off the Non-Cooperation Movement in February 1922 after which incident?",
+        "hi": "फ़रवरी 1922 में गांधी ने किस घटना के बाद असहयोग आंदोलन वापस लिया?"
+      },
+      "options": {
+        "en": [
+          "Jallianwala Bagh",
+          "Dandi March",
+          "Simon Commission protest",
+          "Chauri Chaura"
+        ],
+        "hi": [
+          "जलियाँवाला बाग़",
+          "दांडी मार्च",
+          "साइमन कमीशन का विरोध",
+          "चौरी चौरा"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "After the violence at Chauri Chaura, Gandhi withdrew the Non-Cooperation Movement in February 1922.",
+        "hi": "चौरी चौरा की हिंसा के बाद गांधी ने फ़रवरी 1922 में असहयोग आंदोलन वापस ले लिया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 History, ch. Nationalism in India (ncert.nic.in/textbook/pdf/jess302.pdf, read 16 Dec 2026): 'In February 1922, Mahatma Gandhi decided to withdraw the Non-Cooperation Movement'; the Chauri Chaura caption says he 'called a halt' on hearing of it."
+    },
+    {
+      "id": "his1-13",
+      "q": {
+        "en": "Which session of the Congress, in December 1929, demanded 'Purna Swaraj' (complete independence)?",
+        "hi": "दिसंबर 1929 में कांग्रेस के किस अधिवेशन में 'पूर्ण स्वराज' की माँग की गई?"
+      },
+      "options": {
+        "en": [
+          "Bombay",
+          "Calcutta",
+          "Karachi",
+          "Lahore"
+        ],
+        "hi": [
+          "बंबई",
+          "कलकत्ता",
+          "कराची",
+          "लाहौर"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The Lahore Congress of December 1929, under Jawaharlal Nehru, formalised the demand for Purna Swaraj. 26 January 1930 was declared Independence Day.",
+        "hi": "दिसंबर 1929 के लाहौर अधिवेशन में, जवाहरलाल नेहरू की अध्यक्षता में, पूर्ण स्वराज की माँग की गई। 26 जनवरी 1930 को स्वतंत्रता दिवस घोषित किया गया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 History, ch. Nationalism in India (ncert.nic.in/textbook/pdf/jess302.pdf, read 16 Dec 2026): in December 1929 under Nehru's presidency the Lahore Congress formalised the demand of 'Purna Swaraj'; '26 January 1930, would be celebrated as the Independence Day.'"
+    },
+    {
+      "id": "his1-14",
+      "q": {
+        "en": "Gandhi's Salt March of 1930 went from Sabarmati to which coastal town?",
+        "hi": "1930 में गांधी का नमक मार्च साबरमती से किस तटीय नगर तक गया?"
+      },
+      "options": {
+        "en": [
+          "Porbandar",
+          "Dandi",
+          "Surat",
+          "Puri"
+        ],
+        "hi": [
+          "पोरबंदर",
+          "दांडी",
+          "सूरत",
+          "पुरी"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The march covered over 240 miles from Sabarmati to Dandi in Gujarat, where Gandhi broke the salt law on 6 April 1930.",
+        "hi": "यह मार्च साबरमती से गुजरात के दांडी तक 240 मील से अधिक का था, जहाँ गांधी ने 6 अप्रैल 1930 को नमक कानून तोड़ा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 History, ch. Nationalism in India (ncert.nic.in/textbook/pdf/jess302.pdf, read 16 Dec 2026): 'The march was over 240 miles, from Gandhiji's ashram in Sabarmati to the Gujarati coastal town of Dandi.' Also NCERT Class 8 History, ch. The Making of the National Movement (ncert.nic.in/textbook/pdf/hess208.pdf, read 16 Dec 2026) (1930 salt march)."
+    },
+    {
+      "id": "his1-15",
+      "q": {
+        "en": "In which year did the Simon Commission arrive in India, greeted with 'Go back Simon'?",
+        "hi": "साइमन कमीशन किस वर्ष भारत आया, जिसका स्वागत 'साइमन वापस जाओ' के नारे से हुआ?"
+      },
+      "options": {
+        "en": [
+          "1928",
+          "1919",
+          "1930",
+          "1942"
+        ],
+        "hi": [
+          "1928",
+          "1919",
+          "1930",
+          "1942"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The Simon Commission arrived in 1928.",
+        "hi": "साइमन कमीशन 1928 में आया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 History, ch. Nationalism in India (ncert.nic.in/textbook/pdf/jess302.pdf, read 16 Dec 2026): 'When the Simon Commission arrived in India in 1928, it was greeted with the slogan Go back Simon'."
+    }
+  ]
+}

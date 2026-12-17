@@ -1,0 +1,437 @@
+{
+  "slug": "average-set-1",
+  "subject": "maths",
+  "topic": "average",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Average practice set 1",
+    "hi": "औसत अभ्यास सेट 1"
+  },
+  "topicName": {
+    "en": "average",
+    "hi": "औसत"
+  },
+  "intro": {
+    "en": [
+      "Average = sum of the values ÷ number of values. So sum = average × number of values. Most average questions are solved by working with the sum.",
+      "When a value joins or leaves a group, find the old sum and the new sum; the difference is the value that joined or left. The average of consecutive numbers is the middle number (or the average of the first and last)."
+    ],
+    "hi": [
+      "औसत = मानों का योग ÷ मानों की संख्या। यानी योग = औसत × मानों की संख्या। औसत के ज़्यादातर प्रश्न योग से हल होते हैं।",
+      "जब कोई मान समूह में जुड़े या हटे, तो पुराना योग और नया योग निकालें; इनका अंतर ही जुड़ा या हटा हुआ मान है। क्रमागत संख्याओं का औसत बीच वाली संख्या (या पहली और आख़िरी संख्या का औसत) होता है।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "avg1-01",
+      "q": {
+        "en": "What is the average of 12, 18, 25, 30 and 35?",
+        "hi": "12, 18, 25, 30 और 35 का औसत क्या है?"
+      },
+      "options": {
+        "en": [
+          "25",
+          "24",
+          "23",
+          "26"
+        ],
+        "hi": [
+          "25",
+          "24",
+          "23",
+          "26"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Sum = 12 + 18 + 25 + 30 + 35 = 120.\nAverage = 120 ÷ 5 = 24.",
+        "hi": "योग = 12 + 18 + 25 + 30 + 35 = 120।\nऔसत = 120 ÷ 5 = 24।"
+      },
+      "check": "(12+18+25+30+35)/5"
+    },
+    {
+      "id": "avg1-02",
+      "q": {
+        "en": "What is the average of the first 10 natural numbers?",
+        "hi": "पहली 10 प्राकृत संख्याओं का औसत क्या है?"
+      },
+      "options": {
+        "en": [
+          "5",
+          "6",
+          "55",
+          "5.5"
+        ],
+        "hi": [
+          "5",
+          "6",
+          "55",
+          "5.5"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Sum of 1 to 10 = 10 × 11 ÷ 2 = 55.\nAverage = 55 ÷ 10 = 5.5.\nShortcut: (first + last) ÷ 2 = (1 + 10) ÷ 2 = 5.5.",
+        "hi": "1 से 10 का योग = 10 × 11 ÷ 2 = 55।\nऔसत = 55 ÷ 10 = 5.5।\nशॉर्टकट: (पहली + आख़िरी) ÷ 2 = (1 + 10) ÷ 2 = 5.5।"
+      },
+      "check": "(1+10)/2"
+    },
+    {
+      "id": "avg1-03",
+      "q": {
+        "en": "The average weight of 8 students is 45 kg. What is their total weight?",
+        "hi": "8 छात्रों का औसत भार 45 kg है। उनका कुल भार कितना है?"
+      },
+      "options": {
+        "en": [
+          "360 kg",
+          "320 kg",
+          "380 kg",
+          "400 kg"
+        ],
+        "hi": [
+          "360 kg",
+          "320 kg",
+          "380 kg",
+          "400 kg"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Total = average × number = 45 × 8 = 360 kg.",
+        "hi": "कुल = औसत × संख्या = 45 × 8 = 360 kg।"
+      },
+      "check": "45*8"
+    },
+    {
+      "id": "avg1-04",
+      "q": {
+        "en": "The average of 5 numbers is 40. If one number is removed, the average of the rest becomes 38. Which number was removed?",
+        "hi": "5 संख्याओं का औसत 40 है। एक संख्या हटाने पर शेष संख्याओं का औसत 38 हो जाता है। कौन-सी संख्या हटाई गई?"
+      },
+      "options": {
+        "en": [
+          "42",
+          "38",
+          "48",
+          "50"
+        ],
+        "hi": [
+          "42",
+          "38",
+          "48",
+          "50"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Sum of 5 numbers = 5 × 40 = 200.\nSum of 4 numbers = 4 × 38 = 152.\nRemoved number = 200 − 152 = 48.",
+        "hi": "5 संख्याओं का योग = 5 × 40 = 200।\n4 संख्याओं का योग = 4 × 38 = 152।\nहटाई गई संख्या = 200 − 152 = 48।"
+      },
+      "check": "5*40-4*38"
+    },
+    {
+      "id": "avg1-05",
+      "q": {
+        "en": "The average age of 30 students in a class is 14 years. When the teacher's age is added, the average becomes 15 years. What is the teacher's age?",
+        "hi": "एक कक्षा के 30 छात्रों की औसत आयु 14 वर्ष है। अध्यापक की आयु जोड़ने पर औसत 15 वर्ष हो जाता है। अध्यापक की आयु क्या है?"
+      },
+      "options": {
+        "en": [
+          "44 years",
+          "46 years",
+          "45 years",
+          "30 years"
+        ],
+        "hi": [
+          "44 वर्ष",
+          "46 वर्ष",
+          "45 वर्ष",
+          "30 वर्ष"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Sum for 30 students = 30 × 14 = 420.\nSum for 31 people = 31 × 15 = 465.\nTeacher's age = 465 − 420 = 45 years.",
+        "hi": "30 छात्रों का योग = 30 × 14 = 420।\n31 लोगों का योग = 31 × 15 = 465।\nअध्यापक की आयु = 465 − 420 = 45 वर्ष।"
+      },
+      "check": "31*15-30*14"
+    },
+    {
+      "id": "avg1-06",
+      "q": {
+        "en": "A batsman scores 40, 55, 30, 75 and 60 runs in five matches. What is his average score?",
+        "hi": "एक बल्लेबाज़ पाँच मैचों में 40, 55, 30, 75 और 60 रन बनाता है। उसका औसत स्कोर क्या है?"
+      },
+      "options": {
+        "en": [
+          "52",
+          "50",
+          "54",
+          "55"
+        ],
+        "hi": [
+          "52",
+          "50",
+          "54",
+          "55"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Sum = 40 + 55 + 30 + 75 + 60 = 260.\nAverage = 260 ÷ 5 = 52.",
+        "hi": "योग = 40 + 55 + 30 + 75 + 60 = 260।\nऔसत = 260 ÷ 5 = 52।"
+      },
+      "check": "(40+55+30+75+60)/5"
+    },
+    {
+      "id": "avg1-07",
+      "q": {
+        "en": "The average of 4 consecutive even numbers is 27. What is the largest of them?",
+        "hi": "4 क्रमागत सम संख्याओं का औसत 27 है। उनमें सबसे बड़ी संख्या कौन-सी है?"
+      },
+      "options": {
+        "en": [
+          "28",
+          "32",
+          "26",
+          "30"
+        ],
+        "hi": [
+          "28",
+          "32",
+          "26",
+          "30"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The numbers are evenly spaced, so the average sits in the middle, between the 2nd and 3rd: 26 and 28.\nThe numbers are 24, 26, 28, 30. Largest = 30.\nCheck: (24 + 26 + 28 + 30) ÷ 4 = 108 ÷ 4 = 27.",
+        "hi": "संख्याओं में बराबर अंतर है, तो औसत बीच में, दूसरी और तीसरी संख्या (26 और 28) के बीच है।\nसंख्याएँ हैं 24, 26, 28, 30। सबसे बड़ी = 30।\nजाँच: (24 + 26 + 28 + 30) ÷ 4 = 108 ÷ 4 = 27।"
+      },
+      "check": "27+3"
+    },
+    {
+      "id": "avg1-08",
+      "q": {
+        "en": "The average monthly income of a family for January to May is ₹ 18,000. In June the income is ₹ 24,000. What is the average for the six months?",
+        "hi": "एक परिवार की जनवरी से मई तक की औसत मासिक आय ₹ 18,000 है। जून में आय ₹ 24,000 है। छह महीनों की औसत आय क्या है?"
+      },
+      "options": {
+        "en": [
+          "₹ 21,000",
+          "₹ 19,000",
+          "₹ 20,000",
+          "₹ 18,500"
+        ],
+        "hi": [
+          "₹ 21,000",
+          "₹ 19,000",
+          "₹ 20,000",
+          "₹ 18,500"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Sum for 5 months = 5 × 18,000 = ₹ 90,000.\nSum for 6 months = 90,000 + 24,000 = ₹ 1,14,000.\nAverage = 1,14,000 ÷ 6 = ₹ 19,000.\n(₹ 21,000 is wrong: it just averages 18,000 and 24,000.)",
+        "hi": "5 महीनों का योग = 5 × 18,000 = ₹ 90,000।\n6 महीनों का योग = 90,000 + 24,000 = ₹ 1,14,000।\nऔसत = 1,14,000 ÷ 6 = ₹ 19,000।\n(₹ 21,000 गलत है: उसमें सिर्फ़ 18,000 और 24,000 का औसत लिया गया है।)"
+      },
+      "check": "(5*18000+24000)/6"
+    },
+    {
+      "id": "avg1-09",
+      "q": {
+        "en": "The average of 10 numbers was found to be 50. Later it was seen that 62 had been read as 26. What is the correct average?",
+        "hi": "10 संख्याओं का औसत 50 निकाला गया। बाद में पता चला कि 62 को 26 पढ़ लिया गया था। सही औसत क्या है?"
+      },
+      "options": {
+        "en": [
+          "53.6",
+          "46.4",
+          "53",
+          "56"
+        ],
+        "hi": [
+          "53.6",
+          "46.4",
+          "53",
+          "56"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Wrong sum = 10 × 50 = 500.\nCorrect sum = 500 − 26 + 62 = 536.\nCorrect average = 536 ÷ 10 = 53.6.",
+        "hi": "गलत योग = 10 × 50 = 500।\nसही योग = 500 − 26 + 62 = 536।\nसही औसत = 536 ÷ 10 = 53.6।"
+      },
+      "check": "(500-26+62)/10"
+    },
+    {
+      "id": "avg1-10",
+      "q": {
+        "en": "A car travels from A to B at 40 km/h and returns at 60 km/h. What is its average speed for the whole journey?",
+        "hi": "एक कार A से B तक 40 km/h की चाल से जाती है और 60 km/h की चाल से लौटती है। पूरी यात्रा की औसत चाल क्या है?"
+      },
+      "options": {
+        "en": [
+          "50 km/h",
+          "45 km/h",
+          "48 km/h",
+          "52 km/h"
+        ],
+        "hi": [
+          "50 km/h",
+          "45 km/h",
+          "48 km/h",
+          "52 km/h"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Average speed = total distance ÷ total time, not the average of the two speeds.\nFor the same distance both ways: 2 × 40 × 60 ÷ (40 + 60) = 4,800 ÷ 100 = 48 km/h.\nCheck with 120 km each way: time = 3 h + 2 h = 5 h, distance = 240 km, 240 ÷ 5 = 48.",
+        "hi": "औसत चाल = कुल दूरी ÷ कुल समय, दोनों चालों का औसत नहीं।\nदोनों ओर बराबर दूरी हो तो: 2 × 40 × 60 ÷ (40 + 60) = 4,800 ÷ 100 = 48 km/h।\nहर ओर 120 km लेकर जाँचें: समय = 3 h + 2 h = 5 h, दूरी = 240 km, 240 ÷ 5 = 48।"
+      },
+      "check": "2*40*60/(40+60)"
+    },
+    {
+      "id": "avg1-11",
+      "q": {
+        "en": "The average marks of 25 boys is 60 and of 15 girls is 68. What is the average marks of the whole class?",
+        "hi": "25 लड़कों के औसत अंक 60 और 15 लड़कियों के औसत अंक 68 हैं। पूरी कक्षा के औसत अंक क्या हैं?"
+      },
+      "options": {
+        "en": [
+          "64",
+          "63",
+          "62",
+          "65"
+        ],
+        "hi": [
+          "64",
+          "63",
+          "62",
+          "65"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Boys' total = 25 × 60 = 1,500. Girls' total = 15 × 68 = 1,020.\nClass total = 2,520 for 40 students.\nAverage = 2,520 ÷ 40 = 63.\n(64 is wrong: it just averages 60 and 68, but there are more boys.)",
+        "hi": "लड़कों का योग = 25 × 60 = 1,500। लड़कियों का योग = 15 × 68 = 1,020।\nकक्षा का योग = 40 छात्रों के लिए 2,520।\nऔसत = 2,520 ÷ 40 = 63।\n(64 गलत है: उसमें सिर्फ़ 60 और 68 का औसत लिया गया है, जबकि लड़के ज़्यादा हैं।)"
+      },
+      "check": "(25*60+15*68)/40"
+    },
+    {
+      "id": "avg1-12",
+      "q": {
+        "en": "The average of 7 numbers is 20. If each number is increased by 5, what is the new average?",
+        "hi": "7 संख्याओं का औसत 20 है। यदि हर संख्या में 5 जोड़ दिया जाए, तो नया औसत क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "55",
+          "20",
+          "27",
+          "25"
+        ],
+        "hi": [
+          "55",
+          "20",
+          "27",
+          "25"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Adding the same amount to every number adds that amount to the average.\nNew average = 20 + 5 = 25.",
+        "hi": "हर संख्या में एक ही मान जोड़ने से औसत में भी वही मान जुड़ जाता है।\nनया औसत = 20 + 5 = 25।"
+      },
+      "check": "20+5"
+    },
+    {
+      "id": "avg1-13",
+      "q": {
+        "en": "The average of three numbers is 35. The first is twice the second and the second is twice the third. What is the first number?",
+        "hi": "तीन संख्याओं का औसत 35 है। पहली संख्या दूसरी की दोगुनी है और दूसरी संख्या तीसरी की दोगुनी है। पहली संख्या क्या है?"
+      },
+      "options": {
+        "en": [
+          "30",
+          "15",
+          "70",
+          "60"
+        ],
+        "hi": [
+          "30",
+          "15",
+          "70",
+          "60"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Let the third number be x. Then the second is 2x and the first is 4x.\nSum = x + 2x + 4x = 7x = 3 × 35 = 105, so x = 15.\nFirst number = 4 × 15 = 60.",
+        "hi": "मान लें तीसरी संख्या x है। तो दूसरी 2x और पहली 4x है।\nयोग = x + 2x + 4x = 7x = 3 × 35 = 105, तो x = 15।\nपहली संख्या = 4 × 15 = 60।"
+      },
+      "check": "4*(3*35/7)"
+    },
+    {
+      "id": "avg1-14",
+      "q": {
+        "en": "The average of 11 results is 50. The average of the first 6 is 49 and the average of the last 6 is 52. What is the sixth result?",
+        "hi": "11 परिणामों का औसत 50 है। पहले 6 का औसत 49 और अंतिम 6 का औसत 52 है। छठा परिणाम क्या है?"
+      },
+      "options": {
+        "en": [
+          "50",
+          "56",
+          "52",
+          "54"
+        ],
+        "hi": [
+          "50",
+          "56",
+          "52",
+          "54"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Total of 11 = 11 × 50 = 550.\nFirst 6 = 6 × 49 = 294. Last 6 = 6 × 52 = 312.\nThe 6th result is counted in both groups: 294 + 312 − 550 = 56.",
+        "hi": "11 का योग = 11 × 50 = 550।\nपहले 6 = 6 × 49 = 294। अंतिम 6 = 6 × 52 = 312।\nछठा परिणाम दोनों समूहों में गिना गया है: 294 + 312 − 550 = 56।"
+      },
+      "check": "6*49+6*52-11*50"
+    },
+    {
+      "id": "avg1-15",
+      "q": {
+        "en": "A cricketer has an average of 32 runs after 10 innings. How many runs must he score in the 11th innings to raise his average to 35?",
+        "hi": "10 पारियों के बाद एक क्रिकेटर का औसत 32 रन है। अपना औसत 35 करने के लिए उसे 11वीं पारी में कितने रन बनाने होंगे?"
+      },
+      "options": {
+        "en": [
+          "65",
+          "35",
+          "62",
+          "67"
+        ],
+        "hi": [
+          "65",
+          "35",
+          "62",
+          "67"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Runs so far = 10 × 32 = 320.\nRuns needed in total = 11 × 35 = 385.\nRuns in the 11th innings = 385 − 320 = 65.",
+        "hi": "अब तक के रन = 10 × 32 = 320।\nकुल चाहिए = 11 × 35 = 385।\n11वीं पारी के रन = 385 − 320 = 65।"
+      },
+      "check": "11*35-10*32"
+    }
+  ]
+}

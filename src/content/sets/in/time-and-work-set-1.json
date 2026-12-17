@@ -1,0 +1,437 @@
+{
+  "slug": "time-and-work-set-1",
+  "subject": "maths",
+  "topic": "time-and-work",
+  "level": "medium",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Time and work practice set 1",
+    "hi": "समय और कार्य अभ्यास सेट 1"
+  },
+  "topicName": {
+    "en": "time and work",
+    "hi": "समय और कार्य"
+  },
+  "intro": {
+    "en": [
+      "If a person finishes a job in n days, they do 1/n of it in one day. Add the one-day work of people working together, then turn it back into days.",
+      "A quick way: take the total work as the LCM of the days. If A takes 10 days and B takes 15 days, call the work 30 units: A does 3 units a day, B does 2, together 5, so they finish in 6 days."
+    ],
+    "hi": [
+      "यदि कोई व्यक्ति काम n दिनों में पूरा करता है, तो वह एक दिन में उसका 1/n भाग करता है। साथ काम करने वालों का एक दिन का काम जोड़ें, फिर उसे वापस दिनों में बदलें।",
+      "एक आसान तरीका: कुल काम को दिनों का LCM मान लें। यदि A 10 दिन और B 15 दिन लेता है, तो काम 30 इकाई मानें: A एक दिन में 3 इकाई करता है, B 2, साथ में 5, तो वे 6 दिन में काम पूरा करेंगे।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "tw1-01",
+      "q": {
+        "en": "A can do a work in 10 days and B in 15 days. In how many days can they finish it together?",
+        "hi": "A एक काम 10 दिन में और B 15 दिन में कर सकता है। दोनों मिलकर उसे कितने दिनों में पूरा करेंगे?"
+      },
+      "options": {
+        "en": [
+          "12.5 days",
+          "6 days",
+          "5 days",
+          "8 days"
+        ],
+        "hi": [
+          "12.5 दिन",
+          "6 दिन",
+          "5 दिन",
+          "8 दिन"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Work = 30 units. A does 3 a day, B does 2.\nTogether 5 a day, so 30 ÷ 5 = 6 days.\n(12.5 days just averages 10 and 15, which is wrong.)",
+        "hi": "काम = 30 इकाई। A एक दिन में 3, B 2 करता है।\nसाथ में 5 प्रतिदिन, तो 30 ÷ 5 = 6 दिन।\n(12.5 दिन सिर्फ़ 10 और 15 का औसत है, जो गलत है।)"
+      },
+      "check": "1/(1/10+1/15)"
+    },
+    {
+      "id": "tw1-02",
+      "q": {
+        "en": "12 workers can build a wall in 10 days. How many days will 15 workers take?",
+        "hi": "12 मज़दूर एक दीवार 10 दिन में बना सकते हैं। 15 मज़दूर कितने दिन लेंगे?"
+      },
+      "options": {
+        "en": [
+          "12.5 days",
+          "9 days",
+          "6 days",
+          "8 days"
+        ],
+        "hi": [
+          "12.5 दिन",
+          "9 दिन",
+          "6 दिन",
+          "8 दिन"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Total work = 12 × 10 = 120 worker-days.\n15 workers take 120 ÷ 15 = 8 days.",
+        "hi": "कुल काम = 12 × 10 = 120 मज़दूर-दिन।\n15 मज़दूर 120 ÷ 15 = 8 दिन लेंगे।"
+      },
+      "check": "12*10/15"
+    },
+    {
+      "id": "tw1-03",
+      "q": {
+        "en": "A and B together can do a job in 8 days. A alone can do it in 12 days. How long will B alone take?",
+        "hi": "A और B मिलकर एक काम 8 दिन में कर सकते हैं। A अकेला उसे 12 दिन में कर सकता है। B अकेला कितने दिन लेगा?"
+      },
+      "options": {
+        "en": [
+          "24 days",
+          "20 days",
+          "4 days",
+          "16 days"
+        ],
+        "hi": [
+          "24 दिन",
+          "20 दिन",
+          "4 दिन",
+          "16 दिन"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Work = 24 units. A + B do 3 a day, A does 2.\nB does 1 a day, so B takes 24 days.",
+        "hi": "काम = 24 इकाई। A + B प्रतिदिन 3, A 2 करता है।\nB प्रतिदिन 1 करता है, तो B 24 दिन लेगा।"
+      },
+      "check": "1/(1/8-1/12)"
+    },
+    {
+      "id": "tw1-04",
+      "q": {
+        "en": "A can finish a work in 20 days. He works for 5 days and leaves. What part of the work is left?",
+        "hi": "A एक काम 20 दिन में पूरा कर सकता है। वह 5 दिन काम करके चला जाता है। काम का कितना भाग बचा है?"
+      },
+      "options": {
+        "en": [
+          "1/4",
+          "1/5",
+          "3/4",
+          "4/5"
+        ],
+        "hi": [
+          "1/4",
+          "1/5",
+          "3/4",
+          "4/5"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "In 5 days A does 5/20 = 1/4 of the work.\nLeft = 1 − 1/4 = 3/4.",
+        "hi": "5 दिन में A काम का 5/20 = 1/4 भाग करता है।\nबचा = 1 − 1/4 = 3/4।"
+      },
+      "check": "'3/4'"
+    },
+    {
+      "id": "tw1-05",
+      "q": {
+        "en": "A pipe fills a tank in 6 hours and another empties it in 9 hours. If both are open, how long will the tank take to fill?",
+        "hi": "एक नल टंकी 6 घंटे में भरता है और दूसरा उसे 9 घंटे में खाली करता है। दोनों खुले हों तो टंकी कितने घंटे में भरेगी?"
+      },
+      "options": {
+        "en": [
+          "3.6 hours",
+          "15 hours",
+          "18 hours",
+          "12 hours"
+        ],
+        "hi": [
+          "3.6 घंटे",
+          "15 घंटे",
+          "18 घंटे",
+          "12 घंटे"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Tank = 18 units. Filling pipe adds 3 an hour, emptying pipe removes 2.\nNet 1 unit an hour, so 18 hours.",
+        "hi": "टंकी = 18 इकाई। भरने वाला नल प्रति घंटे 3 भरता है, ख़ाली करने वाला 2 निकालता है।\nशुद्ध 1 इकाई प्रति घंटा, तो 18 घंटे।"
+      },
+      "check": "1/(1/6-1/9)"
+    },
+    {
+      "id": "tw1-06",
+      "q": {
+        "en": "A, B and C can do a work in 10, 12 and 15 days. In how many days will all three together finish it?",
+        "hi": "A, B और C एक काम क्रमशः 10, 12 और 15 दिन में कर सकते हैं। तीनों मिलकर उसे कितने दिनों में पूरा करेंगे?"
+      },
+      "options": {
+        "en": [
+          "4 days",
+          "5 days",
+          "3 days",
+          "6 days"
+        ],
+        "hi": [
+          "4 दिन",
+          "5 दिन",
+          "3 दिन",
+          "6 दिन"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Work = LCM(10, 12, 15) = 60 units. A does 6, B 5, C 4 a day.\nTogether 15 a day, so 60 ÷ 15 = 4 days.",
+        "hi": "काम = LCM(10, 12, 15) = 60 इकाई। A प्रतिदिन 6, B 5, C 4।\nसाथ में 15 प्रतिदिन, तो 60 ÷ 15 = 4 दिन।"
+      },
+      "check": "1/(1/10+1/12+1/15)"
+    },
+    {
+      "id": "tw1-07",
+      "q": {
+        "en": "A is twice as fast as B. Together they finish a job in 12 days. How long would A alone take?",
+        "hi": "A, B से दोगुनी तेज़ी से काम करता है। दोनों मिलकर एक काम 12 दिन में करते हैं। A अकेला कितने दिन लेगा?"
+      },
+      "options": {
+        "en": [
+          "24 days",
+          "36 days",
+          "16 days",
+          "18 days"
+        ],
+        "hi": [
+          "24 दिन",
+          "36 दिन",
+          "16 दिन",
+          "18 दिन"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "If B does 1 unit a day, A does 2: together 3 a day.\nWork = 3 × 12 = 36 units. A alone = 36 ÷ 2 = 18 days.",
+        "hi": "यदि B प्रतिदिन 1 इकाई करता है, तो A 2: साथ में 3 प्रतिदिन।\nकाम = 3 × 12 = 36 इकाई। A अकेला = 36 ÷ 2 = 18 दिन।"
+      },
+      "check": "3*12/2"
+    },
+    {
+      "id": "tw1-08",
+      "q": {
+        "en": "10 men can do a job in 15 days working 8 hours a day. How many days will 12 men take working 10 hours a day?",
+        "hi": "10 आदमी प्रतिदिन 8 घंटे काम करके एक काम 15 दिन में करते हैं। 12 आदमी प्रतिदिन 10 घंटे काम करके कितने दिन लेंगे?"
+      },
+      "options": {
+        "en": [
+          "12 days",
+          "10 days",
+          "9 days",
+          "15 days"
+        ],
+        "hi": [
+          "12 दिन",
+          "10 दिन",
+          "9 दिन",
+          "15 दिन"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Work = men × days × hours = 10 × 15 × 8 = 1,200.\nDays = 1,200 ÷ (12 × 10) = 10 days.",
+        "hi": "काम = आदमी × दिन × घंटे = 10 × 15 × 8 = 1,200।\nदिन = 1,200 ÷ (12 × 10) = 10 दिन।"
+      },
+      "check": "10*15*8/(12*10)"
+    },
+    {
+      "id": "tw1-09",
+      "q": {
+        "en": "A can do a work in 18 days and B in 9 days. They work together for 3 days, then B leaves. How many more days does A need to finish?",
+        "hi": "A एक काम 18 दिन में और B 9 दिन में कर सकता है। वे 3 दिन साथ काम करते हैं, फिर B चला जाता है। A को काम पूरा करने में कितने और दिन लगेंगे?"
+      },
+      "options": {
+        "en": [
+          "9 days",
+          "6 days",
+          "12 days",
+          "15 days"
+        ],
+        "hi": [
+          "9 दिन",
+          "6 दिन",
+          "12 दिन",
+          "15 दिन"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Work = 18 units. A does 1 a day, B does 2.\nIn 3 days together: 3 × 3 = 9 units. Left: 9 units.\nA alone: 9 ÷ 1 = 9 days.",
+        "hi": "काम = 18 इकाई। A प्रतिदिन 1, B 2।\n3 दिन साथ में: 3 × 3 = 9 इकाई। बचा: 9 इकाई।\nA अकेला: 9 ÷ 1 = 9 दिन।"
+      },
+      "check": "(18-3*3)/1"
+    },
+    {
+      "id": "tw1-10",
+      "q": {
+        "en": "Two pipes can fill a tank in 20 minutes and 30 minutes. If both are opened together, how long will it take to fill the tank?",
+        "hi": "दो नल एक टंकी को 20 मिनट और 30 मिनट में भर सकते हैं। दोनों साथ खोले जाएँ तो टंकी कितने मिनट में भरेगी?"
+      },
+      "options": {
+        "en": [
+          "25 minutes",
+          "10 minutes",
+          "12 minutes",
+          "15 minutes"
+        ],
+        "hi": [
+          "25 मिनट",
+          "10 मिनट",
+          "12 मिनट",
+          "15 मिनट"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Tank = 60 units. Pipes fill 3 and 2 a minute: 5 together.\n60 ÷ 5 = 12 minutes.",
+        "hi": "टंकी = 60 इकाई। नल प्रति मिनट 3 और 2 भरते हैं: साथ में 5।\n60 ÷ 5 = 12 मिनट।"
+      },
+      "check": "1/(1/20+1/30)"
+    },
+    {
+      "id": "tw1-11",
+      "q": {
+        "en": "A and B earn ₹ 3,000 together for a job. A can do it alone in 6 days and B in 12 days. They work together. What is A's share?",
+        "hi": "A और B को एक काम के लिए मिलकर ₹ 3,000 मिलते हैं। A अकेला उसे 6 दिन में और B 12 दिन में कर सकता है। वे साथ काम करते हैं। A का हिस्सा कितना है?"
+      },
+      "options": {
+        "en": [
+          "₹ 1,000",
+          "₹ 2,000",
+          "₹ 1,500",
+          "₹ 2,400"
+        ],
+        "hi": [
+          "₹ 1,000",
+          "₹ 2,000",
+          "₹ 1,500",
+          "₹ 2,400"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Money is shared in the ratio of work done. A does 2 units a day, B does 1 (work = 12 units).\nA : B = 2 : 1, so A gets 2/3 × 3,000 = ₹ 2,000.",
+        "hi": "पैसा किए गए काम के अनुपात में बँटता है। A प्रतिदिन 2 इकाई, B 1 (काम = 12 इकाई)।\nA : B = 2 : 1, तो A को 2/3 × 3,000 = ₹ 2,000।"
+      },
+      "check": "3000*2/3"
+    },
+    {
+      "id": "tw1-12",
+      "q": {
+        "en": "If 6 men or 10 women can do a work in 30 days, in how many days can 3 men and 5 women do it?",
+        "hi": "यदि 6 आदमी या 10 औरतें एक काम 30 दिन में कर सकते हैं, तो 3 आदमी और 5 औरतें उसे कितने दिनों में करेंगे?"
+      },
+      "options": {
+        "en": [
+          "15 days",
+          "60 days",
+          "20 days",
+          "30 days"
+        ],
+        "hi": [
+          "15 दिन",
+          "60 दिन",
+          "20 दिन",
+          "30 दिन"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "6 men = 10 women, so 3 men = 5 women.\n3 men + 5 women = 6 men's worth of work, the same group as before.\nSo it takes 30 days.",
+        "hi": "6 आदमी = 10 औरतें, तो 3 आदमी = 5 औरतें।\n3 आदमी + 5 औरतें = 6 आदमियों के बराबर, यानी पहले जैसा ही समूह।\nतो 30 दिन लगेंगे।"
+      },
+      "check": "6*30/(3+5*6/10)"
+    },
+    {
+      "id": "tw1-13",
+      "q": {
+        "en": "A does 1/3 of a work in 5 days. In how many days will he finish the whole work?",
+        "hi": "A किसी काम का 1/3 भाग 5 दिन में करता है। वह पूरा काम कितने दिनों में करेगा?"
+      },
+      "options": {
+        "en": [
+          "10 days",
+          "8 days",
+          "20 days",
+          "15 days"
+        ],
+        "hi": [
+          "10 दिन",
+          "8 दिन",
+          "20 दिन",
+          "15 दिन"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "1/3 of the work takes 5 days, so the whole takes 5 × 3 = 15 days.",
+        "hi": "काम का 1/3 भाग 5 दिन में, तो पूरा काम 5 × 3 = 15 दिन में।"
+      },
+      "check": "5*3"
+    },
+    {
+      "id": "tw1-14",
+      "q": {
+        "en": "A tap fills a tank in 4 hours. Because of a leak it takes 5 hours. How long will the leak take to empty the full tank?",
+        "hi": "एक नल टंकी 4 घंटे में भरता है। एक रिसाव के कारण उसे 5 घंटे लगते हैं। रिसाव भरी टंकी को कितने घंटे में ख़ाली करेगा?"
+      },
+      "options": {
+        "en": [
+          "9 hours",
+          "20 hours",
+          "1 hour",
+          "10 hours"
+        ],
+        "hi": [
+          "9 घंटे",
+          "20 घंटे",
+          "1 घंटा",
+          "10 घंटे"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Tank = 20 units. Tap fills 5 an hour; with the leak only 4 an hour.\nLeak removes 1 an hour, so it empties 20 units in 20 hours.",
+        "hi": "टंकी = 20 इकाई। नल प्रति घंटा 5 भरता है; रिसाव के साथ सिर्फ़ 4।\nरिसाव प्रति घंटा 1 निकालता है, तो 20 इकाई 20 घंटे में।"
+      },
+      "check": "1/(1/4-1/5)"
+    },
+    {
+      "id": "tw1-15",
+      "q": {
+        "en": "15 men complete a job in 20 days. After 5 days, 5 more men join. In how many more days will the rest of the job be done?",
+        "hi": "15 आदमी एक काम 20 दिन में पूरा करते हैं। 5 दिन बाद 5 और आदमी जुड़ जाते हैं। बचा काम कितने और दिनों में पूरा होगा?"
+      },
+      "options": {
+        "en": [
+          "11.25 days",
+          "15 days",
+          "10 days",
+          "12 days"
+        ],
+        "hi": [
+          "11.25 दिन",
+          "15 दिन",
+          "10 दिन",
+          "12 दिन"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Work = 15 × 20 = 300 man-days. Done in 5 days: 15 × 5 = 75. Left: 225.\nNow 20 men: 225 ÷ 20 = 11.25 days.",
+        "hi": "काम = 15 × 20 = 300 आदमी-दिन। 5 दिन में हुआ: 15 × 5 = 75। बचा: 225।\nअब 20 आदमी: 225 ÷ 20 = 11.25 दिन।"
+      },
+      "check": "(300-75)/20"
+    }
+  ]
+}
