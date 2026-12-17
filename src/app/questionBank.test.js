@@ -5,11 +5,12 @@ import { setsIn } from '../content/catalog.js';
 import { scienceIn } from '../content/science.js';
 import { awarenessIn } from '../content/awareness.js';
 import { languageIn } from '../content/language.js';
+import { pedagogyIn } from '../content/pedagogy.js';
 
 describe('question bank', () => {
   it('holds every set and quiz question with a unique id', () => {
     const bank = questionBank('in', 'en');
-    const all = [...setsIn('in'), ...scienceIn('in'), ...awarenessIn('in'), ...languageIn('in')].flatMap((s) => s.questions);
+    const all = [...setsIn('in'), ...scienceIn('in'), ...awarenessIn('in'), ...languageIn('in'), ...pedagogyIn('in')].flatMap((s) => s.questions);
     expect(Object.keys(bank)).toHaveLength(all.length);
     for (const q of all) expect(bank[q.id]).toBeDefined();
   });
@@ -26,6 +27,8 @@ describe('question bank', () => {
     expect(questionBank('in', 'en')[sci.questions[0].id].href).toBe(`/in/en/science/${sci.slug}/`);
     const ga = awarenessIn('in')[0];
     expect(questionBank('in', 'en')[ga.questions[0].id].href).toBe(`/in/en/notes/${ga.slug}/`);
+    const ped = pedagogyIn('in')[0];
+    expect(questionBank('in', 'hi')[ped.questions[0].id].href).toBe(`/in/hi/notes/${ped.slug}/`);
   });
 
   it('is fetched from a fixed address per country and language', () => {

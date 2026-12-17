@@ -1,0 +1,506 @@
+{
+  "slug": "cdp-gender-and-socialisation",
+  "order": 7,
+  "area": "pedagogy",
+  "syllabusItem": {
+    "en": "Socialization processes: Social world & children (Teacher, Parents, Peers); Gender as a social construct; gender roles, gender-bias and educational practice",
+    "hi": "समाजीकरण की प्रक्रियाएँ: सामाजिक संसार और बच्चे (शिक्षक, माता-पिता, साथी); सामाजिक रचना के रूप में जेंडर; जेंडर भूमिकाएँ, जेंडर पूर्वाग्रह और शैक्षिक व्यवहार"
+  },
+  "exams": [
+    "ctet"
+  ],
+  "related": [
+    "cdp-practice-set-2"
+  ],
+  "name": {
+    "en": "Gender and socialisation",
+    "hi": "जेंडर और समाजीकरण"
+  },
+  "summary": {
+    "en": "How parents, peers and teachers shape a child, gender as a social construct, stereotypes and the hidden curriculum, and fair classroom practice, with 15 practice questions.",
+    "hi": "माता-पिता, साथी और शिक्षक बच्चे को कैसे गढ़ते हैं, सामाजिक रचना के रूप में जेंडर, रूढ़िवादी धारणाएँ और छिपा पाठ्यक्रम, और निष्पक्ष कक्षा व्यवहार, साथ में 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    {
+      "name": "CBSE, CTET information bulletin (September 2026), section 7 and Appendix I",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+    },
+    {
+      "name": "NCERT Psychology, Class XI, Chapter 3: Human Development",
+      "url": "https://ncert.nic.in/textbook/pdf/kepy103.pdf"
+    },
+    {
+      "name": "NCERT, Position Paper of the National Focus Group on Gender Issues in Education",
+      "url": "https://ncert.nic.in/pdf/publication/otherpublications/Gender_Issues_in_Education.pdf"
+    },
+    {
+      "name": "NCERT, National Curriculum Framework 2005",
+      "url": "https://ncert.nic.in/pdf/nc-framework/nf2005-english.pdf"
+    },
+    {
+      "name": "National Curriculum Framework for School Education 2023 (Ministry of Education)",
+      "url": "https://dsel.education.gov.in/sites/default/files/update/ncf_2023.pdf"
+    },
+    {
+      "name": "PIB, Cabinet approves National Education Policy 2020 (29 July 2020)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1642049"
+    }
+  ],
+  "notes": {
+    "en": [
+      "Two lines of the CTET syllabus meet on this page. One is socialisation: the social world of children and the part played by teachers, parents and peers. The other is gender as a social construct, with gender roles, gender bias and what they mean for teaching. Socialisation is the process by which a child learns the ways, values and expectations of the people around, and ideas about being a boy or a girl are among the first things learned this way.",
+      "The family comes first. The NCERT chapter on human development says parents are important influences on gender socialisation, especially in the early years, and that the way parents respond to a child's own activities shapes the child's confidence. Once children enter school, their social world grows beyond the family. Teachers become models and guides, and children spend more and more time with peers, which NCERT says shapes their development. Among friends, children learn to share, take turns, settle quarrels and see another person's point of view.",
+      "Sex refers to the biological differences between bodies. Gender refers to the roles, behaviour and expectations that a society attaches to being male or female. NCERT's position paper on gender issues in education says gender relations are neither natural nor given: they are constructed. Because they are made by society, they differ between places and times and can change. A gender stereotype is a fixed and often unfair belief, such as \"girls are weak in mathematics\" or \"boys must not cry\". The position paper notes that girls are often brought up from infancy to help and to obey, while boys are discouraged from being emotional, gentle or fearful.",
+      "Schools can carry these messages without meaning to. The position paper found textbooks that showed women mostly in passive, home-bound roles, and schools where girls were often given cleaning and sweeping while boys got other tasks. Messages passed on through such everyday routines are called the hidden curriculum. NCF 2005 also notes that girls are often kept indoors by social custom, which limits their chances to learn outside. The National Curriculum Framework for School Education 2023 asks that no student be treated differently because of caste, gender, religion or disability, and NEP 2020 sets up a Gender Inclusion Fund.",
+      "In the classroom, a teacher can rotate every duty, from sweeping to leading the line, among all children. Ask boys and girls questions equally, form mixed groups, and give examples of women and men in all kinds of work. When a textbook or a child repeats a stereotype, discuss it openly instead of ignoring it. The position paper also asks teachers to look critically at their own upbringing, because teachers too learned these ideas as children."
+    ],
+    "hi": [
+      "इस पेज पर CTET सिलेबस की दो पंक्तियाँ मिलती हैं। पहली समाजीकरण है: बच्चों का सामाजिक संसार और उसमें शिक्षकों, माता-पिता और साथियों की भूमिका। दूसरी है सामाजिक रचना के रूप में जेंडर, जेंडर भूमिकाओं, जेंडर पूर्वाग्रह और पढ़ाने पर उनके असर के साथ। समाजीकरण वह प्रक्रिया है जिससे बच्चा आसपास के लोगों के तौर-तरीक़े, मूल्य और अपेक्षाएँ सीखता है, और लड़का या लड़की होने से जुड़े विचार इसी तरह सीखी जाने वाली पहली बातों में होते हैं।",
+      "परिवार पहले आता है। NCERT का मानव विकास वाला अध्याय कहता है कि माता-पिता जेंडर समाजीकरण पर, ख़ासकर शुरुआती वर्षों में, बड़ा असर डालते हैं, और बच्चे की अपनी गतिविधियों पर माता-पिता की प्रतिक्रिया उसके आत्मविश्वास को गढ़ती है। स्कूल में आने पर बच्चे का सामाजिक संसार परिवार से आगे बढ़ जाता है। शिक्षक आदर्श और मार्गदर्शक बनते हैं, और बच्चे साथियों के साथ ज़्यादा समय बिताने लगते हैं, जो NCERT के अनुसार उनके विकास को गढ़ता है। दोस्तों के बीच बच्चे बाँटना, बारी लेना, झगड़े सुलझाना और दूसरे का दृष्टिकोण देखना सीखते हैं।",
+      "लिंग (sex) शरीर के जैविक अंतरों को कहते हैं। जेंडर उन भूमिकाओं, व्यवहारों और अपेक्षाओं को कहते हैं जो समाज पुरुष या स्त्री होने से जोड़ देता है। जेंडर मुद्दों पर NCERT का आधार पत्र कहता है कि जेंडर संबंध न प्राकृतिक हैं, न पहले से दिए हुए: वे रचे गए हैं। क्योंकि समाज इन्हें बनाता है, ये जगह और समय के साथ अलग होते हैं और बदल सकते हैं। जेंडर रूढ़िवादी धारणा एक पक्का और अक्सर अनुचित विश्वास है, जैसे \"लड़कियाँ गणित में कमज़ोर होती हैं\" या \"लड़कों को रोना नहीं चाहिए\"। आधार पत्र बताता है कि लड़कियों को अक्सर शैशव से ही मदद करने और आज्ञा मानने के लिए पाला जाता है, जबकि लड़कों को भावुक, कोमल या डरा हुआ होने से रोका जाता है।",
+      "स्कूल बिना चाहे भी ये संदेश दे सकते हैं। आधार पत्र को ऐसी पाठ्यपुस्तकें मिलीं जिनमें स्त्रियाँ ज़्यादातर निष्क्रिय, घर तक सीमित भूमिकाओं में थीं, और ऐसे स्कूल जहाँ सफ़ाई और झाड़ू का काम अक्सर लड़कियों को मिलता था जबकि लड़कों को दूसरे काम। ऐसी रोज़ की दिनचर्या से जाने वाले संदेशों को छिपा पाठ्यक्रम कहते हैं। NCF 2005 भी बताता है कि सामाजिक रीति के कारण लड़कियों को अक्सर घर के भीतर रखा जाता है, जिससे बाहर सीखने के उनके मौके घटते हैं। स्कूली शिक्षा के लिए राष्ट्रीय पाठ्यचर्या की रूपरेखा 2023 कहती है कि जाति, जेंडर, धर्म या दिव्यांगता के कारण किसी विद्यार्थी से अलग व्यवहार न हो, और NEP 2020 जेंडर समावेशन कोष (Gender Inclusion Fund) बनाती है।",
+      "कक्षा में शिक्षक झाड़ू लगाने से लेकर पंक्ति का नेतृत्व करने तक हर काम सभी बच्चों में बारी-बारी से बाँट सकता है। लड़कों और लड़कियों से बराबर प्रश्न पूछें, मिश्रित समूह बनाएँ, और हर तरह के काम में स्त्रियों और पुरुषों के उदाहरण दें। जब कोई पाठ्यपुस्तक या बच्चा कोई रूढ़िवादी धारणा दोहराए, तो उसे अनदेखा करने के बजाय उस पर खुलकर चर्चा करें। आधार पत्र शिक्षकों से अपनी परवरिश को भी आलोचनात्मक नज़र से देखने को कहता है, क्योंकि शिक्षकों ने भी ये विचार बचपन में ही सीखे थे।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "CTET syllabus: socialisation by teacher, parents and peers; gender as a social construct",
+      "Sex: biological differences. Gender: roles and expectations made by society",
+      "NCERT position paper: gender relations are not natural or given; they are constructed",
+      "Parents are important influences on gender socialisation in the early years (NCERT)",
+      "Hidden curriculum: messages passed on through school routines, such as giving only girls the sweeping",
+      "NEP 2020 sets up a Gender Inclusion Fund"
+    ],
+    "hi": [
+      "CTET सिलेबस: शिक्षक, माता-पिता और साथियों द्वारा समाजीकरण; सामाजिक रचना के रूप में जेंडर",
+      "लिंग (sex): जैविक अंतर। जेंडर: समाज द्वारा बनाई गई भूमिकाएँ और अपेक्षाएँ",
+      "NCERT आधार पत्र: जेंडर संबंध न प्राकृतिक हैं, न पहले से दिए हुए; वे रचे गए हैं",
+      "शुरुआती वर्षों में माता-पिता जेंडर समाजीकरण पर बड़ा असर डालते हैं (NCERT)",
+      "छिपा पाठ्यक्रम: स्कूल की दिनचर्या से जाने वाले संदेश, जैसे झाड़ू का काम केवल लड़कियों को देना",
+      "NEP 2020 जेंडर समावेशन कोष (Gender Inclusion Fund) बनाती है"
+    ]
+  },
+  "questions": [
+    {
+      "id": "cdp-gen-01",
+      "q": {
+        "en": "How does the CTET syllabus describe gender?",
+        "hi": "CTET सिलेबस जेंडर को कैसे बताता है?"
+      },
+      "options": {
+        "en": [
+          "As a school subject",
+          "As a type of intelligence",
+          "As a fixed biological fact",
+          "As a social construct"
+        ],
+        "hi": [
+          "एक स्कूली विषय के रूप में",
+          "बुद्धि के एक प्रकार के रूप में",
+          "एक पक्के जैविक तथ्य के रूप में",
+          "सामाजिक रचना के रूप में"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Appendix I lists \"Gender as a social construct; gender roles, gender-bias and educational practice\".",
+        "hi": "परिशिष्ट I में लिखा है \"सामाजिक रचना के रूप में जेंडर; जेंडर भूमिकाएँ, जेंडर पूर्वाग्रह और शैक्षिक व्यवहार\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CTET information bulletin (September 2026), section 7 and Appendix I (https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf, read 17 Dec 2026): Appendix I: \"Gender as a social construct; gender roles, gender-bias and educational practice.\""
+    },
+    {
+      "id": "cdp-gen-02",
+      "q": {
+        "en": "What does NCERT's position paper on gender say about gender relations?",
+        "hi": "जेंडर पर NCERT का आधार पत्र जेंडर संबंधों के बारे में क्या कहता है?"
+      },
+      "options": {
+        "en": [
+          "They are constructed, not natural or given",
+          "They are decided by school marks",
+          "They matter only in sports",
+          "They are fixed by nature and cannot change"
+        ],
+        "hi": [
+          "वे रचे गए हैं, प्राकृतिक या पहले से दिए हुए नहीं",
+          "वे स्कूल के अंकों से तय होते हैं",
+          "वे केवल खेलों में मायने रखते हैं",
+          "वे प्रकृति से तय हैं और बदल नहीं सकते"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The position paper says gender relations are neither natural nor given; they are constructed, so they can also change.",
+        "hi": "आधार पत्र कहता है कि जेंडर संबंध न प्राकृतिक हैं, न पहले से दिए हुए; वे रचे गए हैं, इसलिए बदल भी सकते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, Position Paper of the National Focus Group on Gender Issues in Education (https://ncert.nic.in/pdf/publication/otherpublications/Gender_Issues_in_Education.pdf, read 17 Dec 2026): \"Gender relations are neither \"natural\" nor given, they are constructed\"."
+    },
+    {
+      "id": "cdp-gen-03",
+      "q": {
+        "en": "Which statement is a gender stereotype?",
+        "hi": "कौन-सा कथन जेंडर रूढ़िवादी धारणा है?"
+      },
+      "options": {
+        "en": [
+          "\"Children learn at different speeds.\"",
+          "\"Girls are not good at mathematics.\"",
+          "\"Every child can learn mathematics with practice.\"",
+          "\"Both boys and girls can be scientists.\""
+        ],
+        "hi": [
+          "\"बच्चे अलग-अलग गति से सीखते हैं।\"",
+          "\"लड़कियाँ गणित में अच्छी नहीं होतीं।\"",
+          "\"हर बच्चा अभ्यास से गणित सीख सकता है।\"",
+          "\"लड़के और लड़कियाँ दोनों वैज्ञानिक बन सकते हैं।\""
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "A stereotype is a fixed belief about a whole group. Saying girls are not good at mathematics judges all girls by gender, not by their own work.",
+        "hi": "रूढ़िवादी धारणा पूरे समूह के बारे में एक पक्का विश्वास है। यह कहना कि लड़कियाँ गणित में अच्छी नहीं होतीं, सभी लड़कियों को उनके काम से नहीं, जेंडर से आँकता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, Position Paper of the National Focus Group on Gender Issues in Education (https://ncert.nic.in/pdf/publication/otherpublications/Gender_Issues_in_Education.pdf, read 17 Dec 2026): the paper reports textbooks that cast girls in \"merely passive roles, restricted mostly to domestic contexts\" and calls for challenging such bias; the other three options are fair statements."
+    },
+    {
+      "id": "cdp-gen-04",
+      "q": {
+        "en": "In a school, girls are always asked to sweep the classroom and boys to carry the benches. What is this an example of?",
+        "hi": "एक स्कूल में हमेशा लड़कियों से कक्षा में झाड़ू लगवाई जाती है और लड़कों से बेंच उठवाई जाती है। यह किसका उदाहरण है?"
+      },
+      "options": {
+        "en": [
+          "The hidden curriculum passing on gender roles",
+          "Fair sharing of work",
+          "Conservation",
+          "Positive reinforcement of learning"
+        ],
+        "hi": [
+          "जेंडर भूमिकाएँ सिखाने वाला छिपा पाठ्यक्रम",
+          "काम का निष्पक्ष बँटवारा",
+          "संरक्षण",
+          "सीखने का सकारात्मक पुनर्बलन"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Giving tasks by gender teaches children gender roles through daily routine. This unspoken teaching is the hidden curriculum.",
+        "hi": "जेंडर के आधार पर काम बाँटना रोज़ की दिनचर्या से बच्चों को जेंडर भूमिकाएँ सिखाता है। यह बिना बोले होने वाली सीख छिपा पाठ्यक्रम है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, Position Paper of the National Focus Group on Gender Issues in Education (https://ncert.nic.in/pdf/publication/otherpublications/Gender_Issues_in_Education.pdf, read 17 Dec 2026): \"girls are often relegated the work of cleaning and sweeping\"; the paper names \"Differential task assignment and sexual division of labour in school\" among everyday school practices."
+    },
+    {
+      "id": "cdp-gen-05",
+      "q": {
+        "en": "According to NCERT, who are important influences on gender socialisation in the early years?",
+        "hi": "NCERT के अनुसार शुरुआती वर्षों में जेंडर समाजीकरण पर किसका बड़ा असर होता है?"
+      },
+      "options": {
+        "en": [
+          "Parents",
+          "Newspaper editors",
+          "Government officers",
+          "Exam boards"
+        ],
+        "hi": [
+          "माता-पिता",
+          "अख़बार के संपादक",
+          "सरकारी अधिकारी",
+          "परीक्षा बोर्ड"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "NCERT says parents are important influences on gender socialisation, especially in the early years.",
+        "hi": "NCERT कहता है कि माता-पिता जेंडर समाजीकरण पर, ख़ासकर शुरुआती वर्षों में, बड़ा असर डालते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 51: \"Parents are important influences on gender socialisation especially in the early years\"."
+    },
+    {
+      "id": "cdp-gen-06",
+      "q": {
+        "en": "What happens to a child's social world on entering school, according to NCERT?",
+        "hi": "NCERT के अनुसार स्कूल में आने पर बच्चे के सामाजिक संसार का क्या होता है?"
+      },
+      "options": {
+        "en": [
+          "It ends",
+          "It stays exactly the same",
+          "It expands beyond the family",
+          "It shrinks to the family only"
+        ],
+        "hi": [
+          "यह ख़त्म हो जाता है",
+          "यह बिल्कुल वैसा ही रहता है",
+          "यह परिवार से आगे फैल जाता है",
+          "यह सिमटकर केवल परिवार रह जाता है"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "NCERT says that once children enter school, their social world expands beyond their families.",
+        "hi": "NCERT कहता है कि स्कूल में आने पर बच्चों का सामाजिक संसार परिवार से आगे फैल जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 52: \"Once the children enter school their social world expands beyond their families.\""
+    },
+    {
+      "id": "cdp-gen-07",
+      "q": {
+        "en": "Which three does the CTET syllabus name in the line on socialisation processes?",
+        "hi": "समाजीकरण की प्रक्रियाओं वाली पंक्ति में CTET सिलेबस किन तीन का नाम लेता है?"
+      },
+      "options": {
+        "en": [
+          "Doctors, police and judges",
+          "Teacher, parents and peers",
+          "Shopkeepers, drivers and farmers",
+          "Actors, singers and players"
+        ],
+        "hi": [
+          "डॉक्टर, पुलिस और न्यायाधीश",
+          "शिक्षक, माता-पिता और साथी",
+          "दुकानदार, ड्राइवर और किसान",
+          "अभिनेता, गायक और खिलाड़ी"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Appendix I reads \"Socialization processes: Social world & children (Teacher, Parents, Peers)\".",
+        "hi": "परिशिष्ट I में लिखा है \"समाजीकरण की प्रक्रियाएँ: सामाजिक संसार और बच्चे (शिक्षक, माता-पिता, साथी)\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "CBSE, CTET information bulletin (September 2026), section 7 and Appendix I (https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf, read 17 Dec 2026): Appendix I: \"Socialization processes: Social world & children (Teacher, Parents, Peers)\"."
+    },
+    {
+      "id": "cdp-gen-08",
+      "q": {
+        "en": "What does \"gender\" mainly refer to, as different from \"sex\"?",
+        "hi": "\"लिंग\" (sex) से अलग, \"जेंडर\" मुख्य रूप से किसे कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Only the differences in bodies at birth",
+          "The roles and expectations a society attaches to being male or female",
+          "A child's height",
+          "A child's blood group"
+        ],
+        "hi": [
+          "केवल जन्म के समय शरीर के अंतर",
+          "वे भूमिकाएँ और अपेक्षाएँ जो समाज पुरुष या स्त्री होने से जोड़ता है",
+          "बच्चे की लंबाई",
+          "बच्चे का रक्त समूह"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Sex is about biological differences. Gender is about roles and expectations that society builds, which is why the syllabus calls it a social construct.",
+        "hi": "लिंग जैविक अंतरों से जुड़ा है। जेंडर उन भूमिकाओं और अपेक्षाओं से जुड़ा है जो समाज बनाता है, इसीलिए सिलेबस इसे सामाजिक रचना कहता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, Position Paper of the National Focus Group on Gender Issues in Education (https://ncert.nic.in/pdf/publication/otherpublications/Gender_Issues_in_Education.pdf, read 17 Dec 2026): the paper criticises treating gender \"As concerning only girls and women (a biological category)\" and says gender relations \"are constructed\"."
+    },
+    {
+      "id": "cdp-gen-09",
+      "q": {
+        "en": "A textbook chapter shows only men as scientists. What should the teacher do?",
+        "hi": "एक पाठ्यपुस्तक के अध्याय में केवल पुरुषों को वैज्ञानिक दिखाया गया है। शिक्षक को क्या करना चाहिए?"
+      },
+      "options": {
+        "en": [
+          "Ignore it",
+          "Skip the chapter only for girls",
+          "Tell girls that science is not for them",
+          "Discuss it with the class and add examples of women scientists"
+        ],
+        "hi": [
+          "इसे अनदेखा करे",
+          "केवल लड़कियों के लिए अध्याय छोड़ दे",
+          "लड़कियों से कहे कि विज्ञान उनके लिए नहीं है",
+          "कक्षा के साथ इस पर चर्चा करे और महिला वैज्ञानिकों के उदाहरण जोड़े"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The position paper found sexist bias in textbooks. Discussing it and giving balanced examples challenges the bias; the other options keep or worsen it.",
+        "hi": "आधार पत्र को पाठ्यपुस्तकों में जेंडर पूर्वाग्रह मिला। इस पर चर्चा करना और संतुलित उदाहरण देना पूर्वाग्रह को चुनौती देता है; बाकी विकल्प उसे बनाए रखते या बढ़ाते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, Position Paper of the National Focus Group on Gender Issues in Education (https://ncert.nic.in/pdf/publication/otherpublications/Gender_Issues_in_Education.pdf, read 17 Dec 2026): textbook analysis showed \"glaring sexist bias in the textual content\", including a student's account: \"In my textbooks I learned that only men\"."
+    },
+    {
+      "id": "cdp-gen-10",
+      "q": {
+        "en": "Which practice helps gender fairness in class?",
+        "hi": "कक्षा में जेंडर निष्पक्षता में कौन-सा अभ्यास मदद करता है?"
+      },
+      "options": {
+        "en": [
+          "Giving only girls the cleaning work",
+          "Asking questions only to boys in mathematics",
+          "Letting only boys lead the class line",
+          "Rotating all duties, such as cleaning and leading, among boys and girls"
+        ],
+        "hi": [
+          "सफ़ाई का काम केवल लड़कियों को देना",
+          "गणित में केवल लड़कों से प्रश्न पूछना",
+          "कक्षा की पंक्ति का नेतृत्व केवल लड़कों को देना",
+          "सफ़ाई और नेतृत्व जैसे सभी काम लड़कों और लड़कियों में बारी-बारी से बाँटना"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Sharing every duty equally avoids teaching gender roles through school routine. The other three divide work or attention by gender.",
+        "hi": "हर काम बराबर बाँटने से स्कूल की दिनचर्या से जेंडर भूमिकाएँ नहीं सिखाई जातीं। बाकी तीन काम या ध्यान को जेंडर के आधार पर बाँटते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, Position Paper of the National Focus Group on Gender Issues in Education (https://ncert.nic.in/pdf/publication/otherpublications/Gender_Issues_in_Education.pdf, read 17 Dec 2026): the paper criticises \"Differential task assignment and sexual division of labour in school\"; NCF-SE 2023 (p. 18) asks for \"not treating students any differently regardless of caste, gender, religion, disability\"."
+    },
+    {
+      "id": "cdp-gen-11",
+      "q": {
+        "en": "Which fund does NEP 2020 set up to support gender equity in education?",
+        "hi": "शिक्षा में जेंडर समता के लिए NEP 2020 कौन-सा कोष बनाती है?"
+      },
+      "options": {
+        "en": [
+          "Sports Medal Fund",
+          "Board Examination Fund",
+          "Gender Inclusion Fund",
+          "Textbook Printing Fund"
+        ],
+        "hi": [
+          "खेल पदक कोष",
+          "बोर्ड परीक्षा कोष",
+          "जेंडर समावेशन कोष (Gender Inclusion Fund)",
+          "पाठ्यपुस्तक छपाई कोष"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "NEP 2020 emphasises setting up a Gender Inclusion Fund.",
+        "hi": "NEP 2020 जेंडर समावेशन कोष बनाने पर ज़ोर देती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "PIB, Cabinet approves National Education Policy 2020 (29 July 2020) (https://pib.gov.in/PressReleasePage.aspx?PRID=1642049, read 17 Dec 2026): \"This includes setting up of Gender Inclusion Fund and also Special Education Zones for disadvantaged regions and groups.\""
+    },
+    {
+      "id": "cdp-gen-12",
+      "q": {
+        "en": "What does NCF-SE 2023 say about treating students?",
+        "hi": "विद्यार्थियों से व्यवहार के बारे में NCF-SE 2023 क्या कहती है?"
+      },
+      "options": {
+        "en": [
+          "Students must not be treated differently because of caste, gender, religion or disability",
+          "Only students without disability should take part in sports",
+          "Boys and girls should be taught different subjects",
+          "Students should be grouped by religion"
+        ],
+        "hi": [
+          "जाति, जेंडर, धर्म या दिव्यांगता के कारण विद्यार्थियों से अलग व्यवहार नहीं होना चाहिए",
+          "केवल बिना दिव्यांगता वाले विद्यार्थी खेलों में भाग लें",
+          "लड़कों और लड़कियों को अलग विषय पढ़ाए जाएँ",
+          "विद्यार्थियों को धर्म के अनुसार समूहों में बाँटा जाए"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "NCF-SE 2023 asks for not treating students any differently regardless of caste, gender, religion or disability.",
+        "hi": "NCF-SE 2023 कहती है कि जाति, जेंडर, धर्म या दिव्यांगता के कारण विद्यार्थियों से कोई अलग व्यवहार न हो।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "National Curriculum Framework for School Education 2023 (Ministry of Education) (https://dsel.education.gov.in/sites/default/files/update/ncf_2023.pdf, read 17 Dec 2026): p. 18: \"not treating students any differently regardless of caste, gender, religion, disability, etc.\""
+    },
+    {
+      "id": "cdp-gen-13",
+      "q": {
+        "en": "According to the NCERT position paper, boys are often discouraged from being what?",
+        "hi": "NCERT आधार पत्र के अनुसार लड़कों को अक्सर क्या होने से रोका जाता है?"
+      },
+      "options": {
+        "en": [
+          "Good at sports",
+          "Loud in games",
+          "Emotional, gentle or fearful",
+          "Tall or strong"
+        ],
+        "hi": [
+          "खेलों में अच्छा",
+          "खेलों में ज़ोर से बोलने वाला",
+          "भावुक, कोमल या डरा हुआ",
+          "लंबा या मज़बूत"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The position paper says boys are discouraged from being emotional, gentle or fearful. This too is part of gender socialisation.",
+        "hi": "आधार पत्र कहता है कि लड़कों को भावुक, कोमल या डरा हुआ होने से रोका जाता है। यह भी जेंडर समाजीकरण का हिस्सा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, Position Paper of the National Focus Group on Gender Issues in Education (https://ncert.nic.in/pdf/publication/otherpublications/Gender_Issues_in_Education.pdf, read 17 Dec 2026): boys are \"Discouraged from being emotional, gentle or fearful\"; girls: \"from infancy girls are socialised to help, to be submissive\"."
+    },
+    {
+      "id": "cdp-gen-14",
+      "q": {
+        "en": "What does the NCERT position paper ask teachers to do as part of their own development?",
+        "hi": "NCERT आधार पत्र शिक्षकों से उनके अपने विकास के हिस्से के रूप में क्या करने को कहता है?"
+      },
+      "options": {
+        "en": [
+          "Follow every old custom without question",
+          "Teach boys and girls in separate rooms",
+          "Stop discussing gender in class",
+          "Look critically at their own socialisation"
+        ],
+        "hi": [
+          "हर पुरानी रीति को बिना प्रश्न के मानें",
+          "लड़कों और लड़कियों को अलग कमरों में पढ़ाएँ",
+          "कक्षा में जेंडर पर चर्चा बंद करें",
+          "अपने स्वयं के समाजीकरण को आलोचनात्मक नज़र से देखें"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The paper says a critical reassessment of their own socialisation should be an integral part of teachers' development.",
+        "hi": "आधार पत्र कहता है कि अपने समाजीकरण का आलोचनात्मक पुनर्मूल्यांकन शिक्षकों के विकास का अभिन्न हिस्सा होना चाहिए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, Position Paper of the National Focus Group on Gender Issues in Education (https://ncert.nic.in/pdf/publication/otherpublications/Gender_Issues_in_Education.pdf, read 17 Dec 2026): \"Critical reassessment of their own socialisation would be an integral part\" of teacher development."
+    },
+    {
+      "id": "cdp-gen-15",
+      "q": {
+        "en": "According to NCERT, how does the time children spend with peers affect them?",
+        "hi": "NCERT के अनुसार साथियों के साथ बिताया समय बच्चों पर कैसा असर डालता है?"
+      },
+      "options": {
+        "en": [
+          "It has no effect",
+          "It shapes their development",
+          "It only harms their marks",
+          "It matters only after age 18"
+        ],
+        "hi": [
+          "इसका कोई असर नहीं होता",
+          "यह उनके विकास को गढ़ता है",
+          "यह केवल उनके अंक बिगाड़ता है",
+          "यह केवल 18 वर्ष के बाद मायने रखता है"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "NCERT says the increased time children spend with their peers shapes their development.",
+        "hi": "NCERT कहता है कि साथियों के साथ बढ़ता समय बच्चों के विकास को गढ़ता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 52: \"the increased time that children spend with their peers shapes their development.\""
+    }
+  ]
+}

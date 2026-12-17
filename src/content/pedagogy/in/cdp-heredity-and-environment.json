@@ -1,0 +1,494 @@
+{
+  "slug": "cdp-heredity-and-environment",
+  "order": 2,
+  "area": "pedagogy",
+  "syllabusItem": {
+    "en": "Influence of Heredity & Environment",
+    "hi": "वंशानुक्रम और वातावरण का प्रभाव"
+  },
+  "exams": [
+    "ctet"
+  ],
+  "related": [
+    "cdp-practice-set-1"
+  ],
+  "name": {
+    "en": "Heredity and environment",
+    "hi": "वंशानुक्रम और वातावरण"
+  },
+  "summary": {
+    "en": "Genes, genotype and phenotype, the settings a child grows up in, Bronfenbrenner's five systems, twin studies and what a teacher can change, with 15 practice questions.",
+    "hi": "जीन, जीनोटाइप और फ़ीनोटाइप, बच्चे के बढ़ने का परिवेश, ब्रॉन्फ़ेनब्रेनर के पाँच तंत्र, जुड़वाँ अध्ययन और शिक्षक क्या बदल सकता है, साथ में 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    {
+      "name": "CBSE, CTET information bulletin (September 2026), section 7 and Appendix I",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+    },
+    {
+      "name": "NCERT Psychology, Class XI, Chapter 3: Human Development",
+      "url": "https://ncert.nic.in/textbook/pdf/kepy103.pdf"
+    },
+    {
+      "name": "Wikipedia: Twin",
+      "url": "https://en.wikipedia.org/wiki/Twin"
+    }
+  ],
+  "notes": {
+    "en": [
+      "The CTET syllabus asks about the influence of heredity and environment on development. For a long time people argued about which one matters more, often called nature against nurture. The answer given in the NCERT Class XI Psychology chapter on human development is that neither works alone: development comes from the interaction of heredity and environment. This page explains both sides and how they meet.",
+      "Heredity is what a child receives from the parents through genes. NCERT uses two terms here. The genotype is the actual genetic material, the genetic heritage a person carries. The phenotype is the way that genotype shows itself in characteristics we can observe and measure, such as height, skin colour or a way of behaving. Two people with similar genes can still differ in phenotype, because the environment shapes how genes are expressed. NCERT puts it simply: genes set the limit, and within that limit the environment influences development.",
+      "Environment means everything outside the child's genes that affects the child: food and health care, the family, the neighbourhood, the school, friends, the media and the culture. Urie Bronfenbrenner described these settings as five systems, one inside the other. The microsystem is the immediate setting in which the child lives, such as the family, the classroom and friends. The mesosystem is the relations between these settings, such as how parents and teachers work together. The exosystem holds settings in which the child does not take part directly but which still affect the child, such as a parent's workplace. The macrosystem is the culture in which the child lives. The chronosystem is the events and changes across the child's life course, such as moving to a new town.",
+      "How can anyone tell the share of heredity from the share of environment? One way is to study twins. Identical twins come from one fertilised egg that splits into two, so they carry the same genes. Fraternal twins come from two different eggs and, like ordinary brothers and sisters, share about half of their genes. If identical twins are more alike on some trait than fraternal twins, genes play a part in that trait. NCERT gives an example: identical twins reach menarche, the first menstrual period, closer in time than fraternal twins do. Where identical twins differ, the environment has played its part.",
+      "For a teacher the main lesson is hopeful. Nobody can change a child's genes, but a school can change a great deal of the environment: a safe and warm classroom, enough food, chances to play, talk and ask questions, and good books and materials. Differences between children come from both heredity and environment, so a low score today is not a fixed limit. Avoid blaming a child's family or background, and avoid saying that ability is decided at birth. Instead, enrich what the child meets every day, at school and, where possible, by working with parents."
+    ],
+    "hi": [
+      "CTET सिलेबस विकास पर वंशानुक्रम और वातावरण के प्रभाव के बारे में पूछता है। लंबे समय तक लोग बहस करते रहे कि इनमें से कौन ज़्यादा मायने रखता है, जिसे अक्सर प्रकृति बनाम पोषण कहा जाता है। NCERT की कक्षा XI मनोविज्ञान पुस्तक के मानव विकास वाले अध्याय का उत्तर है कि कोई भी अकेले काम नहीं करता: विकास वंशानुक्रम और वातावरण की परस्पर क्रिया से होता है। यह पेज दोनों पक्षों को और उनके मेल को समझाता है।",
+      "वंशानुक्रम वह है जो बच्चे को माता-पिता से जीन के द्वारा मिलता है। NCERT यहाँ दो शब्दों का प्रयोग करता है। जीनोटाइप असली आनुवंशिक सामग्री है, यानी व्यक्ति की आनुवंशिक विरासत। फ़ीनोटाइप वह रूप है जिसमें जीनोटाइप ऐसी विशेषताओं में दिखता है जिन्हें हम देख और माप सकते हैं, जैसे लंबाई, त्वचा का रंग या व्यवहार का ढंग। मिलते-जुलते जीन वाले दो लोग भी फ़ीनोटाइप में अलग हो सकते हैं, क्योंकि वातावरण तय करता है कि जीन कैसे प्रकट हों। NCERT इसे सरल शब्दों में कहता है: जीन सीमा तय करते हैं, और उस सीमा के भीतर वातावरण विकास पर असर डालता है।",
+      "वातावरण का अर्थ है बच्चे के जीन के बाहर की हर वह चीज़ जो उस पर असर डालती है: भोजन और स्वास्थ्य सेवा, परिवार, पड़ोस, स्कूल, दोस्त, मीडिया और संस्कृति। यूरी ब्रॉन्फ़ेनब्रेनर ने इन परिवेशों को पाँच तंत्रों के रूप में बताया, जो एक-दूसरे के भीतर हैं। सूक्ष्म तंत्र (microsystem) वह तात्कालिक परिवेश है जिसमें बच्चा रहता है, जैसे परिवार, कक्षा और दोस्त। मध्य तंत्र (mesosystem) इन परिवेशों के आपसी संबंध हैं, जैसे माता-पिता और शिक्षक मिलकर कैसे काम करते हैं। बाह्य तंत्र (exosystem) में वे परिवेश हैं जिनमें बच्चा सीधे भाग नहीं लेता पर जो फिर भी उस पर असर डालते हैं, जैसे माता या पिता का कार्यस्थल। वृहत् तंत्र (macrosystem) वह संस्कृति है जिसमें बच्चा रहता है। काल तंत्र (chronosystem) बच्चे के जीवन-क्रम की घटनाएँ और बदलाव हैं, जैसे नए शहर में जाना।",
+      "कोई कैसे जाने कि कितना हिस्सा वंशानुक्रम का है और कितना वातावरण का? एक तरीक़ा जुड़वाँ बच्चों का अध्ययन है। समरूप जुड़वाँ एक निषेचित अंडे से बनते हैं जो दो भागों में बँट जाता है, इसलिए उनके जीन एक जैसे होते हैं। भ्रातृ जुड़वाँ दो अलग अंडों से बनते हैं और साधारण भाई-बहनों की तरह लगभग आधे जीन साझा करते हैं। अगर किसी गुण में समरूप जुड़वाँ भ्रातृ जुड़वाँ से ज़्यादा मिलते-जुलते हैं, तो उस गुण में जीन की भूमिका है। NCERT एक उदाहरण देता है: समरूप जुड़वाँ लड़कियों में रजोदर्शन (पहला मासिक धर्म) भ्रातृ जुड़वाँ की तुलना में एक-दूसरे के ज़्यादा क़रीब समय पर होता है। जहाँ समरूप जुड़वाँ अलग होते हैं, वहाँ वातावरण ने अपनी भूमिका निभाई है।",
+      "शिक्षक के लिए मुख्य सीख आशा भरी है। कोई भी बच्चे के जीन नहीं बदल सकता, पर स्कूल वातावरण का बड़ा हिस्सा बदल सकता है: सुरक्षित और स्नेह भरी कक्षा, पर्याप्त भोजन, खेलने, बात करने और प्रश्न पूछने के मौके, और अच्छी किताबें और सामग्री। बच्चों के बीच के अंतर वंशानुक्रम और वातावरण दोनों से आते हैं, इसलिए आज का कम अंक कोई पक्की सीमा नहीं है। बच्चे के परिवार या पृष्ठभूमि को दोष न दें, और यह न कहें कि क्षमता जन्म से तय है। इसके बजाय बच्चे को रोज़ मिलने वाले परिवेश को समृद्ध करें, स्कूल में और जहाँ हो सके माता-पिता के साथ मिलकर।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "Development comes from the interaction of heredity and environment",
+      "Genotype: the genetic material a person carries. Phenotype: how it shows in traits we can observe and measure",
+      "NCERT: genes set the limit; within that limit the environment influences development",
+      "Bronfenbrenner: microsystem, mesosystem, exosystem, macrosystem, chronosystem",
+      "Identical twins: one egg, same genes. Fraternal twins: two eggs, about half their genes shared",
+      "A teacher cannot change genes but can change much of the environment"
+    ],
+    "hi": [
+      "विकास वंशानुक्रम और वातावरण की परस्पर क्रिया से होता है",
+      "जीनोटाइप: व्यक्ति की आनुवंशिक सामग्री। फ़ीनोटाइप: वह देखे और मापे जा सकने वाले गुणों में कैसे दिखती है",
+      "NCERT: जीन सीमा तय करते हैं; उस सीमा के भीतर वातावरण विकास पर असर डालता है",
+      "ब्रॉन्फ़ेनब्रेनर: सूक्ष्म, मध्य, बाह्य, वृहत् और काल तंत्र",
+      "समरूप जुड़वाँ: एक अंडा, एक जैसे जीन। भ्रातृ जुड़वाँ: दो अंडे, लगभग आधे जीन साझा",
+      "शिक्षक जीन नहीं बदल सकता, पर वातावरण का बड़ा हिस्सा बदल सकता है"
+    ]
+  },
+  "questions": [
+    {
+      "id": "cdp-her-01",
+      "q": {
+        "en": "What is the genotype?",
+        "hi": "जीनोटाइप क्या है?"
+      },
+      "options": {
+        "en": [
+          "The traits we can see and measure",
+          "The actual genetic material a person carries",
+          "The culture of the family",
+          "The school a child goes to"
+        ],
+        "hi": [
+          "वे गुण जिन्हें हम देख और माप सकते हैं",
+          "व्यक्ति में मौजूद असली आनुवंशिक सामग्री",
+          "परिवार की संस्कृति",
+          "वह स्कूल जहाँ बच्चा जाता है"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The genotype is a person's genetic heritage. The traits we observe are the phenotype.",
+        "hi": "जीनोटाइप व्यक्ति की आनुवंशिक विरासत है। जो गुण हम देखते हैं, वे फ़ीनोटाइप हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 43: \"The actual genetic material or a person's genetic heritage is known as genotype.\""
+    },
+    {
+      "id": "cdp-her-02",
+      "q": {
+        "en": "What is the phenotype?",
+        "hi": "फ़ीनोटाइप क्या है?"
+      },
+      "options": {
+        "en": [
+          "The mother's workplace",
+          "The genes received from the father only",
+          "The way the genotype shows in traits we can observe and measure",
+          "A list of a child's school marks"
+        ],
+        "hi": [
+          "माता का कार्यस्थल",
+          "केवल पिता से मिले जीन",
+          "वह रूप जिसमें जीनोटाइप देखे और मापे जा सकने वाले गुणों में दिखता है",
+          "बच्चे के स्कूल के अंकों की सूची"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The phenotype is how a person's genotype is expressed in observable and measurable characteristics.",
+        "hi": "फ़ीनोटाइप वह रूप है जिसमें व्यक्ति का जीनोटाइप देखे और मापे जा सकने वाले गुणों में प्रकट होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 43: \"Phenotype is the way an individual's genotype is expressed in observable and measurable characteristics.\""
+    },
+    {
+      "id": "cdp-her-03",
+      "q": {
+        "en": "How does NCERT describe the roles of genes and environment?",
+        "hi": "NCERT जीन और वातावरण की भूमिका को कैसे बताता है?"
+      },
+      "options": {
+        "en": [
+          "Neither has any effect",
+          "Genes set the limit, and within it the environment influences development",
+          "Genes decide everything",
+          "The environment decides everything"
+        ],
+        "hi": [
+          "किसी का कोई असर नहीं होता",
+          "जीन सीमा तय करते हैं, और उसके भीतर वातावरण विकास पर असर डालता है",
+          "जीन सब कुछ तय करते हैं",
+          "वातावरण सब कुछ तय करता है"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "NCERT says the answer lies in the interaction of the two: genes set the limit, and the environment works within it.",
+        "hi": "NCERT कहता है कि उत्तर दोनों की परस्पर क्रिया में है: जीन सीमा तय करते हैं, और वातावरण उसके भीतर काम करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 43: \"genes set the limit and within that limit the environment influences development.\""
+    },
+    {
+      "id": "cdp-her-04",
+      "q": {
+        "en": "In Bronfenbrenner's model, what is the immediate setting in which a child lives, such as the family and the classroom?",
+        "hi": "ब्रॉन्फ़ेनब्रेनर के मॉडल में बच्चे का तात्कालिक परिवेश, जैसे परिवार और कक्षा, क्या कहलाता है?"
+      },
+      "options": {
+        "en": [
+          "Macrosystem",
+          "Chronosystem",
+          "Mesosystem",
+          "Microsystem"
+        ],
+        "hi": [
+          "वृहत् तंत्र (macrosystem)",
+          "काल तंत्र (chronosystem)",
+          "मध्य तंत्र (mesosystem)",
+          "सूक्ष्म तंत्र (microsystem)"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The microsystem is the immediate environment in which the child lives: family, classroom, friends.",
+        "hi": "सूक्ष्म तंत्र वह तात्कालिक परिवेश है जिसमें बच्चा रहता है: परिवार, कक्षा, दोस्त।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 44: \"The microsystem is the immediate environment/setting in which the individual lives.\""
+    },
+    {
+      "id": "cdp-her-05",
+      "q": {
+        "en": "Parents and teachers meet to plan how to help a child. In Bronfenbrenner's model, this link between home and school is part of which system?",
+        "hi": "माता-पिता और शिक्षक बच्चे की मदद की योजना बनाने के लिए मिलते हैं। ब्रॉन्फ़ेनब्रेनर के मॉडल में घर और स्कूल का यह जुड़ाव किस तंत्र का हिस्सा है?"
+      },
+      "options": {
+        "en": [
+          "Exosystem",
+          "Mesosystem",
+          "Macrosystem",
+          "Microsystem"
+        ],
+        "hi": [
+          "बाह्य तंत्र",
+          "मध्य तंत्र",
+          "वृहत् तंत्र",
+          "सूक्ष्म तंत्र"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The mesosystem is made of the relations between the child's settings, such as home and school.",
+        "hi": "मध्य तंत्र बच्चे के परिवेशों के आपसी संबंधों से बनता है, जैसे घर और स्कूल।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 44: \"The mesosystem consists of relations between these contexts.\""
+    },
+    {
+      "id": "cdp-her-06",
+      "q": {
+        "en": "In Bronfenbrenner's model, what is the culture in which a child lives?",
+        "hi": "ब्रॉन्फ़ेनब्रेनर के मॉडल में वह संस्कृति, जिसमें बच्चा रहता है, क्या कहलाती है?"
+      },
+      "options": {
+        "en": [
+          "Macrosystem",
+          "Microsystem",
+          "Mesosystem",
+          "Exosystem"
+        ],
+        "hi": [
+          "वृहत् तंत्र",
+          "सूक्ष्म तंत्र",
+          "मध्य तंत्र",
+          "बाह्य तंत्र"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The macrosystem is the culture of the society in which the child lives.",
+        "hi": "वृहत् तंत्र उस समाज की संस्कृति है जिसमें बच्चा रहता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 44: \"Macrosystem includes the culture in which the individual lives.\""
+    },
+    {
+      "id": "cdp-her-07",
+      "q": {
+        "en": "A child never goes to the mother's office, but the mother's long working hours there still affect the child. In Bronfenbrenner's model, the office is part of which system?",
+        "hi": "बच्चा कभी माँ के दफ़्तर नहीं जाता, पर वहाँ माँ के लंबे काम के घंटे फिर भी बच्चे पर असर डालते हैं। ब्रॉन्फ़ेनब्रेनर के मॉडल में दफ़्तर किस तंत्र का हिस्सा है?"
+      },
+      "options": {
+        "en": [
+          "Exosystem",
+          "Chronosystem",
+          "Mesosystem",
+          "Microsystem"
+        ],
+        "hi": [
+          "बाह्य तंत्र",
+          "काल तंत्र",
+          "मध्य तंत्र",
+          "सूक्ष्म तंत्र"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The exosystem holds social settings in which the child does not take part directly but which still affect the child.",
+        "hi": "बाह्य तंत्र में वे सामाजिक परिवेश आते हैं जिनमें बच्चा सीधे भाग नहीं लेता, पर जो फिर भी उस पर असर डालते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 44: \"The exosystem includes events in social settings where the child does not participate directly\"."
+    },
+    {
+      "id": "cdp-her-08",
+      "q": {
+        "en": "In Bronfenbrenner's model, which system covers events across a child's life course, such as the family moving to a new town?",
+        "hi": "ब्रॉन्फ़ेनब्रेनर के मॉडल में कौन-सा तंत्र बच्चे के जीवन-क्रम की घटनाओं को दिखाता है, जैसे परिवार का नए शहर में जाना?"
+      },
+      "options": {
+        "en": [
+          "Macrosystem",
+          "Chronosystem",
+          "Microsystem",
+          "Mesosystem"
+        ],
+        "hi": [
+          "वृहत् तंत्र",
+          "काल तंत्र",
+          "सूक्ष्म तंत्र",
+          "मध्य तंत्र"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The chronosystem involves the events and changes in a person's life course.",
+        "hi": "काल तंत्र व्यक्ति के जीवन-क्रम की घटनाओं और बदलावों से जुड़ा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 44: \"Chronosystem involves events in the individual's life course\"."
+    },
+    {
+      "id": "cdp-her-09",
+      "q": {
+        "en": "Who described the child's environment as a set of systems, from the microsystem to the chronosystem?",
+        "hi": "बच्चे के वातावरण को सूक्ष्म तंत्र से काल तंत्र तक, तंत्रों के समूह के रूप में किसने बताया?"
+      },
+      "options": {
+        "en": [
+          "Urie Bronfenbrenner",
+          "B. F. Skinner",
+          "Jean Piaget",
+          "Lawrence Kohlberg"
+        ],
+        "hi": [
+          "यूरी ब्रॉन्फ़ेनब्रेनर",
+          "बी. एफ़. स्किनर",
+          "जीन पियाजे",
+          "लॉरेंस कोहलबर्ग"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The ecological model with these five systems is Bronfenbrenner's.",
+        "hi": "इन पाँच तंत्रों वाला पारिस्थितिक मॉडल ब्रॉन्फ़ेनब्रेनर का है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 44 presents Bronfenbrenner's ecological view with the microsystem, mesosystem, exosystem, macrosystem and chronosystem."
+    },
+    {
+      "id": "cdp-her-10",
+      "q": {
+        "en": "Why do psychologists compare identical and fraternal twins?",
+        "hi": "मनोवैज्ञानिक समरूप और भ्रातृ जुड़वाँ बच्चों की तुलना क्यों करते हैं?"
+      },
+      "options": {
+        "en": [
+          "To measure the height of parents",
+          "To estimate how much a trait depends on genes and how much on environment",
+          "To prove that the environment has no effect",
+          "To decide which twin should go to school first"
+        ],
+        "hi": [
+          "माता-पिता की लंबाई मापने के लिए",
+          "यह आँकने के लिए कि कोई गुण कितना जीन पर और कितना वातावरण पर निर्भर है",
+          "यह साबित करने के लिए कि वातावरण का कोई असर नहीं",
+          "यह तय करने के लिए कि कौन-सा जुड़वाँ पहले स्कूल जाए"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Identical twins share the same genes and fraternal twins share about half, so comparing them helps separate the effects of genes and environment.",
+        "hi": "समरूप जुड़वाँ के जीन एक जैसे होते हैं और भ्रातृ जुड़वाँ लगभग आधे जीन साझा करते हैं, इसलिए उनकी तुलना से जीन और वातावरण के असर अलग करने में मदद मिलती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Twin (https://en.wikipedia.org/wiki/Twin, read 17 Dec 2026): twin studies \"determine how much of a particular trait is attributable to either genetics or environmental influence\"; fraternal twins \"share on average 50 percent of each other's genes\"."
+    },
+    {
+      "id": "cdp-her-11",
+      "q": {
+        "en": "Which of these is part of a child's environment?",
+        "hi": "इनमें से कौन-सा बच्चे के वातावरण का हिस्सा है?"
+      },
+      "options": {
+        "en": [
+          "The food the child gets",
+          "The child's genotype",
+          "The child's genes",
+          "The child's chromosomes"
+        ],
+        "hi": [
+          "बच्चे को मिलने वाला भोजन",
+          "बच्चे का जीनोटाइप",
+          "बच्चे के जीन",
+          "बच्चे के गुणसूत्र"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Food comes from outside the child, so it is part of the environment. Genes, chromosomes and the genotype are heredity.",
+        "hi": "भोजन बच्चे के बाहर से आता है, इसलिए यह वातावरण का हिस्सा है। जीन, गुणसूत्र और जीनोटाइप वंशानुक्रम हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 43 separates heredity (the genotype, \"the actual genetic material\") from the environment that influences development within the limits set by genes."
+    },
+    {
+      "id": "cdp-her-12",
+      "q": {
+        "en": "Which of these can a teacher change directly?",
+        "hi": "इनमें से किसे शिक्षक सीधे बदल सकता है?"
+      },
+      "options": {
+        "en": [
+          "A child's genes",
+          "A child's inherited eye colour",
+          "The classroom environment",
+          "A child's genotype"
+        ],
+        "hi": [
+          "बच्चे के जीन",
+          "बच्चे की आँखों का वंशागत रंग",
+          "कक्षा का वातावरण",
+          "बच्चे का जीनोटाइप"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Genes and inherited traits cannot be changed by teaching. The classroom environment can, and it works within the limits genes set.",
+        "hi": "जीन और वंशागत गुण पढ़ाने से नहीं बदलते। कक्षा का वातावरण बदला जा सकता है, और वह जीन की तय सीमा के भीतर काम करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 43: \"genes set the limit and within that limit the environment influences development.\""
+    },
+    {
+      "id": "cdp-her-13",
+      "q": {
+        "en": "How do identical twins form?",
+        "hi": "समरूप जुड़वाँ कैसे बनते हैं?"
+      },
+      "options": {
+        "en": [
+          "Two eggs are fertilised by two sperm cells",
+          "One fertilised egg splits into two embryos",
+          "They are born in different years",
+          "They come from different parents"
+        ],
+        "hi": [
+          "दो अंडे दो शुक्राणुओं से निषेचित होते हैं",
+          "एक निषेचित अंडा दो भ्रूणों में बँट जाता है",
+          "वे अलग-अलग वर्षों में पैदा होते हैं",
+          "वे अलग-अलग माता-पिता से होते हैं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Identical twins come from one zygote that divides, so they share the same genes. Two eggs fertilised separately give fraternal twins.",
+        "hi": "समरूप जुड़वाँ एक युग्मनज से बनते हैं जो बँट जाता है, इसलिए उनके जीन एक जैसे होते हैं। अलग-अलग निषेचित दो अंडों से भ्रातृ जुड़वाँ बनते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Twin (https://en.wikipedia.org/wiki/Twin, read 17 Dec 2026): identical twins: one zygote that \"divides into two separate embryos\"; fraternal twins: \"each egg is fertilized by a separate sperm cell\"."
+    },
+    {
+      "id": "cdp-her-14",
+      "q": {
+        "en": "Which statement about heredity and environment is correct?",
+        "hi": "वंशानुक्रम और वातावरण के बारे में कौन-सा कथन सही है?"
+      },
+      "options": {
+        "en": [
+          "The environment alone decides a child's future",
+          "They work together in shaping development",
+          "Neither affects development",
+          "Heredity alone decides a child's future"
+        ],
+        "hi": [
+          "केवल वातावरण बच्चे का भविष्य तय करता है",
+          "विकास को आकार देने में दोनों साथ काम करते हैं",
+          "किसी का भी विकास पर असर नहीं होता",
+          "केवल वंशानुक्रम बच्चे का भविष्य तय करता है"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "NCERT says the answer lies in the interaction of heredity and environment.",
+        "hi": "NCERT कहता है कि उत्तर वंशानुक्रम और वातावरण की परस्पर क्रिया में है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 43: \"The answer lies in the interaction of heredity and environment.\""
+    },
+    {
+      "id": "cdp-her-15",
+      "q": {
+        "en": "NCERT notes that identical twins reach menarche closer in time than fraternal twins. What does this suggest?",
+        "hi": "NCERT बताता है कि समरूप जुड़वाँ लड़कियों में रजोदर्शन भ्रातृ जुड़वाँ की तुलना में ज़्यादा क़रीब समय पर होता है। इससे क्या पता चलता है?"
+      },
+      "options": {
+        "en": [
+          "School teaching decides the timing of puberty",
+          "The timing of puberty is completely random",
+          "Heredity plays a part in the timing of puberty",
+          "Only the food at school decides it"
+        ],
+        "hi": [
+          "स्कूल की पढ़ाई यौवनारंभ का समय तय करती है",
+          "यौवनारंभ का समय पूरी तरह बेतरतीब है",
+          "यौवनारंभ के समय में वंशानुक्रम की भूमिका है",
+          "केवल स्कूल का भोजन इसे तय करता है"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Identical twins share the same genes. If they are more alike than fraternal twins in this timing, genes play a part in it.",
+        "hi": "समरूप जुड़वाँ के जीन एक जैसे होते हैं। अगर इस समय में वे भ्रातृ जुड़वाँ से ज़्यादा मिलते हैं, तो इसमें जीन की भूमिका है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 3: Human Development (https://ncert.nic.in/textbook/pdf/kepy103.pdf, read 17 Dec 2026): p. 53: \"identical twins reach menarche closer in time than do fraternal twins\"."
+    }
+  ]
+}

@@ -5,7 +5,7 @@ import { poolOf } from './examGroups.js';
 const examModules = import.meta.glob('./exams/*/*.js', { eager: true, import: 'default' });
 const setModules = import.meta.glob('./sets/*/*.json', { eager: true, import: 'default' });
 
-const subjectOrder = ['maths', 'reasoning', 'science', 'awareness', 'english', 'hindi'];
+const subjectOrder = ['maths', 'reasoning', 'science', 'awareness', 'english', 'hindi', 'pedagogy'];
 const levelOrder = ['easy', 'medium', 'hard'];
 
 export const exams = Object.values(examModules);

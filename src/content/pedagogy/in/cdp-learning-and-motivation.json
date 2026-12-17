@@ -1,0 +1,506 @@
+{
+  "slug": "cdp-learning-and-motivation",
+  "order": 5,
+  "area": "pedagogy",
+  "syllabusItem": {
+    "en": "Learning and Pedagogy: how children think and learn; Motivation and learning; Factors contributing to learning, personal and environmental (10 questions)",
+    "hi": "अधिगम और शिक्षाशास्त्र: बच्चे कैसे सोचते और सीखते हैं; अभिप्रेरणा और अधिगम; अधिगम में सहायक व्यक्तिगत और पर्यावरणीय कारक (10 प्रश्न)"
+  },
+  "exams": [
+    "ctet"
+  ],
+  "related": [
+    "cdp-practice-set-2"
+  ],
+  "name": {
+    "en": "Learning and motivation",
+    "hi": "अधिगम और अभिप्रेरणा"
+  },
+  "summary": {
+    "en": "What learning is, conditioning, reinforcement and punishment, learning by watching and by insight, the motivational cycle, Maslow's needs and inner and outer motivation, with 15 practice questions.",
+    "hi": "अधिगम क्या है, अनुबंधन, पुनर्बलन और दंड, देखकर और अंतर्दृष्टि से सीखना, अभिप्रेरणा चक्र, मैस्लो की आवश्यकताएँ और आंतरिक व बाह्य अभिप्रेरणा, साथ में 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    {
+      "name": "CBSE, CTET information bulletin (September 2026), section 7 and Appendix I",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+    },
+    {
+      "name": "NCERT Psychology, Class XI, Chapter 5: Learning",
+      "url": "https://ncert.nic.in/textbook/pdf/kepy105.pdf"
+    },
+    {
+      "name": "NCERT Psychology, Class XI, Chapter 8: Motivation and Emotion",
+      "url": "https://ncert.nic.in/textbook/pdf/kepy108.pdf"
+    },
+    {
+      "name": "Wikipedia: Motivation",
+      "url": "https://en.wikipedia.org/wiki/Motivation"
+    },
+    {
+      "name": "NCERT, National Curriculum Framework 2005",
+      "url": "https://ncert.nic.in/pdf/nc-framework/nf2005-english.pdf"
+    },
+    {
+      "name": "Right of Children to Free and Compulsory Education Act, 2009 (India Code)",
+      "url": "https://indiacode.nic.in/bitstream/123456789/2086/5/a2009-35.pdf"
+    }
+  ],
+  "notes": {
+    "en": [
+      "The Learning and Pedagogy part of the CTET syllabus has 10 questions. Its lines include how children think and learn, children's strategies of learning, cognition and emotions, motivation and learning, and the personal and environmental factors that help learning. This page draws on the NCERT Class XI Psychology chapters on learning and on motivation and emotion.",
+      "NCERT defines learning as any relatively permanent change in behaviour, or in the potential for behaviour, that comes from experience. Ivan Pavlov first studied classical conditioning: a dog that heard a bell before food began to salivate at the bell alone, so the bell became a conditioned stimulus and the salivation a conditioned response. B. F. Skinner first studied operant conditioning, in which behaviour changes because of what follows it. Positive reinforcement adds something pleasant. Negative reinforcement removes something unpleasant, and NCERT stresses that negative reinforcement is not punishment. NCERT also notes that no punishment suppresses a response for good.",
+      "Children also learn by watching. Albert Bandura studied observational learning in detail: in one study children who saw a film in which aggressive behaviour was rewarded became the most aggressive, and those who saw it punished were the least aggressive. Wolfgang Kohler showed insight learning, where the answer to a problem comes in a sudden flash after the learner sees how the parts fit. In cognitive learning, NCERT says, what changes is what the learner knows rather than what the learner does.",
+      "NCERT calls motivation a prerequisite for learning. The motivational cycle runs from a need, which is a lack of something necessary, to a drive, which is a state of tension or arousal, to goal-directed behaviour, and then to the goal, which reduces the drive. Abraham Maslow arranged needs as a hierarchy: physiological needs at the bottom, then safety, then love and belonging, then esteem, and self-actualisation at the top. A hungry or frightened child cannot give full attention to a lesson. Motivation can be intrinsic, when the activity itself is enjoyable, as with curiosity, or extrinsic, when it comes from outside, such as a prize or fear of a scolding. A strong outside reward can even reduce a child's own interest once the reward stops.",
+      "For the teacher, this points to a few clear habits. Build curiosity and joy in the task itself, and use praise that tells the child what was done well. Give children chances to try, make mistakes and correct themselves, which NCF 2005 calls essential. Take care of the child's basic needs and feeling of safety. Never use physical punishment or mental harassment, which section 17 of the RTE Act, 2009 forbids."
+    ],
+    "hi": [
+      "CTET सिलेबस के अधिगम और शिक्षाशास्त्र भाग में 10 प्रश्न हैं। इसकी पंक्तियों में आता है कि बच्चे कैसे सोचते और सीखते हैं, बच्चों की सीखने की रणनीतियाँ, संज्ञान और संवेग, अभिप्रेरणा और अधिगम, और सीखने में सहायक व्यक्तिगत व पर्यावरणीय कारक। यह पेज NCERT की कक्षा XI मनोविज्ञान पुस्तक के अधिगम और अभिप्रेरणा व संवेग वाले अध्यायों पर आधारित है।",
+      "NCERT अधिगम को व्यवहार में, या व्यवहार की संभावना में, ऐसे अपेक्षाकृत स्थायी बदलाव के रूप में परिभाषित करता है जो अनुभव से आता है। इवान पावलोव ने सबसे पहले शास्त्रीय अनुबंधन का अध्ययन किया: जो कुत्ता भोजन से पहले घंटी सुनता था, वह केवल घंटी पर लार टपकाने लगा, इसलिए घंटी अनुबंधित उद्दीपक और लार अनुबंधित अनुक्रिया बन गई। बी. एफ़. स्किनर ने सबसे पहले क्रियाप्रसूत अनुबंधन का अध्ययन किया, जिसमें व्यवहार अपने बाद आने वाले परिणाम के कारण बदलता है। सकारात्मक पुनर्बलन कुछ सुखद जोड़ता है। नकारात्मक पुनर्बलन कुछ अप्रिय हटाता है, और NCERT ज़ोर देकर कहता है कि नकारात्मक पुनर्बलन दंड नहीं है। NCERT यह भी कहता है कि कोई भी दंड किसी अनुक्रिया को हमेशा के लिए नहीं दबाता।",
+      "बच्चे देखकर भी सीखते हैं। अल्बर्ट बंडूरा ने अवलोकनात्मक अधिगम का विस्तार से अध्ययन किया: एक अध्ययन में जिन बच्चों ने ऐसी फ़िल्म देखी जिसमें आक्रामक व्यवहार को इनाम मिला, वे सबसे ज़्यादा आक्रामक हुए, और जिन्होंने उसे दंडित होते देखा, वे सबसे कम। वोल्फ़गैंग कोहलर ने अंतर्दृष्टि अधिगम दिखाया, जिसमें समस्या का हल अचानक सूझता है, जब सीखने वाला देख लेता है कि हिस्से आपस में कैसे जुड़ते हैं। NCERT के अनुसार संज्ञानात्मक अधिगम में बदलाव इस बात में होता है कि सीखने वाला क्या जानता है, न कि वह क्या करता है।",
+      "NCERT अभिप्रेरणा को अधिगम की पूर्व-शर्त कहता है। अभिप्रेरणा चक्र आवश्यकता से शुरू होता है, जो किसी ज़रूरी चीज़ की कमी है, फिर अंतर्नोद (drive) आता है, जो तनाव या उत्तेजना की अवस्था है, फिर लक्ष्य की ओर व्यवहार, और फिर लक्ष्य, जो अंतर्नोद को घटाता है। अब्राहम मैस्लो ने आवश्यकताओं को एक पदानुक्रम में रखा: सबसे नीचे शारीरिक आवश्यकताएँ, फिर सुरक्षा, फिर प्रेम और अपनापन, फिर सम्मान, और सबसे ऊपर आत्मसिद्धि (self-actualisation)। भूखा या डरा हुआ बच्चा पाठ पर पूरा ध्यान नहीं दे सकता। अभिप्रेरणा आंतरिक हो सकती है, जब काम ख़ुद आनंद देता है, जैसे जिज्ञासा में, या बाह्य, जब यह बाहर से आती है, जैसे इनाम या डाँट का डर। बाहर से मिलने वाला बड़ा इनाम, इनाम बंद होने पर, बच्चे की अपनी रुचि को घटा भी सकता है।",
+      "शिक्षक के लिए इससे कुछ साफ़ आदतें निकलती हैं। काम में ही जिज्ञासा और आनंद जगाएँ, और ऐसी प्रशंसा करें जो बताए कि बच्चे ने क्या अच्छा किया। बच्चों को कोशिश करने, ग़लती करने और ख़ुद सुधारने के मौके दें, जिन्हें NCF 2005 ज़रूरी कहता है। बच्चे की बुनियादी ज़रूरतों और सुरक्षा की भावना का ध्यान रखें। कभी भी शारीरिक दंड या मानसिक उत्पीड़न का प्रयोग न करें, जिसे RTE अधिनियम, 2009 की धारा 17 मना करती है।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "Learning: a relatively permanent change in behaviour that comes from experience",
+      "Classical conditioning: Pavlov. Operant conditioning: Skinner. Observational learning: Bandura. Insight: Kohler",
+      "Negative reinforcement removes something unpleasant; it is not punishment",
+      "Motivational cycle: need, drive, goal-directed behaviour, goal and drive reduced",
+      "Maslow, bottom to top: physiological, safety, love and belonging, esteem, self-actualisation",
+      "RTE Act 2009, section 17: no physical punishment or mental harassment"
+    ],
+    "hi": [
+      "अधिगम: व्यवहार में अपेक्षाकृत स्थायी बदलाव जो अनुभव से आता है",
+      "शास्त्रीय अनुबंधन: पावलोव। क्रियाप्रसूत अनुबंधन: स्किनर। अवलोकनात्मक अधिगम: बंडूरा। अंतर्दृष्टि: कोहलर",
+      "नकारात्मक पुनर्बलन कुछ अप्रिय हटाता है; यह दंड नहीं है",
+      "अभिप्रेरणा चक्र: आवश्यकता, अंतर्नोद, लक्ष्य की ओर व्यवहार, लक्ष्य और अंतर्नोद में कमी",
+      "मैस्लो, नीचे से ऊपर: शारीरिक, सुरक्षा, प्रेम और अपनापन, सम्मान, आत्मसिद्धि",
+      "RTE अधिनियम 2009, धारा 17: न शारीरिक दंड, न मानसिक उत्पीड़न"
+    ]
+  },
+  "questions": [
+    {
+      "id": "cdp-lrm-01",
+      "q": {
+        "en": "How does NCERT define learning?",
+        "hi": "NCERT अधिगम को कैसे परिभाषित करता है?"
+      },
+      "options": {
+        "en": [
+          "Remembering answers for one day",
+          "A short change caused by tiredness",
+          "Any change in height or weight",
+          "A relatively permanent change in behaviour that comes from experience"
+        ],
+        "hi": [
+          "एक दिन के लिए उत्तर याद रखना",
+          "थकान से होने वाला थोड़ी देर का बदलाव",
+          "लंबाई या वज़न में कोई भी बदलाव",
+          "व्यवहार में अपेक्षाकृत स्थायी बदलाव जो अनुभव से आता है"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Learning is a relatively permanent change in behaviour or behavioural potential produced by experience. Growth and tiredness are not learning.",
+        "hi": "अधिगम व्यवहार या व्यवहार की संभावना में अनुभव से आने वाला अपेक्षाकृत स्थायी बदलाव है। वृद्धि और थकान अधिगम नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 5: Learning (https://ncert.nic.in/textbook/pdf/kepy105.pdf, read 17 Dec 2026): p. 78: \"any relatively permanent change in behaviour or behavioural potential produced by experience\"."
+    },
+    {
+      "id": "cdp-lrm-02",
+      "q": {
+        "en": "Who first studied classical conditioning?",
+        "hi": "शास्त्रीय अनुबंधन का अध्ययन सबसे पहले किसने किया?"
+      },
+      "options": {
+        "en": [
+          "Albert Bandura",
+          "B. F. Skinner",
+          "Ivan Pavlov",
+          "Wolfgang Kohler"
+        ],
+        "hi": [
+          "अल्बर्ट बंडूरा",
+          "बी. एफ़. स्किनर",
+          "इवान पावलोव",
+          "वोल्फ़गैंग कोहलर"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Classical conditioning was first investigated by Ivan Pavlov, with dogs, a bell and food.",
+        "hi": "शास्त्रीय अनुबंधन का पहला अध्ययन इवान पावलोव ने कुत्तों, घंटी और भोजन के साथ किया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 5: Learning (https://ncert.nic.in/textbook/pdf/kepy105.pdf, read 17 Dec 2026): p. 79: \"This type of learning was first investigated by Ivan P. Pavlov.\""
+    },
+    {
+      "id": "cdp-lrm-03",
+      "q": {
+        "en": "Who first studied operant conditioning?",
+        "hi": "क्रियाप्रसूत अनुबंधन का अध्ययन सबसे पहले किसने किया?"
+      },
+      "options": {
+        "en": [
+          "Ivan Pavlov",
+          "Lev Vygotsky",
+          "Jean Piaget",
+          "B. F. Skinner"
+        ],
+        "hi": [
+          "इवान पावलोव",
+          "लेव वाइगोत्स्की",
+          "जीन पियाजे",
+          "बी. एफ़. स्किनर"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Operant conditioning was first investigated by B. F. Skinner.",
+        "hi": "क्रियाप्रसूत अनुबंधन का पहला अध्ययन बी. एफ़. स्किनर ने किया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 5: Learning (https://ncert.nic.in/textbook/pdf/kepy105.pdf, read 17 Dec 2026): p. 81: \"This type of conditioning was first investigated by B.F. Skinner.\""
+    },
+    {
+      "id": "cdp-lrm-04",
+      "q": {
+        "en": "In Pavlov's experiment, what did the bell become after training?",
+        "hi": "पावलोव के प्रयोग में प्रशिक्षण के बाद घंटी क्या बन गई?"
+      },
+      "options": {
+        "en": [
+          "A punishment",
+          "A conditioned stimulus",
+          "A reward",
+          "A conditioned response"
+        ],
+        "hi": [
+          "दंड",
+          "अनुबंधित उद्दीपक",
+          "इनाम",
+          "अनुबंधित अनुक्रिया"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The bell becomes the conditioned stimulus, and the saliva the dog secretes to it is the conditioned response.",
+        "hi": "घंटी अनुबंधित उद्दीपक बन जाती है, और उस पर कुत्ते की लार अनुबंधित अनुक्रिया होती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 5: Learning (https://ncert.nic.in/textbook/pdf/kepy105.pdf, read 17 Dec 2026): p. 80: \"The bell becomes a Conditioned Stimulus (CS) and saliva secretion a Conditioned Response (CR).\""
+    },
+    {
+      "id": "cdp-lrm-05",
+      "q": {
+        "en": "A teacher praises a child warmly for finishing the work neatly. What is this?",
+        "hi": "शिक्षक साफ़-सुथरा काम पूरा करने पर बच्चे की गर्मजोशी से प्रशंसा करता है। यह क्या है?"
+      },
+      "options": {
+        "en": [
+          "Punishment",
+          "Positive reinforcement",
+          "Negative reinforcement",
+          "Classical conditioning of a reflex"
+        ],
+        "hi": [
+          "दंड",
+          "सकारात्मक पुनर्बलन",
+          "नकारात्मक पुनर्बलन",
+          "किसी प्रतिवर्त का शास्त्रीय अनुबंधन"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Praise is a pleasant consequence that follows the behaviour, so it is positive reinforcement.",
+        "hi": "प्रशंसा व्यवहार के बाद आने वाला सुखद परिणाम है, इसलिए यह सकारात्मक पुनर्बलन है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 5: Learning (https://ncert.nic.in/textbook/pdf/kepy105.pdf, read 17 Dec 2026): p. 82: \"Positive reinforcement involves stimuli that have pleasant consequences.\""
+    },
+    {
+      "id": "cdp-lrm-06",
+      "q": {
+        "en": "Which statement about negative reinforcement does NCERT make?",
+        "hi": "नकारात्मक पुनर्बलन के बारे में NCERT कौन-सा कथन देता है?"
+      },
+      "options": {
+        "en": [
+          "Negative reinforcement is not punishment",
+          "Negative reinforcement is the same as punishment",
+          "Negative reinforcement always stops learning",
+          "Negative reinforcement means giving a prize"
+        ],
+        "hi": [
+          "नकारात्मक पुनर्बलन दंड नहीं है",
+          "नकारात्मक पुनर्बलन और दंड एक ही हैं",
+          "नकारात्मक पुनर्बलन हमेशा अधिगम रोक देता है",
+          "नकारात्मक पुनर्बलन का अर्थ इनाम देना है"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "NCERT notes that negative reinforcement is not punishment. It strengthens behaviour that removes or avoids something unpleasant.",
+        "hi": "NCERT बताता है कि नकारात्मक पुनर्बलन दंड नहीं है। यह उस व्यवहार को मज़बूत करता है जो किसी अप्रिय चीज़ को हटाता या टालता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 5: Learning (https://ncert.nic.in/textbook/pdf/kepy105.pdf, read 17 Dec 2026): p. 82: \"It may be noted that negative reinforcement is not punishment.\""
+    },
+    {
+      "id": "cdp-lrm-07",
+      "q": {
+        "en": "Who studied observational learning in detail, including a study with children watching a film of aggressive behaviour?",
+        "hi": "किसने अवलोकनात्मक अधिगम का विस्तार से अध्ययन किया, जिसमें बच्चों को आक्रामक व्यवहार की फ़िल्म दिखाने वाला अध्ययन भी था?"
+      },
+      "options": {
+        "en": [
+          "Lawrence Kohlberg",
+          "Ivan Pavlov",
+          "Abraham Maslow",
+          "Albert Bandura"
+        ],
+        "hi": [
+          "लॉरेंस कोहलबर्ग",
+          "इवान पावलोव",
+          "अब्राहम मैस्लो",
+          "अल्बर्ट बंडूरा"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Bandura and his colleagues investigated observational learning, for example by showing children a short film of aggressive behaviour.",
+        "hi": "बंडूरा और उनके साथियों ने अवलोकनात्मक अधिगम का अध्ययन किया, जैसे बच्चों को आक्रामक व्यवहार की छोटी फ़िल्म दिखाकर।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 5: Learning (https://ncert.nic.in/textbook/pdf/kepy105.pdf, read 17 Dec 2026): p. 86: \"Bandura and his colleagues in a series of experimental studies investigated observational learning in detail.\""
+    },
+    {
+      "id": "cdp-lrm-08",
+      "q": {
+        "en": "Whose work showed insight learning, where the solution comes in a sudden flash?",
+        "hi": "किसके काम ने अंतर्दृष्टि अधिगम दिखाया, जिसमें हल अचानक सूझता है?"
+      },
+      "options": {
+        "en": [
+          "Wolfgang Kohler",
+          "Albert Bandura",
+          "B. F. Skinner",
+          "Ivan Pavlov"
+        ],
+        "hi": [
+          "वोल्फ़गैंग कोहलर",
+          "अल्बर्ट बंडूरा",
+          "बी. एफ़. स्किनर",
+          "इवान पावलोव"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Kohler demonstrated a kind of learning that conditioning could not readily explain: solutions came in sudden flashes of insight.",
+        "hi": "कोहलर ने ऐसा अधिगम दिखाया जिसे अनुबंधन आसानी से नहीं समझा सकता था: हल अचानक अंतर्दृष्टि से सूझते थे।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 5: Learning (https://ncert.nic.in/textbook/pdf/kepy105.pdf, read 17 Dec 2026): p. 87: \"Kohler demonstrated a model of learning which could not be readily explained by conditioning.\""
+    },
+    {
+      "id": "cdp-lrm-09",
+      "q": {
+        "en": "What is the correct order of the motivational cycle?",
+        "hi": "अभिप्रेरणा चक्र का सही क्रम क्या है?"
+      },
+      "options": {
+        "en": [
+          "Drive, need, goal reached, goal-directed behaviour",
+          "Need, drive, goal-directed behaviour, goal reached and drive reduced",
+          "Goal-directed behaviour, goal reached, need, drive",
+          "Goal reached, need, drive, goal-directed behaviour"
+        ],
+        "hi": [
+          "अंतर्नोद, आवश्यकता, लक्ष्य मिलना, लक्ष्य की ओर व्यवहार",
+          "आवश्यकता, अंतर्नोद, लक्ष्य की ओर व्यवहार, लक्ष्य मिलना और अंतर्नोद में कमी",
+          "लक्ष्य की ओर व्यवहार, लक्ष्य मिलना, आवश्यकता, अंतर्नोद",
+          "लक्ष्य मिलना, आवश्यकता, अंतर्नोद, लक्ष्य की ओर व्यवहार"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "A need produces a drive, the drive leads to goal-directed behaviour, and reaching the goal reduces the drive.",
+        "hi": "आवश्यकता से अंतर्नोद पैदा होता है, अंतर्नोद लक्ष्य की ओर व्यवहार कराता है, और लक्ष्य मिलने पर अंतर्नोद घटता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 8: Motivation and Emotion (https://ncert.nic.in/textbook/pdf/kepy108.pdf, read 17 Dec 2026): pp. 127-128: \"A need is lack or deficit of some necessity\"; \"A drive is a state of tension or arousal produced by a need\"; \"When one of the random activities leads to a goal, it reduces the drive\"."
+    },
+    {
+      "id": "cdp-lrm-10",
+      "q": {
+        "en": "In Maslow's hierarchy, which needs are at the bottom?",
+        "hi": "मैस्लो के पदानुक्रम में सबसे नीचे कौन-सी आवश्यकताएँ हैं?"
+      },
+      "options": {
+        "en": [
+          "Self-actualisation",
+          "Physiological needs",
+          "Love and belonging needs",
+          "Esteem needs"
+        ],
+        "hi": [
+          "आत्मसिद्धि",
+          "शारीरिक आवश्यकताएँ",
+          "प्रेम और अपनापन की आवश्यकताएँ",
+          "सम्मान की आवश्यकताएँ"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The bottom of the hierarchy holds the basic physiological or biological needs, such as food and water.",
+        "hi": "पदानुक्रम में सबसे नीचे भोजन और पानी जैसी बुनियादी शारीरिक या जैविक आवश्यकताएँ हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 8: Motivation and Emotion (https://ncert.nic.in/textbook/pdf/kepy108.pdf, read 17 Dec 2026): p. 131: \"the bottom of this hierarchy represents basic physiological or biological needs\"."
+    },
+    {
+      "id": "cdp-lrm-11",
+      "q": {
+        "en": "Which need is at the top of Maslow's hierarchy?",
+        "hi": "मैस्लो के पदानुक्रम में सबसे ऊपर कौन-सी आवश्यकता है?"
+      },
+      "options": {
+        "en": [
+          "Safety",
+          "Love and belonging",
+          "Self-actualisation",
+          "Physiological needs"
+        ],
+        "hi": [
+          "सुरक्षा",
+          "प्रेम और अपनापन",
+          "आत्मसिद्धि",
+          "शारीरिक आवश्यकताएँ"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "From bottom to top the order is physiological, safety, love and belonging, esteem, and self-actualisation.",
+        "hi": "नीचे से ऊपर क्रम है: शारीरिक, सुरक्षा, प्रेम और अपनापन, सम्मान, और आत्मसिद्धि।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 8: Motivation and Emotion (https://ncert.nic.in/textbook/pdf/kepy108.pdf, read 17 Dec 2026): p. 136 (summary): \"beginning with the most basic physiological needs, and then safety needs, love and belongingness needs, esteem needs\" and at the top \"the need for self-actualisation\"."
+    },
+    {
+      "id": "cdp-lrm-12",
+      "q": {
+        "en": "Which is an example of intrinsic motivation?",
+        "hi": "इनमें से कौन-सा आंतरिक अभिप्रेरणा का उदाहरण है?"
+      },
+      "options": {
+        "en": [
+          "A child works only to avoid a scolding",
+          "A child studies only to win a prize",
+          "A child cleans the desk only when the teacher watches",
+          "A child reads story books because she enjoys them"
+        ],
+        "hi": [
+          "एक बच्चा केवल डाँट से बचने के लिए काम करता है",
+          "एक बच्चा केवल इनाम जीतने के लिए पढ़ता है",
+          "एक बच्चा डेस्क तभी साफ़ करता है जब शिक्षक देख रहा हो",
+          "एक बच्ची कहानी की किताबें इसलिए पढ़ती है क्योंकि उसे इसमें आनंद आता है"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Intrinsic motivation comes from within, from enjoyment or curiosity. The other three are driven by outside rewards or fear, which is extrinsic motivation.",
+        "hi": "आंतरिक अभिप्रेरणा भीतर से, आनंद या जिज्ञासा से आती है। बाकी तीन बाहरी इनाम या डर से चलते हैं, जो बाह्य अभिप्रेरणा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Motivation (https://en.wikipedia.org/wiki/Motivation, read 17 Dec 2026): \"Intrinsic motivation comes from within the individual\"; \"Extrinsic motivation arises from external factors.\""
+    },
+    {
+      "id": "cdp-lrm-13",
+      "q": {
+        "en": "According to NCERT, what is a prerequisite for learning?",
+        "hi": "NCERT के अनुसार अधिगम की पूर्व-शर्त क्या है?"
+      },
+      "options": {
+        "en": [
+          "Motivation",
+          "Copying from others",
+          "Punishment",
+          "Fear of the teacher"
+        ],
+        "hi": [
+          "अभिप्रेरणा",
+          "दूसरों से नक़ल",
+          "दंड",
+          "शिक्षक का डर"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "NCERT says motivation is a prerequisite for learning.",
+        "hi": "NCERT कहता है कि अभिप्रेरणा अधिगम की पूर्व-शर्त है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Psychology, Class XI, Chapter 5: Learning (https://ncert.nic.in/textbook/pdf/kepy105.pdf, read 17 Dec 2026): p. 91: \"Motivation is a prerequisite for learning.\""
+    },
+    {
+      "id": "cdp-lrm-14",
+      "q": {
+        "en": "What does NCF 2005 say about chances to try things out, make mistakes and correct oneself?",
+        "hi": "कोशिश करने, ग़लती करने और ख़ुद सुधारने के मौकों के बारे में NCF 2005 क्या कहता है?"
+      },
+      "options": {
+        "en": [
+          "They matter only in sports",
+          "They waste class time",
+          "They should be punished",
+          "They are essential for learning"
+        ],
+        "hi": [
+          "ये केवल खेलों में मायने रखते हैं",
+          "ये कक्षा का समय बर्बाद करते हैं",
+          "इन पर दंड देना चाहिए",
+          "ये सीखने के लिए ज़रूरी हैं"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "NCF 2005 says opportunities to try out, manipulate, make mistakes and correct oneself are essential.",
+        "hi": "NCF 2005 कहता है कि आज़माने, चीज़ों से काम करने, ग़लती करने और ख़ुद सुधारने के मौके ज़रूरी हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT, National Curriculum Framework 2005 (https://ncert.nic.in/pdf/nc-framework/nf2005-english.pdf, read 17 Dec 2026): section 2.1: \"opportunities to try out, manipulate, make mistakes and correct oneself are essential.\""
+    },
+    {
+      "id": "cdp-lrm-15",
+      "q": {
+        "en": "What does section 17 of the RTE Act, 2009 forbid?",
+        "hi": "RTE अधिनियम, 2009 की धारा 17 क्या मना करती है?"
+      },
+      "options": {
+        "en": [
+          "Physical punishment and mental harassment of a child",
+          "Group work in class",
+          "Giving homework",
+          "Teaching in the mother tongue"
+        ],
+        "hi": [
+          "बच्चे को शारीरिक दंड और मानसिक उत्पीड़न",
+          "कक्षा में समूह कार्य",
+          "गृहकार्य देना",
+          "मातृभाषा में पढ़ाना"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Section 17(1) says no child shall be subjected to physical punishment or mental harassment.",
+        "hi": "धारा 17(1) कहती है कि किसी भी बच्चे को शारीरिक दंड या मानसिक उत्पीड़न नहीं दिया जाएगा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Right of Children to Free and Compulsory Education Act, 2009 (India Code) (https://indiacode.nic.in/bitstream/123456789/2086/5/a2009-35.pdf, read 17 Dec 2026): section 17(1): \"No child shall be subjected to physical punishment or mental harassment.\""
+    }
+  ]
+}

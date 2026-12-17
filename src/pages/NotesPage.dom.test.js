@@ -64,14 +64,15 @@ describe('notes pages', () => {
     act(() => root.unmount());
   });
 
-  it('the index lists all twenty-nine topics and every page is in the sitemap list', () => {
+  it('the index lists all thirty-seven topics and every page is in the sitemap list', () => {
     const { root } = mount({ kind: 'notesIndex', country: 'in', lang: 'en' });
-    expect(document.querySelectorAll('a.card-link[href^="/in/en/notes/"]')).toHaveLength(29);
+    expect(document.querySelectorAll('a.card-link[href^="/in/en/notes/"]')).toHaveLength(37);
     expect(document.querySelectorAll('#awareness-notes a.card-link')).toHaveLength(9);
     expect(document.querySelectorAll('#english-notes a.card-link')).toHaveLength(6);
     expect(document.querySelectorAll('#hindi-notes a.card-link')).toHaveLength(6);
+    expect(document.querySelectorAll('#pedagogy-notes a.card-link')).toHaveLength(8);
     act(() => root.unmount());
-    expect(allRoutes().filter((x) => x.kind === 'notesTopic')).toHaveLength(58);
+    expect(allRoutes().filter((x) => x.kind === 'notesTopic')).toHaveLength(74);
     expect(allRoutes().filter((x) => x.kind === 'notesIndex')).toHaveLength(2);
   });
 
