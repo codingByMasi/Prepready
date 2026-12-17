@@ -168,8 +168,8 @@
     {
       "id": "upgk2-06",
       "q": {
-        "en": "Which classical dance form originated from Lucknow?",
-        "hi": "कौन सा शास्त्रीय नृत्य लखनऊ से शुरू हुआ?"
+        "en": "The Lucknow gharana is a well-known school of which classical dance?",
+        "hi": "लखनऊ घराना किस शास्त्रीय नृत्य का जाना-माना घराना है?"
       },
       "options": {
         "en": [
@@ -187,11 +187,11 @@
       },
       "answer": 2,
       "explain": {
-        "en": "Kathak originated from Lucknow; Wajid Ali Shah, the last Nawab of Awadh, was a great patron of it. Kathakali is from Kerala, a common mix-up.",
-        "hi": "कथक लखनऊ से शुरू हुआ; अवध के आख़िरी नवाब वाजिद अली शाह इसके बड़े संरक्षक थे। कथकली केरल का नृत्य है, इसलिए दोनों में भ्रम होता है।"
+        "en": "Lucknow gharana is one of the main schools of Kathak, known for grace. Wajid Ali Shah, the Nawab of Awadh, himself practised Kathak. Kathakali is from Kerala, a common mix-up.",
+        "hi": "लखनऊ घराना कथक के मुख्य घरानों में से एक है, जो अपनी नज़ाकत के लिए जाना जाता है। अवध के नवाब वाजिद अली शाह ख़ुद कथक करते थे। कथकली केरल का नृत्य है, इसलिए दोनों में भ्रम होता है।"
       },
       "checkedBy": "hand",
-      "checkNote": "Wikipedia, Lucknow (en.wikipedia.org/wiki/Lucknow, read 17 Dec 2026), culture section: 'The classical Indian dance form Kathak originated from Lucknow.'"
+      "checkNote": "Wikipedia, Kathak (en.wikipedia.org/wiki/Kathak, read 17 Dec 2026): Kathak has four main gharanas including Lucknow; 'Emperor Wajid Ali Shah himself was a practitioner of Kathak.'"
     },
     {
       "id": "upgk2-07",
