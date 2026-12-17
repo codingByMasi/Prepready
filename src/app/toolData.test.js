@@ -52,6 +52,15 @@ describe('mock tests', () => {
     const shared = [...ids(2)].filter((id) => a.has(id));
     expect(shared.length).toBeLessThan(10);
   });
+  it('gives the three mocks of each exam almost no shared questions', () => {
+    for (const e of examsIn('in').filter((x) => x.patternConfirmed !== false)) {
+      const ids = (n) => mockData('in', e.id, n, 'en').sections.flatMap((s) => (s.choices || [s]).flatMap((c) => c.questions.map((q) => q.id)));
+      const seen = new Map();
+      for (const n of mockNumbers) for (const id of ids(n)) seen.set(id, (seen.get(id) || 0) + 1);
+      const repeats = [...seen.values()].filter((k) => k > 1).length;
+      expect(repeats, e.id).toBeLessThan(10);
+    }
+  });
   it('fills the daily pool for every subject', () => {
     const { pool } = dailyData('in', 'en');
     for (const k of ['maths', 'reasoning', 'science', 'awareness']) expect(pool[k].length).toBeGreaterThan(10);

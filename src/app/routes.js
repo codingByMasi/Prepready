@@ -4,7 +4,7 @@ import { countryById, siteLangs } from '../content/countries.js';
 export const infoPages = ['about', 'how-we-check', 'privacy', 'contact'];
 
 // How many full mock tests each exam has.
-export const mockNumbers = [1, 2];
+export const mockNumbers = [1, 2, 3];
 
 export function pathFor(r) {
   switch (r.kind) {
