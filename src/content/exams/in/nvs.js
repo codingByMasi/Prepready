@@ -1,6 +1,9 @@
 // Exam pack: NVS teacher recruitment (TGT, PGT), from the CBSE notification 01/2025 for KVS and NVS posts.
 const notice = 'https://www.cbse.gov.in/cbsenew/documents/Detailed_Notification_KVS_NVS_2025_13112025.pdf';
 const admitNotice = 'https://www.cbse.gov.in/cbsenew/documents/Public_Notice_KVS_NVS_Admit_Card_08012026.pdf';
+const tier2Notice = 'https://www.cbse.gov.in/cbsenew/documents/Public_Notice_Tier_2_11032026.pdf';
+const resultsNote = 'https://www.cbse.gov.in/cbsenew/documents/KVS_NVS_Recruitment_2025_Press_Note_17082026.pdf';
+const corrigendum3 = 'https://www.cbse.gov.in/cbsenew/documents/Corrigendum_3_10122025.pdf';
 
 export default {
   id: 'nvs',
@@ -65,9 +68,15 @@ export default {
     },
     {
       label: { en: 'Vacancies (NVS, as first notified)', hi: 'रिक्तियाँ (NVS, पहली अधिसूचना के अनुसार)' },
-      value: { en: 'TGT 2,978, TGT (3rd Language) 443, PGT 1,513 and PGT (Modern Indian Language) 18. These were tentative, and Corrigendum 3 later changed some Physical Education post numbers. NVS had no PRT posts in this notice.', hi: 'TGT 2,978, TGT (तृतीय भाषा) 443, PGT 1,513 और PGT (आधुनिक भारतीय भाषा) 18। ये संख्याएँ अस्थायी थीं, और बाद में शुद्धिपत्र 3 ने शारीरिक शिक्षा के कुछ पदों की संख्या बदली। इस अधिसूचना में NVS के PRT पद नहीं थे।' },
+      value: { en: 'TGT 2,978, TGT (3rd Language) 443, PGT 1,513 and PGT (Modern Indian Language) 18. These were tentative. NVS had no PRT posts in this notice.', hi: 'TGT 2,978, TGT (तृतीय भाषा) 443, PGT 1,513 और PGT (आधुनिक भारतीय भाषा) 18। ये संख्याएँ अस्थायी थीं। इस अधिसूचना में NVS के PRT पद नहीं थे।' },
       ref: { en: 'Notification 01/2025, para 1', hi: 'अधिसूचना 01/2025, पैरा 1' },
       url: notice,
+    },
+    {
+      label: { en: 'Physical Education posts (NVS, revised)', hi: 'शारीरिक शिक्षा के पद (NVS, संशोधित)' },
+      value: { en: 'Corrigendum 3 changed these NVS numbers: TGT Physical Education (Male) 124, TGT Physical Education (Female) 128, PGT Physical Education (Male/Female) 63. All other details stayed the same.', hi: 'शुद्धिपत्र 3 ने NVS की ये संख्याएँ बदलीं: TGT शारीरिक शिक्षा (पुरुष) 124, TGT शारीरिक शिक्षा (महिला) 128, PGT शारीरिक शिक्षा (पुरुष/महिला) 63। बाक़ी सब विवरण वही रहे।' },
+      ref: { en: 'Corrigendum 3 of 10.12.2025', hi: 'शुद्धिपत्र 3, दिनांक 10.12.2025' },
+      url: corrigendum3,
     },
     {
       label: { en: 'Fee', hi: 'शुल्क' },
@@ -80,6 +89,18 @@ export default {
       value: { en: 'Tier-1 was held on 10 and 11 January 2026. PGT was on the morning of 11 January.', hi: 'टियर-1 10 और 11 जनवरी 2026 को हुआ। PGT की परीक्षा 11 जनवरी की सुबह थी।' },
       ref: { en: 'CBSE public notice on admit cards, 8 January 2026', hi: 'प्रवेश पत्र पर CBSE की सार्वजनिक सूचना, 8 जनवरी 2026' },
       url: admitNotice,
+    },
+    {
+      label: { en: 'Tier-2 dates (2025 recruitment)', hi: 'टियर-2 की तारीख़ें (भर्ती 2025)' },
+      value: { en: 'Tier-2 was held from 27 to 31 March 2026: TGT on the morning of 29 March and PGT on the afternoon of 29 March.', hi: 'टियर-2 27 से 31 मार्च 2026 तक हुआ: TGT 29 मार्च की सुबह और PGT 29 मार्च की दोपहर।' },
+      ref: { en: 'CBSE public notice on Tier-2 exam cities, 10 March 2026', hi: 'टियर-2 परीक्षा शहर पर CBSE की सार्वजनिक सूचना, 10 मार्च 2026' },
+      url: tier2Notice,
+    },
+    {
+      label: { en: 'Tier-2 results', hi: 'टियर-2 के परिणाम' },
+      value: { en: 'CBSE began declaring Tier-2 results in phases on 17 August 2026. The first phase covered PGT and TGT (Computer Science), Finance Officer and Stenographer Grade-I. Interview call letters come in the application login once the interview schedule is fixed.', hi: 'CBSE ने 17 अगस्त 2026 से टियर-2 के परिणाम चरणों में जारी करने शुरू किए। पहले चरण में PGT और TGT (कंप्यूटर साइंस), वित्त अधिकारी और स्टेनोग्राफ़र ग्रेड-I थे। साक्षात्कार का शेड्यूल तय होने पर बुलावा पत्र आवेदन लॉगिन में आता है।' },
+      ref: { en: 'CBSE press note of 17 August 2026', hi: 'CBSE की 17 अगस्त 2026 की प्रेस विज्ञप्ति' },
+      url: resultsNote,
     },
   ],
   pay: [

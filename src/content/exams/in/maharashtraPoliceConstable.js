@@ -1,5 +1,7 @@
-// Exam pack: Maharashtra Police Constable (Police Shipai), from the 2022 recruitment rules published on mahapolice.gov.in.
+// Exam pack: Maharashtra Police Constable (Police Shipai), from the recruitment rules and age orders published on mahapolice.gov.in.
 const rules2022 = 'https://www.mahapolice.gov.in/pdfs/recruitment/23062022.pdf';
+const ageOrder = 'https://www.mahapolice.gov.in/pdfs/recruitment/03_gr_age_28_33.pdf';
+const ageRelax2025 = 'https://www.mahapolice.gov.in/pdfs/recruitment/PC%20RR%20Dt.%2017.10.2025%20Age%20Relex.pdf';
 
 export default {
   id: 'maharashtra-police-constable',
@@ -50,15 +52,29 @@ export default {
       ref: { en: '2022 rules, rule 4(3)', hi: '2022 के नियम, नियम 4(3)' },
       url: rules2022,
     },
+    {
+      label: { en: 'Age', hi: 'आयु' },
+      value: { en: 'At least 18 years. Upper limit 28 years for the Open category and 33 years for Backward Class candidates.', hi: 'कम से कम 18 वर्ष। ऊपरी सीमा खुले (Open) वर्ग के लिए 28 वर्ष और पिछड़ा वर्ग के उम्मीदवारों के लिए 33 वर्ष।' },
+      ref: { en: 'Home Department order of 22.02.2016, amending rule 3(1)(A) of the 2011 constable recruitment rules', hi: 'गृह विभाग का 22.02.2016 का आदेश, जो 2011 के कांस्टेबल भर्ती नियमों के नियम 3(1)(A) को बदलता है' },
+      url: ageOrder,
+    },
+    {
+      label: { en: 'One-time age relaxation (2024 and 2025 vacancies)', hi: 'एक बार की आयु छूट (2024 और 2025 की रिक्तियाँ)' },
+      value: { en: 'As a one-time measure, candidates of all categories who crossed the upper age limit between 1 January 2022 and 31 December 2025 may take part in the recruitment for the vacancies of calendar years 2024 and 2025.', hi: 'एक बार के उपाय के रूप में, सभी वर्गों के वे उम्मीदवार जो 1 जनवरी 2022 से 31 दिसंबर 2025 के बीच ऊपरी आयु सीमा पार कर चुके हैं, कैलेंडर वर्ष 2024 और 2025 की रिक्तियों की भर्ती में भाग ले सकते हैं।' },
+      ref: { en: 'Amendment to rule 3(1)(A), order of 17.10.2025 (gazette of 20.10.2025)', hi: 'नियम 3(1)(A) में संशोधन, 17.10.2025 का आदेश (20.10.2025 का राजपत्र)' },
+      url: ageRelax2025,
+    },
   ],
   notConfirmed: {
     en: [
       'How many questions the written test has, the marks for each subject, and whether a wrong answer loses marks: the 2022 rules do not say.',
-      'Age, education, height and chest limits, and the number of posts: the current recruitment notice on the Maharashtra Police site could not be read here (its text did not come through).',
+      'Education, height and chest limits, and the number of posts: the current recruitment notice on the Maharashtra Police site could not be read here (its text did not come through), and the 2011 rules are a scanned image.',
+      'Bonus marks for an NCC certificate: the rules page lists an amendment on this, but the amendment itself is a scanned image we could not read.',
     ],
     hi: [
       'लिखित परीक्षा में कितने प्रश्न हैं, हर विषय के अंक, और गलत उत्तर पर अंक कटते हैं या नहीं: 2022 के नियमों में यह नहीं लिखा।',
-      'आयु, शिक्षा, लंबाई और सीने की सीमा, और पदों की संख्या: महाराष्ट्र पुलिस की वेबसाइट पर मौजूदा भर्ती विज्ञप्ति यहाँ पढ़ी नहीं जा सकी (उसका टेक्स्ट नहीं मिला)।',
+      'शिक्षा, लंबाई और सीने की सीमा, और पदों की संख्या: महाराष्ट्र पुलिस की वेबसाइट पर मौजूदा भर्ती विज्ञप्ति यहाँ पढ़ी नहीं जा सकी (उसका टेक्स्ट नहीं मिला), और 2011 के नियम स्कैन की गई तस्वीर हैं।',
+      'NCC प्रमाणपत्र के बोनस अंक: नियमों वाले पेज पर इस पर एक संशोधन दिखता है, पर संशोधन ख़ुद स्कैन की गई तस्वीर है जिसे हम पढ़ नहीं पाए।',
     ],
   },
   intro: {

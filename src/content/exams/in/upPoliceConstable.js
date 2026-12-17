@@ -1,6 +1,8 @@
 // Exam pack: UP Police Constable (Civil Police) written exam, from the UPPRPB notices we could read.
 const notice2023 = 'https://uppbpb.gov.in/FilesUploaded/DirectRecruitement/Constable-Vigyapti-2023cf266aaa-aa8a-471c-beab-35d72d47100f.pdf';
 const notices = 'https://uppbpb.gov.in/Home/Notice';
+const amendment2025 = 'https://uppbpb.gov.in/FilesUploaded/RecruitmentRules/CONST%20NIYAMAWALI%2031-12-2025ecbbc37d-b2d3-4c72-b73d-ef9347b82168.pdf';
+const notice2026 = 'https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf';
 
 export default {
   id: 'up-police-constable',
@@ -24,7 +26,7 @@ export default {
   ],
   source: { name: 'UPPRPB, Constable Civil Police direct recruitment 2023 notice (60,244 posts), section 4 and syllabus', url: notice2023 },
   official: { name: { en: 'UP Police Recruitment and Promotion Board, uppbpb.gov.in', hi: 'उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड, uppbpb.gov.in' }, url: 'https://uppbpb.gov.in/' },
-  lastChecked: '2026-12-17',
+  lastChecked: '2026-12-18',
   facts: [
     {
       label: { en: 'Written exam', hi: 'लिखित परीक्षा' },
@@ -50,17 +52,29 @@ export default {
       ref: { en: 'UPPRPB notices page: notices of 31.07.2026, 10.08.2026, 23.09.2026 and 14.10.2026', hi: 'UPPRPB सूचना पेज: 31.07.2026, 10.08.2026, 23.09.2026 और 14.10.2026 की सूचनाएँ' },
       url: notices,
     },
+    {
+      label: { en: 'Rules changed in December 2025', hi: 'दिसंबर 2025 में नियम बदले' },
+      value: { en: 'The board has published the UP Police Constable and Head Constable Service (Fourth Amendment) Rules, 2025, dated 31.12.2025. New rules can change the exam, age or physical standards, so the 2023 details on this page may not apply to the next recruitment.', hi: 'बोर्ड ने उत्तर प्रदेश पुलिस आरक्षी और मुख्य आरक्षी सेवा (चतुर्थ संशोधन) नियमावली, 2025 प्रकाशित की है, दिनांक 31.12.2025। नए नियम परीक्षा, आयु या शारीरिक मानक बदल सकते हैं, इसलिए इस पेज पर 2023 की जानकारी अगली भर्ती पर लागू न भी हो।' },
+      ref: { en: 'UPPRPB recruitment rules list, rules of 31.12.2025 (scanned file)', hi: 'UPPRPB भर्ती नियमावली सूची, 31.12.2025 की नियमावली (स्कैन फ़ाइल)' },
+      url: amendment2025,
+    },
+    {
+      label: { en: 'Constable recruitment 2026', hi: 'आरक्षी भर्ती 2026' },
+      value: { en: 'On 10.12.2026 the board posted a notice on direct recruitment of constables and equivalent posts, 2026. Check it on the board site for the new pattern, age and posts before you rely on this page.', hi: '10.12.2026 को बोर्ड ने आरक्षी और समकक्ष पदों की सीधी भर्ती 2026 पर सूचना जारी की। इस पेज पर भरोसा करने से पहले नया पैटर्न, आयु और पद बोर्ड की वेबसाइट पर देख लें।' },
+      ref: { en: 'UPPRPB notices page, notice of 10.12.2026 (scanned file)', hi: 'UPPRPB सूचना पेज, 10.12.2026 की सूचना (स्कैन फ़ाइल)' },
+      url: notice2026,
+    },
   ],
   notConfirmed: {
     en: [
       'How many questions each subject has, and whether a wrong answer loses marks: the scanned notice could not be read clearly here.',
       'Education needed, and height and chest limits.',
-      'The 2025 recruitment notice (31.12.2025) and the constable recruitment 2026 notice of 10.12.2026: both are scanned images on the board site that we could not read.',
+      'What the Fourth Amendment Rules of 31.12.2025 and the constable recruitment 2026 notice of 10.12.2026 change: both are scanned images on the board site that we could not read.',
     ],
     hi: [
       'हर विषय में कितने प्रश्न हैं, और गलत उत्तर पर अंक कटते हैं या नहीं: स्कैन की गई विज्ञप्ति यहाँ साफ़ नहीं पढ़ी जा सकी।',
       'ज़रूरी शिक्षा, और लंबाई और सीने की सीमा।',
-      'भर्ती 2025 की विज्ञप्ति (31.12.2025) और 10.12.2026 की आरक्षी भर्ती 2026 वाली सूचना: दोनों बोर्ड की वेबसाइट पर स्कैन की गई तस्वीरें हैं जिन्हें हम पढ़ नहीं पाए।',
+      '31.12.2025 की चतुर्थ संशोधन नियमावली और 10.12.2026 की आरक्षी भर्ती 2026 वाली सूचना क्या बदलती हैं: दोनों बोर्ड की वेबसाइट पर स्कैन की गई तस्वीरें हैं जिन्हें हम पढ़ नहीं पाए।',
     ],
   },
   intro: {

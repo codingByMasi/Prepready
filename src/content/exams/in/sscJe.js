@@ -1,15 +1,14 @@
-// Exam pack: SSC JE (Junior Engineer, Civil, Electrical and Mechanical) Paper-I, with Paper-II described in facts.
-const pattern = 'https://satheessc.iitk.ac.in/sathee-ssc/ssc-exams/ssc-je/ssc-details/exam-pattern';
+// Exam pack: SSC JE (Junior Engineer and Scientific Assistant posts) Paper-I, with Paper-II described in facts, from the SSC JE 2026 notice.
+// The 2026 notice, as published by the India Meteorological Department, because ssc.gov.in could not be reached.
+const notice = 'https://internal.imd.gov.in/recruits/20260907_rec_288.pdf';
 const syllabusUrl = 'https://satheessc.iitk.ac.in/sathee-ssc/ssc-exams/ssc-je/ssc-details/syllabus-of-exam';
-const eligibility = 'https://satheessc.iitk.ac.in/sathee-ssc/ssc-exams/ssc-je/ssc-details/eligibility-criteria';
-const about = 'https://satheessc.iitk.ac.in/sathee-ssc/ssc-exams/ssc-je/ssc-details/about-exam/';
 
 export default {
   id: 'ssc-je',
   country: 'in',
   group: 'ssc',
   name: { en: 'SSC JE', hi: 'SSC JE' },
-  fullName: { en: 'SSC Junior Engineer (Civil, Electrical and Mechanical) Examination, Paper-I', hi: 'SSC जूनियर इंजीनियर (सिविल, इलेक्ट्रिकल और मैकेनिकल) परीक्षा, पेपर-I' },
+  fullName: { en: 'SSC Junior Engineer Examination (Junior Engineer and Scientific Assistant posts), Paper-I', hi: 'SSC जूनियर इंजीनियर परीक्षा (जूनियर इंजीनियर और वैज्ञानिक सहायक पद), पेपर-I' },
   minutes: 120,
   marksPerQuestion: 1,
   negative: { value: 0.25, label: { en: '−0.25 mark', hi: '−0.25 अंक' } },
@@ -18,46 +17,64 @@ export default {
   sections: [
     { subject: 'reasoning', name: { en: 'General Intelligence and Reasoning', hi: 'सामान्य बुद्धि और रीज़निंग' }, questions: 50 },
     { subject: 'awareness', bank: ['awareness', 'science'], name: { en: 'General Awareness', hi: 'सामान्य जागरूकता' }, questions: 50 },
-    { subject: 'science', name: { en: 'General Engineering (Civil and Structural, Electrical or Mechanical)', hi: 'सामान्य इंजीनियरिंग (सिविल और स्ट्रक्चरल, इलेक्ट्रिकल या मैकेनिकल)' }, questions: 100 },
+    { subject: 'science', name: { en: 'Subject part you opted for (Part-A to Part-G)', hi: 'आपका चुना हुआ विषय भाग (भाग-A से भाग-G)' }, questions: 100 },
   ],
   setsFrom: ['ssc-gd', 'rrb-ntpc'],
-  source: { name: 'SATHEE (IIT Kanpur), SSC JE exam pattern, from the SSC JE 2024 notice', url: pattern },
+  source: { name: 'SSC, Junior Engineer Examination, 2026 notice (copy on the India Meteorological Department site)', url: notice },
   official: { name: { en: 'Staff Selection Commission, ssc.gov.in', hi: 'कर्मचारी चयन आयोग, ssc.gov.in' }, url: 'https://ssc.gov.in/' },
   lastChecked: '2026-12-18',
   facts: [
     {
-      label: { en: 'Paper-I (2024 notice)', hi: 'पेपर-I (2024 की अधिसूचना)' },
-      value: { en: '200 questions, 200 marks, 2 hours (2 hours 40 minutes for candidates eligible for a scribe), in Hindi and English. 0.25 mark is cut for each wrong answer.', hi: '200 प्रश्न, 200 अंक, 2 घंटे (स्क्राइब के पात्र उम्मीदवारों के लिए 2 घंटे 40 मिनट), हिंदी और अंग्रेज़ी में। हर गलत उत्तर पर 0.25 अंक कटता है।' },
-      ref: { en: 'SATHEE JE exam pattern page, Paper-I', hi: 'SATHEE JE परीक्षा पैटर्न पेज, पेपर-I' },
-      url: pattern,
+      label: { en: 'Paper-I (2026 notice)', hi: 'पेपर-I (2026 की अधिसूचना)' },
+      value: { en: '200 questions, 200 marks, 2 hours (2 hours 40 minutes for candidates eligible for a scribe): Reasoning 50, General Awareness 50 and your subject part 100. 0.25 mark is cut for each wrong answer.', hi: '200 प्रश्न, 200 अंक, 2 घंटे (स्क्राइब के पात्र उम्मीदवारों के लिए 2 घंटे 40 मिनट): रीज़निंग 50, सामान्य जागरूकता 50 और आपका विषय भाग 100। हर गलत उत्तर पर 0.25 अंक कटता है।' },
+      ref: { en: '2026 notice, scheme of Paper-I', hi: '2026 की अधिसूचना, पेपर-I की योजना' },
+      url: notice,
     },
     {
-      label: { en: 'Paper-II (2024 notice)', hi: 'पेपर-II (2024 की अधिसूचना)' },
-      value: { en: 'General Engineering in the same part as Paper-I: 100 questions, 300 marks, 2 hours. 1 mark is cut for each wrong answer.', hi: 'पेपर-I वाले ही भाग में सामान्य इंजीनियरिंग: 100 प्रश्न, 300 अंक, 2 घंटे। हर गलत उत्तर पर 1 अंक कटता है।' },
-      ref: { en: 'SATHEE JE exam pattern page, Paper-II', hi: 'SATHEE JE परीक्षा पैटर्न पेज, पेपर-II' },
-      url: pattern,
+      label: { en: 'Paper-II (2026 notice)', hi: 'पेपर-II (2026 की अधिसूचना)' },
+      value: { en: 'Your subject part only: 100 questions, 300 marks, 2 hours (2 hours 40 minutes with a scribe). 1 mark is cut for each wrong answer.', hi: 'केवल आपका विषय भाग: 100 प्रश्न, 300 अंक, 2 घंटे (स्क्राइब के साथ 2 घंटे 40 मिनट)। हर गलत उत्तर पर 1 अंक कटता है।' },
+      ref: { en: '2026 notice, scheme of Paper-II', hi: '2026 की अधिसूचना, पेपर-II की योजना' },
+      url: notice,
     },
     {
-      label: { en: 'Which engineering part', hi: 'कौन सा इंजीनियरिंग भाग' },
-      value: { en: 'Civil stream: Part-A (Civil and Structural). Electrical: Part-B. Mechanical: Part-C. A candidate who answers a part other than their stream is rejected.', hi: 'सिविल स्ट्रीम: भाग-A (सिविल और स्ट्रक्चरल)। इलेक्ट्रिकल: भाग-B। मैकेनिकल: भाग-C। अपनी स्ट्रीम के अलावा दूसरा भाग हल करने वाले उम्मीदवार की उम्मीदवारी रद्द होती है।' },
-      ref: { en: 'SATHEE JE exam pattern page, part selection', hi: 'SATHEE JE परीक्षा पैटर्न पेज, भाग का चयन' },
-      url: pattern,
+      label: { en: 'Subject parts', hi: 'विषय भाग' },
+      value: { en: 'Part-A Civil Engineering for JE (Civil); Part-B Electrical for JE (Electrical); Part-C Mechanical for JE (Mechanical); Part-D Computer Science and IT, Part-E Electronics and Telecommunication, or Part-F Physics for Scientific Assistant in IMD; Part-G Telecommunications for JE (Telecom). You answer the part you opted for in the form, and it cannot be changed later.', hi: 'भाग-A सिविल इंजीनियरिंग, JE (सिविल) के लिए; भाग-B इलेक्ट्रिकल, JE (इलेक्ट्रिकल) के लिए; भाग-C मैकेनिकल, JE (मैकेनिकल) के लिए; भाग-D कंप्यूटर साइंस और IT, भाग-E इलेक्ट्रॉनिक्स और दूरसंचार, या भाग-F भौतिकी, IMD में वैज्ञानिक सहायक के लिए; भाग-G दूरसंचार, JE (टेलीकॉम) के लिए। आप वही भाग हल करते हैं जो फ़ॉर्म में चुना था, और उसे बाद में बदला नहीं जा सकता।' },
+      ref: { en: '2026 notice, para 13.1.1 and scheme of examination', hi: '2026 की अधिसूचना, पैरा 13.1.1 और परीक्षा योजना' },
+      url: notice,
     },
     {
-      label: { en: 'Age (2024 notice)', hi: 'आयु (2024 की अधिसूचना)' },
-      value: { en: 'On 01-08-2024. Posts with an upper limit of 30 years: born 02-08-1994 to 01-08-2006. Posts with an upper limit of 32 years: born 02-08-1992 to 01-08-2006.', hi: '01-08-2024 को। 30 वर्ष ऊपरी सीमा वाले पद: जन्म 02-08-1994 से 01-08-2006। 32 वर्ष ऊपरी सीमा वाले पद: जन्म 02-08-1992 से 01-08-2006।' },
-      ref: { en: 'SATHEE JE eligibility page', hi: 'SATHEE JE पात्रता पेज' },
-      url: eligibility,
+      label: { en: 'Age (2026 notice)', hi: 'आयु (2026 की अधिसूचना)' },
+      value: { en: 'On 01.08.2026. Posts with an upper limit of 30 years: born 02.08.1996 to 01.08.2008. Posts with an upper limit of 32 years: born 02.08.1994 to 01.08.2008.', hi: '01.08.2026 को। 30 वर्ष ऊपरी सीमा वाले पद: जन्म 02.08.1996 से 01.08.2008। 32 वर्ष ऊपरी सीमा वाले पद: जन्म 02.08.1994 से 01.08.2008।' },
+      ref: { en: '2026 notice, age limit paragraph', hi: '2026 की अधिसूचना, आयु सीमा वाला पैरा' },
+      url: notice,
+    },
+    {
+      label: { en: 'Vacancies (2026 notice)', hi: 'रिक्तियाँ (2026 की अधिसूचना)' },
+      value: { en: '1,748, a tentative number.', hi: '1,748, यह अस्थायी संख्या है।' },
+      ref: { en: '2026 notice, vacancies paragraph', hi: '2026 की अधिसूचना, रिक्तियों वाला पैरा' },
+      url: notice,
     },
   ],
   pay: [
     {
-      label: { en: 'Junior Engineer (Group B, non-gazetted)', hi: 'जूनियर इंजीनियर (ग्रुप B, अराजपत्रित)' },
+      label: { en: 'All posts (Group B)', hi: 'सभी पद (ग्रुप B)' },
       value: { en: 'Level-6 (Rs 35,400-1,12,400) of the 7th Pay Commission pay matrix', hi: '7वें वेतन आयोग के वेतन मैट्रिक्स का स्तर-6 (रु. 35,400-1,12,400)' },
-      ref: { en: 'SATHEE JE about the exam page (2024 notice)', hi: 'SATHEE JE परीक्षा परिचय पेज (2024 की अधिसूचना)' },
-      url: about,
+      ref: { en: '2026 notice, pay paragraph', hi: '2026 की अधिसूचना, वेतन वाला पैरा' },
+      url: notice,
     },
   ],
+  notConfirmed: {
+    en: [
+      'Education needed for each post: it differs by department, so read the post table in the notice.',
+      'Whether Paper-I has a separate timer for each part: the notice text we read does not say.',
+      'The syllabus below is from the 2024 notice and covers Parts A to C only.',
+    ],
+    hi: [
+      'हर पद के लिए ज़रूरी शिक्षा: यह विभाग के हिसाब से अलग है, इसलिए अधिसूचना में पदों की तालिका पढ़ें।',
+      'पेपर-I में हर भाग का अलग टाइमर है या नहीं: जो अधिसूचना हमने पढ़ी, उसमें यह नहीं लिखा।',
+      'नीचे का पाठ्यक्रम 2024 की अधिसूचना से है और केवल भाग A से C का है।',
+    ],
+  },
   syllabus: [
     {
       name: { en: 'General Intelligence and Reasoning', hi: 'सामान्य बुद्धि और रीज़निंग' },
@@ -98,22 +115,22 @@ export default {
   syllabusSource: { name: 'SATHEE (IIT Kanpur), SSC JE syllabus, from the SSC JE 2024 notice', url: syllabusUrl },
   intro: {
     en: [
-      'SSC JE recruits Junior Engineers (Civil, Electrical and Mechanical). Paper-I has 200 questions: 50 reasoning, 50 general awareness and 100 general engineering in your own stream, 1 mark each, in 2 hours. A wrong answer costs 0.25 marks.',
-      'Paper-II is general engineering only: 100 questions worth 300 marks in 2 hours, with 1 mark cut for each wrong answer. Our practice sets cover the reasoning and general awareness parts; we have no engineering questions yet.',
+      'SSC JE recruits Junior Engineers and, in the 2026 notice, also Scientific Assistants for the India Meteorological Department. Paper-I has 200 questions: 50 reasoning, 50 general awareness and 100 from the subject part you opted for, 1 mark each, in 2 hours. A wrong answer costs 0.25 marks.',
+      'Paper-II is your subject part only: 100 questions worth 300 marks in 2 hours, with 1 mark cut for each wrong answer. Our practice sets cover the reasoning and general awareness parts; we have no engineering questions yet.',
     ],
     hi: [
-      'SSC JE से जूनियर इंजीनियर (सिविल, इलेक्ट्रिकल और मैकेनिकल) भर्ती होते हैं। पेपर-I में 200 प्रश्न होते हैं: 50 रीज़निंग, 50 सामान्य जागरूकता और आपकी अपनी स्ट्रीम के 100 सामान्य इंजीनियरिंग, हर प्रश्न 1 अंक का, 2 घंटे में। हर गलत उत्तर पर 0.25 अंक कटता है।',
-      'पेपर-II केवल सामान्य इंजीनियरिंग का है: 2 घंटे में 300 अंकों के 100 प्रश्न, हर गलत उत्तर पर 1 अंक कटता है। हमारे अभ्यास सेट रीज़निंग और सामान्य जागरूकता वाले भाग के लिए हैं; इंजीनियरिंग के प्रश्न अभी हमारे पास नहीं हैं।',
+      'SSC JE से जूनियर इंजीनियर भर्ती होते हैं, और 2026 की अधिसूचना में भारत मौसम विज्ञान विभाग के वैज्ञानिक सहायक भी। पेपर-I में 200 प्रश्न होते हैं: 50 रीज़निंग, 50 सामान्य जागरूकता और आपके चुने हुए विषय भाग के 100, हर प्रश्न 1 अंक का, 2 घंटे में। हर गलत उत्तर पर 0.25 अंक कटता है।',
+      'पेपर-II केवल आपके विषय भाग का है: 2 घंटे में 300 अंकों के 100 प्रश्न, हर गलत उत्तर पर 1 अंक कटता है। हमारे अभ्यास सेट रीज़निंग और सामान्य जागरूकता वाले भाग के लिए हैं; इंजीनियरिंग के प्रश्न अभी हमारे पास नहीं हैं।',
     ],
   },
   prepTips: {
     en: [
-      'General engineering is half of Paper-I and all of Paper-II, so give most of your time to your own stream.',
+      'Your subject part is half of Paper-I and all of Paper-II, so give most of your time to it.',
       'Paper-II cuts 1 of a question\'s 3 marks for each wrong answer, so guess there only when you can rule out at least one option.',
       'Use our reasoning and general awareness sets for the other half of Paper-I.',
     ],
     hi: [
-      'सामान्य इंजीनियरिंग पेपर-I का आधा और पूरा पेपर-II है, इसलिए ज़्यादातर समय अपनी स्ट्रीम को दें।',
+      'आपका विषय भाग पेपर-I का आधा और पूरा पेपर-II है, इसलिए ज़्यादातर समय उसे दें।',
       'पेपर-II में हर गलत उत्तर पर प्रश्न के 3 में से 1 अंक कटता है, इसलिए वहाँ अंदाज़ा तभी लगाएँ जब कम से कम एक विकल्प हटा सकें।',
       'पेपर-I के बाक़ी आधे भाग के लिए हमारे रीज़निंग और सामान्य जागरूकता सेट करें।',
     ],
