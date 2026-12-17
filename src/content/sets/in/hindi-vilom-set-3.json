@@ -196,34 +196,6 @@
       "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): विलोम list entry 96 gives उपस्थित × अनुपस्थित; the other options are not its opposites"
     },
     {
-      "id": "hin8-07",
-      "q": {
-        "en": "Choose the antonym (विलोम) of \"आशा\".",
-        "hi": "\"आशा\" का विलोम शब्द चुनें।"
-      },
-      "options": {
-        "en": [
-          "उम्मीद",
-          "इच्छा",
-          "भरोसा",
-          "निराशा"
-        ],
-        "hi": [
-          "उम्मीद",
-          "इच्छा",
-          "भरोसा",
-          "निराशा"
-        ]
-      },
-      "answer": 3,
-      "explain": {
-        "en": "\"निराशा\" is the opposite of \"आशा\" (hope / despair). The other options are synonyms or unrelated words.",
-        "hi": "\"आशा\" का उल्टा अर्थ \"निराशा\" है (उम्मीद / उम्मीद न रहना)। बाकी विकल्प समानार्थी हैं या उल्टे नहीं हैं।"
-      },
-      "checkedBy": "hand",
-      "checkNote": "Rajbhasha Hindi Praveen course help literature, Southern Railway (sr.indianrailways.gov.in/cris//uploads/files/1717133432176-PRAVEEN%20%20Help%20Literature.pdf, read 17 Dec 2026): विलोम list entry 102 gives आशा × निराशा; the other options are not its opposites"
-    },
-    {
       "id": "hin8-08",
       "q": {
         "en": "Choose the antonym (विलोम) of \"प्रवेश\".",
