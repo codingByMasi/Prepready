@@ -1,0 +1,300 @@
+{
+  "slug": "profit-and-loss-set-2",
+  "subject": "maths",
+  "topic": "profit-and-loss",
+  "level": "medium",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Profit and loss practice set 2",
+    "hi": "लाभ और हानि अभ्यास सेट 2"
+  },
+  "topicName": {
+    "en": "profit and loss",
+    "hi": "लाभ और हानि"
+  },
+  "intro": {
+    "en": [
+      "Profit and loss percent is always worked out on the cost price, not the selling price. Discount is worked out on the marked price. Keep these two bases apart and most questions become one line."
+    ],
+    "hi": [
+      "लाभ और हानि प्रतिशत हमेशा क्रय मूल्य पर निकाला जाता है, विक्रय मूल्य पर नहीं। छूट अंकित मूल्य पर निकाली जाती है। इन दोनों आधारों को अलग रखें, तो ज़्यादातर प्रश्न एक पंक्ति में हल हो जाते हैं।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "pl2-01",
+      "q": {
+        "en": "An item bought for ₹ 400 is sold for ₹ 460. What is the profit percent?",
+        "hi": "₹ 400 में खरीदी गई वस्तु ₹ 460 में बेची जाती है। लाभ प्रतिशत कितना है?"
+      },
+      "options": {
+        "en": [
+          "12%",
+          "15%",
+          "18%",
+          "20%"
+        ],
+        "hi": [
+          "12%",
+          "15%",
+          "18%",
+          "20%"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Profit = 60.\n60 ÷ 400 × 100 = 15%.",
+        "hi": "लाभ = 60।\n60 ÷ 400 × 100 = 15%।"
+      },
+      "check": "(460-400)*100/400"
+    },
+    {
+      "id": "pl2-02",
+      "q": {
+        "en": "An item is sold for ₹ 540 at a loss of 10%. What was its cost price?",
+        "hi": "एक वस्तु 10% हानि पर ₹ 540 में बेची जाती है। उसका क्रय मूल्य क्या था?"
+      },
+      "options": {
+        "en": [
+          "₹ 594",
+          "₹ 580",
+          "₹ 650",
+          "₹ 600"
+        ],
+        "hi": [
+          "₹ 594",
+          "₹ 580",
+          "₹ 650",
+          "₹ 600"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Selling price = 90% of cost price.\nCost price = 540 × 100 ÷ 90 = 600.",
+        "hi": "विक्रय मूल्य = क्रय मूल्य का 90%।\nक्रय मूल्य = 540 × 100 ÷ 90 = 600।"
+      },
+      "check": "540*100/90"
+    },
+    {
+      "id": "pl2-03",
+      "q": {
+        "en": "A trader buys a fan for ₹ 750 and wants a 20% profit. At what price should he sell it?",
+        "hi": "एक व्यापारी ₹ 750 में पंखा खरीदता है और 20% लाभ चाहता है। उसे पंखा किस दाम पर बेचना चाहिए?"
+      },
+      "options": {
+        "en": [
+          "₹ 900",
+          "₹ 870",
+          "₹ 920",
+          "₹ 950"
+        ],
+        "hi": [
+          "₹ 900",
+          "₹ 870",
+          "₹ 920",
+          "₹ 950"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Selling price = 750 × 120/100 = 900.",
+        "hi": "विक्रय मूल्य = 750 × 120/100 = 900।"
+      },
+      "check": "750*120/100"
+    },
+    {
+      "id": "pl2-04",
+      "q": {
+        "en": "The marked price of a jacket is ₹ 1,200 and the shop gives a 15% discount. What is the selling price?",
+        "hi": "एक जैकेट का अंकित मूल्य ₹ 1,200 है और दुकान 15% छूट देती है। विक्रय मूल्य कितना है?"
+      },
+      "options": {
+        "en": [
+          "₹ 1,000",
+          "₹ 1,050",
+          "₹ 1,020",
+          "₹ 980"
+        ],
+        "hi": [
+          "₹ 1,000",
+          "₹ 1,050",
+          "₹ 1,020",
+          "₹ 980"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Selling price = 1,200 × 85/100 = 1,020.",
+        "hi": "विक्रय मूल्य = 1,200 × 85/100 = 1,020।"
+      },
+      "check": "1200*85/100"
+    },
+    {
+      "id": "pl2-05",
+      "q": {
+        "en": "A shopkeeper buys 12 pens for ₹ 60 and sells 10 pens for ₹ 60. What is his profit percent?",
+        "hi": "एक दुकानदार ₹ 60 में 12 पेन खरीदता है और ₹ 60 में 10 पेन बेचता है। उसका लाभ प्रतिशत कितना है?"
+      },
+      "options": {
+        "en": [
+          "10%",
+          "16%",
+          "20%",
+          "25%"
+        ],
+        "hi": [
+          "10%",
+          "16%",
+          "20%",
+          "25%"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Cost of 1 pen = 60 ÷ 12 = 5. Selling price of 1 pen = 60 ÷ 10 = 6.\nProfit = 1 ÷ 5 × 100 = 20%.",
+        "hi": "1 पेन का क्रय मूल्य = 60 ÷ 12 = 5। 1 पेन का विक्रय मूल्य = 60 ÷ 10 = 6।\nलाभ = 1 ÷ 5 × 100 = 20%।"
+      },
+      "check": "(60/10-60/12)*100/(60/12)"
+    },
+    {
+      "id": "pl2-06",
+      "q": {
+        "en": "A man sells two cycles for ₹ 3,000 each. He gains 20% on one and loses 20% on the other. What is the overall result?",
+        "hi": "एक व्यक्ति दो साइकिलें ₹ 3,000 प्रत्येक में बेचता है। एक पर 20% लाभ और दूसरी पर 20% हानि होती है। कुल परिणाम क्या है?"
+      },
+      "options": {
+        "en": [
+          "Loss of 4%",
+          "Gain of 4%",
+          "No profit, no loss",
+          "Loss of 2%"
+        ],
+        "hi": [
+          "4% हानि",
+          "4% लाभ",
+          "न लाभ, न हानि",
+          "2% हानि"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Cost of first = 3,000 ÷ 1.2 = 2,500. Cost of second = 3,000 ÷ 0.8 = 3,750.\nTotal cost 6,250, total sale 6,000, loss 250.\n250 ÷ 6,250 × 100 = 4% loss.",
+        "hi": "पहली का क्रय मूल्य = 3,000 ÷ 1.2 = 2,500। दूसरी का = 3,000 ÷ 0.8 = 3,750।\nकुल क्रय 6,250, कुल बिक्री 6,000, हानि 250।\n250 ÷ 6,250 × 100 = 4% हानि।"
+      },
+      "check": "(cp=>(cp-6000)*100/cp)(3000*100/120+3000*100/80)===4?'Loss of 4%':'?'"
+    },
+    {
+      "id": "pl2-07",
+      "q": {
+        "en": "The cost price of 20 items equals the selling price of 16 items. What is the profit percent?",
+        "hi": "20 वस्तुओं का क्रय मूल्य 16 वस्तुओं के विक्रय मूल्य के बराबर है। लाभ प्रतिशत कितना है?"
+      },
+      "options": {
+        "en": [
+          "20%",
+          "16%",
+          "24%",
+          "25%"
+        ],
+        "hi": [
+          "20%",
+          "16%",
+          "24%",
+          "25%"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Profit = 20 − 16 = 4 items on a sale of 16 items.\n4 ÷ 16 × 100 = 25%.",
+        "hi": "लाभ = 20 − 16 = 4 वस्तुएँ, 16 वस्तुओं की बिक्री पर।\n4 ÷ 16 × 100 = 25%।"
+      },
+      "check": "(20-16)*100/16"
+    },
+    {
+      "id": "pl2-08",
+      "q": {
+        "en": "A dealer uses a 900 g weight in place of 1 kg and sells at cost price. What is his gain percent?",
+        "hi": "एक विक्रेता 1 किलो की जगह 900 ग्राम का बाट इस्तेमाल करता है और क्रय मूल्य पर बेचता है। उसका लाभ प्रतिशत कितना है?"
+      },
+      "options": {
+        "en": [
+          "10%",
+          "11.11%",
+          "9.09%",
+          "12.5%"
+        ],
+        "hi": [
+          "10%",
+          "11.11%",
+          "9.09%",
+          "12.5%"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "He gives 900 g but charges for 1,000 g.\nGain = 100 ÷ 900 × 100 = 11.11%.",
+        "hi": "वह 900 ग्राम देता है पर 1,000 ग्राम का दाम लेता है।\nलाभ = 100 ÷ 900 × 100 = 11.11%।"
+      },
+      "check": "100*100/900"
+    },
+    {
+      "id": "pl2-09",
+      "q": {
+        "en": "A scooter is bought for ₹ 2,500, ₹ 300 is spent on repairs, and it is sold for ₹ 3,220. What is the profit percent?",
+        "hi": "एक स्कूटर ₹ 2,500 में खरीदा गया, मरम्मत पर ₹ 300 खर्च हुए और वह ₹ 3,220 में बेचा गया। लाभ प्रतिशत कितना है?"
+      },
+      "options": {
+        "en": [
+          "15%",
+          "12%",
+          "16.8%",
+          "28.8%"
+        ],
+        "hi": [
+          "15%",
+          "12%",
+          "16.8%",
+          "28.8%"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Total cost = 2,500 + 300 = 2,800. Profit = 420.\n420 ÷ 2,800 × 100 = 15%.",
+        "hi": "कुल लागत = 2,500 + 300 = 2,800। लाभ = 420।\n420 ÷ 2,800 × 100 = 15%।"
+      },
+      "check": "(3220-2800)*100/2800"
+    },
+    {
+      "id": "pl2-10",
+      "q": {
+        "en": "Selling an item for ₹ 720 gives a loss of 10%. At what price should it be sold to make a profit of 15%?",
+        "hi": "एक वस्तु ₹ 720 में बेचने पर 10% हानि होती है। 15% लाभ के लिए उसे किस दाम पर बेचना चाहिए?"
+      },
+      "options": {
+        "en": [
+          "₹ 880",
+          "₹ 900",
+          "₹ 920",
+          "₹ 950"
+        ],
+        "hi": [
+          "₹ 880",
+          "₹ 900",
+          "₹ 920",
+          "₹ 950"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Cost price = 720 × 100 ÷ 90 = 800.\nFor 15% profit: 800 × 115/100 = 920.",
+        "hi": "क्रय मूल्य = 720 × 100 ÷ 90 = 800।\n15% लाभ के लिए: 800 × 115/100 = 920।"
+      },
+      "check": "720*100/90*115/100"
+    }
+  ]
+}

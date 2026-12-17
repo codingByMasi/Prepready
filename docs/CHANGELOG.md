@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0 (not released)
+- SSC GD language section: three English sets (grammar, error spotting, vocabulary) and three Hindi sets (पर्यायवाची, विलोम, लिंग और वचन). The SSC GD mock now asks the visitor to pick English or Hindi for this section, as in the real exam.
+- Typing test: built-in Remington GAIL and Inscript Hindi layouts, so a computer keyboard set to English types Hindi. Key data from the MIT-licensed Keyman keyboards (licence in public/licences.txt).
+- A second practice set for every one of the 26 topics (10 questions each, 260 new questions). Maths and reasoning answers are recomputed by the test; science and GK answers are hand-checked against other NCERT chapters, quoted in each question.
+- Bank now 58 sets and 745 questions: 470 recomputed by the test, 275 checked by hand.
+
 ## 0.2.0 (not released)
 - Question bank grown to 26 sets and 391 questions: maths (11 sets), reasoning (9), general science (3: physics, chemistry, biology) and general awareness (3: polity, geography, modern history). 281 answers are recomputed by the test; 110 are checked by hand against NCERT chapters and official pages named in each question's checkNote.
 - Daily quiz at /<country>/<lang>/daily-quiz/: 10 questions a day (3 maths, 3 reasoning, 2 science, 2 awareness), the same for everyone on the same date, days-in-a-row count, share button (phone share sheet, or copy).

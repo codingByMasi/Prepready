@@ -1,5 +1,5 @@
 // Typing test scoring in the RRB style: words typed, mistakes, 5% of mistakes forgiven, each final mistake costs 10 words.
-export const splitWords = (text) => text.trim().split(/\s+/).filter(Boolean);
+export const splitWords = (text) => text.normalize('NFC').trim().split(/\s+/).filter(Boolean);
 
 // Fewest word changes (wrong, missing or extra word) to turn what was typed into the start of the passage.
 export function countMistakes(typed, target) {

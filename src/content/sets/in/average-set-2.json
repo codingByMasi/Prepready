@@ -1,0 +1,300 @@
+{
+  "slug": "average-set-2",
+  "subject": "maths",
+  "topic": "average",
+  "level": "medium",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Average practice set 2",
+    "hi": "औसत अभ्यास सेट 2"
+  },
+  "topicName": {
+    "en": "average",
+    "hi": "औसत"
+  },
+  "intro": {
+    "en": [
+      "Turn every average into a total first: total = average × count. Then add or take away the values that join or leave, and divide again. Average speed for a return trip is not the simple average of the two speeds."
+    ],
+    "hi": [
+      "हर औसत को पहले योग में बदलें: योग = औसत × संख्या। फिर जुड़ने या हटने वाले मान जोड़ें या घटाएँ और फिर से भाग दें। आने-जाने की यात्रा की औसत चाल दोनों चालों का सीधा औसत नहीं होती।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "avg2-01",
+      "q": {
+        "en": "What is the average of 12, 18, 25, 31 and 44?",
+        "hi": "12, 18, 25, 31 और 44 का औसत क्या है?"
+      },
+      "options": {
+        "en": [
+          "24",
+          "26",
+          "25",
+          "28"
+        ],
+        "hi": [
+          "24",
+          "26",
+          "25",
+          "28"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Sum = 130.\n130 ÷ 5 = 26.",
+        "hi": "योग = 130।\n130 ÷ 5 = 26।"
+      },
+      "check": "(12+18+25+31+44)/5"
+    },
+    {
+      "id": "avg2-02",
+      "q": {
+        "en": "What is the average of the first 10 natural numbers?",
+        "hi": "पहली 10 प्राकृत संख्याओं का औसत क्या है?"
+      },
+      "options": {
+        "en": [
+          "5",
+          "6",
+          "10",
+          "5.5"
+        ],
+        "hi": [
+          "5",
+          "6",
+          "10",
+          "5.5"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Sum of 1 to 10 = 55.\n55 ÷ 10 = 5.5.",
+        "hi": "1 से 10 का योग = 55।\n55 ÷ 10 = 5.5।"
+      },
+      "check": "55/10"
+    },
+    {
+      "id": "avg2-03",
+      "q": {
+        "en": "The average of 6 numbers is 15. When one number is removed, the average of the rest is 14. Which number was removed?",
+        "hi": "6 संख्याओं का औसत 15 है। एक संख्या हटाने पर बाकी का औसत 14 हो जाता है। कौन सी संख्या हटाई गई?"
+      },
+      "options": {
+        "en": [
+          "20",
+          "15",
+          "16",
+          "21"
+        ],
+        "hi": [
+          "20",
+          "15",
+          "16",
+          "21"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Total of 6 = 90. Total of 5 = 70.\nRemoved number = 90 − 70 = 20.",
+        "hi": "6 का योग = 90। 5 का योग = 70।\nहटाई गई संख्या = 90 − 70 = 20।"
+      },
+      "check": "6*15-5*14"
+    },
+    {
+      "id": "avg2-04",
+      "q": {
+        "en": "The average age of 30 students is 14 years. When the teacher's age is added, the average becomes 15 years. How old is the teacher?",
+        "hi": "30 छात्रों की औसत आयु 14 वर्ष है। शिक्षक की आयु जोड़ने पर औसत 15 वर्ष हो जाता है। शिक्षक की आयु कितनी है?"
+      },
+      "options": {
+        "en": [
+          "44 years",
+          "46 years",
+          "45 years",
+          "40 years"
+        ],
+        "hi": [
+          "44 वर्ष",
+          "46 वर्ष",
+          "45 वर्ष",
+          "40 वर्ष"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Total with teacher = 31 × 15 = 465. Total of students = 30 × 14 = 420.\nTeacher = 465 − 420 = 45 years.",
+        "hi": "शिक्षक सहित योग = 31 × 15 = 465। छात्रों का योग = 30 × 14 = 420।\nशिक्षक = 465 − 420 = 45 वर्ष।"
+      },
+      "check": "31*15-30*14"
+    },
+    {
+      "id": "avg2-05",
+      "q": {
+        "en": "A batsman has an average of 40 runs after 10 innings. How many runs must he score in the 11th innings to raise his average to 42?",
+        "hi": "एक बल्लेबाज़ का 10 पारियों के बाद औसत 40 रन है। औसत 42 करने के लिए 11वीं पारी में उसे कितने रन बनाने होंगे?"
+      },
+      "options": {
+        "en": [
+          "52",
+          "60",
+          "62",
+          "64"
+        ],
+        "hi": [
+          "52",
+          "60",
+          "62",
+          "64"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Needed total = 11 × 42 = 462. Present total = 400.\nRuns needed = 462 − 400 = 62.",
+        "hi": "ज़रूरी योग = 11 × 42 = 462। अभी का योग = 400।\nज़रूरी रन = 462 − 400 = 62।"
+      },
+      "check": "11*42-10*40"
+    },
+    {
+      "id": "avg2-06",
+      "q": {
+        "en": "The average of 5 consecutive even numbers is 24. What is the largest of them?",
+        "hi": "5 क्रमागत सम संख्याओं का औसत 24 है। उनमें सबसे बड़ी संख्या कौन सी है?"
+      },
+      "options": {
+        "en": [
+          "28",
+          "26",
+          "30",
+          "32"
+        ],
+        "hi": [
+          "28",
+          "26",
+          "30",
+          "32"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The middle number is the average, 24.\nThe numbers are 20, 22, 24, 26, 28.",
+        "hi": "बीच वाली संख्या ही औसत है, 24।\nसंख्याएँ 20, 22, 24, 26, 28 हैं।"
+      },
+      "check": "24+2*2"
+    },
+    {
+      "id": "avg2-07",
+      "q": {
+        "en": "The average weight of A, B and C is 60 kg. The average of A and B is 55 kg and of B and C is 62 kg. What is B's weight?",
+        "hi": "A, B और C का औसत वज़न 60 किलो है। A और B का औसत 55 किलो तथा B और C का औसत 62 किलो है। B का वज़न कितना है?"
+      },
+      "options": {
+        "en": [
+          "52 kg",
+          "56 kg",
+          "58 kg",
+          "54 kg"
+        ],
+        "hi": [
+          "52 किलो",
+          "56 किलो",
+          "58 किलो",
+          "54 किलो"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "A + B + C = 180, A + B = 110, B + C = 124.\nB = 110 + 124 − 180 = 54 kg.",
+        "hi": "A + B + C = 180, A + B = 110, B + C = 124।\nB = 110 + 124 − 180 = 54 किलो।"
+      },
+      "check": "2*55+2*62-3*60"
+    },
+    {
+      "id": "avg2-08",
+      "q": {
+        "en": "A car goes to a town at 60 km/h and comes back on the same road at 40 km/h. What is its average speed for the whole trip?",
+        "hi": "एक कार किसी कस्बे तक 60 किमी/घंटा से जाती है और उसी रास्ते से 40 किमी/घंटा से लौटती है। पूरी यात्रा की औसत चाल क्या है?"
+      },
+      "options": {
+        "en": [
+          "50 km/h",
+          "48 km/h",
+          "45 km/h",
+          "52 km/h"
+        ],
+        "hi": [
+          "50 किमी/घंटा",
+          "48 किमी/घंटा",
+          "45 किमी/घंटा",
+          "52 किमी/घंटा"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "For equal distances, average speed = 2 × 60 × 40 ÷ (60 + 40) = 48 km/h.",
+        "hi": "बराबर दूरी के लिए औसत चाल = 2 × 60 × 40 ÷ (60 + 40) = 48 किमी/घंटा।"
+      },
+      "check": "2*60*40/(60+40)"
+    },
+    {
+      "id": "avg2-09",
+      "q": {
+        "en": "The average of 4 numbers is 35. The average of the first three is 30. What is the fourth number?",
+        "hi": "4 संख्याओं का औसत 35 है। पहली तीन का औसत 30 है। चौथी संख्या क्या है?"
+      },
+      "options": {
+        "en": [
+          "50",
+          "45",
+          "40",
+          "55"
+        ],
+        "hi": [
+          "50",
+          "45",
+          "40",
+          "55"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Total of 4 = 140. Total of 3 = 90.\nFourth = 140 − 90 = 50.",
+        "hi": "4 का योग = 140। 3 का योग = 90।\nचौथी = 140 − 90 = 50।"
+      },
+      "check": "4*35-3*30"
+    },
+    {
+      "id": "avg2-10",
+      "q": {
+        "en": "The average of 25 results is 18. The average of the first 12 is 14 and of the last 12 is 17. What is the 13th result?",
+        "hi": "25 परिणामों का औसत 18 है। पहले 12 का औसत 14 और आख़िरी 12 का औसत 17 है। 13वाँ परिणाम क्या है?"
+      },
+      "options": {
+        "en": [
+          "68",
+          "72",
+          "78",
+          "81"
+        ],
+        "hi": [
+          "68",
+          "72",
+          "78",
+          "81"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Total = 450. First 12 = 168. Last 12 = 204.\n13th = 450 − 168 − 204 = 78.",
+        "hi": "योग = 450। पहले 12 = 168। आख़िरी 12 = 204।\n13वाँ = 450 − 168 − 204 = 78।"
+      },
+      "check": "25*18-12*14-12*17"
+    }
+  ]
+}

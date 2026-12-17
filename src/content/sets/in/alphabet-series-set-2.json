@@ -1,0 +1,300 @@
+{
+  "slug": "alphabet-series-set-2",
+  "subject": "reasoning",
+  "topic": "alphabet-series",
+  "level": "medium",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Alphabet series practice set 2",
+    "hi": "वर्णमाला श्रृंखला अभ्यास सेट 2"
+  },
+  "topicName": {
+    "en": "alphabet series",
+    "hi": "वर्णमाला श्रृंखला"
+  },
+  "intro": {
+    "en": [
+      "This set has growing gaps (+1, +2, +3 …), pairs that move in opposite directions and one series that runs past Z. Write the place number under each letter before you look for the rule."
+    ],
+    "hi": [
+      "इस सेट में बढ़ते अंतर (+1, +2, +3 …), उलटी दिशा में चलने वाले जोड़े और एक ऐसी श्रृंखला है जो Z के आगे जाती है। नियम ढूँढने से पहले हर अक्षर के नीचे उसकी स्थान संख्या लिखें।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "as2-01",
+      "q": {
+        "en": "Find the next term: B, E, H, K, ?",
+        "hi": "अगला पद ज्ञात करें: B, E, H, K, ?"
+      },
+      "options": {
+        "en": [
+          "M",
+          "N",
+          "O",
+          "L"
+        ],
+        "hi": [
+          "M",
+          "N",
+          "O",
+          "L"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Each letter is 3 places after the one before: K(11) + 3 = N(14).",
+        "hi": "हर अक्षर पिछले से 3 स्थान आगे है: K(11) + 3 = N(14)।"
+      },
+      "check": "shift('K',3)"
+    },
+    {
+      "id": "as2-02",
+      "q": {
+        "en": "Find the next term: Z, X, V, T, ?",
+        "hi": "अगला पद ज्ञात करें: Z, X, V, T, ?"
+      },
+      "options": {
+        "en": [
+          "S",
+          "Q",
+          "P",
+          "R"
+        ],
+        "hi": [
+          "S",
+          "Q",
+          "P",
+          "R"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Each letter is 2 places before the one before: T(20) − 2 = R(18).",
+        "hi": "हर अक्षर पिछले से 2 स्थान पीछे है: T(20) − 2 = R(18)।"
+      },
+      "check": "shift('T',-2)"
+    },
+    {
+      "id": "as2-03",
+      "q": {
+        "en": "Find the next term: C, F, J, O, ?",
+        "hi": "अगला पद ज्ञात करें: C, F, J, O, ?"
+      },
+      "options": {
+        "en": [
+          "U",
+          "T",
+          "V",
+          "S"
+        ],
+        "hi": [
+          "U",
+          "T",
+          "V",
+          "S"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The gaps grow: +3, +4, +5, so the next gap is +6.\nO(15) + 6 = U(21).",
+        "hi": "अंतर बढ़ रहे हैं: +3, +4, +5, तो अगला अंतर +6 है।\nO(15) + 6 = U(21)।"
+      },
+      "check": "shift('O',6)"
+    },
+    {
+      "id": "as2-04",
+      "q": {
+        "en": "Find the next term: AC, CE, EG, GI, ?",
+        "hi": "अगला पद ज्ञात करें: AC, CE, EG, GI, ?"
+      },
+      "options": {
+        "en": [
+          "HJ",
+          "IJ",
+          "IK",
+          "JK"
+        ],
+        "hi": [
+          "HJ",
+          "IJ",
+          "IK",
+          "JK"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Both letters move 2 places each time: G→I and I→K.",
+        "hi": "दोनों अक्षर हर बार 2 स्थान आगे जाते हैं: G→I और I→K।"
+      },
+      "check": "shift('GI',2)"
+    },
+    {
+      "id": "as2-05",
+      "q": {
+        "en": "Find the next term: BZ, CY, DX, EW, ?",
+        "hi": "अगला पद ज्ञात करें: BZ, CY, DX, EW, ?"
+      },
+      "options": {
+        "en": [
+          "FU",
+          "GV",
+          "FV",
+          "EV"
+        ],
+        "hi": [
+          "FU",
+          "GV",
+          "FV",
+          "EV"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "First letters go forward (B, C, D, E, F); second letters go back (Z, Y, X, W, V).",
+        "hi": "पहले अक्षर आगे जाते हैं (B, C, D, E, F); दूसरे अक्षर पीछे (Z, Y, X, W, V)।"
+      },
+      "check": "shift('E',1)+shift('W',-1)"
+    },
+    {
+      "id": "as2-06",
+      "q": {
+        "en": "Find the next term: A, B, D, G, K, ?",
+        "hi": "अगला पद ज्ञात करें: A, B, D, G, K, ?"
+      },
+      "options": {
+        "en": [
+          "P",
+          "O",
+          "Q",
+          "N"
+        ],
+        "hi": [
+          "P",
+          "O",
+          "Q",
+          "N"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The gaps are +1, +2, +3, +4, so the next gap is +5.\nK(11) + 5 = P(16).",
+        "hi": "अंतर +1, +2, +3, +4 हैं, तो अगला अंतर +5 है।\nK(11) + 5 = P(16)।"
+      },
+      "check": "shift('K',5)"
+    },
+    {
+      "id": "as2-07",
+      "q": {
+        "en": "Find the next term: Y, W, T, P, ?",
+        "hi": "अगला पद ज्ञात करें: Y, W, T, P, ?"
+      },
+      "options": {
+        "en": [
+          "L",
+          "J",
+          "M",
+          "K"
+        ],
+        "hi": [
+          "L",
+          "J",
+          "M",
+          "K"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The letters go back by 2, 3, 4, so next by 5.\nP(16) − 5 = K(11).",
+        "hi": "अक्षर 2, 3, 4 स्थान पीछे जाते हैं, तो अगली बार 5।\nP(16) − 5 = K(11)।"
+      },
+      "check": "shift('P',-5)"
+    },
+    {
+      "id": "as2-08",
+      "q": {
+        "en": "Find the next term: ACE, BDF, CEG, DFH, ?",
+        "hi": "अगला पद ज्ञात करें: ACE, BDF, CEG, DFH, ?"
+      },
+      "options": {
+        "en": [
+          "EFG",
+          "EGI",
+          "FGI",
+          "EGH"
+        ],
+        "hi": [
+          "EFG",
+          "EGI",
+          "FGI",
+          "EGH"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Every letter of the group moves 1 place: D→E, F→G, H→I.",
+        "hi": "समूह का हर अक्षर 1 स्थान आगे जाता है: D→E, F→G, H→I।"
+      },
+      "check": "shift('DFH',1)"
+    },
+    {
+      "id": "as2-09",
+      "q": {
+        "en": "In the English alphabet, which letter is 8th to the right of the 12th letter from the left?",
+        "hi": "अंग्रेज़ी वर्णमाला में बाएँ से 12वें अक्षर के दाईं ओर 8वाँ अक्षर कौन सा है?"
+      },
+      "options": {
+        "en": [
+          "T",
+          "S",
+          "U",
+          "D"
+        ],
+        "hi": [
+          "T",
+          "S",
+          "U",
+          "D"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The 12th letter is L. Count 8 to the right: 12 + 8 = 20, and the 20th letter is T.",
+        "hi": "12वाँ अक्षर L है। दाईं ओर 8 गिनें: 12 + 8 = 20, और 20वाँ अक्षर T है।"
+      },
+      "check": "shift('L',8)"
+    },
+    {
+      "id": "as2-10",
+      "q": {
+        "en": "Find the next term: M, N, P, S, W, ?",
+        "hi": "अगला पद ज्ञात करें: M, N, P, S, W, ?"
+      },
+      "options": {
+        "en": [
+          "A",
+          "C",
+          "B",
+          "Z"
+        ],
+        "hi": [
+          "A",
+          "C",
+          "B",
+          "Z"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The gaps are +1, +2, +3, +4, so the next gap is +5.\nW(23) + 5 = 28. After Z the count starts again at A, so 28 − 26 = 2, which is B.",
+        "hi": "अंतर +1, +2, +3, +4 हैं, तो अगला अंतर +5 है।\nW(23) + 5 = 28। Z के बाद गिनती फिर A से शुरू होती है, तो 28 − 26 = 2, यानी B।"
+      },
+      "check": "shift('W',5)"
+    }
+  ]
+}

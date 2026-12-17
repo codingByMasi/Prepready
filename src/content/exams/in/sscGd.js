@@ -11,7 +11,14 @@ export default {
     { subject: 'reasoning', name: { en: 'General Intelligence and Reasoning', hi: 'सामान्य बुद्धि और रीज़निंग' }, questions: 20 },
     { subject: 'awareness', bank: ['awareness', 'science'], name: { en: 'General Knowledge and General Awareness', hi: 'सामान्य ज्ञान और सामान्य जागरूकता' }, questions: 20 },
     { subject: 'maths', name: { en: 'Elementary Mathematics', hi: 'प्रारंभिक गणित' }, questions: 20 },
-    { subject: 'language', name: { en: 'English or Hindi', hi: 'अंग्रेज़ी या हिंदी' }, questions: 20 },
+    {
+      subject: 'language', name: { en: 'English or Hindi', hi: 'अंग्रेज़ी या हिंदी' }, questions: 20,
+      // The candidate answers this part in one language of their choice.
+      choices: [
+        { key: 'english', bank: ['english'], name: { en: 'English language', hi: 'अंग्रेज़ी भाषा' } },
+        { key: 'hindi', bank: ['hindi'], name: { en: 'Hindi language', hi: 'हिंदी भाषा' } },
+      ],
+    },
   ],
   source: { name: 'SATHEE (IIT Kanpur), SSC GD exam pattern', url: 'https://sathee.iitk.ac.in/sathee-ssc/ssc-exams/ssc-cgd/ssc-details/exam-pattern' },
   official: { name: { en: 'Staff Selection Commission, ssc.gov.in', hi: 'कर्मचारी चयन आयोग, ssc.gov.in' }, url: 'https://ssc.gov.in/' },

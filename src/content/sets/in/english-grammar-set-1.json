@@ -1,0 +1,450 @@
+{
+  "slug": "english-grammar-set-1",
+  "subject": "english",
+  "topic": "grammar",
+  "level": "easy",
+  "exams": [
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "English language: grammar set 1",
+    "hi": "अंग्रेज़ी भाषा: व्याकरण सेट 1"
+  },
+  "topicName": {
+    "en": "English grammar",
+    "hi": "अंग्रेज़ी व्याकरण"
+  },
+  "intro": {
+    "en": [
+      "SSC GD part D can be taken in English. These fill-in-the-blank questions test the grammar points that come up most: since and for, tenses with time words, a and an, comparatives, modal verbs, the passive and much and many.",
+      "Every answer was checked against the British Council LearnEnglish grammar reference or the Merriam-Webster dictionary. Read the rule in each solution, not just the answer."
+    ],
+    "hi": [
+      "SSC GD का भाग D अंग्रेज़ी में दिया जा सकता है। रिक्त स्थान वाले ये प्रश्न सबसे ज़्यादा आने वाले व्याकरण नियम जाँचते हैं: since और for, समय वाले शब्दों के साथ tense, a और an, comparative, modal verbs, passive और much और many।",
+      "हर उत्तर British Council LearnEnglish के व्याकरण पेज या Merriam-Webster शब्दकोश से जाँचा गया है। हर हल में सिर्फ़ उत्तर नहीं, नियम भी पढ़ें।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "eng1-01",
+      "q": {
+        "en": "Fill in the blank: She has lived in Pune ___ 2015.",
+        "hi": "रिक्त स्थान भरें: She has lived in Pune ___ 2015."
+      },
+      "options": {
+        "en": [
+          "for",
+          "since",
+          "from",
+          "at"
+        ],
+        "hi": [
+          "for",
+          "since",
+          "from",
+          "at"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "2015 is the point when it started, so we use \"since\". \"For\" goes with a length of time (for six years).",
+        "hi": "2015 वह समय है जब शुरुआत हुई, इसलिए \"since\" आएगा। \"for\" समय की अवधि के साथ आता है (for six years)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect: \"After a clause with the present perfect we often use a clause with since to show when something started in the past.\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng1-02",
+      "q": {
+        "en": "Fill in the blank: I have been waiting here ___ two hours.",
+        "hi": "रिक्त स्थान भरें: I have been waiting here ___ two hours."
+      },
+      "options": {
+        "en": [
+          "since",
+          "from",
+          "for",
+          "by"
+        ],
+        "hi": [
+          "since",
+          "from",
+          "for",
+          "by"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"Two hours\" is a length of time, so we use \"for\".",
+        "hi": "\"two hours\" समय की अवधि है, इसलिए \"for\" आएगा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect, example \"They've been married for nearly fifty years\" (for + length of time) (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng1-03",
+      "q": {
+        "en": "Fill in the blank: I ___ him at the station yesterday.",
+        "hi": "रिक्त स्थान भरें: I ___ him at the station yesterday."
+      },
+      "options": {
+        "en": [
+          "have seen",
+          "saw",
+          "had seen",
+          "see"
+        ],
+        "hi": [
+          "have seen",
+          "saw",
+          "had seen",
+          "see"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Yesterday\" is a finished past time, so we use the past simple \"saw\", not the present perfect.",
+        "hi": "\"yesterday\" बीता हुआ समय है, इसलिए past simple \"saw\" आएगा, present perfect नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect: \"We do not use the present perfect with adverbials which refer to a finished past time\", listing yesterday (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng1-04",
+      "q": {
+        "en": "Fill in the blank: When I ___ home, I will call you.",
+        "hi": "रिक्त स्थान भरें: When I ___ home, I will call you."
+      },
+      "options": {
+        "en": [
+          "will reach",
+          "reach",
+          "reached",
+          "would reach"
+        ],
+        "hi": [
+          "will reach",
+          "reach",
+          "reached",
+          "would reach"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "After \"when\" we use the present tense for the future, not \"will\".",
+        "hi": "\"when\" के बाद भविष्य के लिए present tense आता है, \"will\" नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/verbs-time-clauses-if-clauses: \"In time clauses with words like when, after and until, we often use present tense forms to talk about the future\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng1-05",
+      "q": {
+        "en": "Fill in the blank: If it rains tomorrow, we ___ at home.",
+        "hi": "रिक्त स्थान भरें: If it rains tomorrow, we ___ at home."
+      },
+      "options": {
+        "en": [
+          "will stay",
+          "would stay",
+          "stayed",
+          "would have stayed"
+        ],
+        "hi": [
+          "will stay",
+          "would stay",
+          "stayed",
+          "would have stayed"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "This is a real future condition: if + present tense, then \"will\" + verb.",
+        "hi": "यह भविष्य की असली शर्त है: if + present tense, फिर \"will\" + verb।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/verbs-time-clauses-if-clauses: example \"We won't be able to go out if it is raining\" (if + present, will in the main clause) (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng1-06",
+      "q": {
+        "en": "Fill in the blank: He waited for ___ hour at the bank.",
+        "hi": "रिक्त स्थान भरें: He waited for ___ hour at the bank."
+      },
+      "options": {
+        "en": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "hi": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The h in \"hour\" is silent, so the word starts with a vowel sound and takes \"an\".",
+        "hi": "\"hour\" में h नहीं बोला जाता, शब्द स्वर ध्वनि से शुरू होता है, इसलिए \"an\" आएगा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/indefinite-article: \"the choice of a or an depends on sound, not spelling\", example \"an hour\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng1-07",
+      "q": {
+        "en": "Fill in the blank: She is ___ university student.",
+        "hi": "रिक्त स्थान भरें: She is ___ university student."
+      },
+      "options": {
+        "en": [
+          "an",
+          "a",
+          "the",
+          "no article"
+        ],
+        "hi": [
+          "an",
+          "a",
+          "the",
+          "no article"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"University\" starts with a \"yu\" sound, which is a consonant sound, so we use \"a\".",
+        "hi": "\"university\" \"यू\" ध्वनि से शुरू होता है, जो व्यंजन ध्वनि है, इसलिए \"a\" आएगा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/indefinite-article: choice depends on sound, example \"a university\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng1-08",
+      "q": {
+        "en": "Fill in the blank: This road is ___ than that one.",
+        "hi": "रिक्त स्थान भरें: This road is ___ than that one."
+      },
+      "options": {
+        "en": [
+          "more wide",
+          "wider",
+          "widest",
+          "most wide"
+        ],
+        "hi": [
+          "more wide",
+          "wider",
+          "widest",
+          "most wide"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Wide\" has one syllable, so its comparative is \"wider\". We use \"than\" after a comparative.",
+        "hi": "\"wide\" एक अक्षर (syllable) का है, इसलिए comparative \"wider\" होगा। comparative के बाद \"than\" आता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/comparative-superlative-adjectives: \"We usually add -er and -est to one-syllable words\"; ending in -e adds only -r (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng1-09",
+      "q": {
+        "en": "Fill in the blank: Ramesh is the ___ boy in the class.",
+        "hi": "रिक्त स्थान भरें: Ramesh is the ___ boy in the class."
+      },
+      "options": {
+        "en": [
+          "taller",
+          "tallest",
+          "most tall",
+          "more taller"
+        ],
+        "hi": [
+          "taller",
+          "tallest",
+          "most tall",
+          "more taller"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "He is compared with everyone in the class, so we need the superlative \"tallest\".",
+        "hi": "उसकी तुलना पूरी कक्षा से है, इसलिए superlative \"tallest\" आएगा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/comparative-superlative-adjectives: one-syllable words add -er and -est (old, older, oldest) (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng1-10",
+      "q": {
+        "en": "Fill in the blank: You ___ smoke inside the hospital. It is not allowed.",
+        "hi": "रिक्त स्थान भरें: You ___ smoke inside the hospital. It is not allowed."
+      },
+      "options": {
+        "en": [
+          "mustn't",
+          "needn't",
+          "might",
+          "could"
+        ],
+        "hi": [
+          "mustn't",
+          "needn't",
+          "might",
+          "could"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Something that is not allowed is a prohibition, so we use \"mustn't\".",
+        "hi": "जो काम मना है उसके लिए \"mustn't\" आता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/suggestions-obligations: \"We use mustn't for prohibitions\", example \"You mustn't make any noise in the library\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng1-11",
+      "q": {
+        "en": "Fill in the blank: The letter ___ by the clerk yesterday.",
+        "hi": "रिक्त स्थान भरें: The letter ___ by the clerk yesterday."
+      },
+      "options": {
+        "en": [
+          "wrote",
+          "was written",
+          "has written",
+          "is writing"
+        ],
+        "hi": [
+          "wrote",
+          "was written",
+          "has written",
+          "is writing"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The letter did not write itself, so we need the passive: was + past participle \"written\".",
+        "hi": "चिट्ठी ने खुद नहीं लिखा, इसलिए passive चाहिए: was + past participle \"written\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/active-passive-voice: \"Passive forms are made up of the verb be with a past participle\"; irregular-verbs: write, wrote, written (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng1-12",
+      "q": {
+        "en": "Fill in the blank: I am looking forward to ___ you.",
+        "hi": "रिक्त स्थान भरें: I am looking forward to ___ you."
+      },
+      "options": {
+        "en": [
+          "meet",
+          "meeting",
+          "met",
+          "be meet"
+        ],
+        "hi": [
+          "meet",
+          "meeting",
+          "met",
+          "be meet"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "In \"look forward to\", \"to\" is a preposition, so the verb after it takes the -ing form.",
+        "hi": "\"look forward to\" में \"to\" preposition है, इसलिए उसके बाद verb का -ing रूप आता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/look%20forward%20to: examples \"looking forward to working\", \"looks forward to spending\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng1-13",
+      "q": {
+        "en": "Fill in the blank: The teacher made him ___ the work again.",
+        "hi": "रिक्त स्थान भरें: The teacher made him ___ the work again."
+      },
+      "options": {
+        "en": [
+          "to do",
+          "do",
+          "doing",
+          "done"
+        ],
+        "hi": [
+          "to do",
+          "do",
+          "doing",
+          "done"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Make\" + person + verb without \"to\": made him do.",
+        "hi": "\"make\" + व्यक्ति + बिना \"to\" का verb: made him do।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/verbs-followed-infinitive: make and let take noun + infinitive without to, example \"The doctor made me wait for almost an hour\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng1-14",
+      "q": {
+        "en": "Fill in the blank: There isn't ___ milk left in the jug.",
+        "hi": "रिक्त स्थान भरें: There isn't ___ milk left in the jug."
+      },
+      "options": {
+        "en": [
+          "many",
+          "much",
+          "a few",
+          "few"
+        ],
+        "hi": [
+          "many",
+          "much",
+          "a few",
+          "few"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Milk\" is uncountable, so we use \"much\". \"Many\" and \"a few\" go with plural countable nouns.",
+        "hi": "\"milk\" गिना नहीं जा सकता, इसलिए \"much\" आएगा। \"many\" और \"a few\" गिनी जाने वाली चीज़ों के साथ आते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/quantifiers: \"(not) much\" is used only with uncount nouns; \"(not) many\" only with count nouns (read 17 Dec 2026)"
+    },
+    {
+      "id": "eng1-15",
+      "q": {
+        "en": "Fill in the blank: They ___ to the market last Sunday.",
+        "hi": "रिक्त स्थान भरें: They ___ to the market last Sunday."
+      },
+      "options": {
+        "en": [
+          "go",
+          "went",
+          "gone",
+          "have gone"
+        ],
+        "hi": [
+          "go",
+          "went",
+          "gone",
+          "have gone"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Last Sunday\" is finished past time, so we use the past simple \"went\".",
+        "hi": "\"last Sunday\" बीता हुआ समय है, इसलिए past simple \"went\" आएगा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/irregular-verbs: go, went, gone; present-perfect: no present perfect with finished past time (read 17 Dec 2026)"
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "slug": "mensuration-set-2",
+  "subject": "maths",
+  "topic": "mensuration",
+  "level": "medium",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Mensuration (area and volume) practice set 2",
+    "hi": "क्षेत्रमिति (क्षेत्रफल और आयतन) अभ्यास सेट 2"
+  },
+  "topicName": {
+    "en": "mensuration",
+    "hi": "क्षेत्रमिति"
+  },
+  "intro": {
+    "en": [
+      "Learn these: rectangle area = length × breadth; circle area = πr² and circumference = 2πr; triangle area = ½ × base × height; cube volume = a³ and surface = 6a²; cylinder volume = πr²h. Take π = 22/7 when the radius is a multiple of 7."
+    ],
+    "hi": [
+      "ये याद रखें: आयत का क्षेत्रफल = लंबाई × चौड़ाई; वृत्त का क्षेत्रफल = πr² और परिधि = 2πr; त्रिभुज का क्षेत्रफल = ½ × आधार × ऊँचाई; घन का आयतन = a³ और पृष्ठ = 6a²; बेलन का आयतन = πr²h। त्रिज्या 7 का गुणज हो तो π = 22/7 लें।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "mens2-01",
+      "q": {
+        "en": "What is the area of a rectangle 24 m long and 15 m wide?",
+        "hi": "24 मीटर लंबे और 15 मीटर चौड़े आयत का क्षेत्रफल कितना है?"
+      },
+      "options": {
+        "en": [
+          "78 m²",
+          "360 m²",
+          "340 m²",
+          "390 m²"
+        ],
+        "hi": [
+          "78 मी²",
+          "360 मी²",
+          "340 मी²",
+          "390 मी²"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Area = 24 × 15 = 360 m².",
+        "hi": "क्षेत्रफल = 24 × 15 = 360 मी²।"
+      },
+      "check": "24*15"
+    },
+    {
+      "id": "mens2-02",
+      "q": {
+        "en": "A square has an area of 196 cm². What is its perimeter?",
+        "hi": "एक वर्ग का क्षेत्रफल 196 सेमी² है। उसका परिमाप कितना है?"
+      },
+      "options": {
+        "en": [
+          "49 cm",
+          "54 cm",
+          "64 cm",
+          "56 cm"
+        ],
+        "hi": [
+          "49 सेमी",
+          "54 सेमी",
+          "64 सेमी",
+          "56 सेमी"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Side = √196 = 14 cm.\nPerimeter = 4 × 14 = 56 cm.",
+        "hi": "भुजा = √196 = 14 सेमी।\nपरिमाप = 4 × 14 = 56 सेमी।"
+      },
+      "check": "4*Math.sqrt(196)"
+    },
+    {
+      "id": "mens2-03",
+      "q": {
+        "en": "What is the area of a circle with radius 14 cm? (Take π = 22/7.)",
+        "hi": "14 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल कितना है? (π = 22/7 लें।)"
+      },
+      "options": {
+        "en": [
+          "616 cm²",
+          "88 cm²",
+          "576 cm²",
+          "628 cm²"
+        ],
+        "hi": [
+          "616 सेमी²",
+          "88 सेमी²",
+          "576 सेमी²",
+          "628 सेमी²"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Area = 22/7 × 14 × 14 = 616 cm².",
+        "hi": "क्षेत्रफल = 22/7 × 14 × 14 = 616 सेमी²।"
+      },
+      "check": "22/7*14*14"
+    },
+    {
+      "id": "mens2-04",
+      "q": {
+        "en": "What is the circumference of a circle with diameter 35 cm? (Take π = 22/7.)",
+        "hi": "35 सेमी व्यास वाले वृत्त की परिधि कितनी है? (π = 22/7 लें।)"
+      },
+      "options": {
+        "en": [
+          "105 cm",
+          "115 cm",
+          "110 cm",
+          "220 cm"
+        ],
+        "hi": [
+          "105 सेमी",
+          "115 सेमी",
+          "110 सेमी",
+          "220 सेमी"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Circumference = π × diameter = 22/7 × 35 = 110 cm.",
+        "hi": "परिधि = π × व्यास = 22/7 × 35 = 110 सेमी।"
+      },
+      "check": "22/7*35"
+    },
+    {
+      "id": "mens2-05",
+      "q": {
+        "en": "What is the area of a triangle with base 18 cm and height 12 cm?",
+        "hi": "18 सेमी आधार और 12 सेमी ऊँचाई वाले त्रिभुज का क्षेत्रफल कितना है?"
+      },
+      "options": {
+        "en": [
+          "216 cm²",
+          "96 cm²",
+          "108 cm²",
+          "120 cm²"
+        ],
+        "hi": [
+          "216 सेमी²",
+          "96 सेमी²",
+          "108 सेमी²",
+          "120 सेमी²"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Area = ½ × 18 × 12 = 108 cm².",
+        "hi": "क्षेत्रफल = ½ × 18 × 12 = 108 सेमी²।"
+      },
+      "check": "18*12/2"
+    },
+    {
+      "id": "mens2-06",
+      "q": {
+        "en": "What is the volume of a cube with an edge of 7 cm?",
+        "hi": "7 सेमी किनारे वाले घन का आयतन कितना है?"
+      },
+      "options": {
+        "en": [
+          "343 cm³",
+          "294 cm³",
+          "147 cm³",
+          "49 cm³"
+        ],
+        "hi": [
+          "343 सेमी³",
+          "294 सेमी³",
+          "147 सेमी³",
+          "49 सेमी³"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Volume = 7 × 7 × 7 = 343 cm³.",
+        "hi": "आयतन = 7 × 7 × 7 = 343 सेमी³।"
+      },
+      "check": "7**3"
+    },
+    {
+      "id": "mens2-07",
+      "q": {
+        "en": "What is the total surface area of a cube with an edge of 5 cm?",
+        "hi": "5 सेमी किनारे वाले घन का कुल पृष्ठीय क्षेत्रफल कितना है?"
+      },
+      "options": {
+        "en": [
+          "125 cm²",
+          "100 cm²",
+          "175 cm²",
+          "150 cm²"
+        ],
+        "hi": [
+          "125 सेमी²",
+          "100 सेमी²",
+          "175 सेमी²",
+          "150 सेमी²"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "A cube has 6 square faces.\n6 × 5 × 5 = 150 cm².",
+        "hi": "घन के 6 वर्गाकार फलक होते हैं।\n6 × 5 × 5 = 150 सेमी²।"
+      },
+      "check": "6*5*5"
+    },
+    {
+      "id": "mens2-08",
+      "q": {
+        "en": "What is the volume of a box 12 cm long, 8 cm wide and 5 cm high?",
+        "hi": "12 सेमी लंबे, 8 सेमी चौड़े और 5 सेमी ऊँचे डिब्बे का आयतन कितना है?"
+      },
+      "options": {
+        "en": [
+          "400 cm³",
+          "480 cm³",
+          "500 cm³",
+          "496 cm³"
+        ],
+        "hi": [
+          "400 सेमी³",
+          "480 सेमी³",
+          "500 सेमी³",
+          "496 सेमी³"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Volume = 12 × 8 × 5 = 480 cm³.",
+        "hi": "आयतन = 12 × 8 × 5 = 480 सेमी³।"
+      },
+      "check": "12*8*5"
+    },
+    {
+      "id": "mens2-09",
+      "q": {
+        "en": "What is the volume of a cylinder with radius 7 cm and height 10 cm? (Take π = 22/7.)",
+        "hi": "7 सेमी त्रिज्या और 10 सेमी ऊँचाई वाले बेलन का आयतन कितना है? (π = 22/7 लें।)"
+      },
+      "options": {
+        "en": [
+          "1540 cm³",
+          "1440 cm³",
+          "1504 cm³",
+          "1650 cm³"
+        ],
+        "hi": [
+          "1540 सेमी³",
+          "1440 सेमी³",
+          "1504 सेमी³",
+          "1650 सेमी³"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Volume = 22/7 × 7 × 7 × 10 = 1540 cm³.",
+        "hi": "आयतन = 22/7 × 7 × 7 × 10 = 1540 सेमी³।"
+      },
+      "check": "22/7*7*7*10"
+    },
+    {
+      "id": "mens2-10",
+      "q": {
+        "en": "The two shorter sides of a right-angled triangle are 9 cm and 12 cm. How long is the longest side?",
+        "hi": "एक समकोण त्रिभुज की दो छोटी भुजाएँ 9 सेमी और 12 सेमी हैं। सबसे लंबी भुजा कितनी है?"
+      },
+      "options": {
+        "en": [
+          "13 cm",
+          "16 cm",
+          "15 cm",
+          "21 cm"
+        ],
+        "hi": [
+          "13 सेमी",
+          "16 सेमी",
+          "15 सेमी",
+          "21 सेमी"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Longest side = √(9² + 12²) = √225 = 15 cm.",
+        "hi": "सबसे लंबी भुजा = √(9² + 12²) = √225 = 15 सेमी।"
+      },
+      "check": "Math.hypot(9,12)"
+    }
+  ]
+}

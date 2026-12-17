@@ -1,0 +1,310 @@
+{
+  "slug": "chemistry-basics-set-2",
+  "subject": "science",
+  "topic": "chemistry",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "General science: chemistry set 2",
+    "hi": "सामान्य विज्ञान: रसायन विज्ञान सेट 2"
+  },
+  "topicName": {
+    "en": "chemistry",
+    "hi": "रसायन विज्ञान"
+  },
+  "intro": {
+    "en": [
+      "These questions follow two more NCERT Class 10 Science chapters: chemical reactions and equations, and carbon and its compounds. Each answer was checked against the NCERT chapter."
+    ],
+    "hi": [
+      "ये प्रश्न NCERT कक्षा 10 विज्ञान के दो और अध्यायों पर आधारित हैं: रासायनिक अभिक्रियाएँ और समीकरण, तथा कार्बन और उसके यौगिक। हर उत्तर NCERT अध्याय से जाँचा गया है।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "chem2-01",
+      "q": {
+        "en": "What colour does white silver chloride turn in sunlight?",
+        "hi": "सूर्य के प्रकाश में सफ़ेद सिल्वर क्लोराइड किस रंग का हो जाता है?"
+      },
+      "options": {
+        "en": [
+          "Blue",
+          "Grey",
+          "Green",
+          "Red"
+        ],
+        "hi": [
+          "नीला",
+          "धूसर (स्लेटी)",
+          "हरा",
+          "लाल"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Sunlight breaks silver chloride down, and the white solid turns grey.",
+        "hi": "सूर्य का प्रकाश सिल्वर क्लोराइड को विघटित करता है, और सफ़ेद ठोस धूसर हो जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 1 Chemical Reactions and Equations (ncert.nic.in/textbook/pdf/jesc101.pdf, read 17 Dec 2026): 'You will see that white silver chloride turns grey in sunlight.'"
+    },
+    {
+      "id": "chem2-02",
+      "q": {
+        "en": "How does a magnesium ribbon burn in air?",
+        "hi": "मैग्नीशियम रिबन हवा में कैसे जलता है?"
+      },
+      "options": {
+        "en": [
+          "With a blue flame",
+          "With a yellow smoky flame",
+          "It does not burn",
+          "With a dazzling white flame"
+        ],
+        "hi": [
+          "नीली लौ के साथ",
+          "पीली धुएँ वाली लौ के साथ",
+          "यह नहीं जलता",
+          "चमकदार सफ़ेद लौ के साथ"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Magnesium burns with a dazzling white flame and changes into a white powder (magnesium oxide).",
+        "hi": "मैग्नीशियम चमकदार सफ़ेद लौ के साथ जलता है और सफ़ेद चूर्ण (मैग्नीशियम ऑक्साइड) में बदल जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 1 Chemical Reactions and Equations (ncert.nic.in/textbook/pdf/jesc101.pdf, read 17 Dec 2026): 'magnesium ribbon burns with a dazzling white flame and changes into a white powder.'"
+    },
+    {
+      "id": "chem2-03",
+      "q": {
+        "en": "Calcium oxide (quicklime) reacts with water to form:",
+        "hi": "कैल्शियम ऑक्साइड (बिना बुझा चूना) पानी से अभिक्रिया करके क्या बनाता है?"
+      },
+      "options": {
+        "en": [
+          "Slaked lime (calcium hydroxide)",
+          "Limestone (calcium carbonate)",
+          "Common salt",
+          "Baking soda"
+        ],
+        "hi": [
+          "बुझा हुआ चूना (कैल्शियम हाइड्रॉक्साइड)",
+          "चूना पत्थर (कैल्शियम कार्बोनेट)",
+          "साधारण नमक",
+          "बेकिंग सोडा"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Quicklime and water give slaked lime, calcium hydroxide, and a lot of heat is released.",
+        "hi": "बिना बुझा चूना और पानी मिलकर बुझा हुआ चूना (कैल्शियम हाइड्रॉक्साइड) बनाते हैं, और बहुत ऊष्मा निकलती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 1 Chemical Reactions and Equations (ncert.nic.in/textbook/pdf/jesc101.pdf, read 17 Dec 2026): 'Calcium oxide reacts vigorously with water to produce slaked lime (calcium hydroxide) releasing a large amount of heat.'"
+    },
+    {
+      "id": "chem2-04",
+      "q": {
+        "en": "When fats and oils are oxidised and their smell and taste change, the process is called:",
+        "hi": "जब वसा और तेल ऑक्सीकृत होकर उनकी गंध और स्वाद बदल जाते हैं, तो इसे क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Rusting",
+          "Fermentation",
+          "Rancidity",
+          "Neutralisation"
+        ],
+        "hi": [
+          "जंग लगना",
+          "किण्वन",
+          "विकृतगंधिता",
+          "उदासीनीकरण"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Oxidised fats and oils become rancid. Antioxidants and air-tight containers slow this down.",
+        "hi": "ऑक्सीकृत वसा और तेल विकृतगंधी हो जाते हैं। प्रतिऑक्सीकारक और वायुरोधी डिब्बे इसे धीमा करते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 1 Chemical Reactions and Equations (ncert.nic.in/textbook/pdf/jesc101.pdf, read 17 Dec 2026): 'When fats and oils are oxidised, they become rancid and their smell and taste change.'"
+    },
+    {
+      "id": "chem2-05",
+      "q": {
+        "en": "Chips makers flush the bags with which gas to stop the chips from getting oxidised?",
+        "hi": "चिप्स बनाने वाले चिप्स को ऑक्सीकृत होने से बचाने के लिए पैकेट में कौन सी गैस भरते हैं?"
+      },
+      "options": {
+        "en": [
+          "Oxygen",
+          "Hydrogen",
+          "Nitrogen",
+          "Chlorine"
+        ],
+        "hi": [
+          "ऑक्सीजन",
+          "हाइड्रोजन",
+          "नाइट्रोजन",
+          "क्लोरीन"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Nitrogen keeps oxygen away from the chips, so they do not go rancid.",
+        "hi": "नाइट्रोजन ऑक्सीजन को चिप्स से दूर रखती है, जिससे वे खराब नहीं होते।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 1 Chemical Reactions and Equations (ncert.nic.in/textbook/pdf/jesc101.pdf, read 17 Dec 2026): 'chips manufacturers usually flush bags of chips with gas such as nitrogen to prevent the chips from getting oxidised'"
+    },
+    {
+      "id": "chem2-06",
+      "q": {
+        "en": "If a substance gains oxygen during a reaction, it is said to be:",
+        "hi": "यदि किसी अभिक्रिया में कोई पदार्थ ऑक्सीजन ग्रहण करता है, तो वह क्या कहलाता है?"
+      },
+      "options": {
+        "en": [
+          "Oxidised",
+          "Reduced",
+          "Neutralised",
+          "Decomposed"
+        ],
+        "hi": [
+          "ऑक्सीकृत",
+          "अपचयित",
+          "उदासीन",
+          "विघटित"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Gaining oxygen is oxidation; losing oxygen is reduction.",
+        "hi": "ऑक्सीजन ग्रहण करना ऑक्सीकरण है; ऑक्सीजन खोना अपचयन है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 1 Chemical Reactions and Equations (ncert.nic.in/textbook/pdf/jesc101.pdf, read 17 Dec 2026): 'If a substance gains oxygen during a reaction, it is said to be oxidised.'"
+    },
+    {
+      "id": "chem2-07",
+      "q": {
+        "en": "A reaction in which the reactants exchange ions is called a:",
+        "hi": "जिस अभिक्रिया में अभिकारक आपस में आयनों का आदान-प्रदान करते हैं, उसे क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Combination reaction",
+          "Decomposition reaction",
+          "Displacement reaction",
+          "Double displacement reaction"
+        ],
+        "hi": [
+          "संयोजन अभिक्रिया",
+          "वियोजन अभिक्रिया",
+          "विस्थापन अभिक्रिया",
+          "द्विविस्थापन अभिक्रिया"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "An exchange of ions between the reactants is a double displacement reaction.",
+        "hi": "अभिकारकों के बीच आयनों का आदान-प्रदान द्विविस्थापन अभिक्रिया है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 1 Chemical Reactions and Equations (ncert.nic.in/textbook/pdf/jesc101.pdf, read 17 Dec 2026): 'Such reactions in which there is an exchange of ions between the reactants are called double displacement reactions.'"
+    },
+    {
+      "id": "chem2-08",
+      "q": {
+        "en": "How many electrons does carbon have in its outermost shell?",
+        "hi": "कार्बन के सबसे बाहरी कोश में कितने इलेक्ट्रॉन होते हैं?"
+      },
+      "options": {
+        "en": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "hi": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Carbon has 4 electrons in its outermost shell, so it shares electrons to form bonds.",
+        "hi": "कार्बन के सबसे बाहरी कोश में 4 इलेक्ट्रॉन होते हैं, इसलिए वह इलेक्ट्रॉन साझा करके आबंध बनाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 4 Carbon and its Compounds (ncert.nic.in/textbook/pdf/jesc104.pdf, read 17 Dec 2026): 'In the case of carbon, it has four electrons in its outermost shell'"
+    },
+    {
+      "id": "chem2-09",
+      "q": {
+        "en": "A bond formed by sharing a pair of electrons between two atoms is called a:",
+        "hi": "दो परमाणुओं के बीच इलेक्ट्रॉन युग्म साझा करके बनने वाले आबंध को क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Covalent bond",
+          "Ionic bond",
+          "Metallic bond",
+          "Hydrogen bond"
+        ],
+        "hi": [
+          "सहसंयोजक आबंध",
+          "आयनिक आबंध",
+          "धात्विक आबंध",
+          "हाइड्रोजन आबंध"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Sharing an electron pair makes a covalent bond, the kind carbon usually forms.",
+        "hi": "इलेक्ट्रॉन युग्म साझा करने से सहसंयोजक आबंध बनता है, जो कार्बन प्रायः बनाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 4 Carbon and its Compounds (ncert.nic.in/textbook/pdf/jesc104.pdf, read 17 Dec 2026): 'Such bonds which are formed by the sharing of an electron pair between two atoms are known as covalent bonds.'"
+    },
+    {
+      "id": "chem2-10",
+      "q": {
+        "en": "Which metal is used as the catalyst when vegetable oils are hydrogenated?",
+        "hi": "वनस्पति तेलों के हाइड्रोजनीकरण में उत्प्रेरक के रूप में कौन सी धातु प्रयोग होती है?"
+      },
+      "options": {
+        "en": [
+          "Copper",
+          "Iron",
+          "Nickel",
+          "Mercury"
+        ],
+        "hi": [
+          "ताँबा",
+          "लोहा",
+          "निकल",
+          "पारा"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Hydrogen is added to vegetable oils with a nickel catalyst; this turns them into solid fats.",
+        "hi": "निकल उत्प्रेरक की उपस्थिति में वनस्पति तेलों में हाइड्रोजन जोड़ी जाती है; इससे वे ठोस वसा बन जाते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 4 Carbon and its Compounds (ncert.nic.in/textbook/pdf/jesc104.pdf, read 17 Dec 2026): 'This reaction is commonly used in the hydrogenation of vegetable oils using a nickel catalyst.'"
+    }
+  ]
+}

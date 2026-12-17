@@ -1,0 +1,310 @@
+{
+  "slug": "modern-indian-history-set-2",
+  "subject": "awareness",
+  "topic": "history",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "General awareness: modern Indian history set 2",
+    "hi": "सामान्य जागरूकता: आधुनिक भारत का इतिहास सेट 2"
+  },
+  "topicName": {
+    "en": "modern Indian history",
+    "hi": "आधुनिक भारत का इतिहास"
+  },
+  "intro": {
+    "en": [
+      "These questions cover the national movement from 1906 to 1942: the Muslim League, Tilak, Gandhi's early struggles, the Gandhi-Irwin Pact, the INA and Quit India. Each answer was checked against NCERT history books for Class 8 and Class 10."
+    ],
+    "hi": [
+      "ये प्रश्न 1906 से 1942 तक के राष्ट्रीय आंदोलन पर हैं: मुस्लिम लीग, तिलक, गांधी जी के शुरुआती संघर्ष, गांधी-इरविन समझौता, आज़ाद हिंद फ़ौज और भारत छोड़ो आंदोलन। हर उत्तर NCERT कक्षा 8 और कक्षा 10 की इतिहास पुस्तकों से जाँचा गया है।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "his2-01",
+      "q": {
+        "en": "Where and in which year was the All India Muslim League formed?",
+        "hi": "अखिल भारतीय मुस्लिम लीग कहाँ और किस वर्ष बनी?"
+      },
+      "options": {
+        "en": [
+          "Lahore, 1906",
+          "Dacca, 1906",
+          "Dacca, 1916",
+          "Bombay, 1885"
+        ],
+        "hi": [
+          "लाहौर, 1906",
+          "ढाका, 1906",
+          "ढाका, 1916",
+          "बंबई, 1885"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "A group of Muslim landlords and nawabs formed the All India Muslim League at Dacca in 1906.",
+        "hi": "मुस्लिम ज़मींदारों और नवाबों के एक समूह ने 1906 में ढाका में अखिल भारतीय मुस्लिम लीग बनाई।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 History, ch. The Making of the National Movement (ncert.nic.in/textbook/pdf/hess208.pdf, read 17 Dec 2026): 'A group of Muslim landlords and nawabs formed the All India Muslim League at Dacca in 1906.'"
+    },
+    {
+      "id": "his2-02",
+      "q": {
+        "en": "Who gave the slogan 'Freedom is my birthright and I shall have it!'?",
+        "hi": "'स्वतंत्रता मेरा जन्मसिद्ध अधिकार है और मैं इसे लेकर रहूँगा!' नारा किसने दिया?"
+      },
+      "options": {
+        "en": [
+          "Gopal Krishna Gokhale",
+          "Dadabhai Naoroji",
+          "Jawaharlal Nehru",
+          "Bal Gangadhar Tilak"
+        ],
+        "hi": [
+          "गोपाल कृष्ण गोखले",
+          "दादाभाई नौरोजी",
+          "जवाहरलाल नेहरू",
+          "बाल गंगाधर तिलक"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Bal Gangadhar Tilak, one of the Radical leaders, raised this slogan.",
+        "hi": "गरमपंथी नेताओं में से एक, बाल गंगाधर तिलक ने यह नारा दिया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 History, ch. The Making of the National Movement (ncert.nic.in/textbook/pdf/hess208.pdf, read 17 Dec 2026): 'Tilak raised the slogan, \"Freedom is my birthright and I shall have it!\"'"
+    },
+    {
+      "id": "his2-03",
+      "q": {
+        "en": "The Government of India Act of 1935 provided for:",
+        "hi": "1935 के भारत सरकार अधिनियम में किसका प्रावधान था?"
+      },
+      "options": {
+        "en": [
+          "Provincial autonomy",
+          "Full independence",
+          "Partition of Bengal",
+          "Abolition of the Congress"
+        ],
+        "hi": [
+          "प्रांतीय स्वायत्तता",
+          "पूर्ण स्वतंत्रता",
+          "बंगाल का विभाजन",
+          "कांग्रेस को समाप्त करना"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The 1935 Act gave the provinces more control over their own affairs (provincial autonomy). Elections were held in 1937.",
+        "hi": "1935 के अधिनियम ने प्रांतों को अपने मामलों पर अधिक अधिकार दिए (प्रांतीय स्वायत्तता)। 1937 में चुनाव हुए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 History, ch. The Making of the National Movement (ncert.nic.in/textbook/pdf/hess208.pdf, read 17 Dec 2026): 'the Government of India Act of 1935 prescribed provincial autonomy.'"
+    },
+    {
+      "id": "his2-04",
+      "q": {
+        "en": "Who raised the Azad Hind Fauj (Indian National Army)?",
+        "hi": "आज़ाद हिंद फ़ौज (इंडियन नेशनल आर्मी) किसने खड़ी की?"
+      },
+      "options": {
+        "en": [
+          "Bhagat Singh",
+          "Chandrashekhar Azad",
+          "Subhas Chandra Bose",
+          "Sardar Patel"
+        ],
+        "hi": [
+          "भगत सिंह",
+          "चंद्रशेखर आज़ाद",
+          "सुभाष चंद्र बोस",
+          "सरदार पटेल"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Subhas Chandra Bose raised the Azad Hind Fauj, also called the Indian National Army (INA).",
+        "hi": "सुभाष चंद्र बोस ने आज़ाद हिंद फ़ौज खड़ी की, जिसे इंडियन नेशनल आर्मी (INA) भी कहते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 History, ch. The Making of the National Movement (ncert.nic.in/textbook/pdf/hess208.pdf, read 17 Dec 2026): Subhas Chandra Bose 'raised the Azad Hind Fauj or the Indian National Army (INA).'"
+    },
+    {
+      "id": "his2-05",
+      "q": {
+        "en": "During the Quit India Movement of August 1942, what did Gandhi ask the people to do?",
+        "hi": "अगस्त 1942 के भारत छोड़ो आंदोलन में गांधी जी ने लोगों से क्या करने को कहा?"
+      },
+      "options": {
+        "en": [
+          "'Take up arms'",
+          "'Wait for the war to end'",
+          "'Do or die', but non-violently",
+          "'Leave the cities'"
+        ],
+        "hi": [
+          "'हथियार उठाओ'",
+          "'युद्ध खत्म होने तक रुको'",
+          "'करो या मरो', पर अहिंसक रूप से",
+          "'शहर छोड़ दो'"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Gandhi told people to 'do or die' in their effort to fight the British, but to fight non-violently.",
+        "hi": "गांधी जी ने लोगों से अंग्रेज़ों से लड़ने में 'करो या मरो' कहा, पर अहिंसक रूप से लड़ने को कहा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 8 History, ch. The Making of the National Movement (ncert.nic.in/textbook/pdf/hess208.pdf, read 17 Dec 2026): Quit India, August 1942: Gandhi told the people to 'do or die' in their effort to fight the British, but to fight non-violently."
+    },
+    {
+      "id": "his2-06",
+      "q": {
+        "en": "In 1918, Gandhi organised a satyagraha for the peasants of Kheda district. Kheda is in which present-day state?",
+        "hi": "1918 में गांधी जी ने खेड़ा ज़िले के किसानों के लिए सत्याग्रह किया। खेड़ा आज किस राज्य में है?"
+      },
+      "options": {
+        "en": [
+          "Gujarat",
+          "Bihar",
+          "Uttar Pradesh",
+          "Punjab"
+        ],
+        "hi": [
+          "गुजरात",
+          "बिहार",
+          "उत्तर प्रदेश",
+          "पंजाब"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Kheda is in Gujarat. In 1918 Gandhi also led a satyagraha of cotton mill workers in Ahmedabad.",
+        "hi": "खेड़ा गुजरात में है। 1918 में गांधी जी ने अहमदाबाद में सूती मिल मज़दूरों का सत्याग्रह भी चलाया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 History, ch. Nationalism in India (ncert.nic.in/textbook/pdf/jess302.pdf, read 17 Dec 2026): 'Then in 1918, he organised a satyagraha to support the peasants of the Kheda district of Gujarat.'"
+    },
+    {
+      "id": "his2-07",
+      "q": {
+        "en": "Which brothers led the Khilafat movement?",
+        "hi": "खिलाफ़त आंदोलन का नेतृत्व किन भाइयों ने किया?"
+      },
+      "options": {
+        "en": [
+          "Motilal and Jawaharlal Nehru",
+          "Lala Lajpat Rai and Bipin Chandra Pal",
+          "Ram Prasad Bismil and Ashfaqulla Khan",
+          "Muhammad Ali and Shaukat Ali"
+        ],
+        "hi": [
+          "मोतीलाल और जवाहरलाल नेहरू",
+          "लाला लाजपत राय और बिपिन चंद्र पाल",
+          "राम प्रसाद बिस्मिल और अशफ़ाक़उल्ला खाँ",
+          "मुहम्मद अली और शौकत अली"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "A Khilafat Committee was formed in Bombay in March 1919, led by the brothers Muhammad Ali and Shaukat Ali.",
+        "hi": "मार्च 1919 में बंबई में खिलाफ़त समिति बनी, जिसका नेतृत्व भाई मुहम्मद अली और शौकत अली ने किया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 History, ch. Nationalism in India (ncert.nic.in/textbook/pdf/jess302.pdf, read 17 Dec 2026): 'A Khilafat Committee was formed in Bombay in March 1919. A young generation of Muslim leaders like the brothers Muhammad Ali and Shaukat Ali'"
+    },
+    {
+      "id": "his2-08",
+      "q": {
+        "en": "In which year did Gandhi write his famous book 'Hind Swaraj'?",
+        "hi": "गांधी जी ने अपनी प्रसिद्ध पुस्तक 'हिंद स्वराज' किस वर्ष लिखी?"
+      },
+      "options": {
+        "en": [
+          "1915",
+          "1909",
+          "1920",
+          "1930"
+        ],
+        "hi": [
+          "1915",
+          "1909",
+          "1920",
+          "1930"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "In Hind Swaraj (1909) Gandhi wrote that British rule survived only because Indians cooperated with it.",
+        "hi": "हिंद स्वराज (1909) में गांधी जी ने लिखा कि ब्रिटिश शासन केवल भारतीयों के सहयोग से टिका है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 History, ch. Nationalism in India (ncert.nic.in/textbook/pdf/jess302.pdf, read 17 Dec 2026): 'In his famous book Hind Swaraj (1909) Mahatma Gandhi declared that British rule was established in India with the cooperation of Indians'"
+    },
+    {
+      "id": "his2-09",
+      "q": {
+        "en": "On which date did Gandhi and Lord Irwin sign the Gandhi-Irwin Pact?",
+        "hi": "गांधी जी और लॉर्ड इरविन ने गांधी-इरविन समझौते पर किस तारीख को हस्ताक्षर किए?"
+      },
+      "options": {
+        "en": [
+          "5 March 1931",
+          "12 March 1930",
+          "26 January 1930",
+          "8 August 1942"
+        ],
+        "hi": [
+          "5 मार्च 1931",
+          "12 मार्च 1930",
+          "26 जनवरी 1930",
+          "8 अगस्त 1942"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The pact was made on 5 March 1931. Gandhi agreed to attend the Round Table Conference in London.",
+        "hi": "यह समझौता 5 मार्च 1931 को हुआ। गांधी जी लंदन के गोलमेज़ सम्मेलन में जाने को सहमत हुए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 History, ch. Nationalism in India (ncert.nic.in/textbook/pdf/jess302.pdf, read 17 Dec 2026): Gandhiji 'entered into a pact with Irwin on 5 March 1931. By this Gandhi-Irwin Pact, Gandhiji consented to participate in a Round Table Conference'"
+    },
+    {
+      "id": "his2-10",
+      "q": {
+        "en": "Who painted the famous image of Bharat Mata, moved by the Swadeshi movement?",
+        "hi": "स्वदेशी आंदोलन से प्रेरित होकर भारत माता का प्रसिद्ध चित्र किसने बनाया?"
+      },
+      "options": {
+        "en": [
+          "Raja Ravi Varma",
+          "Rabindranath Tagore",
+          "Abanindranath Tagore",
+          "Nandalal Bose"
+        ],
+        "hi": [
+          "राजा रवि वर्मा",
+          "रवींद्रनाथ टैगोर",
+          "अवनींद्रनाथ टैगोर",
+          "नंदलाल बोस"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Abanindranath Tagore painted his famous Bharat Mata during the Swadeshi movement.",
+        "hi": "अवनींद्रनाथ टैगोर ने स्वदेशी आंदोलन के समय भारत माता का प्रसिद्ध चित्र बनाया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 History, ch. Nationalism in India (ncert.nic.in/textbook/pdf/jess302.pdf, read 17 Dec 2026): 'Moved by the Swadeshi movement, Abanindranath Tagore painted his famous image of Bharat Mata'"
+    }
+  ]
+}

@@ -5,6 +5,8 @@ import { clock } from '../../shared/lib/timeText.js';
 import { scoreTyping, splitWords } from './typingScore.js';
 import { TypingResult } from './TypingResult.jsx';
 import { PassageView } from './PassageView.jsx';
+import { LAYOUTS } from './keyLayout.js';
+import { useLayoutKeys } from './useLayoutKeys.js';
 
 const MINUTES = [1, 2, 5, 10];
 
@@ -12,6 +14,7 @@ export function TypingTest({ passages, pageLang, t }) {
   const [lang, setLang] = useState(pageLang === 'hi' ? 'hi' : 'en');
   const [pi, setPi] = useState(0);
   const [minutes, setMinutes] = useState(1);
+  const [layout, setLayout] = useState('own');
   const [phase, setPhase] = useState('setup');
   const [typed, setTyped] = useState('');
   const [times, setTimes] = useState({ start: null, end: null });
@@ -35,13 +38,13 @@ export function TypingTest({ passages, pageLang, t }) {
     setPhase('running');
     setTimeout(() => box.current?.focus(), 0);
   };
-  const onType = (e) => {
-    const value = e.target.value;
+  const onValue = (value) => {
     if (!times.start) { const now = Date.now(); setTimes({ start: now, end: now + minutes * 60 * 1000 }); }
     setTyped(value);
     const words = splitWords(value);
     if (words.length >= targetWords.length && /\s$/.test(value)) finish((Date.now() - (times.start || Date.now())) / 1000);
   };
+  const onKeyDown = useLayoutKeys(box, lang === 'hi' ? layout : 'own', onValue);
   const stopNow = () => finish(times.start ? (Date.now() - times.start) / 1000 : 1);
 
   if (phase === 'setup' || phase === 'done') {
@@ -62,7 +65,15 @@ export function TypingTest({ passages, pageLang, t }) {
           <select id="ty-min" className="input" value={minutes} onChange={(e) => setMinutes(Number(e.target.value))}>
             {MINUTES.map((m) => <option key={m} value={m}>{t('examMinutes', { min: m })}</option>)}
           </select>
-          {lang === 'hi' && <p className="small">{t('typingHindiNote')}</p>}
+          {lang === 'hi' && (
+            <>
+              <label className="field" htmlFor="ty-layout">{t('typingLayout')}</label>
+              <select id="ty-layout" className="input" value={layout} onChange={(e) => setLayout(e.target.value)}>
+                {LAYOUTS.map((l) => <option key={l} value={l}>{t(`typingLayout_${l}`)}</option>)}
+              </select>
+              <p className="small">{t(layout === 'own' ? 'typingHindiNote' : 'typingLayoutNote')}</p>
+            </>
+          )}
           <div className="button-row">
             <button type="submit" className="button button-primary">{phase === 'done' ? t('typingAgain') : t('typingStart')}</button>
           </div>
@@ -80,7 +91,7 @@ export function TypingTest({ passages, pageLang, t }) {
       <PassageView words={targetWords} typed={splitWords(typed)} lang={lang} />
       <label className="field" htmlFor="ty-box">{t('typingBoxLabel')}</label>
       <textarea
-        id="ty-box" ref={box} className="input typing-box" lang={lang} rows={6} value={typed} onChange={onType}
+        id="ty-box" ref={box} className="input typing-box" lang={lang} rows={6} value={typed} onChange={(e) => onValue(e.target.value)} onKeyDown={onKeyDown}
         onPaste={(e) => e.preventDefault()} onDrop={(e) => e.preventDefault()}
         autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck={false}
       />

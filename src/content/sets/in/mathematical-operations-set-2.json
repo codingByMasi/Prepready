@@ -1,0 +1,301 @@
+{
+  "slug": "mathematical-operations-set-2",
+  "subject": "reasoning",
+  "topic": "mathematical-operations",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Mathematical operations practice set 2",
+    "hi": "गणितीय संक्रियाएँ अभ्यास सेट 2"
+  },
+  "topicName": {
+    "en": "mathematical operations",
+    "hi": "गणितीय संक्रियाएँ"
+  },
+  "intro": {
+    "en": [
+      "Rewrite the expression with the real signs before you solve it, then follow BODMAS: division and multiplication from left to right first, then addition and subtraction. Some questions use letters or a new symbol in place of signs."
+    ],
+    "hi": [
+      "हल करने से पहले व्यंजक को असली चिह्नों के साथ फिर से लिखें, फिर BODMAS का पालन करें: पहले भाग और गुणा बाएँ से दाएँ, फिर जोड़ और घटाव। कुछ प्रश्नों में चिह्नों की जगह अक्षर या नया चिह्न होता है।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "mo2-01",
+      "q": {
+        "en": "If + means ×, × means +, − means ÷ and ÷ means −, what is 6 + 4 × 12 − 3 ÷ 5?",
+        "hi": "यदि + का अर्थ ×, × का अर्थ +, − का अर्थ ÷ और ÷ का अर्थ − है, तो 6 + 4 × 12 − 3 ÷ 5 का मान क्या है?"
+      },
+      "options": {
+        "en": [
+          "21",
+          "23",
+          "25",
+          "19"
+        ],
+        "hi": [
+          "21",
+          "23",
+          "25",
+          "19"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Rewrite: 6 × 4 + 12 ÷ 3 − 5.\n= 24 + 4 − 5 = 23.",
+        "hi": "फिर से लिखें: 6 × 4 + 12 ÷ 3 − 5।\n= 24 + 4 − 5 = 23।"
+      },
+      "check": "6*4+12/3-5"
+    },
+    {
+      "id": "mo2-02",
+      "q": {
+        "en": "If × means −, − means +, + means ÷ and ÷ means ×, what is 18 + 3 × 2 ÷ 4 − 7?",
+        "hi": "यदि × का अर्थ −, − का अर्थ +, + का अर्थ ÷ और ÷ का अर्थ × है, तो 18 + 3 × 2 ÷ 4 − 7 का मान क्या है?"
+      },
+      "options": {
+        "en": [
+          "3",
+          "7",
+          "9",
+          "5"
+        ],
+        "hi": [
+          "3",
+          "7",
+          "9",
+          "5"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Rewrite: 18 ÷ 3 − 2 × 4 + 7.\n= 6 − 8 + 7 = 5.",
+        "hi": "फिर से लिखें: 18 ÷ 3 − 2 × 4 + 7।\n= 6 − 8 + 7 = 5।"
+      },
+      "check": "18/3-2*4+7"
+    },
+    {
+      "id": "mo2-03",
+      "q": {
+        "en": "If P means +, Q means −, R means × and S means ÷, what is 20 S 4 R 3 P 8 Q 6?",
+        "hi": "यदि P का अर्थ +, Q का अर्थ −, R का अर्थ × और S का अर्थ ÷ है, तो 20 S 4 R 3 P 8 Q 6 का मान क्या है?"
+      },
+      "options": {
+        "en": [
+          "17",
+          "15",
+          "19",
+          "21"
+        ],
+        "hi": [
+          "17",
+          "15",
+          "19",
+          "21"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Rewrite: 20 ÷ 4 × 3 + 8 − 6.\n= 15 + 8 − 6 = 17.",
+        "hi": "फिर से लिखें: 20 ÷ 4 × 3 + 8 − 6।\n= 15 + 8 − 6 = 17।"
+      },
+      "check": "20/4*3+8-6"
+    },
+    {
+      "id": "mo2-04",
+      "q": {
+        "en": "Which two signs must be swapped to make this correct? 12 − 4 × 2 + 3 = 17",
+        "hi": "इसे सही बनाने के लिए कौन से दो चिह्न आपस में बदलने होंगे? 12 − 4 × 2 + 3 = 17"
+      },
+      "options": {
+        "en": [
+          "+ and ×",
+          "× and −",
+          "+ and −",
+          "No change needed"
+        ],
+        "hi": [
+          "+ और ×",
+          "× और −",
+          "+ और −",
+          "बदलने की ज़रूरत नहीं"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Swap + and −: 12 + 4 × 2 − 3 = 12 + 8 − 3 = 17. Correct.\nAs written it is 12 − 8 + 3 = 7.",
+        "hi": "+ और − बदलें: 12 + 4 × 2 − 3 = 12 + 8 − 3 = 17। सही।\nजैसा लिखा है उससे 12 − 8 + 3 = 7 आता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Tried every option: as written 12 - 8 + 3 = 7; swap + and x gives 12 - 4 + 2 x 3 = 14; swap x and - gives 12 x 4 - 2 + 3 = 49; only swapping + and - gives 12 + 8 - 3 = 17."
+    },
+    {
+      "id": "mo2-05",
+      "q": {
+        "en": "If ÷ means +, + means −, − means × and × means ÷, what is 36 × 6 ÷ 4 − 5 + 10?",
+        "hi": "यदि ÷ का अर्थ +, + का अर्थ −, − का अर्थ × और × का अर्थ ÷ है, तो 36 × 6 ÷ 4 − 5 + 10 का मान क्या है?"
+      },
+      "options": {
+        "en": [
+          "14",
+          "18",
+          "16",
+          "20"
+        ],
+        "hi": [
+          "14",
+          "18",
+          "16",
+          "20"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Rewrite: 36 ÷ 6 + 4 × 5 − 10.\n= 6 + 20 − 10 = 16.",
+        "hi": "फिर से लिखें: 36 ÷ 6 + 4 × 5 − 10।\n= 6 + 20 − 10 = 16।"
+      },
+      "check": "36/6+4*5-10"
+    },
+    {
+      "id": "mo2-06",
+      "q": {
+        "en": "If + means −, − means × and × means +, what is 40 + 5 − 3 × 2?",
+        "hi": "यदि + का अर्थ −, − का अर्थ × और × का अर्थ + है, तो 40 + 5 − 3 × 2 का मान क्या है?"
+      },
+      "options": {
+        "en": [
+          "27",
+          "29",
+          "23",
+          "32"
+        ],
+        "hi": [
+          "27",
+          "29",
+          "23",
+          "32"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Rewrite: 40 − 5 × 3 + 2.\n= 40 − 15 + 2 = 27.",
+        "hi": "फिर से लिखें: 40 − 5 × 3 + 2।\n= 40 − 15 + 2 = 27।"
+      },
+      "check": "40-5*3+2"
+    },
+    {
+      "id": "mo2-07",
+      "q": {
+        "en": "If 3 # 4 means 3² + 4², what is 5 # 6?",
+        "hi": "यदि 3 # 4 का अर्थ 3² + 4² है, तो 5 # 6 क्या है?"
+      },
+      "options": {
+        "en": [
+          "60",
+          "11",
+          "30",
+          "61"
+        ],
+        "hi": [
+          "60",
+          "11",
+          "30",
+          "61"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "5 # 6 = 5² + 6² = 25 + 36 = 61.",
+        "hi": "5 # 6 = 5² + 6² = 25 + 36 = 61।"
+      },
+      "check": "5*5+6*6"
+    },
+    {
+      "id": "mo2-08",
+      "q": {
+        "en": "If a * b means (a + b) × 2, what is 7 * 3?",
+        "hi": "यदि a * b का अर्थ (a + b) × 2 है, तो 7 * 3 क्या है?"
+      },
+      "options": {
+        "en": [
+          "21",
+          "20",
+          "13",
+          "24"
+        ],
+        "hi": [
+          "21",
+          "20",
+          "13",
+          "24"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "7 * 3 = (7 + 3) × 2 = 10 × 2 = 20.",
+        "hi": "7 * 3 = (7 + 3) × 2 = 10 × 2 = 20।"
+      },
+      "check": "(7+3)*2"
+    },
+    {
+      "id": "mo2-09",
+      "q": {
+        "en": "If L means ÷, M means ×, N means + and O means −, what is 64 L 8 M 5 N 7 O 9?",
+        "hi": "यदि L का अर्थ ÷, M का अर्थ ×, N का अर्थ + और O का अर्थ − है, तो 64 L 8 M 5 N 7 O 9 का मान क्या है?"
+      },
+      "options": {
+        "en": [
+          "38",
+          "36",
+          "40",
+          "42"
+        ],
+        "hi": [
+          "38",
+          "36",
+          "40",
+          "42"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Rewrite: 64 ÷ 8 × 5 + 7 − 9.\n= 40 + 7 − 9 = 38.",
+        "hi": "फिर से लिखें: 64 ÷ 8 × 5 + 7 − 9।\n= 40 + 7 − 9 = 38।"
+      },
+      "check": "64/8*5+7-9"
+    },
+    {
+      "id": "mo2-10",
+      "q": {
+        "en": "Find the value: 48 ÷ 6 × 3 + 2 − 5",
+        "hi": "मान ज्ञात करें: 48 ÷ 6 × 3 + 2 − 5"
+      },
+      "options": {
+        "en": [
+          "1",
+          "19",
+          "21",
+          "23"
+        ],
+        "hi": [
+          "1",
+          "19",
+          "21",
+          "23"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Division and multiplication first, from left to right: 48 ÷ 6 = 8, then 8 × 3 = 24.\n24 + 2 − 5 = 21.",
+        "hi": "पहले भाग और गुणा, बाएँ से दाएँ: 48 ÷ 6 = 8, फिर 8 × 3 = 24।\n24 + 2 − 5 = 21।"
+      },
+      "check": "48/6*3+2-5"
+    }
+  ]
+}

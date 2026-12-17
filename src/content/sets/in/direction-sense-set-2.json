@@ -1,0 +1,301 @@
+{
+  "slug": "direction-sense-set-2",
+  "subject": "reasoning",
+  "topic": "direction-sense",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Direction sense practice set 2",
+    "hi": "दिशा ज्ञान अभ्यास सेट 2"
+  },
+  "topicName": {
+    "en": "direction sense",
+    "hi": "दिशा ज्ञान"
+  },
+  "intro": {
+    "en": [
+      "Draw each question with North at the top. Turning right goes clockwise (North → East → South → West) and turning left goes the other way. For distance from the start, use √(east-west gap² + north-south gap²)."
+    ],
+    "hi": [
+      "हर प्रश्न का चित्र बनाएँ, उत्तर ऊपर रखें। दाएँ मुड़ना घड़ी की दिशा में है (उत्तर → पूर्व → दक्षिण → पश्चिम) और बाएँ मुड़ना उलटी दिशा में। शुरुआत से दूरी के लिए √(पूर्व-पश्चिम अंतर² + उत्तर-दक्षिण अंतर²) लगाएँ।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "ds2-01",
+      "q": {
+        "en": "Amit walks 6 km east, then turns left and walks 8 km. How far is he from where he started?",
+        "hi": "अमित 6 किमी पूर्व चलता है, फिर बाएँ मुड़कर 8 किमी चलता है। वह शुरुआत से कितनी दूर है?"
+      },
+      "options": {
+        "en": [
+          "14 km",
+          "10 km",
+          "12 km",
+          "2 km"
+        ],
+        "hi": [
+          "14 किमी",
+          "10 किमी",
+          "12 किमी",
+          "2 किमी"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Facing east, a left turn means north. He is 6 km east and 8 km north.\n√(6² + 8²) = √100 = 10 km.",
+        "hi": "पूर्व की ओर मुँह करके बाएँ मुड़ना यानी उत्तर। वह 6 किमी पूर्व और 8 किमी उत्तर में है।\n√(6² + 8²) = √100 = 10 किमी।"
+      },
+      "check": "Math.hypot(6,8)"
+    },
+    {
+      "id": "ds2-02",
+      "q": {
+        "en": "Priya walks 5 km south, then turns right and walks 5 km. In which direction is she from her start?",
+        "hi": "प्रिया 5 किमी दक्षिण चलती है, फिर दाएँ मुड़कर 5 किमी चलती है। वह शुरुआत से किस दिशा में है?"
+      },
+      "options": {
+        "en": [
+          "South-East",
+          "North-West",
+          "West",
+          "South-West"
+        ],
+        "hi": [
+          "दक्षिण-पूर्व",
+          "उत्तर-पश्चिम",
+          "पश्चिम",
+          "दक्षिण-पश्चिम"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Facing south, a right turn means west. She is south and west of the start: South-West.",
+        "hi": "दक्षिण की ओर मुँह करके दाएँ मुड़ना यानी पश्चिम। वह शुरुआत से दक्षिण और पश्चिम में है: दक्षिण-पश्चिम।"
+      },
+      "check": "((x,y)=>(y>0?'North':y<0?'South':'')+(x&&y?'-':'')+(x>0?'East':x<0?'West':''))(-5,-5)"
+    },
+    {
+      "id": "ds2-03",
+      "q": {
+        "en": "A man is facing west. He turns 90° anticlockwise. Which way does he face now?",
+        "hi": "एक व्यक्ति पश्चिम की ओर मुँह करके खड़ा है। वह 90° वामावर्त (घड़ी की उलटी दिशा में) घूमता है। अब उसका मुँह किस ओर है?"
+      },
+      "options": {
+        "en": [
+          "South",
+          "North",
+          "East",
+          "South-West"
+        ],
+        "hi": [
+          "दक्षिण",
+          "उत्तर",
+          "पूर्व",
+          "दक्षिण-पश्चिम"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Anticlockwise goes North → West → South → East. One step from West is South.",
+        "hi": "वामावर्त क्रम: उत्तर → पश्चिम → दक्षिण → पूर्व। पश्चिम से एक कदम आगे दक्षिण है।"
+      },
+      "check": "['North','West','South','East'][(1+1)%4]"
+    },
+    {
+      "id": "ds2-04",
+      "q": {
+        "en": "Ravi walks 10 km north, turns right and walks 4 km, then turns right again and walks 10 km. How far is he from his start?",
+        "hi": "रवि 10 किमी उत्तर चलता है, दाएँ मुड़कर 4 किमी चलता है, फिर दोबारा दाएँ मुड़कर 10 किमी चलता है। वह शुरुआत से कितनी दूर है?"
+      },
+      "options": {
+        "en": [
+          "24 km",
+          "14 km",
+          "4 km",
+          "10 km"
+        ],
+        "hi": [
+          "24 किमी",
+          "14 किमी",
+          "4 किमी",
+          "10 किमी"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "North 10 km, then east 4 km, then south 10 km.\nNorth and south cancel, so he is 4 km east of the start.",
+        "hi": "उत्तर 10 किमी, फिर पूर्व 4 किमी, फिर दक्षिण 10 किमी।\nउत्तर और दक्षिण कट जाते हैं, इसलिए वह शुरुआत से 4 किमी पूर्व में है।"
+      },
+      "check": "Math.hypot(4,10-10)"
+    },
+    {
+      "id": "ds2-05",
+      "q": {
+        "en": "Sunita walks 3 km south and then 4 km west. How far is she from the start?",
+        "hi": "सुनीता 3 किमी दक्षिण और फिर 4 किमी पश्चिम चलती है। वह शुरुआत से कितनी दूर है?"
+      },
+      "options": {
+        "en": [
+          "7 km",
+          "1 km",
+          "5 km",
+          "6 km"
+        ],
+        "hi": [
+          "7 किमी",
+          "1 किमी",
+          "5 किमी",
+          "6 किमी"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "√(3² + 4²) = √25 = 5 km.",
+        "hi": "√(3² + 4²) = √25 = 5 किमी।"
+      },
+      "check": "Math.hypot(3,4)"
+    },
+    {
+      "id": "ds2-06",
+      "q": {
+        "en": "Raju walks 8 km west, then turns right and walks 6 km. In which direction is he from the start?",
+        "hi": "राजू 8 किमी पश्चिम चलता है, फिर दाएँ मुड़कर 6 किमी चलता है। वह शुरुआत से किस दिशा में है?"
+      },
+      "options": {
+        "en": [
+          "North-West",
+          "South-West",
+          "North-East",
+          "North"
+        ],
+        "hi": [
+          "उत्तर-पश्चिम",
+          "दक्षिण-पश्चिम",
+          "उत्तर-पूर्व",
+          "उत्तर"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Facing west, a right turn means north. He is west and north of the start: North-West.",
+        "hi": "पश्चिम की ओर मुँह करके दाएँ मुड़ना यानी उत्तर। वह शुरुआत से पश्चिम और उत्तर में है: उत्तर-पश्चिम।"
+      },
+      "check": "((x,y)=>(y>0?'North':y<0?'South':'')+(x&&y?'-':'')+(x>0?'East':x<0?'West':''))(-8,6)"
+    },
+    {
+      "id": "ds2-07",
+      "q": {
+        "en": "A boy faces South-East and turns 135° clockwise. Which way does he face now?",
+        "hi": "एक लड़का दक्षिण-पूर्व की ओर मुँह करके खड़ा है और 135° दक्षिणावर्त (घड़ी की दिशा में) घूमता है। अब उसका मुँह किस ओर है?"
+      },
+      "options": {
+        "en": [
+          "South-West",
+          "North",
+          "South",
+          "West"
+        ],
+        "hi": [
+          "दक्षिण-पश्चिम",
+          "उत्तर",
+          "दक्षिण",
+          "पश्चिम"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Each 45° clockwise is one step: South-East → South → South-West → West.",
+        "hi": "घड़ी की दिशा में हर 45° एक कदम है: दक्षिण-पूर्व → दक्षिण → दक्षिण-पश्चिम → पश्चिम।"
+      },
+      "check": "['North','North-East','East','South-East','South','South-West','West','North-West'][(3+135/45)%8]"
+    },
+    {
+      "id": "ds2-08",
+      "q": {
+        "en": "Mohan walks 12 km south and then 5 km east. How far is he from the start?",
+        "hi": "मोहन 12 किमी दक्षिण और फिर 5 किमी पूर्व चलता है। वह शुरुआत से कितनी दूर है?"
+      },
+      "options": {
+        "en": [
+          "17 km",
+          "13 km",
+          "7 km",
+          "15 km"
+        ],
+        "hi": [
+          "17 किमी",
+          "13 किमी",
+          "7 किमी",
+          "15 किमी"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "√(12² + 5²) = √169 = 13 km.",
+        "hi": "√(12² + 5²) = √169 = 13 किमी।"
+      },
+      "check": "Math.hypot(12,5)"
+    },
+    {
+      "id": "ds2-09",
+      "q": {
+        "en": "Kiran's house is 7 km north of the school, and the market is 7 km east of the school. In which direction is the house from the market?",
+        "hi": "किरण का घर विद्यालय से 7 किमी उत्तर में है, और बाज़ार विद्यालय से 7 किमी पूर्व में है। घर बाज़ार से किस दिशा में है?"
+      },
+      "options": {
+        "en": [
+          "North-West",
+          "South-East",
+          "North-East",
+          "South-West"
+        ],
+        "hi": [
+          "उत्तर-पश्चिम",
+          "दक्षिण-पूर्व",
+          "उत्तर-पूर्व",
+          "दक्षिण-पश्चिम"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "From the market, go 7 km west to reach the school, then 7 km north to reach the house.\nSo the house is North-West of the market.",
+        "hi": "बाज़ार से 7 किमी पश्चिम जाने पर विद्यालय आता है, फिर 7 किमी उत्तर जाने पर घर।\nतो घर बाज़ार से उत्तर-पश्चिम में है।"
+      },
+      "check": "((x,y)=>(y>0?'North':y<0?'South':'')+(x&&y?'-':'')+(x>0?'East':x<0?'West':''))(0-7,7-0)"
+    },
+    {
+      "id": "ds2-10",
+      "q": {
+        "en": "At sunrise, Leela stands facing the sun. In which direction does her shadow fall?",
+        "hi": "सूर्योदय के समय लीला सूर्य की ओर मुँह करके खड़ी है। उसकी परछाई किस दिशा में पड़ती है?"
+      },
+      "options": {
+        "en": [
+          "East",
+          "North",
+          "West",
+          "South"
+        ],
+        "hi": [
+          "पूर्व",
+          "उत्तर",
+          "पश्चिम",
+          "दक्षिण"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "At sunrise the sun is in the east. A shadow falls on the side away from the sun, so it falls to the west, behind her.",
+        "hi": "सूर्योदय के समय सूर्य पूर्व में होता है। परछाई सूर्य से दूर वाली ओर पड़ती है, इसलिए वह पश्चिम में, उसके पीछे पड़ती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "The sun rises in the east, so a shadow at sunrise points west."
+    }
+  ]
+}

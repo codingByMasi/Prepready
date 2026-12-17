@@ -1,0 +1,300 @@
+{
+  "slug": "coding-decoding-set-2",
+  "subject": "reasoning",
+  "topic": "coding-decoding",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "Coding-decoding practice set 2",
+    "hi": "कोडिंग-डिकोडिंग अभ्यास सेट 2"
+  },
+  "topicName": {
+    "en": "coding-decoding",
+    "hi": "कोडिंग-डिकोडिंग"
+  },
+  "intro": {
+    "en": [
+      "This set has letter shifts (forward, back and alternating), reversed words, opposite letters and number codes. Compare the word and its code letter by letter and write the change under each pair."
+    ],
+    "hi": [
+      "इस सेट में अक्षरों का खिसकना (आगे, पीछे और बारी-बारी से), उलटे शब्द, विपरीत अक्षर और संख्या कोड हैं। शब्द और उसके कोड को अक्षर-दर-अक्षर मिलाएँ और हर जोड़े के नीचे बदलाव लिखें।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "cd2-01",
+      "q": {
+        "en": "In a code, BOOK is written as CPPL. How is DESK written in that code?",
+        "hi": "किसी कोड में BOOK को CPPL लिखा जाता है। उसी कोड में DESK को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "EFSL",
+          "EFTL",
+          "CDRJ",
+          "FGUM"
+        ],
+        "hi": [
+          "EFSL",
+          "EFTL",
+          "CDRJ",
+          "FGUM"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Each letter moves 1 place forward: B→C, O→P, K→L.\nSo D→E, E→F, S→T, K→L: EFTL.",
+        "hi": "हर अक्षर 1 स्थान आगे जाता है: B→C, O→P, K→L।\nतो D→E, E→F, S→T, K→L: EFTL।"
+      },
+      "check": "shift('DESK',1)"
+    },
+    {
+      "id": "cd2-02",
+      "q": {
+        "en": "If LAMP is coded as NCOR, how is FISH coded?",
+        "hi": "यदि LAMP को NCOR लिखा जाता है, तो FISH को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "GJTI",
+          "HKUI",
+          "HJUJ",
+          "HKUJ"
+        ],
+        "hi": [
+          "GJTI",
+          "HKUI",
+          "HJUJ",
+          "HKUJ"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Each letter moves 2 places forward: L→N, A→C, M→O, P→R.\nSo F→H, I→K, S→U, H→J.",
+        "hi": "हर अक्षर 2 स्थान आगे जाता है: L→N, A→C, M→O, P→R।\nतो F→H, I→K, S→U, H→J।"
+      },
+      "check": "shift('FISH',2)"
+    },
+    {
+      "id": "cd2-03",
+      "q": {
+        "en": "If TRAIN is written as NIART, how is PLANE written?",
+        "hi": "यदि TRAIN को NIART लिखा जाता है, तो PLANE को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "ENALP",
+          "ENLAP",
+          "ELANP",
+          "PENAL"
+        ],
+        "hi": [
+          "ENALP",
+          "ENLAP",
+          "ELANP",
+          "PENAL"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The word is written backwards.\nPLANE backwards is ENALP.",
+        "hi": "शब्द को उलटा लिखा गया है।\nPLANE उलटा ENALP है।"
+      },
+      "check": "rev('PLANE')"
+    },
+    {
+      "id": "cd2-04",
+      "q": {
+        "en": "If DOG is written as WLT, how is CAT written in that code?",
+        "hi": "यदि DOG को WLT लिखा जाता है, तो उसी कोड में CAT को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "XZF",
+          "YZG",
+          "XZG",
+          "DBU"
+        ],
+        "hi": [
+          "XZF",
+          "YZG",
+          "XZG",
+          "DBU"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Each letter is swapped for its opposite letter (the place numbers add up to 27): D(4)→W(23), O(15)→L(12), G(7)→T(20).\nC→X, A→Z, T→G.",
+        "hi": "हर अक्षर को उसके विपरीत अक्षर से बदला गया है (स्थान संख्याओं का योग 27): D(4)→W(23), O(15)→L(12), G(7)→T(20)।\nC→X, A→Z, T→G।"
+      },
+      "check": "opp('CAT')"
+    },
+    {
+      "id": "cd2-05",
+      "q": {
+        "en": "If A = 1, B = 2, C = 3 and so on, what is the value of BAG (the sum of its letters)?",
+        "hi": "यदि A = 1, B = 2, C = 3 इसी तरह आगे, तो BAG का मान (उसके अक्षरों का योग) क्या है?"
+      },
+      "options": {
+        "en": [
+          "9",
+          "11",
+          "10",
+          "12"
+        ],
+        "hi": [
+          "9",
+          "11",
+          "10",
+          "12"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "B = 2, A = 1, G = 7.\n2 + 1 + 7 = 10.",
+        "hi": "B = 2, A = 1, G = 7।\n2 + 1 + 7 = 10।"
+      },
+      "check": "pos('B')+pos('A')+pos('G')"
+    },
+    {
+      "id": "cd2-06",
+      "q": {
+        "en": "If CAT = 24, what is DOG in the same code?",
+        "hi": "यदि CAT = 24, तो उसी कोड में DOG क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "26",
+          "24",
+          "25",
+          "27"
+        ],
+        "hi": [
+          "26",
+          "24",
+          "25",
+          "27"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The code is the sum of place numbers: C(3) + A(1) + T(20) = 24.\nD(4) + O(15) + G(7) = 26.",
+        "hi": "कोड स्थान संख्याओं का योग है: C(3) + A(1) + T(20) = 24।\nD(4) + O(15) + G(7) = 26।"
+      },
+      "check": "pos('D')+pos('O')+pos('G')"
+    },
+    {
+      "id": "cd2-07",
+      "q": {
+        "en": "If HOME is written as GNLD, how is WORK written?",
+        "hi": "यदि HOME को GNLD लिखा जाता है, तो WORK को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "XPSL",
+          "VNQK",
+          "UMPI",
+          "VNQJ"
+        ],
+        "hi": [
+          "XPSL",
+          "VNQK",
+          "UMPI",
+          "VNQJ"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Each letter moves 1 place back: H→G, O→N, M→L, E→D.\nSo W→V, O→N, R→Q, K→J.",
+        "hi": "हर अक्षर 1 स्थान पीछे जाता है: H→G, O→N, M→L, E→D।\nतो W→V, O→N, R→Q, K→J।"
+      },
+      "check": "shift('WORK',-1)"
+    },
+    {
+      "id": "cd2-08",
+      "q": {
+        "en": "If MANGO is written as OCPIQ, how is APPLE written?",
+        "hi": "यदि MANGO को OCPIQ लिखा जाता है, तो APPLE को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "CRRMG",
+          "CRRNG",
+          "BQQMF",
+          "CQRNG"
+        ],
+        "hi": [
+          "CRRMG",
+          "CRRNG",
+          "BQQMF",
+          "CQRNG"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Each letter moves 2 places forward: M→O, A→C, N→P, G→I, O→Q.\nSo A→C, P→R, P→R, L→N, E→G.",
+        "hi": "हर अक्षर 2 स्थान आगे जाता है: M→O, A→C, N→P, G→I, O→Q।\nतो A→C, P→R, P→R, L→N, E→G।"
+      },
+      "check": "shift('APPLE',2)"
+    },
+    {
+      "id": "cd2-09",
+      "q": {
+        "en": "In a code, BEAR is written as CDBQ. How is LION written?",
+        "hi": "किसी कोड में BEAR को CDBQ लिखा जाता है। LION को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "MHPM",
+          "MJPM",
+          "KHNM",
+          "MHPO"
+        ],
+        "hi": [
+          "MHPM",
+          "MJPM",
+          "KHNM",
+          "MHPO"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The letters move +1, −1, +1, −1: B→C, E→D, A→B, R→Q.\nSo L→M, I→H, O→P, N→M.",
+        "hi": "अक्षर बारी-बारी से +1, −1, +1, −1 चलते हैं: B→C, E→D, A→B, R→Q।\nतो L→M, I→H, O→P, N→M।"
+      },
+      "check": "shift('L',1)+shift('I',-1)+shift('O',1)+shift('N',-1)"
+    },
+    {
+      "id": "cd2-10",
+      "q": {
+        "en": "If FAN is coded as 6114, how is BED coded?",
+        "hi": "यदि FAN को 6114 लिखा जाता है, तो BED को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "245",
+          "264",
+          "254",
+          "253"
+        ],
+        "hi": [
+          "245",
+          "264",
+          "254",
+          "253"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Each letter is written as its place number: F = 6, A = 1, N = 14.\nB = 2, E = 5, D = 4: 254.",
+        "hi": "हर अक्षर को उसकी स्थान संख्या से लिखा गया है: F = 6, A = 1, N = 14।\nB = 2, E = 5, D = 4: 254।"
+      },
+      "check": "''+pos('B')+pos('E')+pos('D')"
+    }
+  ]
+}

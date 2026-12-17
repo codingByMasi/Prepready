@@ -4,7 +4,7 @@ import { countries, countryById } from './countries.js';
 const examModules = import.meta.glob('./exams/*/*.js', { eager: true, import: 'default' });
 const setModules = import.meta.glob('./sets/*/*.json', { eager: true, import: 'default' });
 
-const subjectOrder = ['maths', 'reasoning', 'science', 'awareness'];
+const subjectOrder = ['maths', 'reasoning', 'science', 'awareness', 'english', 'hindi'];
 const levelOrder = ['easy', 'medium', 'hard'];
 
 export const exams = Object.values(examModules);

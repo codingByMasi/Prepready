@@ -1,0 +1,310 @@
+{
+  "slug": "biology-basics-set-2",
+  "subject": "science",
+  "topic": "biology",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "General science: biology set 2",
+    "hi": "सामान्य विज्ञान: जीव विज्ञान सेट 2"
+  },
+  "topicName": {
+    "en": "biology",
+    "hi": "जीव विज्ञान"
+  },
+  "intro": {
+    "en": [
+      "These questions follow two more NCERT Class 10 Science chapters: how organisms reproduce, and our environment. Each answer was checked against the NCERT chapter."
+    ],
+    "hi": [
+      "ये प्रश्न NCERT कक्षा 10 विज्ञान के दो और अध्यायों पर आधारित हैं: जीव जनन कैसे करते हैं, और हमारा पर्यावरण। हर उत्तर NCERT अध्याय से जाँचा गया है।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "bio2-01",
+      "q": {
+        "en": "Where does fertilisation take place in the human female body?",
+        "hi": "मानव मादा शरीर में निषेचन कहाँ होता है?"
+      },
+      "options": {
+        "en": [
+          "Uterus",
+          "Fallopian tube",
+          "Ovary",
+          "Placenta"
+        ],
+        "hi": [
+          "गर्भाशय",
+          "अंडवाहिनी (फैलोपियन ट्यूब)",
+          "अंडाशय",
+          "प्लेसेंटा"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Fertilisation happens in the fallopian tube (oviduct), which carries the egg from the ovary to the uterus.",
+        "hi": "निषेचन अंडवाहिनी (फैलोपियन ट्यूब) में होता है, जो अंडाणु को अंडाशय से गर्भाशय तक ले जाती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 7 How do Organisms Reproduce? (ncert.nic.in/textbook/pdf/jesc107.pdf, read 17 Dec 2026): 'Fertilisation occurs in the fallopian tube.'"
+    },
+    {
+      "id": "bio2-02",
+      "q": {
+        "en": "Where is the embryo implanted to grow into a foetus?",
+        "hi": "भ्रूण कहाँ स्थापित (रोपित) होकर गर्भ के रूप में विकसित होता है?"
+      },
+      "options": {
+        "en": [
+          "In the ovary",
+          "In the fallopian tube",
+          "In the testes",
+          "In the lining of the uterus"
+        ],
+        "hi": [
+          "अंडाशय में",
+          "अंडवाहिनी में",
+          "वृषण में",
+          "गर्भाशय की भित्ति में"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The embryo is implanted in the lining of the uterus, where it grows and develops organs.",
+        "hi": "भ्रूण गर्भाशय की भित्ति में रोपित होता है, जहाँ वह बढ़ता है और उसके अंग बनते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 7 How do Organisms Reproduce? (ncert.nic.in/textbook/pdf/jesc107.pdf, read 17 Dec 2026): 'The embryo is implanted in the lining of the uterus where they continue to grow and develop organs to become foetus.'"
+    },
+    {
+      "id": "bio2-03",
+      "q": {
+        "en": "Which special tissue lets the embryo get nutrition from the mother's blood?",
+        "hi": "किस विशेष ऊतक की सहायता से भ्रूण माँ के रक्त से पोषण पाता है?"
+      },
+      "options": {
+        "en": [
+          "Placenta",
+          "Xylem",
+          "Nephron",
+          "Stomata"
+        ],
+        "hi": [
+          "प्लेसेंटा",
+          "जाइलम",
+          "नेफ्रॉन",
+          "रंध्र"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The placenta is the special tissue through which the embryo gets nutrition from the mother's blood.",
+        "hi": "प्लेसेंटा वह विशेष ऊतक है जिससे भ्रूण माँ के रक्त से पोषण पाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 7 How do Organisms Reproduce? (ncert.nic.in/textbook/pdf/jesc107.pdf, read 17 Dec 2026): 'The embryo gets nutrition from the mother's blood with the help of a special tissue called placenta.'"
+    },
+    {
+      "id": "bio2-04",
+      "q": {
+        "en": "In human males, where are sperms formed?",
+        "hi": "मानव नर में शुक्राणु कहाँ बनते हैं?"
+      },
+      "options": {
+        "en": [
+          "Kidneys",
+          "Liver",
+          "Testes",
+          "Pancreas"
+        ],
+        "hi": [
+          "वृक्क",
+          "यकृत",
+          "वृषण",
+          "अग्न्याशय"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Sperms (male germ-cells) are formed in the testes, which also secrete the hormone testosterone.",
+        "hi": "शुक्राणु (नर जनन कोशिकाएँ) वृषण में बनते हैं, जो टेस्टोस्टेरोन हार्मोन भी बनाते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 7 How do Organisms Reproduce? (ncert.nic.in/textbook/pdf/jesc107.pdf, read 17 Dec 2026): 'The formation of germ-cells or sperms takes place in the testes.'"
+    },
+    {
+      "id": "bio2-05",
+      "q": {
+        "en": "How does Hydra reproduce, with a new individual growing out of the body at one spot?",
+        "hi": "हाइड्रा कैसे जनन करता है, जिसमें शरीर के एक स्थान से नया जीव उभरकर बढ़ता है?"
+      },
+      "options": {
+        "en": [
+          "Binary fission",
+          "Spore formation",
+          "Budding",
+          "Pollination"
+        ],
+        "hi": [
+          "द्विखंडन",
+          "बीजाणु निर्माण",
+          "मुकुलन",
+          "परागण"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "In Hydra a bud grows out at one spot because of repeated cell division. This is budding.",
+        "hi": "हाइड्रा में एक स्थान पर बार-बार कोशिका विभाजन से कलिका उभरती है। इसे मुकुलन कहते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 7 How do Organisms Reproduce? (ncert.nic.in/textbook/pdf/jesc107.pdf, read 17 Dec 2026): 'In Hydra, a bud develops as an outgrowth due to repeated cell division at one specific site.'"
+    },
+    {
+      "id": "bio2-06",
+      "q": {
+        "en": "Bread mould (Rhizopus) reproduces through:",
+        "hi": "ब्रेड का फफूँद (राइज़ोपस) किसके द्वारा जनन करता है?"
+      },
+      "options": {
+        "en": [
+          "Spores",
+          "Budding",
+          "Seeds",
+          "Regeneration"
+        ],
+        "hi": [
+          "बीजाणु",
+          "मुकुलन",
+          "बीज",
+          "पुनर्जनन"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Rhizopus has sporangia that hold spores; each spore can grow into a new Rhizopus.",
+        "hi": "राइज़ोपस में बीजाणुधानियाँ होती हैं जिनमें बीजाणु होते हैं; हर बीजाणु नया राइज़ोपस बन सकता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 7 How do Organisms Reproduce? (ncert.nic.in/textbook/pdf/jesc107.pdf, read 17 Dec 2026): 'The blobs are sporangia, which contain cells, or spores, that can eventually develop into new Rhizopus individuals.'"
+    },
+    {
+      "id": "bio2-07",
+      "q": {
+        "en": "Planaria can be cut into pieces and each piece grows into a whole animal. What is this called?",
+        "hi": "प्लेनेरिया को टुकड़ों में काटने पर हर टुकड़ा पूरा जीव बन जाता है। इसे क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Budding",
+          "Fertilisation",
+          "Pollination",
+          "Regeneration"
+        ],
+        "hi": [
+          "मुकुलन",
+          "निषेचन",
+          "परागण",
+          "पुनर्जनन"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Growing a complete organism from a cut piece is regeneration. Hydra and Planaria can do this.",
+        "hi": "कटे हुए टुकड़े से पूरा जीव बनना पुनर्जनन है। हाइड्रा और प्लेनेरिया ऐसा कर सकते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 7 How do Organisms Reproduce? (ncert.nic.in/textbook/pdf/jesc107.pdf, read 17 Dec 2026): 'simple animals like Hydra and Planaria can be cut into any number of pieces and each piece grows into a complete organism.' (section on regeneration)"
+    },
+    {
+      "id": "bio2-08",
+      "q": {
+        "en": "Pollination is the transfer of pollen from:",
+        "hi": "परागण में परागकण कहाँ से कहाँ जाते हैं?"
+      },
+      "options": {
+        "en": [
+          "Stigma to stamen",
+          "Stamen to stigma",
+          "Root to leaf",
+          "Ovary to petal"
+        ],
+        "hi": [
+          "वर्तिकाग्र से पुंकेसर",
+          "पुंकेसर से वर्तिकाग्र",
+          "जड़ से पत्ती",
+          "अंडाशय से पंखुड़ी"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Pollen is made in the stamen and must reach the stigma. This transfer is pollination.",
+        "hi": "परागकण पुंकेसर में बनते हैं और उन्हें वर्तिकाग्र तक पहुँचना होता है। यही परागण है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 7 How do Organisms Reproduce? (ncert.nic.in/textbook/pdf/jesc107.pdf, read 17 Dec 2026): 'Thus the pollen needs to be transferred from the stamen to the stigma.'"
+    },
+    {
+      "id": "bio2-09",
+      "q": {
+        "en": "The ozone layer high in the atmosphere protects the Earth from:",
+        "hi": "वायुमंडल में ऊँचाई पर स्थित ओज़ोन परत पृथ्वी को किससे बचाती है?"
+      },
+      "options": {
+        "en": [
+          "Ultraviolet radiation from the Sun",
+          "Rain",
+          "Meteors falling as rocks",
+          "Sound waves"
+        ],
+        "hi": [
+          "सूर्य के पराबैंगनी विकिरण से",
+          "वर्षा से",
+          "चट्टान बनकर गिरते उल्कापिंडों से",
+          "ध्वनि तरंगों से"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Ozone (O₃) shields the Earth's surface from the Sun's ultraviolet (UV) radiation. Its thinning has been linked to CFCs.",
+        "hi": "ओज़ोन (O₃) पृथ्वी की सतह को सूर्य के पराबैंगनी (UV) विकिरण से बचाती है। इसके पतले होने का संबंध CFC से जोड़ा गया है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 13 Our Environment (ncert.nic.in/textbook/pdf/jesc113.pdf, read 17 Dec 2026): 'It shields the surface of the earth from ultraviolet (UV) radiation from the Sun.'"
+    },
+    {
+      "id": "bio2-10",
+      "q": {
+        "en": "On average, about what share of the food eaten at one level of a food chain is passed on to the next level?",
+        "hi": "खाद्य श्रृंखला के एक स्तर पर खाए गए भोजन का औसतन लगभग कितना भाग अगले स्तर तक पहुँचता है?"
+      },
+      "options": {
+        "en": [
+          "50%",
+          "1%",
+          "10%",
+          "90%"
+        ],
+        "hi": [
+          "50%",
+          "1%",
+          "10%",
+          "90%"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Only about 10% of the food eaten becomes body mass and is available to the next level. This is why food chains are short.",
+        "hi": "खाए गए भोजन का केवल लगभग 10% शरीर में बदलता है और अगले स्तर को मिलता है। इसीलिए खाद्य श्रृंखलाएँ छोटी होती हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 10 Science, ch. 13 Our Environment (ncert.nic.in/textbook/pdf/jesc113.pdf, read 17 Dec 2026): 'An average of 10% of the food eaten is turned into its own body and made available for the next level of consumers.'"
+    }
+  ]
+}

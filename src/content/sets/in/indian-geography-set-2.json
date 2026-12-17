@@ -1,0 +1,310 @@
+{
+  "slug": "indian-geography-set-2",
+  "subject": "awareness",
+  "topic": "geography",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "General awareness: Indian geography set 2",
+    "hi": "सामान्य जागरूकता: भारत का भूगोल सेट 2"
+  },
+  "topicName": {
+    "en": "Indian geography",
+    "hi": "भारत का भूगोल"
+  },
+  "intro": {
+    "en": [
+      "These questions cover India's mountains, coasts, islands and forests. Each answer was checked against the NCERT Class 11 book India: Physical Environment."
+    ],
+    "hi": [
+      "ये प्रश्न भारत के पर्वत, तट, द्वीप और वन पर हैं। हर उत्तर NCERT कक्षा 11 की पुस्तक भारत: भौतिक पर्यावरण से जाँचा गया है।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "geo2-01",
+      "q": {
+        "en": "In Maharashtra, the Western Ghats are locally known as:",
+        "hi": "महाराष्ट्र में पश्चिमी घाट को स्थानीय रूप से क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Nilgiri",
+          "Sahyadri",
+          "Aravali",
+          "Shiwalik"
+        ],
+        "hi": [
+          "नीलगिरि",
+          "सह्याद्रि",
+          "अरावली",
+          "शिवालिक"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Western Ghats have different local names; in Maharashtra they are the Sahyadri.",
+        "hi": "पश्चिमी घाट के अलग-अलग स्थानीय नाम हैं; महाराष्ट्र में इन्हें सह्याद्रि कहते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 2 Structure and Physiography (ncert.nic.in/textbook/pdf/kegy102.pdf, read 17 Dec 2026): 'Western Ghats are locally known by different names such as Sahyadri in Maharashtra'"
+    },
+    {
+      "id": "geo2-02",
+      "q": {
+        "en": "Which is the highest peak of the Peninsular plateau?",
+        "hi": "प्रायद्वीपीय पठार की सबसे ऊँची चोटी कौन सी है?"
+      },
+      "options": {
+        "en": [
+          "Doddabetta",
+          "Mahendragiri",
+          "Guru Shikhar",
+          "Anaimudi"
+        ],
+        "hi": [
+          "डोडाबेट्टा",
+          "महेंद्रगिरि",
+          "गुरु शिखर",
+          "अनाईमुडी"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Anaimudi (2,695 m), on the Anaimalai hills, is the highest peak of the Peninsular plateau.",
+        "hi": "अनाईमुडी (2,695 मी), अन्नामलाई पहाड़ियों पर, प्रायद्वीपीय पठार की सबसे ऊँची चोटी है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 2 Structure and Physiography (ncert.nic.in/textbook/pdf/kegy102.pdf, read 17 Dec 2026): ''Anaimudi' (2,695 m), the highest peak of Peninsular plateau is located on the Anaimalai hills'"
+    },
+    {
+      "id": "geo2-03",
+      "q": {
+        "en": "Which is the only active volcano in India?",
+        "hi": "भारत का एकमात्र सक्रिय ज्वालामुखी कौन सा है?"
+      },
+      "options": {
+        "en": [
+          "Barren Island",
+          "Narcondam",
+          "Mount Abu",
+          "Kavaratti"
+        ],
+        "hi": [
+          "बैरन द्वीप",
+          "नारकोंडम",
+          "माउंट आबू",
+          "कवरत्ती"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Barren Island, in the Andaman and Nicobar Islands, is the only active volcano in India.",
+        "hi": "अंडमान और निकोबार द्वीप समूह में स्थित बैरन द्वीप भारत का एकमात्र सक्रिय ज्वालामुखी है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 2 Structure and Physiography (ncert.nic.in/textbook/pdf/kegy102.pdf, read 17 Dec 2026): 'Barren island, the only active volcano in India is also situated in the Andaman and Nicobar islands.'"
+    },
+    {
+      "id": "geo2-04",
+      "q": {
+        "en": "The Lakshadweep islands are built of:",
+        "hi": "लक्षद्वीप के द्वीप किससे बने हैं?"
+      },
+      "options": {
+        "en": [
+          "Volcanic lava",
+          "River silt",
+          "Coral deposits",
+          "Granite rock"
+        ],
+        "hi": [
+          "ज्वालामुखी लावा",
+          "नदी की गाद",
+          "प्रवाल निक्षेप",
+          "ग्रेनाइट चट्टान"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The whole Lakshadweep island group is built of coral deposits.",
+        "hi": "लक्षद्वीप का पूरा द्वीप समूह प्रवाल (मूँगे) के निक्षेपों से बना है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 2 Structure and Physiography (ncert.nic.in/textbook/pdf/kegy102.pdf, read 17 Dec 2026): 'The entire island group is built of coral deposits.'"
+    },
+    {
+      "id": "geo2-05",
+      "q": {
+        "en": "The backwaters of the Malabar coast in Kerala are called:",
+        "hi": "केरल के मालाबार तट के पश्चजल (बैकवाटर) को क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Doabs",
+          "Duns",
+          "Kayals",
+          "Bhabar"
+        ],
+        "hi": [
+          "दोआब",
+          "दून",
+          "कयाल",
+          "भाबर"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The backwaters are called kayals. They are used for fishing, inland boat travel and tourism.",
+        "hi": "पश्चजल को कयाल कहते हैं। इनका उपयोग मछली पकड़ने, अंतर्देशीय नौका परिवहन और पर्यटन में होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 2 Structure and Physiography (ncert.nic.in/textbook/pdf/kegy102.pdf, read 17 Dec 2026): the Malabar coast has ''Kayals' (backwaters), which are used for fishing, inland navigation'"
+    },
+    {
+      "id": "geo2-06",
+      "q": {
+        "en": "Which statement about the Western and Eastern Ghats is correct?",
+        "hi": "पश्चिमी और पूर्वी घाट के बारे में कौन सा कथन सही है?"
+      },
+      "options": {
+        "en": [
+          "The Western Ghats are higher and more continuous",
+          "The Eastern Ghats are higher and more continuous",
+          "Both are equally high and continuous",
+          "The Eastern Ghats are made of coral"
+        ],
+        "hi": [
+          "पश्चिमी घाट ऊँचे और अधिक निरंतर हैं",
+          "पूर्वी घाट ऊँचे और अधिक निरंतर हैं",
+          "दोनों बराबर ऊँचे और निरंतर हैं",
+          "पूर्वी घाट प्रवाल से बने हैं"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The Western Ghats are higher and run more continuously than the broken Eastern Ghats.",
+        "hi": "पश्चिमी घाट, टूटे-फूटे पूर्वी घाट की तुलना में ऊँचे और अधिक लगातार फैले हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 2 Structure and Physiography (ncert.nic.in/textbook/pdf/kegy102.pdf, read 17 Dec 2026): 'Western Ghats are comparatively higher in elevation and more continuous than the Eastern Ghats.'"
+    },
+    {
+      "id": "geo2-07",
+      "q": {
+        "en": "The Great Indian desert lies to the northwest of which hills?",
+        "hi": "भारत का विशाल मरुस्थल किन पहाड़ियों के उत्तर-पश्चिम में है?"
+      },
+      "options": {
+        "en": [
+          "Nilgiri hills",
+          "Garo hills",
+          "Satpura range",
+          "Aravali hills"
+        ],
+        "hi": [
+          "नीलगिरि पहाड़ियाँ",
+          "गारो पहाड़ियाँ",
+          "सतपुड़ा श्रेणी",
+          "अरावली पहाड़ियाँ"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The Great Indian desert lies northwest of the Aravali hills.",
+        "hi": "भारत का विशाल मरुस्थल अरावली पहाड़ियों के उत्तर-पश्चिम में है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 2 Structure and Physiography (ncert.nic.in/textbook/pdf/kegy102.pdf, read 17 Dec 2026): 'To the northwest of the Aravali hills lies the Great Indian desert.'"
+    },
+    {
+      "id": "geo2-08",
+      "q": {
+        "en": "Which are the most widespread forests in India?",
+        "hi": "भारत में सबसे अधिक फैले हुए वन कौन से हैं?"
+      },
+      "options": {
+        "en": [
+          "Tropical evergreen forests",
+          "Tropical deciduous (monsoon) forests",
+          "Mangrove forests",
+          "Alpine forests"
+        ],
+        "hi": [
+          "उष्णकटिबंधीय सदाबहार वन",
+          "उष्णकटिबंधीय पर्णपाती (मानसूनी) वन",
+          "मैंग्रोव वन",
+          "अल्पाइन वन"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Tropical deciduous forests, also called monsoon forests, are the most widespread. Teak and sal grow in them.",
+        "hi": "उष्णकटिबंधीय पर्णपाती वन, जिन्हें मानसूनी वन भी कहते हैं, सबसे अधिक फैले हैं। इनमें सागौन और साल उगते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 5 Natural Vegetation (ncert.nic.in/textbook/pdf/kegy105.pdf, read 17 Dec 2026): tropical deciduous forests: 'These are the most widespread forests in India.'"
+    },
+    {
+      "id": "geo2-09",
+      "q": {
+        "en": "Tropical evergreen forests grow where the yearly rainfall is more than about:",
+        "hi": "उष्णकटिबंधीय सदाबहार वन वहाँ उगते हैं जहाँ वार्षिक वर्षा लगभग कितने से अधिक होती है?"
+      },
+      "options": {
+        "en": [
+          "200 cm",
+          "50 cm",
+          "100 cm",
+          "20 cm"
+        ],
+        "hi": [
+          "200 सेमी",
+          "50 सेमी",
+          "100 सेमी",
+          "20 सेमी"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "They need over 200 cm of rain a year and a mean temperature above 22°C.",
+        "hi": "इन्हें साल में 200 सेमी से अधिक वर्षा और 22°C से अधिक औसत तापमान चाहिए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 5 Natural Vegetation (ncert.nic.in/textbook/pdf/kegy105.pdf, read 17 Dec 2026): tropical evergreen forests are found 'with an annual precipitation of over 200 cm and mean annual temperature above 22oC'"
+    },
+    {
+      "id": "geo2-10",
+      "q": {
+        "en": "Since which year has Project Tiger been in place?",
+        "hi": "प्रोजेक्ट टाइगर (बाघ परियोजना) किस वर्ष से लागू है?"
+      },
+      "options": {
+        "en": [
+          "1947",
+          "1986",
+          "1973",
+          "2005"
+        ],
+        "hi": [
+          "1947",
+          "1986",
+          "1973",
+          "2005"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Project Tiger has run since 1973 to protect tigers and their homes.",
+        "hi": "बाघों और उनके आवास की रक्षा के लिए प्रोजेक्ट टाइगर 1973 से चल रहा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 5 Natural Vegetation (ncert.nic.in/textbook/pdf/kegy105.pdf, read 17 Dec 2026): 'Project Tiger has been implemented since 1973.'"
+    }
+  ]
+}

@@ -31,17 +31,31 @@ export const marksData = (country, lang) => ({ exams: examsIn(country).map((e) =
 
 export const typingData = () => ({ passages: typingPassages });
 
-// Mock test n: each section takes the next block of its shuffled pool, so mock 1 and mock 2 overlap as little as the bank allows.
+// The nth block of a shuffled pool, so mock 1 and mock 2 overlap as little as the bank allows.
+function block(country, bank, seed, size, n, lang) {
+  const pool = seededShuffle(questionsOf(country, bank, lang), seed);
+  if (!pool.length) return [];
+  const start = ((n - 1) * size) % pool.length;
+  return Array.from({ length: Math.min(size, pool.length) }, (_, i) => pool[(start + i) % pool.length]);
+}
+
+// Mock test n. A section with choices (SSC GD: English or Hindi) carries one block per choice; the visitor picks one.
 export function pickMock(exam, n, lang) {
   const sections = [];
   const skipped = [];
   for (const sec of exam.sections) {
     const name = pick(sec.name, lang);
-    const pool = seededShuffle(questionsOf(exam.country, sec.bank || [sec.subject], lang), `${exam.id}/${sec.subject}`);
-    if (!pool.length) { skipped.push({ name, questions: sec.questions }); continue; }
-    const start = ((n - 1) * sec.questions) % pool.length;
-    const questions = Array.from({ length: Math.min(sec.questions, pool.length) }, (_, i) => pool[(start + i) % pool.length]);
-    sections.push({ name, questions });
+    if (sec.choices) {
+      const choices = sec.choices
+        .map((c) => ({ key: c.key, name: pick(c.name, lang), questions: block(exam.country, c.bank, `${exam.id}/${c.key}`, sec.questions, n, lang) }))
+        .filter((c) => c.questions.length);
+      if (choices.length) sections.push({ name, questions: choices[0].questions, choices });
+      else skipped.push({ name, questions: sec.questions });
+      continue;
+    }
+    const questions = block(exam.country, sec.bank || [sec.subject], `${exam.id}/${sec.subject}`, sec.questions, n, lang);
+    if (questions.length) sections.push({ name, questions });
+    else skipped.push({ name, questions: sec.questions });
   }
   return { sections, skipped };
 }

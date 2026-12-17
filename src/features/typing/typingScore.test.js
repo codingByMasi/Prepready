@@ -27,3 +27,9 @@ describe('typing score', () => {
     expect(scoreTyping('a b', '', 30)).toMatchObject({ words: 0, accuracy: 0, netWpm: 0 });
   });
 });
+
+describe('Hindi letters with a dot', () => {
+  it('counts फ़ typed as one character or two as the same', () => {
+    expect(scoreTyping('फ़ोन', 'फ़ोन ', 60).mistakes).toBe(0);
+  });
+});

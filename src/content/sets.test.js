@@ -33,7 +33,7 @@ describe('practice sets', () => {
         expect(slugs.has(set.slug)).toBe(false);
         slugs.add(set.slug);
         expect(set.slug).toMatch(/^[a-z0-9-]+$/);
-        expect(['maths', 'reasoning', 'science', 'awareness']).toContain(set.subject);
+        expect(['maths', 'reasoning', 'science', 'awareness', 'english', 'hindi']).toContain(set.subject);
         expect(['easy', 'medium', 'hard']).toContain(set.level);
         expect(set.lastChecked).toMatch(/^\d{4}-\d{2}-\d{2}$/);
         both(set.title, 'title');
