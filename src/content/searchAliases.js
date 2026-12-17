@@ -100,4 +100,10 @@ export const searchAliases = [
   ['notes nots', ['notes', 'नोट्स']],
   ['pattern pattarn', ['pattern', 'पैटर्न']],
   ['syllabus silebas pathyakram', ['syllabus', 'पाठ्यक्रम']],
+  ['cutoff cutof katoff katof kataf कटऑफ', ['cut-off', 'कट-ऑफ़']],
+  ['normalisation normalization normalize normalaijeshan normlaijeshan नॉर्मलाइजेशन', ['normalise', 'नॉर्मलाइज़']],
+  ['manak maanak मानक', ['standards', 'मानक']],
+  ['karent current karant करंट', ['current', 'करेंट']],
+  ['afeyars afeyar affairs afairs afears अफेयर', ['affairs', 'अफेयर्स']],
+  ['samsamayiki samsamayik samayiki samsamyiki समसामयिकी सामयिकी', ['current', 'affairs', 'करेंट', 'अफेयर्स']],
 ];

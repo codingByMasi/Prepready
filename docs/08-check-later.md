@@ -87,5 +87,42 @@ Added on 18 Dec 2026 as guides only (see "States, round 2" below): TNPSC Group 4
 - Kolkata Police Constable 2024: the whole test pattern, physical standards, later stages and pay (the "Information to Applicants" PDFs on wbpolice.gov.in and prb.wb.gov.in did not open); the one hour shown comes from the test schedule of 21.12.2025.
 - Army Agniveer CEE (2027 year, ARO Secunderabad notice on telangana.gov.in): which categories take 50 questions in an hour and which 100 in two hours; subjects and their split; negative marking (not in the marking clauses); the 9 ft ditch and zig-zag balance rules; height and chest for other regions.
 
+### Tools for all exams (18 Dec 2026)
+- SSC CGL past cut-offs: no official result PDF with category cut-offs could be read (ssc.gov.in times out from our servers).
+- RRB Group D past cut-offs: no official result PDF with category cut-offs could be opened on the RRB regional sites tried.
+- UP Police Constable past cut-offs: no official result notice with cut-offs could be read on uppbpb.gov.in.
+- RRB normalisation notice of 09.02.2026 (rrbchennai, rrbbilaspur, rrbkolkata copies all timed out). The page follows the 04.11.2024 notice and says a newer one exists.
+- SSC normalisation procedure for exams from June 2025 (ssc.gov.in only, timed out). The page shows the 2019 formula and says a newer procedure exists.
+- SSC CPO and SSC MTS Havaldar physical standards: only SATHEE copies were readable, so they are left out of the standards checker.
+- Bihar Police SI physical standards: notice not readable.
+- Bihar exams eligibility: the BC/EBC relaxation categories do not fit the checker's category list yet.
+- Eligibility for RRB JE (engineering qualification list), RPF Constable/SI, WB Police, DSSSB and Haryana Police: the notices read so far give no birth-date range, so no cycle was added.
+- RRB NTPC marking (sections and negative mark) is still from SATHEE and shown as "not confirmed"; SSC CPO marking is from SATHEE and shown as such.
+
+### Offline, saved questions and exam screen (18 Dec 2026)
+- IBPS PO, IBPS Clerk, SBI PO and SBI Clerk section pass marks: the packs say a candidate must qualify in each test, but give no fixed numbers. No pass mark is applied in the mocks. Add one only if an official notice gives a number.
+- Whether a candidate can end a section early in the real IBPS and SBI prelims is not confirmed. Our mock allows it (with a confirm step).
+- A visitor offline across two new builds loses pages kept from two builds back (only the build before is kept), so a few kept pages may need saving again. Chosen on purpose to keep storage small.
+- Apple devices: iOS shows no install prompt (Share, then "Add to Home Screen"). The site does not explain this yet.
+- Consider loading the exam screen only when it is chosen, if page speed needs it.
+
+### Current affairs (18 Dec 2026)
+- The Hindi PRIDs (urlHi) were found by search as the Hindi versions of the same releases; open a few and confirm they match. Items with no Hindi release found link the English one with "(in English)": 2338498, 2339164, 2343387, 2344962, 2345844, 2346403, 2346724, 2348282, 2348852, 2349238.
+- PIB release 2348852 (women's reservation amendment) says "becomes" in its title but its text says the President has given assent; our item follows the text. Recheck when the Gazette notification is out.
+- PIB release 2351129 (Youth Olympic Games) spells the boys' 50 kg boxing gold medallist's name differently in different places, so the item does not name him.
+- PIB release 2351051 (Amini and A22) gives conflicting builder details for A22, so the item names only Amini's builder.
+- India's Human Development Report rank is left out: it was seen only in a link address, not in the release text that was read.
+- PIB's list pages (allRel.aspx) and RSS feeds did not load from our servers; releases were found by web search on pib.gov.in. Some releases of these 30 days may be missing.
+- The daily current affairs quiz moves forward only when the site is rebuilt, so content must be added and the site rebuilt each day.
+
+### SEO (18 Dec 2026)
+- src/app/examYears.js must be updated whenever an exam pack moves to a new notice; until then that exam's title has no year or the old one.
+- Rich results were not tested in Google's Rich Results Test (it needs the live site). Run it on one guide, one mock and the home page after launch. Google shows FAQ rich results mainly for government and health sites and no longer shows the sitelinks search box, so that markup may never show as extras.
+- Hindi lengths are counted in letters as seen (grapheme clusters). Google cuts by pixel width, so a few Hindi titles near 60 may still be cut.
+- All sitemap dates are the build date for now, because every pack was checked in the last few days.
+
+### Not checked in a real browser (all round 2 parts)
+- No real browser was used for any round 2 part. Phone widths (320px and up), tap sizes, focus, the install prompt, offline behaviour, the service worker update path, exam screen mode at 320px, breadcrumbs, FAQ and Related blocks, and the new tool and current affairs pages were checked only by tests in a fake browser (jsdom) and by reading the CSS. Check on a real Android phone (Chrome, Samsung Internet) and an iPhone (Safari) after deploy.
+
 ## Shared-file notes
 - HTET uses group 'state' (state 'haryana'), not 'teaching', because exams.test.js forbids a state on non-state groups. If HTET should also show under Teaching exams, the group model needs a change.

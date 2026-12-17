@@ -1,5 +1,49 @@
 # Changelog
 
+## 0.22.0 (not released)
+Round 2: five parts built side by side and combined on one branch (claude/readyprep-round-2). 551 pages and 404.html (was 513), 543 in the sitemap. 3,279 tests pass.
+
+### Site search (from 0.21.0, now with every new page)
+- The search index now also lists the cut-off pages, the normalisation explainer, the physical standards checker, saved questions and the current affairs hub, months, quizzes and daily quiz.
+- New Hinglish words: cutoff, katoff (cut-off); normalization, normalaijeshan (normalisation); manak (standards); karent, afeyars, samsamayiki (current affairs).
+- Equally good exam results are now ordered by the content itself, not by the order of the pack files: guides with full mock tests first, then the bigger pack, then by address. The Kolkata Police guide file now has the normal name (kolkataPoliceConstable.js).
+
+### SEO pass
+- SEO audit of the built site: `npm run audit:seo` (scripts/seoAudit.js, helpers in scripts/seoChecks.js with tests) checks every page for title, description, H1, canonical, hreflang pairs, sitemap and noindex, internal links in and out, pictures without alt, and JSON-LD.
+- `npm run check:deploy` now runs the same audit and fails on duplicate or missing titles, missing descriptions or canonicals, more than one H1, invalid JSON-LD, broken hreflang pairs, noindex pages in the sitemap, and breadcrumb or FAQ data that does not match what the page shows. Softer gaps show as warnings.
+- Titles written for real searches, in English and Hindi: exam guides "<exam> syllabus 2026" or "<exam> exam pattern" with "free mock test" or "free practice sets" (year only where the pack's source is that year's notice, src/app/examYears.js), mocks "<exam> free mock test <n> (Hindi and English)", sets "<topic> questions for SSC, RRB and police exams set <n>", notes "<topic> notes for competitive exams".
+- Every page's title is at most 60 letters and different from every other page; every description is 120 to 160 letters and different, built from the page's own facts. Plain pages may now give shorter versions on separate lines, and the build picks the first that fits (as guides, mocks and sets already did).
+- One breadcrumb system for the whole site: a visible trail on every page below a home page (src/shared/ui/Breadcrumbs.jsx) and the matching BreadcrumbList JSON-LD, both from src/app/crumbsData.js. The cut-off, normalisation, standards, current affairs, saved questions and offline pages use it too, so each page has exactly one trail and one BreadcrumbList. A cut-off page sits under the cut-off list; a current affairs quiz sits under its month.
+- Short FAQ on all exam guides (both languages), built only from pack fields, with the same text as FAQPage JSON-LD.
+- Organization and WebSite (with site search) JSON-LD on the world home, using the site name only.
+- "Related" block on exam guides (exams of the same group or state, free tools), mocks (the exam guide, free tools) and sets (other sets on the same topic); "Useful for" on sets and notes pages. Free tools now include the guide's own cut-off page where one exists (otherwise the cut-off list) and current affairs on guides whose syllabus names general awareness or current affairs.
+- sitemap.xml dates come from each page's own "last checked" date (never later than the build date).
+
+### Offline, saved questions, revision days and exam screen
+- Offline and installable: a web app manifest and app icons drawn at build time from the same "R" as favicon.svg. A small hand-written service worker (/sw.js, from src/sw/) keeps the home page, the offline pages, build files and icons; build files cache-first, pages and data stale-while-revalidate; at most 150 visited pages; /en/offline/ or /hi/offline/ when there is no internet and no kept copy. Caches are named by a hash of the build. Registered only in the production build and only where supported.
+- "Save for offline" on every practice set and mock test page (at most 60 pages). New offline page per language (noindex) lists them and can remove them.
+- Saved questions: "Save question" after answering, in practice sets, quizzes, the daily quiz and mock review. New Saved questions page per language (noindex) with remove, "Practise these" and clear all.
+- Revision days on My mistakes: 1 day, then 3, then 7, then off the list; a wrong answer starts again. "Due for revision today" and the daily quiz streak on the country home and My mistakes, with a clear button.
+- Exam screen practice mode on mock tests (off by default): timer, section tabs, a question palette with five states, Save & Next, Mark for review & Next, Clear response and a section summary. Our own neutral design and words.
+- IBPS PO, IBPS Clerk, SBI PO and SBI Clerk prelims mocks are timed section by section (20 minutes each, from each pack's official notice).
+
+### Tools for all exams, cut-offs and normalisation
+- Marks calculator for every exam with a confirmed pattern (30 exams): marks by section and in total with each section's own negative marking. Qualifying-only sections are scored but not added. Pass marks from the notice; past cut-offs only from official result PDFs.
+- Cut-off history pages: /in/<lang>/cut-off/ and one page each for SSC GD 2026, RRB NTPC CEN 05/2024 Graduate CBT-1 (RRB Bhopal list) and CTET. Each table names its official PDF, date and paragraph.
+- Normalisation explainer (/in/<lang>/normalisation/): the RRB percentile method from the notice of 04.11.2024 and the SSC formula from notice 1-1/2018-P&P-I of 07.02.2019, a worked example marked as made up, and a calculator that shows each step and predicts nothing.
+- Eligibility checker: 27 notice cycles across 21 exams (was 3), each result with its notice and year. A relaxation not read from the notice gives "check the notice", never a wrong "no".
+- Exam dates: 20 exams (was 3) with official dates and "Add to calendar" (.ics made in the browser); every other exam listed with its official site.
+- Physical standards checker (/in/<lang>/physical-standards/) for 14 notices: police, RPF, CAPF AC, Agniveervayu, Navy Agniveer, ICG Navik and RRB Group D (PET text only).
+- The English and Hindi word files are separate script files, so the main script stays small (367 KB after combining all parts, 107 KB compressed).
+
+### Current affairs from PIB
+- Current affairs for India, English and Hindi, only from PIB press releases: a hub, one page per month, a quiz per month and a daily 10-question quiz. First content: 53 items from 19 Nov to 17 Dec 2026, 105 questions, each item with its PIB link and credit line, and a "Source of these notes" box on every page.
+- The quizzes reuse the practice engine (score, best score, My mistakes). The daily quiz picks 10 questions by date, the same for everyone on one date.
+- Linked from the India home, the notes index and the guides of exams whose official syllabus names general awareness or current affairs. docs/10-current-affairs.md: checklist for adding a new day.
+
+### New state guides
+- Five exam guides from official notices, all guide only (pattern not confirmed, no mocks): TNPSC Group 4 (Notification 11/2026), TGPSC Group-II (Notification 28/2022, Paper I), Kerala PSC LDC (Cat. 503/2023 and 504/2023 syllabus), Kolkata Police Constable (WB Police Recruitment Board notices 2024/11, 2024/17, 2025/23) and Army Agniveer CEE (2027 intake notice, ARO Secunderabad). State language parts have no question bank and say so. 59 exam guides in all.
+
 ## 0.21.0 (not released)
 - Site search in English and Hindi at /<country>/<lang>/search/. One box finds exam guides, mock tests, practice sets, maths, reasoning, GA, language and pedagogy notes, science notes, list pages, tools (daily quiz, marks calculator, typing test, exam dates, eligibility, SSC GD physical checker, My mistakes) and the About, How we check, Privacy and Contact pages. Results show as you type, best first: pages that match more of the words, then title matches, then guides and tools before single sets and mocks. At most 30 are shown.
 - Hinglish: a hand-written list (src/content/searchAliases.js) of 91 meanings and about 290 ways of typing them, for example "railway bharti", "samanya gyan", "ganit", "police sipahi", "daroga", "bijli", "vigyan", each pointing to the English and Hindi words the site uses. A few Hindi words with the same meaning are on it too (सिपाही finds कांस्टेबल). Spellings are joined by a small rule (saamanya = samanya, gyaan = gyan, bhartee = bharti, ganith = ganit).

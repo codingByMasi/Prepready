@@ -16,7 +16,7 @@
 
 ## Step 3 to 8 (from the plan)
 - [x] Daily 10-question quiz with a shareable score card
-- [x] Marks calculator for Group D, NTPC, SSC GD
+- [x] Marks calculator for every exam with a confirmed pattern, section-wise negative marking (was Group D, NTPC, SSC GD)
 - [x] Two full mocks per exam with timer and negative marking (SSC GD mock asks the visitor to pick English or Hindi for the language section)
 - [x] Typing test, English and Hindi (Hindi uses the device's own keyboard)
 - [x] Built-in Hindi Inscript and Remington GAIL key layouts for the typing test
@@ -33,7 +33,14 @@
 - [x] English and Hindi language notes for SSC GD: 12 topics (6 English, 6 Hindi), notes, quick facts and 15 hand-checked practice questions each, linked both ways with the language sets and the SSC GD guide, Hindi and English
 - [x] My mistakes page: wrong answers from practice sets, quizzes, the daily quiz and mock tests, with the right answer, the solution, a remove button and a 20-question retry quiz; ids saved on the phone only, page kept out of search (noindex), Hindi and English
 - [x] Site search in English, Hindi and Hinglish: guides, mocks, sets, notes and tools, index built from the page list, search page kept out of search engines (noindex)
+- [x] SEO audit script and check:deploy SEO gate
+- [x] Search-intent titles and descriptions on every page, English and Hindi
+- [x] Breadcrumbs with BreadcrumbList on every page below home, from one shared system
+- [x] Exam guide FAQ with FAQPage data
+- [x] Related and "Useful for" links on guides, mocks, sets and notes
+- [x] Sitemap dates from content
 - [ ] Search launch: Search Console, Bing, links from pdfshortener.com
+- [ ] Submit the sitemap in Google Search Console and Bing Webmaster after launch (owner)
 - [x] Re-check 10% of answers by hand (118 of 1,185, all correct; docs/07-answer-recheck.md)
 - [ ] Review on real phones, then AdSense
 
@@ -51,6 +58,24 @@
 - [x] State TETs: HTET and MAHA TET guides
 - [ ] State TETs (UPTET, REET, MP TET, Bihar STET), once readable notices exist
 - [x] CTET Child Development and Pedagogy: 8 notes pages in English and Hindi (quick facts and 15 hand-checked questions each) and 2 practice sets of 30, linked from the CTET and KVS guides (180 questions)
+- [x] States, round 2 (guides only): Tamil Nadu (TNPSC Group 4), Telangana (TGPSC Group-II), Kerala (Kerala PSC LDC), West Bengal (Kolkata Police Constable), Defence (Army Agniveer CEE)
+- [ ] Confirm the patterns of the five round 2 guides once negative marking and per-section marks are read in an official source; then add mocks where a bank fits
+- [ ] Still not readable from our build machine: RSSB CET and Patwari, Rajasthan Police Constable, REET, MP Police Constable, MPPSC Prelims, MP TET, GPSC Class 1-2, Gujarat Police LRD, GSSSB, WBPSC Clerkship, WBCS, Karnataka KPSC and KEA, APPSC Group 2, OSSC CGL, JSSC CGL, Punjab Police Constable, Assam ADRE, AFCAT, Navy, Coast Guard
+- [x] Cut-off history pages from official result PDFs (SSC GD, RRB NTPC, CTET)
+- [ ] Cut-offs for SSC CGL, RRB Group D and UP Police Constable (see docs/08-check-later.md)
+- [x] Normalisation explainer for SSC and RRB with a method calculator
+- [x] Eligibility checker for 21 exams with notice year
+- [x] Exam dates for 20 exams with Add to calendar
+- [x] Physical standards checker for police, RPF, CAPF and Agniveer
+- [ ] Load only the page's own language file
+- [x] Offline and installable: manifest, icons, service worker with versioned caches, offline page in both languages, "Save for offline" on practice and mock pages
+- [x] Saved questions: Save button after answering, Saved questions page per language (noindex) with remove, practise again and clear
+- [x] Revision days on My mistakes (1, 3, 7 days), "Due for revision today" on the home and My mistakes pages, clear button
+- [x] Exam screen practice mode on mock tests (palette with five states, section tabs, Save & Next, Mark for review & Next, Clear response, summary)
+- [x] Section-by-section timing for IBPS PO, IBPS Clerk, SBI PO and SBI Clerk prelims mocks
+- [ ] Section pass marks in bank mocks (waiting for numbers from an official source)
+- [x] Current affairs from PIB press releases: hub, month pages, monthly quizzes and a daily 10-question quiz, English and Hindi (53 items, 105 questions, 19 Nov to 17 Dec 2026)
+- [ ] Current affairs: add each day's PIB releases (checklist in docs/10-current-affairs.md), ideally by the daily routine
 - [ ] Practice banks for computer, engineering, subject pedagogy (maths, EVS, languages) and state languages, so confirmed exams without mocks can get them
 - [ ] New checked sets daily
 - [ ] Later (not now, by the owner's choice): worldwide, starting with the US citizenship civics test
