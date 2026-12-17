@@ -19,6 +19,8 @@ export function pathFor(r) {
     case 'eligibility': return `/${r.country}/${r.lang}/eligibility/`;
     case 'dates': return `/${r.country}/${r.lang}/exam-dates/`;
     case 'gdPhysical': return `/${r.country}/${r.lang}/ssc-gd-physical/`;
+    case 'scienceIndex': return `/${r.country}/${r.lang}/science/`;
+    case 'scienceTopic': return `/${r.country}/${r.lang}/science/${r.topic}/`;
     case 'mock': return `/${r.country}/${r.lang}/${r.exam}/mock-test-${r.mock}/`;
     case 'info': return `/${r.lang}/${r.page}/`;
     default: return '/404';

@@ -16,11 +16,13 @@ import { MockPage } from '../pages/MockPage.jsx';
 import { DatesPage } from '../pages/DatesPage.jsx';
 import { EligibilityPage } from '../pages/EligibilityPage.jsx';
 import { PhysicalPage } from '../pages/PhysicalPage.jsx';
+import { ScienceIndex } from '../pages/ScienceIndex.jsx';
+import { SciencePage } from '../pages/SciencePage.jsx';
 
 const pages = {
   world: WorldHome, country: CountryHome, exam: ExamPage, practiceIndex: PracticeIndex, set: SetPage, info: InfoPage,
   daily: DailyPage, marks: MarksPage, typing: TypingPage, mock: MockPage, dates: DatesPage, eligibility: EligibilityPage,
-  gdPhysical: PhysicalPage,
+  gdPhysical: PhysicalPage, scienceIndex: ScienceIndex, scienceTopic: SciencePage,
 };
 
 export function App({ route, data }) {

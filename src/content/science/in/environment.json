@@ -1,0 +1,376 @@
+{
+  "slug": "environment",
+  "order": 6,
+  "area": "life",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc"
+  ],
+  "related": [
+    "biology-basics-set-2"
+  ],
+  "name": {
+    "en": "Our environment",
+    "hi": "हमारा पर्यावरण"
+  },
+  "summary": {
+    "en": "Food chains, producers and decomposers, the ozone layer, greenhouse gases, acid rain and waste, with 10 practice questions.",
+    "hi": "आहार श्रृंखला, उत्पादक और अपघटक, ओज़ोन परत, ग्रीनहाउस गैसें, अम्ल वर्षा और कचरा, साथ में 10 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    {
+      "name": "OpenStax Biology 2e, sections 46.1 and 46.2 (CC BY 4.0)",
+      "url": "https://openstax.org/details/books/biology-2e"
+    },
+    {
+      "name": "Wikipedia: Ozone depletion (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Ozone_depletion"
+    },
+    {
+      "name": "Wikipedia: Greenhouse gas (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Greenhouse_gas"
+    },
+    {
+      "name": "Wikipedia: Acid rain (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Acid_rain"
+    },
+    {
+      "name": "Wikipedia: Biodegradable waste (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Biodegradable_waste"
+    },
+    {
+      "name": "Wikipedia: World Environment Day (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/World_Environment_Day"
+    }
+  ],
+  "notes": {
+    "en": [
+      "The environment is everything around a living thing: the air, water, soil and light, which are its non-living (abiotic) parts, and the plants, animals and microbes, which are its living (biotic) parts. A pond, a forest, a grassland or even a crop field is an ecosystem, in which living things depend on each other and on their surroundings.",
+      "Green plants and algae make their own food from sunlight, water and carbon dioxide by photosynthesis, so they are called producers. Animals cannot make their own food and are consumers. Herbivores such as a grasshopper or a goat eat plants and are primary consumers. Animals that eat these herbivores, such as a frog, are secondary consumers, and a snake that eats the frog is a tertiary consumer. This chain of who eats whom is a food chain, for example grass → grasshopper → frog → snake. Each step is a trophic level. Many food chains joined together form a food web.",
+      "Decomposers, mainly bacteria and fungi, break down dead plants, dead animals and their waste into simple substances. This returns nutrients to the soil so that plants can use them again. Without decomposers, dead matter would pile up and the soil would lose its fertility. Energy, unlike nutrients, flows one way through a food chain: only about 10 per cent of the energy at one level reaches the next, so food chains rarely have more than four or five steps.",
+      "Some harmful chemicals, such as certain pesticides, are not broken down in the body. They pass up the food chain and become more concentrated at each level, so animals at the top, and people, collect the most. This is called biomagnification.",
+      "High in the atmosphere, the ozone layer protects life by absorbing much of the harmful ultraviolet (UV) light from the sun. A molecule of ozone is made of three oxygen atoms (O3), while the oxygen we breathe has two (O2). Man-made chemicals called chlorofluorocarbons (CFCs), once used in refrigerators, air conditioners and spray cans, released chlorine that thinned the ozone layer. Countries agreed in 1987, through the Montreal Protocol, to phase out these chemicals.",
+      "Burning coal, petrol and diesel releases carbon dioxide (CO2). CO2 and methane are greenhouse gases: they trap heat in the atmosphere and warm the Earth, which is changing the climate. Burning fuels also releases sulphur dioxide and nitrogen oxides, which mix with water in the air to form acids and fall as acid rain. Acid rain harms forests, lakes and soil, and slowly eats away buildings made of marble, such as old monuments.",
+      "Because the links in a food web depend on each other, removing one living thing can upset the whole system. If the frogs in a field are killed off, the insects they ate can multiply and damage the crops, while the snakes that fed on the frogs go hungry. This is one reason forests, wetlands and the animals in them are protected, and why a balanced ecosystem is better for farmers too.",
+      "Waste is of two kinds. Biodegradable waste, such as vegetable peels, leftover food, paper and leaves, can be broken down by microbes and can be turned into compost. Non-biodegradable waste, such as plastic, glass and metal cans, is not broken down easily and stays in the environment for a very long time. Separating the two at home, using less, reusing and recycling all reduce the load on landfills. World Environment Day, started by the United Nations, is observed every year on 5 June."
+    ],
+    "hi": [
+      "पर्यावरण किसी जीव के आसपास की हर चीज़ है: हवा, पानी, मिट्टी और प्रकाश, जो उसके निर्जीव (अजैविक) भाग हैं, और पौधे, जंतु व सूक्ष्मजीव, जो उसके सजीव (जैविक) भाग हैं। तालाब, जंगल, घास का मैदान या खेत भी एक पारितंत्र है, जिसमें जीव एक-दूसरे पर और अपने परिवेश पर निर्भर रहते हैं।",
+      "हरे पौधे और शैवाल प्रकाश संश्लेषण द्वारा सूर्य के प्रकाश, पानी और कार्बन डाइऑक्साइड से अपना भोजन खुद बनाते हैं, इसलिए उन्हें उत्पादक कहते हैं। जंतु अपना भोजन खुद नहीं बना सकते और उपभोक्ता हैं। टिड्डा या बकरी जैसे शाकाहारी पौधे खाते हैं और प्राथमिक उपभोक्ता हैं। इन शाकाहारियों को खाने वाले जंतु, जैसे मेंढक, द्वितीयक उपभोक्ता हैं, और मेंढक को खाने वाला साँप तृतीयक उपभोक्ता है। कौन किसे खाता है, इसकी यह कड़ी आहार श्रृंखला है, जैसे घास → टिड्डा → मेंढक → साँप। हर कदम एक पोषी स्तर है। कई आहार श्रृंखलाएँ जुड़कर आहार जाल बनाती हैं।",
+      "अपघटक, मुख्य रूप से जीवाणु और कवक, मृत पौधों, मृत जंतुओं और उनके अपशिष्ट को सरल पदार्थों में तोड़ते हैं। इससे पोषक तत्व मिट्टी में लौटते हैं ताकि पौधे उन्हें फिर उपयोग कर सकें। अपघटकों के बिना मृत पदार्थ के ढेर लग जाते और मिट्टी की उर्वरता घट जाती। पोषक तत्वों के उलट, ऊर्जा आहार श्रृंखला में एक ही दिशा में बहती है: एक स्तर की लगभग 10 प्रतिशत ऊर्जा ही अगले स्तर तक पहुँचती है, इसलिए आहार श्रृंखलाओं में शायद ही चार या पाँच से अधिक कदम होते हैं।",
+      "कुछ हानिकारक रसायन, जैसे कुछ कीटनाशक, शरीर में टूटते नहीं हैं। वे आहार श्रृंखला में ऊपर जाते हैं और हर स्तर पर अधिक सांद्र होते जाते हैं, इसलिए सबसे ऊपर के जंतुओं और मनुष्यों में ये सबसे अधिक जमा होते हैं। इसे जैव आवर्धन कहते हैं।",
+      "वायुमंडल में बहुत ऊपर ओज़ोन परत सूर्य के हानिकारक पराबैंगनी (UV) प्रकाश का बड़ा भाग सोखकर जीवन की रक्षा करती है। ओज़ोन का एक अणु तीन ऑक्सीजन परमाणुओं (O3) से बना है, जबकि साँस वाली ऑक्सीजन में दो (O2) होते हैं। क्लोरोफ़्लोरोकार्बन (CFC) नामक मानव-निर्मित रसायन, जो पहले फ़्रिज, एयर कंडीशनर और स्प्रे कैन में लगते थे, क्लोरीन छोड़कर ओज़ोन परत को पतला करते थे। देशों ने 1987 में मॉन्ट्रियल प्रोटोकॉल के ज़रिए इन रसायनों को धीरे-धीरे बंद करने पर सहमति दी।",
+      "कोयला, पेट्रोल और डीज़ल जलाने से कार्बन डाइऑक्साइड (CO2) निकलती है। CO2 और मीथेन ग्रीनहाउस गैसें हैं: ये वायुमंडल में ऊष्मा रोककर पृथ्वी को गर्म करती हैं, जिससे जलवायु बदल रही है। ईंधन जलाने से सल्फ़र डाइऑक्साइड और नाइट्रोजन ऑक्साइड भी निकलती हैं, जो हवा के पानी से मिलकर अम्ल बनाती हैं और अम्ल वर्षा के रूप में गिरती हैं। अम्ल वर्षा जंगलों, झीलों और मिट्टी को नुकसान पहुँचाती है, और पुराने स्मारकों जैसी संगमरमर की इमारतों को धीरे-धीरे गलाती है।",
+      "आहार जाल की कड़ियाँ एक-दूसरे पर निर्भर हैं, इसलिए एक जीव को हटाने से पूरा तंत्र बिगड़ सकता है। अगर किसी खेत के मेंढक खत्म कर दिए जाएँ, तो उनके खाए जाने वाले कीट बढ़कर फसल नुकसान कर सकते हैं, जबकि मेंढक खाने वाले साँप भूखे रह जाते हैं। यही एक कारण है कि जंगल, आर्द्रभूमि और उनके जीवों की रक्षा की जाती है, और संतुलित पारितंत्र किसानों के लिए भी बेहतर है।",
+      "कचरा दो तरह का होता है। जैव निम्नीकरणीय कचरा, जैसे सब्ज़ियों के छिलके, बचा खाना, कागज़ और पत्तियाँ, सूक्ष्मजीवों से टूट सकता है और खाद में बदला जा सकता है। अजैव निम्नीकरणीय कचरा, जैसे प्लास्टिक, काँच और धातु के डिब्बे, आसानी से नहीं टूटता और बहुत लंबे समय तक पर्यावरण में रहता है। घर पर दोनों को अलग करना, कम उपयोग करना, दोबारा उपयोग करना और पुनर्चक्रण करना, ये सब कचरा भराव स्थलों का बोझ घटाते हैं। संयुक्त राष्ट्र द्वारा शुरू किया गया विश्व पर्यावरण दिवस हर साल 5 जून को मनाया जाता है।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "Green plants are producers; animals are consumers",
+      "Grass → grasshopper → frog → snake: the frog is a secondary consumer",
+      "Bacteria and fungi are decomposers",
+      "Only about 10% of energy passes to the next level",
+      "Biomagnification: harmful chemicals build up along a food chain",
+      "Ozone is O3; it absorbs UV light; CFCs damage it",
+      "CO2 from burning fuels is the main greenhouse gas from people",
+      "Acid rain comes from sulphur dioxide and nitrogen oxides",
+      "World Environment Day: 5 June"
+    ],
+    "hi": [
+      "हरे पौधे उत्पादक हैं; जंतु उपभोक्ता हैं",
+      "घास → टिड्डा → मेंढक → साँप: मेंढक द्वितीयक उपभोक्ता है",
+      "जीवाणु और कवक अपघटक हैं",
+      "अगले स्तर तक केवल लगभग 10% ऊर्जा पहुँचती है",
+      "जैव आवर्धन: हानिकारक रसायन आहार श्रृंखला में बढ़ते जाते हैं",
+      "ओज़ोन O3 है; यह UV प्रकाश सोखती है; CFC इसे नुकसान पहुँचाते हैं",
+      "ईंधन जलाने से निकली CO2 मनुष्यों की मुख्य ग्रीनहाउस गैस है",
+      "अम्ल वर्षा सल्फ़र डाइऑक्साइड और नाइट्रोजन ऑक्साइड से होती है",
+      "विश्व पर्यावरण दिवस: 5 जून"
+    ]
+  },
+  "questions": [
+    {
+      "id": "sci-en-01",
+      "q": {
+        "en": "In an ecosystem, green plants are called:",
+        "hi": "किसी पारितंत्र में हरे पौधे क्या कहलाते हैं?"
+      },
+      "options": {
+        "en": [
+          "Consumers",
+          "Producers",
+          "Decomposers",
+          "Scavengers"
+        ],
+        "hi": [
+          "उपभोक्ता",
+          "उत्पादक",
+          "अपघटक",
+          "अपमार्जक"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Green plants make their own food by photosynthesis, so they are producers. Every other living thing in the food chain depends on them.",
+        "hi": "हरे पौधे प्रकाश संश्लेषण से अपना भोजन खुद बनाते हैं, इसलिए वे उत्पादक हैं। आहार श्रृंखला के बाकी सभी जीव उन पर निर्भर हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax Biology 2e, section 46.1: primary producers are the photosynthetic organisms at the base of the food chain."
+    },
+    {
+      "id": "sci-en-02",
+      "q": {
+        "en": "Organisms that break down dead plants and animals into simple substances are called:",
+        "hi": "मृत पौधों और जंतुओं को सरल पदार्थों में तोड़ने वाले जीव क्या कहलाते हैं?"
+      },
+      "options": {
+        "en": [
+          "Producers",
+          "Herbivores",
+          "Carnivores",
+          "Decomposers"
+        ],
+        "hi": [
+          "उत्पादक",
+          "शाकाहारी",
+          "मांसाहारी",
+          "अपघटक"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Decomposers such as bacteria and fungi break down dead matter and return nutrients to the soil.",
+        "hi": "जीवाणु और कवक जैसे अपघटक मृत पदार्थ को तोड़कर पोषक तत्व मिट्टी में लौटाते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax Biology 2e, section 46.1: decomposers and detritivores feed on dead organisms and their wastes."
+    },
+    {
+      "id": "sci-en-03",
+      "q": {
+        "en": "Which chemicals are mainly responsible for thinning the ozone layer?",
+        "hi": "ओज़ोन परत को पतला करने के लिए मुख्य रूप से कौन-से रसायन ज़िम्मेदार हैं?"
+      },
+      "options": {
+        "en": [
+          "Chlorofluorocarbons (CFCs)",
+          "Carbon monoxide",
+          "Nitrogen gas",
+          "Water vapour"
+        ],
+        "hi": [
+          "क्लोरोफ़्लोरोकार्बन (CFC)",
+          "कार्बन मोनोऑक्साइड",
+          "नाइट्रोजन गैस",
+          "जलवाष्प"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "CFCs, once used in refrigerators, air conditioners and spray cans, release chlorine high in the atmosphere, and the chlorine destroys ozone.",
+        "hi": "CFC, जो पहले फ़्रिज, एयर कंडीशनर और स्प्रे कैन में लगते थे, वायुमंडल में ऊपर क्लोरीन छोड़ते हैं, और क्लोरीन ओज़ोन को नष्ट करती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Ozone depletion: CFCs and other halogenated ozone-depleting substances are mainly responsible for man-made ozone depletion."
+    },
+    {
+      "id": "sci-en-04",
+      "q": {
+        "en": "Which of these is biodegradable waste?",
+        "hi": "इनमें से कौन-सा जैव निम्नीकरणीय कचरा है?"
+      },
+      "options": {
+        "en": [
+          "Plastic bottle",
+          "Glass jar",
+          "Vegetable peels",
+          "Aluminium can"
+        ],
+        "hi": [
+          "प्लास्टिक की बोतल",
+          "काँच का जार",
+          "सब्ज़ियों के छिलके",
+          "ऐलुमिनियम का डिब्बा"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Vegetable peels can be broken down by microbes and turned into compost. Plastic, glass and metal are non-biodegradable.",
+        "hi": "सब्ज़ियों के छिलके सूक्ष्मजीवों से टूट सकते हैं और खाद बन सकते हैं। प्लास्टिक, काँच और धातु अजैव निम्नीकरणीय हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Biodegradable waste: organic waste broken down by microorganisms, including kitchen waste such as food trimmings."
+    },
+    {
+      "id": "sci-en-05",
+      "q": {
+        "en": "In the food chain grass → grasshopper → frog → snake, the frog is a:",
+        "hi": "आहार श्रृंखला घास → टिड्डा → मेंढक → साँप में मेंढक है:"
+      },
+      "options": {
+        "en": [
+          "Producer",
+          "Primary consumer",
+          "Secondary consumer",
+          "Decomposer"
+        ],
+        "hi": [
+          "उत्पादक",
+          "प्राथमिक उपभोक्ता",
+          "द्वितीयक उपभोक्ता",
+          "अपघटक"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Grass is the producer, the grasshopper eats grass (primary consumer), and the frog eats the grasshopper, so it is a secondary consumer. The snake is a tertiary consumer.",
+        "hi": "घास उत्पादक है, टिड्डा घास खाता है (प्राथमिक उपभोक्ता), और मेंढक टिड्डे को खाता है, इसलिए वह द्वितीयक उपभोक्ता है। साँप तृतीयक उपभोक्ता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax Biology 2e, section 46.1: primary consumers eat producers; secondary consumers are usually carnivores that eat the primary consumers."
+    },
+    {
+      "id": "sci-en-06",
+      "q": {
+        "en": "Which greenhouse gas comes mainly from burning coal, petrol and diesel?",
+        "hi": "कोयला, पेट्रोल और डीज़ल जलाने से मुख्य रूप से कौन-सी ग्रीनहाउस गैस निकलती है?"
+      },
+      "options": {
+        "en": [
+          "Oxygen",
+          "Carbon dioxide",
+          "Nitrogen",
+          "Argon"
+        ],
+        "hi": [
+          "ऑक्सीजन",
+          "कार्बन डाइऑक्साइड",
+          "नाइट्रोजन",
+          "आर्गन"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Burning fossil fuels releases carbon dioxide, the gas behind most of the warming caused by people. Oxygen, nitrogen and argon are not greenhouse gases.",
+        "hi": "जीवाश्म ईंधन जलाने से कार्बन डाइऑक्साइड निकलती है, जो मनुष्यों के कारण हुई ज़्यादातर गर्मी के पीछे है। ऑक्सीजन, नाइट्रोजन और आर्गन ग्रीनहाउस गैसें नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Greenhouse gas: CO2 emissions cause about three-quarters of global warming, and most human CO2 comes from burning fossil fuels."
+    },
+    {
+      "id": "sci-en-07",
+      "q": {
+        "en": "A harmful pesticide becomes more concentrated at each higher level of a food chain. This is called:",
+        "hi": "एक हानिकारक कीटनाशक आहार श्रृंखला के हर ऊँचे स्तर पर अधिक सांद्र होता जाता है। इसे क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Biomagnification",
+          "Photosynthesis",
+          "Decomposition",
+          "Eutrophication"
+        ],
+        "hi": [
+          "जैव आवर्धन",
+          "प्रकाश संश्लेषण",
+          "अपघटन",
+          "सुपोषण"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Chemicals that the body cannot break down build up along the food chain, so top consumers collect the most. This is biomagnification.",
+        "hi": "जिन रसायनों को शरीर तोड़ नहीं पाता वे आहार श्रृंखला में जमा होते जाते हैं, इसलिए शीर्ष उपभोक्ताओं में सबसे अधिक होते हैं। यह जैव आवर्धन है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax Biology 2e, section 46.2: biomagnification is the increasing concentration of persistent, toxic substances at each trophic level."
+    },
+    {
+      "id": "sci-en-08",
+      "q": {
+        "en": "Acid rain is mainly caused by which gases in the air?",
+        "hi": "अम्ल वर्षा मुख्य रूप से हवा की किन गैसों से होती है?"
+      },
+      "options": {
+        "en": [
+          "Oxygen and nitrogen",
+          "Helium and neon",
+          "Sulphur dioxide and nitrogen oxides",
+          "Water vapour and ozone"
+        ],
+        "hi": [
+          "ऑक्सीजन और नाइट्रोजन",
+          "हीलियम और नियॉन",
+          "सल्फ़र डाइऑक्साइड और नाइट्रोजन ऑक्साइड",
+          "जलवाष्प और ओज़ोन"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Sulphur dioxide and nitrogen oxides from burning fuels react with water in the air to form sulphuric and nitric acids, which fall as acid rain.",
+        "hi": "ईंधन जलाने से निकली सल्फ़र डाइऑक्साइड और नाइट्रोजन ऑक्साइड हवा के पानी से मिलकर सल्फ़्यूरिक और नाइट्रिक अम्ल बनाती हैं, जो अम्ल वर्षा के रूप में गिरते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Acid rain: caused by emissions of sulfur dioxide and nitrogen oxide, which react with water to form acids."
+    },
+    {
+      "id": "sci-en-09",
+      "q": {
+        "en": "How many oxygen atoms are there in one molecule of ozone?",
+        "hi": "ओज़ोन के एक अणु में कितने ऑक्सीजन परमाणु होते हैं?"
+      },
+      "options": {
+        "en": [
+          "1",
+          "2",
+          "4",
+          "3"
+        ],
+        "hi": [
+          "1",
+          "2",
+          "4",
+          "3"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Ozone is O3, made of three oxygen atoms. The oxygen we breathe is O2, with two atoms.",
+        "hi": "ओज़ोन O3 है, जो तीन ऑक्सीजन परमाणुओं से बनी है। साँस वाली ऑक्सीजन O2 है, जिसमें दो परमाणु होते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Ozone depletion: ozone gas is O3, triatomic oxygen."
+    },
+    {
+      "id": "sci-en-10",
+      "q": {
+        "en": "World Environment Day is observed every year on:",
+        "hi": "विश्व पर्यावरण दिवस हर साल कब मनाया जाता है?"
+      },
+      "options": {
+        "en": [
+          "22 April",
+          "5 June",
+          "16 September",
+          "21 March"
+        ],
+        "hi": [
+          "22 अप्रैल",
+          "5 जून",
+          "16 सितंबर",
+          "21 मार्च"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "World Environment Day, started by the United Nations, is on 5 June. The other dates are other observances.",
+        "hi": "संयुक्त राष्ट्र द्वारा शुरू किया गया विश्व पर्यावरण दिवस 5 जून को है। बाकी तारीखें दूसरे दिवसों की हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, World Environment Day: celebrated annually on 5 June, established by the United Nations."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "slug": "electricity",
+  "order": 3,
+  "area": "physics",
+  "level": "easy",
+  "exams": ["rrb-group-d", "rrb-ntpc"],
+  "related": ["physics-basics-set-1", "physics-basics-set-2"],
+  "name": { "en": "Electricity", "hi": "विद्युत" },
+  "summary": {
+    "en": "Charge, current, voltage, Ohm's law, series and parallel circuits, power and energy bills, with 10 practice questions.",
+    "hi": "आवेश, धारा, विभवांतर, ओम का नियम, श्रेणी और समांतर परिपथ, शक्ति और बिजली बिल, साथ में 10 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    { "name": "OpenStax College Physics 2e, chapters 20 and 21 (CC BY 4.0)", "url": "https://openstax.org/details/books/college-physics-2e" },
+    { "name": "Wikipedia: Series and parallel circuits (CC BY-SA 4.0)", "url": "https://en.wikipedia.org/wiki/Series_and_parallel_circuits" },
+    { "name": "Wikipedia: Insulator (electricity) (CC BY-SA 4.0)", "url": "https://en.wikipedia.org/wiki/Insulator_(electricity)" }
+  ],
+  "notes": {
+    "en": [
+      "Electric charge is a basic property of matter. Electrons carry negative charge, and the SI unit of charge is the coulomb (C). An electric current is the flow of charge: current = charge ÷ time, or I = Q/t. Its unit is the ampere (A), and one ampere means one coulomb of charge passing a point every second. In a metal wire the moving charges are electrons. By old convention, the direction of current is taken from the positive terminal to the negative terminal, opposite to the flow of electrons.",
+      "Charge flows only when there is a difference of electric potential between two points, just as water flows only from a higher level to a lower one. This difference is called potential difference or voltage, measured in volts (V). A cell or battery keeps up this difference. Current is measured with an ammeter, which is always joined in series so that the whole current passes through it. Voltage is measured with a voltmeter, which is always joined in parallel across the part being tested.",
+      "Ohm's law says that, at a steady temperature, the current through a conductor is proportional to the voltage across it: V = IR. R is the resistance, measured in ohms (Ω). Resistance depends on the material, the length and the thickness of the wire: R = ρL/A, where ρ is resistivity, L is length and A is cross-section area. So doubling the length doubles the resistance, while a thicker wire has less resistance. Metals such as copper and aluminium have low resistivity and make good conductors. Rubber, most plastics, glass and dry wood hardly let current pass; they are insulators and are used to cover wires.",
+      "In a series circuit the parts are joined one after another, so the same current flows through each, and the total resistance is the sum: Rs = R1 + R2 + R3. If one bulb in series fuses, the whole circuit stops. In a parallel circuit each part is connected directly across the supply, so the voltage is the same across every branch, and the total resistance is found from 1/Rp = 1/R1 + 1/R2 + 1/R3. The combined resistance in parallel is less than the smallest single resistance. Two equal resistors R in parallel give R/2. House wiring is parallel, so each appliance gets the full voltage and can be switched on or off on its own.",
+      "When current flows through a resistor, electrical energy turns into heat. This heating effect gives H = I²Rt (Joule's law of heating) and is used in electric irons, heaters, toasters and fuses. Electric power is the rate of using energy: P = VI, which can also be written P = I²R or P = V²/R. Its unit is the watt (W); 1 kW = 1000 W. An appliance marked 220 V, 5 A uses 1100 W.",
+      "Electricity bills count energy in kilowatt-hours (kWh), often called units. Energy = power × time, so a 1000 W heater running for 1 hour uses 1 kWh, and so does a 100 W bulb lit for 10 hours. One kilowatt-hour equals 3.6 × 10⁶ joules. To find a bill, multiply the units used by the rate per unit.",
+      "Exam tip: for circuit sums, first decide series or parallel, find the total resistance, then use V = IR. For energy sums, change watts to kilowatts before multiplying by hours."
+    ],
+    "hi": [
+      "विद्युत आवेश पदार्थ का एक मूल गुण है। इलेक्ट्रॉन पर ऋण आवेश होता है, और आवेश का SI मात्रक कूलॉम (C) है। विद्युत धारा आवेश का प्रवाह है: धारा = आवेश ÷ समय, यानी I = Q/t। इसका मात्रक ऐम्पियर (A) है, और एक ऐम्पियर का अर्थ है हर सेकंड एक कूलॉम आवेश का किसी बिंदु से गुज़रना। धातु के तार में चलने वाले आवेश इलेक्ट्रॉन होते हैं। पुरानी परिपाटी से धारा की दिशा धन सिरे से ऋण सिरे की ओर मानी जाती है, जो इलेक्ट्रॉनों के प्रवाह के उलटी है।",
+      "आवेश तभी बहता है जब दो बिंदुओं के बीच विद्युत विभव का अंतर हो, जैसे पानी ऊँचे से नीचे स्तर की ओर ही बहता है। इस अंतर को विभवांतर या वोल्टता कहते हैं, जिसे वोल्ट (V) में मापते हैं। सेल या बैटरी यह अंतर बनाए रखती है। धारा ऐमीटर से मापी जाती है, जो हमेशा श्रेणी में जोड़ा जाता है ताकि पूरी धारा उससे गुज़रे। वोल्टता वोल्टमीटर से मापी जाती है, जो हमेशा जाँचे जा रहे भाग के सिरों पर समांतर में जोड़ा जाता है।",
+      "ओम का नियम कहता है कि स्थिर ताप पर किसी चालक से धारा उसके सिरों के विभवांतर के समानुपाती होती है: V = IR। R प्रतिरोध है, जिसे ओम (Ω) में मापते हैं। प्रतिरोध पदार्थ, तार की लंबाई और मोटाई पर निर्भर करता है: R = ρL/A, जहाँ ρ प्रतिरोधकता, L लंबाई और A अनुप्रस्थ काट का क्षेत्रफल है। इसलिए लंबाई दोगुनी करने पर प्रतिरोध दोगुना हो जाता है, जबकि मोटे तार का प्रतिरोध कम होता है। ताँबा और ऐलुमिनियम जैसी धातुओं की प्रतिरोधकता कम है, वे अच्छे चालक हैं। रबर, ज़्यादातर प्लास्टिक, काँच और सूखी लकड़ी से धारा मुश्किल से गुज़रती है; ये विद्युतरोधी हैं और तारों पर चढ़ाए जाते हैं।",
+      "श्रेणी परिपथ में भाग एक के बाद एक जुड़े होते हैं, इसलिए हर भाग से एक ही धारा बहती है, और कुल प्रतिरोध योग होता है: Rs = R1 + R2 + R3। श्रेणी में एक बल्ब फ़्यूज़ हो जाए तो पूरा परिपथ बंद हो जाता है। समांतर परिपथ में हर भाग सीधे स्रोत के सिरों से जुड़ा होता है, इसलिए हर शाखा पर विभवांतर बराबर होता है, और कुल प्रतिरोध 1/Rp = 1/R1 + 1/R2 + 1/R3 से निकलता है। समांतर में कुल प्रतिरोध सबसे छोटे अकेले प्रतिरोध से भी कम होता है। दो बराबर प्रतिरोध R समांतर में R/2 देते हैं। घर की वायरिंग समांतर होती है, इसलिए हर उपकरण को पूरी वोल्टता मिलती है और उसे अलग से चालू या बंद किया जा सकता है।",
+      "जब प्रतिरोध से धारा बहती है तो विद्युत ऊर्जा ऊष्मा में बदलती है। इस तापीय प्रभाव का सूत्र H = I²Rt (जूल का तापन नियम) है, और यह इस्त्री, हीटर, टोस्टर और फ़्यूज़ में काम आता है। विद्युत शक्ति ऊर्जा खर्च होने की दर है: P = VI, जिसे P = I²R या P = V²/R भी लिख सकते हैं। इसका मात्रक वाट (W) है; 1 kW = 1000 W। 220 V, 5 A लिखा उपकरण 1100 W खर्च करता है।",
+      "बिजली के बिल में ऊर्जा किलोवाट-घंटा (kWh) में गिनी जाती है, जिसे यूनिट भी कहते हैं। ऊर्जा = शक्ति × समय, इसलिए 1 घंटा चलने वाला 1000 W का हीटर 1 kWh खर्च करता है, और 10 घंटे जलने वाला 100 W का बल्ब भी। एक किलोवाट-घंटा 3.6 × 10⁶ जूल के बराबर है। बिल निकालने के लिए खर्च हुई यूनिटों को प्रति यूनिट दर से गुणा करें।",
+      "परीक्षा सुझाव: परिपथ के सवाल में पहले तय करें कि श्रेणी है या समांतर, कुल प्रतिरोध निकालें, फिर V = IR लगाएँ। ऊर्जा के सवाल में घंटों से गुणा करने से पहले वाट को किलोवाट में बदलें।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "Current I = Q/t; 1 A = 1 C per second",
+      "Ohm's law: V = IR; resistance in ohms (Ω)",
+      "R = ρL/A: double the length, double the resistance",
+      "Ammeter in series, voltmeter in parallel",
+      "Series: Rs = R1 + R2 + …; parallel: 1/Rp = 1/R1 + 1/R2 + …",
+      "Parallel branches all get the same voltage",
+      "Power P = VI = I²R; heat H = I²Rt",
+      "1 kWh (1 unit) = 3.6 × 10⁶ J"
+    ],
+    "hi": [
+      "धारा I = Q/t; 1 A = 1 C प्रति सेकंड",
+      "ओम का नियम: V = IR; प्रतिरोध ओम (Ω) में",
+      "R = ρL/A: लंबाई दोगुनी, प्रतिरोध दोगुना",
+      "ऐमीटर श्रेणी में, वोल्टमीटर समांतर में",
+      "श्रेणी: Rs = R1 + R2 + …; समांतर: 1/Rp = 1/R1 + 1/R2 + …",
+      "समांतर की हर शाखा पर विभवांतर बराबर",
+      "शक्ति P = VI = I²R; ऊष्मा H = I²Rt",
+      "1 kWh (1 यूनिट) = 3.6 × 10⁶ J"
+    ]
+  },
+  "questions": [
+    {
+      "id": "sci-el-01",
+      "q": { "en": "A charge of 10 C flows through a wire in 5 s. What is the current?", "hi": "एक तार से 5 s में 10 C आवेश बहता है। धारा कितनी है?" },
+      "options": { "en": ["50 A", "2 A", "0.5 A", "15 A"], "hi": ["50 A", "2 A", "0.5 A", "15 A"] },
+      "answer": 1,
+      "explain": { "en": "I = Q/t = 10 C ÷ 5 s = 2 A.", "hi": "I = Q/t = 10 C ÷ 5 s = 2 A।" },
+      "check": "10/5"
+    },
+    {
+      "id": "sci-el-02",
+      "q": { "en": "Two resistors of 6 Ω each are joined in parallel. What is the total resistance?", "hi": "6 Ω के दो प्रतिरोध समांतर में जोड़े गए हैं। कुल प्रतिरोध क्या है?" },
+      "options": { "en": ["12 Ω", "6 Ω", "36 Ω", "3 Ω"], "hi": ["12 Ω", "6 Ω", "36 Ω", "3 Ω"] },
+      "answer": 3,
+      "explain": { "en": "1/Rp = 1/6 + 1/6 = 2/6 = 1/3, so Rp = 3 Ω. Two equal resistors in parallel give half of one. 12 Ω would be the series answer.", "hi": "1/Rp = 1/6 + 1/6 = 2/6 = 1/3, इसलिए Rp = 3 Ω। दो बराबर प्रतिरोध समांतर में एक का आधा देते हैं। 12 Ω श्रेणी का उत्तर होता।" },
+      "check": "1/(1/6+1/6)"
+    },
+    {
+      "id": "sci-el-03",
+      "q": { "en": "An electric iron works at 220 V and draws a current of 5 A. What is its power?", "hi": "एक विद्युत इस्त्री 220 V पर चलती है और 5 A धारा लेती है। उसकी शक्ति क्या है?" },
+      "options": { "en": ["1100 W", "44 W", "225 W", "215 W"], "hi": ["1100 W", "44 W", "225 W", "215 W"] },
+      "answer": 0,
+      "explain": { "en": "P = VI = 220 V × 5 A = 1100 W.", "hi": "P = VI = 220 V × 5 A = 1100 W।" },
+      "check": "220*5"
+    },
+    {
+      "id": "sci-el-04",
+      "q": { "en": "A 100 W bulb is lit for 10 hours. How much energy does it use?", "hi": "100 W का एक बल्ब 10 घंटे जलता है। वह कितनी ऊर्जा खर्च करता है?" },
+      "options": { "en": ["10 kWh", "0.1 kWh", "1 kWh", "1000 kWh"], "hi": ["10 kWh", "0.1 kWh", "1 kWh", "1000 kWh"] },
+      "answer": 2,
+      "explain": { "en": "Energy = power × time = 100 W × 10 h = 1000 Wh = 1 kWh, which is 1 unit on the bill.", "hi": "ऊर्जा = शक्ति × समय = 100 W × 10 h = 1000 Wh = 1 kWh, यानी बिल पर 1 यूनिट।" },
+      "check": "100*10/1000"
+    },
+    {
+      "id": "sci-el-05",
+      "q": { "en": "How is a voltmeter connected in a circuit?", "hi": "वोल्टमीटर को परिपथ में कैसे जोड़ा जाता है?" },
+      "options": { "en": ["In series", "In parallel", "Either way", "Only with the cell"], "hi": ["श्रेणी में", "समांतर में", "किसी भी तरह", "केवल सेल के साथ"] },
+      "answer": 1,
+      "explain": { "en": "A voltmeter measures the potential difference across a part, so it is joined in parallel across it. An ammeter is joined in series.", "hi": "वोल्टमीटर किसी भाग के सिरों का विभवांतर मापता है, इसलिए उसे उस भाग के समांतर में जोड़ते हैं। ऐमीटर श्रेणी में जोड़ा जाता है।" },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax College Physics 2e, chapter 21 summary: a voltmeter is placed in parallel, an ammeter in series."
+    },
+    {
+      "id": "sci-el-06",
+      "q": { "en": "One ampere is equal to:", "hi": "एक ऐम्पियर बराबर है:" },
+      "options": { "en": ["One volt per ohm per second", "One joule per second", "One coulomb per second", "One watt per volt per hour"], "hi": ["एक वोल्ट प्रति ओम प्रति सेकंड", "एक जूल प्रति सेकंड", "एक कूलॉम प्रति सेकंड", "एक वाट प्रति वोल्ट प्रति घंटा"] },
+      "answer": 2,
+      "explain": { "en": "Current is charge per unit time, so 1 A = 1 C/s. One joule per second is one watt, the unit of power.", "hi": "धारा प्रति इकाई समय आवेश है, इसलिए 1 A = 1 C/s। एक जूल प्रति सेकंड एक वाट है, जो शक्ति का मात्रक है।" },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax College Physics 2e, chapter 20 summary: I = ΔQ/Δt and 1 A = 1 C/s."
+    },
+    {
+      "id": "sci-el-07",
+      "q": { "en": "If the length of a wire is doubled, keeping its thickness and material the same, its resistance:", "hi": "अगर किसी तार की लंबाई दोगुनी कर दें और मोटाई व पदार्थ वही रहें, तो उसका प्रतिरोध:" },
+      "options": { "en": ["Becomes half", "Stays the same", "Becomes four times", "Becomes double"], "hi": ["आधा हो जाता है", "वही रहता है", "चार गुना हो जाता है", "दोगुना हो जाता है"] },
+      "answer": 3,
+      "explain": { "en": "R = ρL/A. Resistance is directly proportional to length, so doubling L doubles R.", "hi": "R = ρL/A। प्रतिरोध लंबाई के समानुपाती है, इसलिए L दोगुना करने पर R दोगुना हो जाता है।" },
+      "checkedBy": "hand",
+      "checkNote": "OpenStax College Physics 2e, chapter 20 summary: R = ρL/A."
+    },
+    {
+      "id": "sci-el-08",
+      "q": { "en": "A current of 2 A flows through a 5 Ω resistor for 10 s. How much heat is produced?", "hi": "5 Ω के प्रतिरोध से 10 s तक 2 A धारा बहती है। कितनी ऊष्मा पैदा होती है?" },
+      "options": { "en": ["100 J", "200 J", "20 J", "50 J"], "hi": ["100 J", "200 J", "20 J", "50 J"] },
+      "answer": 1,
+      "explain": { "en": "H = I²Rt = 2 × 2 × 5 × 10 = 200 J. Forgetting to square the current gives 100 J, which is a common mistake.", "hi": "H = I²Rt = 2 × 2 × 5 × 10 = 200 J। धारा का वर्ग करना भूलने पर 100 J आता है, जो आम गलती है।" },
+      "check": "2*2*5*10"
+    },
+    {
+      "id": "sci-el-09",
+      "q": { "en": "Which of these is an electrical insulator?", "hi": "इनमें से कौन विद्युतरोधी है?" },
+      "options": { "en": ["Copper", "Aluminium", "Rubber", "Silver"], "hi": ["ताँबा", "ऐलुमिनियम", "रबर", "चाँदी"] },
+      "answer": 2,
+      "explain": { "en": "Rubber hardly lets current flow, so it is used to cover wires and make gloves for electricians. Copper, aluminium and silver are good conductors.", "hi": "रबर से धारा मुश्किल से बहती है, इसलिए इसे तारों पर चढ़ाने और बिजली मिस्त्री के दस्ताने बनाने में लगाते हैं। ताँबा, ऐलुमिनियम और चाँदी अच्छे चालक हैं।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Insulator (electricity): rubber-like polymers and most plastics are insulators; metals are conductors."
+    },
+    {
+      "id": "sci-el-10",
+      "q": { "en": "In a parallel circuit, what is the same for every branch?", "hi": "समांतर परिपथ में हर शाखा के लिए क्या बराबर होता है?" },
+      "options": { "en": ["Current", "Resistance", "Power", "Potential difference (voltage)"], "hi": ["धारा", "प्रतिरोध", "शक्ति", "विभवांतर (वोल्टता)"] },
+      "answer": 3,
+      "explain": { "en": "Every branch of a parallel circuit is connected across the same two points, so each gets the same voltage. The current splits between branches. In a series circuit it is the current that stays the same.", "hi": "समांतर परिपथ की हर शाखा उन्हीं दो बिंदुओं के बीच जुड़ी होती है, इसलिए हर शाखा को वही वोल्टता मिलती है। धारा शाखाओं में बँट जाती है। श्रेणी परिपथ में धारा बराबर रहती है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Series and parallel circuits: in a parallel circuit the voltage is the same for all elements."
+    }
+  ]
+}

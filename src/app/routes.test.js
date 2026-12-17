@@ -11,6 +11,8 @@ describe('routes', () => {
     expect(pathFor({ kind: 'dates', country: 'in', lang: 'en' })).toBe('/in/en/exam-dates/');
     expect(pathFor({ kind: 'eligibility', country: 'in', lang: 'hi' })).toBe('/in/hi/eligibility/');
     expect(pathFor({ kind: 'gdPhysical', country: 'in', lang: 'en' })).toBe('/in/en/ssc-gd-physical/');
+    expect(pathFor({ kind: 'scienceIndex', country: 'in', lang: 'hi' })).toBe('/in/hi/science/');
+    expect(pathFor({ kind: 'scienceTopic', country: 'in', lang: 'en', topic: 'light' })).toBe('/in/en/science/light/');
   });
   it('switches language only where the page exists', () => {
     expect(inLang({ kind: 'exam', country: 'in', lang: 'en', exam: 'ssc-gd' }, 'hi').lang).toBe('hi');
