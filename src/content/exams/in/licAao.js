@@ -18,7 +18,7 @@ export default {
     { subject: 'maths', name: { en: 'Quantitative Aptitude', hi: 'संख्यात्मक अभियोग्यता (Quantitative Aptitude)' }, questions: 35 },
     { subject: 'english', name: { en: 'English Language (qualifying, marks not counted for ranking)', hi: 'अंग्रेज़ी भाषा (केवल पास होना है, रैंकिंग में अंक नहीं गिने जाते)' }, questions: 30 },
   ],
-  // The English practice pool (77 questions) is too small for three mocks of this exam without many repeats.
+  // English is qualifying and not counted, but our mock tests add every section to the score, so a mock would show a wrong total; there is no mock test.
   mock: false,
   setsFrom: ['ssc-gd', 'rrb-ntpc'],
   source: { name: 'LIC, Recruitment of AAO (Generalist) 32nd batch, 2025 notice, section 9 (Phase I)', url: notice },
@@ -57,7 +57,7 @@ export default {
     },
     {
       label: { en: 'Results and notices', hi: 'परिणाम और सूचनाएँ' },
-      value: { en: 'Prelims and main results, cut-off marks and later notices for this round are on LIC\'s recruitment page.', hi: 'इस भर्ती के प्रारंभिक और मुख्य परिणाम, कट-ऑफ़ अंक और बाद की सूचनाएँ LIC के भर्ती पेज पर हैं।' },
+      value: { en: 'Prelims and main results, cut-off marks and later notices for this round are on LIC\'s recruitment page (last updated 24.08.2026). No newer AAO notice was listed there when we checked.', hi: 'इस भर्ती के प्रारंभिक और मुख्य परिणाम, कट-ऑफ़ अंक और बाद की सूचनाएँ LIC के भर्ती पेज पर हैं (आख़िरी अपडेट 24.08.2026)। जाँच के समय वहाँ AAO की कोई नई विज्ञप्ति नहीं थी।' },
       ref: { en: 'LIC recruitment page for AAO 2025', hi: 'AAO 2025 का LIC भर्ती पेज' },
       url: page,
     },

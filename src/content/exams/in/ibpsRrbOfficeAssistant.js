@@ -1,5 +1,5 @@
-// Exam pack: IBPS RRB Office Assistant (Multipurpose) preliminary exam; ibps.in could not be read, so the pattern is from SATHEE (IIT Kanpur).
-const pattern = 'https://ibps.iitk.ac.in/sathee-bank-exam/bank-exams/ibps-rrb-office-assistants/ibps-details/exam-pattern';
+// Exam pack: IBPS RRB Office Assistant (Multipurpose) preliminary exam (CRP RRBs-XV), from the official IBPS notice of 2026.
+const notice = 'https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf';
 
 export default {
   id: 'ibps-rrb-office-assistant',
@@ -15,33 +15,57 @@ export default {
     { subject: 'maths', name: { en: 'Numerical Ability', hi: 'संख्यात्मक योग्यता (Numerical Ability)' }, questions: 40 },
   ],
   setsFrom: ['ssc-gd', 'rrb-ntpc'],
-  source: { name: 'SATHEE (IIT Kanpur), IBPS RRB Office Assistants exam pattern, based on the IBPS RRB notice of 2025', url: pattern },
+  source: { name: 'IBPS, CRP RRBs-XV revised notice (2026), page 19 (preliminary exam, Office Assistant)', url: notice },
   official: { name: { en: 'Institute of Banking Personnel Selection, ibps.in', hi: 'बैंकिंग कार्मिक चयन संस्थान (IBPS), ibps.in' }, url: 'https://www.ibps.in/' },
   lastChecked: '2026-12-18',
   facts: [
     {
-      label: { en: 'Notice behind this guide', hi: 'इस गाइड की विज्ञप्ति' },
-      value: { en: 'SATHEE says its pattern is based on the IBPS RRB notice of 2025 (a language table on the same page is headed CRP RRB XIII). ibps.in did not open for us, so we could not read the IBPS notice itself.', hi: 'SATHEE के अनुसार उसका पैटर्न 2025 की IBPS RRB विज्ञप्ति पर आधारित है (उसी पेज की एक भाषा तालिका पर CRP RRB XIII लिखा है)। ibps.in हमारे लिए नहीं खुली, इसलिए IBPS की विज्ञप्ति ख़ुद नहीं पढ़ पाए।' },
-      ref: { en: 'SATHEE IBPS RRB Office Assistants exam pattern page', hi: 'SATHEE IBPS RRB ऑफ़िस असिस्टेंट परीक्षा पैटर्न पेज' },
-      url: pattern,
+      label: { en: 'Notice read', hi: 'पढ़ी गई विज्ञप्ति' },
+      value: { en: 'CRP RRBs-XV (2026), revised notice. Online registration opened on 01.09.2026. Tentative schedule: prelims November/December 2026, main exam December 2026/January 2027, provisional allotment February/March 2027.', hi: 'CRP RRBs-XV (2026), संशोधित विज्ञप्ति। ऑनलाइन पंजीकरण 01.09.2026 को शुरू हुआ। संभावित कार्यक्रम: प्रारंभिक परीक्षा नवंबर/दिसंबर 2026, मुख्य परीक्षा दिसंबर 2026/जनवरी 2027, अस्थायी आवंटन फ़रवरी/मार्च 2027।' },
+      ref: { en: '2026 notice, important dates', hi: '2026 की विज्ञप्ति, महत्वपूर्ण तारीख़ें' },
+      url: notice,
     },
     {
-      label: { en: 'Newer round', hi: 'नई भर्ती' },
-      value: { en: 'The IBPS home page lists CRP RRBs-XV (online exam call letters posted 15.12.2026). Check its notice for any change.', hi: 'IBPS के होम पेज पर CRP RRBs-XV दिखता है (ऑनलाइन परीक्षा कॉल लेटर 15.12.2026 को)। किसी बदलाव के लिए उसकी विज्ञप्ति देखें।' },
-      ref: { en: 'ibps.in home page, regional rural bank news', hi: 'ibps.in होम पेज, क्षेत्रीय ग्रामीण बैंक की सूचनाएँ' },
-      url: 'https://www.ibps.in/',
+      label: { en: 'Age (2026 notice)', hi: 'आयु (2026 की विज्ञप्ति)' },
+      value: { en: '18 to 28 years on 01.09.2026 (born not earlier than 02.09.1998 and not later than 01.09.2008). Relaxation: SC/ST 5 years, OBC 3, PwBD 10.', hi: '01.09.2026 को 18 से 28 वर्ष (जन्म 02.09.1998 से पहले नहीं और 01.09.2008 के बाद नहीं)। छूट: SC/ST 5 वर्ष, OBC 3, PwBD 10।' },
+      ref: { en: '2026 notice, page 5', hi: '2026 की विज्ञप्ति, पेज 5' },
+      url: notice,
     },
     {
-      label: { en: 'Qualifying', hi: 'पास होने की शर्त' },
-      value: { en: 'You must clear the minimum cut-off in both tests. On SATHEE\'s page Reasoning has 25 minutes and Numerical Ability 20 minutes.', hi: 'दोनों भागों में न्यूनतम कट-ऑफ़ पार करना ज़रूरी है। SATHEE के पेज पर रीज़निंग के लिए 25 मिनट और संख्यात्मक योग्यता के लिए 20 मिनट हैं।' },
-      ref: { en: 'SATHEE page, preliminary exam', hi: 'SATHEE पेज, प्रारंभिक परीक्षा' },
-      url: pattern,
+      label: { en: 'Education', hi: 'शिक्षा' },
+      value: { en: 'A bachelor\'s degree in any discipline, as on 21.09.2026, and proficiency in the local language of the state you apply for. Computer knowledge is desirable.', hi: 'किसी भी विषय में स्नातक डिग्री, 21.09.2026 तक, और जिस राज्य के लिए आवेदन करते हैं उसकी स्थानीय भाषा में दक्षता। कंप्यूटर का ज्ञान वांछनीय है।' },
+      ref: { en: '2026 notice, pages 16 and 17', hi: '2026 की विज्ञप्ति, पेज 16 और 17' },
+      url: notice,
+    },
+    {
+      label: { en: 'Preliminary exam', hi: 'प्रारंभिक परीक्षा' },
+      value: { en: '80 questions, 80 marks, 45 minutes: Reasoning 40 (25 minutes) and Numerical Ability 40 (20 minutes). You must qualify in both tests.', hi: '80 प्रश्न, 80 अंक, 45 मिनट: रीज़निंग 40 (25 मिनट) और संख्यात्मक योग्यता 40 (20 मिनट)। दोनों भागों में पास होना ज़रूरी है।' },
+      ref: { en: '2026 notice, page 19', hi: '2026 की विज्ञप्ति, पेज 19' },
+      url: notice,
     },
     {
       label: { en: 'Main exam', hi: 'मुख्य परीक्षा' },
-      value: { en: '200 questions, 200 marks, 120 minutes: Reasoning (50 marks), Computer Knowledge (20), General Awareness (40), English or Hindi Language (40, you choose one) and Numerical Ability (50).', hi: '200 प्रश्न, 200 अंक, 120 मिनट: रीज़निंग (50 अंक), कंप्यूटर ज्ञान (20), सामान्य जागरूकता (40), अंग्रेज़ी या हिंदी भाषा (40, एक चुनें) और संख्यात्मक योग्यता (50)।' },
-      ref: { en: 'SATHEE page, main exam', hi: 'SATHEE पेज, मुख्य परीक्षा' },
-      url: pattern,
+      value: { en: '200 questions, 200 marks, 120 minutes: Reasoning 40 (50 marks, 30 minutes), Computer Knowledge 40 (20 marks, 15 minutes), General Awareness 40 (40 marks, 15 minutes), English Language or Hindi Language 40 (40 marks, 30 minutes; you choose one) and Numerical Ability 40 (50 marks, 30 minutes).', hi: '200 प्रश्न, 200 अंक, 120 मिनट: रीज़निंग 40 (50 अंक, 30 मिनट), कंप्यूटर ज्ञान 40 (20 अंक, 15 मिनट), सामान्य जागरूकता 40 (40 अंक, 15 मिनट), अंग्रेज़ी भाषा या हिंदी भाषा 40 (40 अंक, 30 मिनट; एक चुनें) और संख्यात्मक योग्यता 40 (50 अंक, 30 मिनट)।' },
+      ref: { en: '2026 notice, page 20', hi: '2026 की विज्ञप्ति, पेज 20' },
+      url: notice,
+    },
+    {
+      label: { en: 'Negative marking', hi: 'नेगेटिव मार्किंग' },
+      value: { en: 'One fourth (0.25) of the marks of a question is cut for each wrong answer. The notice says this applies to all exams: preliminary, main and single level. A blank question loses nothing.', hi: 'हर गलत उत्तर पर उस प्रश्न के अंकों का एक-चौथाई (0.25) कटता है। विज्ञप्ति के अनुसार यह सभी परीक्षाओं पर लागू है: प्रारंभिक, मुख्य और एकल स्तर। खाली छोड़े प्रश्न पर कोई अंक नहीं कटता।' },
+      ref: { en: '2026 notice, page 23, section E', hi: '2026 की विज्ञप्ति, पेज 23, खंड E' },
+      url: notice,
+    },
+    {
+      label: { en: 'Final list', hi: 'अंतिम सूची' },
+      value: { en: 'There is no interview for Office Assistants: only main exam marks count for the final list.', hi: 'कार्यालय सहायक के लिए इंटरव्यू नहीं है: अंतिम सूची में केवल मुख्य परीक्षा के अंक गिने जाते हैं।' },
+      ref: { en: '2026 notice, page 23, section G', hi: '2026 की विज्ञप्ति, पेज 23, खंड G' },
+      url: notice,
+    },
+    {
+      label: { en: 'Application fee', hi: 'आवेदन शुल्क' },
+      value: { en: 'Rs. 175 for SC/ST/PwBD/ex-servicemen/dependants of ex-servicemen, Rs. 850 for all others.', hi: 'SC/ST/PwBD/पूर्व सैनिक/पूर्व सैनिकों के आश्रितों के लिए ₹175, बाक़ी सभी के लिए ₹850।' },
+      ref: { en: '2026 notice, page 19', hi: '2026 की विज्ञप्ति, पेज 19' },
+      url: notice,
     },
   ],
   intro: {

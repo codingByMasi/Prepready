@@ -1,6 +1,7 @@
-// Exam pack: RBI Officers in Grade B (DR) General, Phase I, from the Panel Year 2026 advertisement; section question counts are not in the notice, so it is a guide only.
+// Exam pack: RBI Officers in Grade B (DR) General, Phase I, from the Panel Year 2026 advertisement and the RBI information handout for Phase I.
 const notice = 'https://www.rbi.org.in/scripts/BS_ViewContent.aspx?Id=4997';
 const scheme = 'https://rbidocs.rbi.org.in/rdocs/content/pdfs/DEPR29042026_A2.pdf';
+const handout = 'https://rbidocs.rbi.org.in/rdocs/content/pdfs/01InformationHandout05062026_ENG.pdf';
 
 export default {
   id: 'rbi-grade-b',
@@ -8,20 +9,19 @@ export default {
   group: 'banking',
   name: { en: 'RBI Grade B', hi: 'RBI ग्रेड B' },
   fullName: { en: 'Reserve Bank of India, Officers in Grade B (DR), General cadre, Phase I', hi: 'भारतीय रिज़र्व बैंक, ग्रेड \'बी\' (सीधी भर्ती) अधिकारी, सामान्य संवर्ग, चरण I' },
-  // The scheme of selection gives the four tests, 200 marks and 120 minutes, but not the questions per test or a negative marking rule.
-  patternConfirmed: false,
   minutes: 120,
   marksPerQuestion: 1,
-  totalMarks: 200,
-  negative: { value: null, label: { en: 'negative marking not stated in the notice we read', hi: 'जो विज्ञप्ति हमने पढ़ी, उसमें नेगेटिव मार्किंग का ज़िक्र नहीं' } },
+  negative: { value: 0.25, label: { en: '−0.25 mark (1/4th of the mark)', hi: '−0.25 अंक (अंक का 1/4)' } },
   sections: [
-    { subject: 'awareness', name: { en: 'General Awareness', hi: 'सामान्य जागरूकता' }, questions: null },
-    { subject: 'english', name: { en: 'English Language', hi: 'अंग्रेज़ी भाषा' }, questions: null },
-    { subject: 'maths', name: { en: 'Quantitative Aptitude', hi: 'संख्यात्मक अभियोग्यता (Quantitative Aptitude)' }, questions: null },
-    { subject: 'reasoning', name: { en: 'Reasoning', hi: 'तर्कशक्ति (Reasoning)' }, questions: null },
+    { subject: 'awareness', name: { en: 'General Awareness (25 minutes)', hi: 'सामान्य जागरूकता (25 मिनट)' }, questions: 80 },
+    { subject: 'english', name: { en: 'English Language (25 minutes)', hi: 'अंग्रेज़ी भाषा (25 मिनट)' }, questions: 30 },
+    { subject: 'maths', name: { en: 'Quantitative Aptitude (25 minutes)', hi: 'संख्यात्मक अभियोग्यता (Quantitative Aptitude) (25 मिनट)' }, questions: 30 },
+    { subject: 'reasoning', name: { en: 'Reasoning (45 minutes)', hi: 'तर्कशक्ति (Reasoning) (45 मिनट)' }, questions: 60 },
   ],
+  // General Awareness in RBI officer exams is about current affairs, the economy and banking, which our general awareness sets do not cover, so there is no mock test.
+  mock: false,
   setsFrom: ['ssc-gd', 'rrb-ntpc'],
-  source: { name: 'RBI, Officers in Grade B (DR) Panel Year 2026, Appendix II (scheme of selection, General), Phase I', url: scheme },
+  source: { name: 'RBI, Grade B (DR) General Panel Year 2026, information handout for Phase I (05.06.2026), page 1', url: handout },
   official: { name: { en: 'Reserve Bank of India, rbi.org.in', hi: 'भारतीय रिज़र्व बैंक, rbi.org.in' }, url: 'https://www.rbi.org.in/' },
   lastChecked: '2026-12-18',
   facts: [
@@ -33,9 +33,15 @@ export default {
     },
     {
       label: { en: 'Phase I', hi: 'चरण I' },
-      value: { en: 'One online objective paper of 200 marks in 120 minutes, with tests in General Awareness, English Language, Quantitative Aptitude and Reasoning. Each test has its own time. You must clear each test and the aggregate cut-off.', hi: '120 मिनट में 200 अंक का एक ऑनलाइन वस्तुनिष्ठ पेपर, जिसमें सामान्य जागरूकता, अंग्रेज़ी भाषा, संख्यात्मक अभियोग्यता और रीज़निंग के भाग हैं। हर भाग का अपना समय है। हर भाग और कुल का कट-ऑफ़ पार करना ज़रूरी है।' },
-      ref: { en: 'Appendix II, page 34, section (i)', hi: 'परिशिष्ट II, पेज 34, खंड (i)' },
-      url: scheme,
+      value: { en: 'One online objective paper of 200 questions for 200 marks in 120 minutes: General Awareness 80 questions (25 minutes), English Language 30 (25 minutes), Quantitative Aptitude 30 (25 minutes) and Reasoning 60 (45 minutes). Each test has its own time and five options per question. You must pass each test and the aggregate cut-off.', hi: '120 मिनट में 200 अंक के 200 प्रश्नों का एक ऑनलाइन वस्तुनिष्ठ पेपर: सामान्य जागरूकता 80 प्रश्न (25 मिनट), अंग्रेज़ी भाषा 30 (25 मिनट), संख्यात्मक अभियोग्यता 30 (25 मिनट) और रीज़निंग 60 (45 मिनट)। हर भाग का अपना समय है और हर प्रश्न के पाँच विकल्प हैं। हर भाग और कुल का कट-ऑफ़ पार करना ज़रूरी है।' },
+      ref: { en: 'Phase I information handout (05.06.2026), page 1; Appendix II, page 34, section (i)', hi: 'चरण I सूचना पुस्तिका (05.06.2026), पेज 1; परिशिष्ट II, पेज 34, खंड (i)' },
+      url: handout,
+    },
+    {
+      label: { en: 'Negative marking (Phase I)', hi: 'नेगेटिव मार्किंग (चरण I)' },
+      value: { en: 'For every wrong answer, 1/4th of the marks of that question is cut.', hi: 'हर गलत उत्तर पर उस प्रश्न के अंकों का 1/4 कटता है।' },
+      ref: { en: 'Phase I information handout (05.06.2026), page 1', hi: 'चरण I सूचना पुस्तिका (05.06.2026), पेज 1' },
+      url: handout,
     },
     {
       label: { en: 'Phase II', hi: 'चरण II' },
@@ -70,23 +76,13 @@ export default {
       url: notice,
     },
   ],
-  notConfirmed: {
-    en: [
-      'How many questions each Phase I test has, and how many minutes each test gets: the scheme of selection does not give them.',
-      'Whether a wrong answer loses marks in Phase I: the pages we read do not say.',
-    ],
-    hi: [
-      'चरण I के हर भाग में कितने प्रश्न हैं और हर भाग को कितने मिनट मिलते हैं: चयन योजना में यह नहीं दिया गया।',
-      'चरण I में गलत उत्तर पर अंक कटते हैं या नहीं: जो पेज हमने पढ़े, उनमें यह नहीं लिखा।',
-    ],
-  },
   intro: {
     en: [
-      'RBI Grade B (General) is the Reserve Bank of India exam for officers. Phase I is one online paper of 200 marks in 120 minutes, with General Awareness, English Language, Quantitative Aptitude and Reasoning.',
+      'RBI Grade B (General) is the Reserve Bank of India exam for officers. Phase I is one online paper of 200 questions for 200 marks in 120 minutes: General Awareness 80, English Language 30, Quantitative Aptitude 30 and Reasoning 60. A wrong answer costs 1/4th of the mark.',
       'Phase I only shortlists for Phase II, which has papers on economic and social issues, English writing, and finance and management. The final list adds Phase II and a 75-mark interview.',
     ],
     hi: [
-      'RBI ग्रेड B (सामान्य) भारतीय रिज़र्व बैंक में अधिकारी पद की परीक्षा है। चरण I, 120 मिनट में 200 अंक का एक ऑनलाइन पेपर है, जिसमें सामान्य जागरूकता, अंग्रेज़ी भाषा, संख्यात्मक अभियोग्यता और रीज़निंग हैं।',
+      'RBI ग्रेड B (सामान्य) भारतीय रिज़र्व बैंक में अधिकारी पद की परीक्षा है। चरण I, 120 मिनट में 200 अंक के 200 प्रश्नों का एक ऑनलाइन पेपर है: सामान्य जागरूकता 80, अंग्रेज़ी भाषा 30, संख्यात्मक अभियोग्यता 30 और रीज़निंग 60। गलत उत्तर पर अंक का 1/4 कटता है।',
       'चरण I सिर्फ़ चरण II के लिए चुनता है, जिसमें आर्थिक और सामाजिक मुद्दे, अंग्रेज़ी लेखन, और वित्त और प्रबंधन के पेपर हैं। अंतिम सूची में चरण II और 75 अंक का इंटरव्यू जुड़ता है।',
     ],
   },

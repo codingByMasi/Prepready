@@ -1,5 +1,6 @@
 // Exam pack: UPSC National Defence Academy and Naval Academy (NDA & NA) written exam, from the NDA & NA (I) 2027 notice.
 const notice = 'https://www.upsc.gov.in/uploads/2026/09/Notif-NDANA-I-27-Engl-02122027.pdf';
+const papers = 'https://www.upsc.gov.in/exam-documents/question-papers/';
 
 export default {
   id: 'nda-na',
@@ -7,22 +8,27 @@ export default {
   group: 'upsc',
   name: { en: 'NDA & NA', hi: 'NDA & NA' },
   fullName: { en: 'UPSC National Defence Academy and Naval Academy Examination, written papers', hi: 'UPSC राष्ट्रीय रक्षा अकादमी तथा नौसेना अकादमी परीक्षा, लिखित प्रश्नपत्र' },
-  // The notice does not give the number of questions in each paper, and Paper I is class 12 maths, so there is no mock test.
+  // Question counts come from UPSC's 2026 question booklets, but the marks per question and the Part A / Part B split are not stated anywhere we read, and Paper I is class 12 maths, so there is no mock test.
   patternConfirmed: false,
   minutes: 150,
   marksPerQuestion: null,
   totalMarks: 900,
   negative: { value: null, label: { en: 'one third of the question\'s marks for a wrong answer', hi: 'गलत उत्तर पर उस प्रश्न के अंकों का एक-तिहाई' } },
   sections: [
-    { subject: 'maths', name: { en: 'Paper I: Mathematics (300 marks, 2½ hours)', hi: 'प्रश्नपत्र I: गणित (300 अंक, 2½ घंटे)' }, questions: null },
-    { subject: 'english', name: { en: 'Paper II, Part A: English (200 marks)', hi: 'प्रश्नपत्र II, भाग A: अंग्रेज़ी (200 अंक)' }, questions: null },
-    { subject: 'awareness', bank: ['awareness', 'science'], name: { en: 'Paper II, Part B: General Knowledge (400 marks)', hi: 'प्रश्नपत्र II, भाग B: सामान्य ज्ञान (400 अंक)' }, questions: null },
+    { subject: 'maths', name: { en: 'Paper I: Mathematics (300 marks, 2½ hours)', hi: 'प्रश्नपत्र I: गणित (300 अंक, 2½ घंटे)' }, questions: 120 },
+    { subject: 'awareness', bank: ['english', 'awareness', 'science'], name: { en: 'Paper II: General Ability Test, Part A English (200 marks) and Part B General Knowledge (400 marks), 2½ hours', hi: 'प्रश्नपत्र II: सामान्य योग्यता परीक्षा, भाग A अंग्रेज़ी (200 अंक) और भाग B सामान्य ज्ञान (400 अंक), 2½ घंटे' }, questions: 150 },
   ],
   setsFrom: ['ssc-gd', 'rrb-ntpc'],
   source: { name: 'UPSC, NDA & NA Examination (I) 2027 notice (Notice No. 03/2027), Appendix I and II', url: notice },
   official: { name: { en: 'Union Public Service Commission, upsc.gov.in', hi: 'संघ लोक सेवा आयोग, upsc.gov.in' }, url: 'https://upsc.gov.in/' },
   lastChecked: '2026-12-18',
   facts: [
+    {
+      label: { en: 'Questions per paper (2026 booklets)', hi: 'हर प्रश्नपत्र में प्रश्न (2026 की प्रश्न पुस्तिकाएँ)' },
+      value: { en: 'The NDA & NA (II) 2026 question booklets on the UPSC website say Mathematics has 120 items and the General Ability Test has 150 items (Parts A and B together, all of equal marks).', hi: 'UPSC की वेबसाइट पर NDA & NA (II) 2026 की प्रश्न पुस्तिकाओं के अनुसार गणित में 120 प्रश्न हैं और सामान्य योग्यता परीक्षा में 150 प्रश्न (भाग A और B मिलाकर, सबके अंक बराबर)।' },
+      ref: { en: 'UPSC question papers page, NDA & NA (II) 2026 booklets, cover pages (uploaded 14.09.2026)', hi: 'UPSC प्रश्न पत्र पेज, NDA & NA (II) 2026 की पुस्तिकाएँ, पहले पेज (14.09.2026 को अपलोड)' },
+      url: papers,
+    },
     {
       label: { en: 'Written exam (2027 notice)', hi: 'लिखित परीक्षा (2027 की सूचना)' },
       value: { en: 'Two objective papers: Mathematics (300 marks) and General Ability Test (600 marks), 2½ hours each, 900 marks in all. Then an SSB test and interview of 900 marks.', hi: 'दो वस्तुनिष्ठ प्रश्नपत्र: गणित (300 अंक) और सामान्य योग्यता परीक्षा (600 अंक), हर एक 2½ घंटे का, कुल 900 अंक। इसके बाद 900 अंकों का SSB टेस्ट और इंटरव्यू।' },
@@ -83,22 +89,22 @@ export default {
   syllabusSource: { name: 'UPSC, NDA & NA (I) 2027 notice, Appendix I, Part B', url: notice },
   notConfirmed: {
     en: [
-      'How many questions each paper has: the notice gives marks and time for each paper but not the number of questions.',
+      'The marks for each question, and how the 150 General Ability Test questions are split between English (Part A) and General Knowledge (Part B): the notice gives marks per paper and part, and the booklets give only the total number of questions.',
       'Height and other physical standards: the notice refers to the medical standards on the Indian Army website, which we could not read.',
     ],
     hi: [
-      'हर प्रश्नपत्र में कितने प्रश्न होते हैं: सूचना में हर प्रश्नपत्र के अंक और समय दिए हैं, पर प्रश्नों की संख्या नहीं।',
+      'हर प्रश्न के अंक, और सामान्य योग्यता परीक्षा के 150 प्रश्न अंग्रेज़ी (भाग A) और सामान्य ज्ञान (भाग B) में कैसे बँटते हैं: सूचना में हर प्रश्नपत्र और भाग के अंक दिए हैं, और पुस्तिकाओं में केवल कुल प्रश्न।',
       'लंबाई और दूसरे शारीरिक मानक: सूचना भारतीय सेना की वेबसाइट पर दिए चिकित्सा मानकों की ओर भेजती है, जिन्हें हम पढ़ नहीं पाए।',
     ],
   },
   intro: {
     en: [
       'The NDA & NA exam, held by UPSC, selects young candidates for the Army, Navy and Air Force wings of the National Defence Academy and for the 10+2 Cadet Entry at the Indian Naval Academy. The NDA & NA (I) 2027 notice lists 394 vacancies, with the exam on 11 April 2027.',
-      'There are two objective papers: Mathematics for 300 marks and the General Ability Test (English and General Knowledge) for 600 marks. A wrong answer costs one third of the question\'s marks. Those who qualify go on to the SSB test and interview of 900 marks.',
+      'There are two objective papers of 2½ hours each: Mathematics (120 questions, 300 marks) and the General Ability Test (English and General Knowledge, 150 questions, 600 marks). A wrong answer costs one third of the question\'s marks. Those who qualify go on to the SSB test and interview of 900 marks.',
     ],
     hi: [
       'NDA & NA परीक्षा UPSC कराता है। इससे राष्ट्रीय रक्षा अकादमी की थल सेना, नौसेना और वायु सेना विंग और भारतीय नौसेना अकादमी की 10+2 कैडेट एंट्री के लिए युवा उम्मीदवार चुने जाते हैं। NDA & NA (I) 2027 की सूचना में 394 रिक्तियाँ हैं और परीक्षा 11 अप्रैल 2027 को है।',
-      'दो वस्तुनिष्ठ प्रश्नपत्र होते हैं: 300 अंकों का गणित और 600 अंकों की सामान्य योग्यता परीक्षा (अंग्रेज़ी और सामान्य ज्ञान)। गलत उत्तर पर प्रश्न के अंकों का एक-तिहाई कटता है। पास होने वाले 900 अंकों के SSB टेस्ट और इंटरव्यू तक जाते हैं।',
+      '2½-2½ घंटे के दो वस्तुनिष्ठ प्रश्नपत्र होते हैं: गणित (120 प्रश्न, 300 अंक) और सामान्य योग्यता परीक्षा (अंग्रेज़ी और सामान्य ज्ञान, 150 प्रश्न, 600 अंक)। गलत उत्तर पर प्रश्न के अंकों का एक-तिहाई कटता है। पास होने वाले 900 अंकों के SSB टेस्ट और इंटरव्यू तक जाते हैं।',
     ],
   },
   prepTips: {
