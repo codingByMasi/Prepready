@@ -66,3 +66,11 @@ Each exam pack names its source and `lastChecked` date, and the guide page shows
 - `dobFrom` and `dobTo` are copied from the notice; the test checks they match the age limits and the age date.
 - `combine` is `max` when the notice says only the biggest relaxation applies, `unclear` when the notice is silent; then the checker says "depends" instead of guessing.
 - Edge tests in `src/features/eligibility/checkEligibility.test.js` cover the cut-off day, one day either side and every category relaxation.
+
+## Physical standards (SSC GD)
+- Data lives in src/content/physical/in.json: one entry per group in the notice, with the paragraph for each height and chest limit, the race for the Ladakh region and everywhere else, and the BMI rule.
+- Every number comes from the SSC GD notice PDF on ssc.gov.in or a corrigendum on ssc.gov.in. Coaching and news sites are only leads to find the official file.
+- At or above a limit meets it. The notice has no rounding rule, so we compare the number as typed (to 0.1 cm). BMI is rounded to 0.01; the corrigendum rejects below 18 and above 25, so 18 and 25 count as in range.
+- When a corrigendum changes a limit, update the file, the date checked, and the second copy of the numbers in src/content/physical.test.js.
+- The page says the official measurement at the test is final and gives no medical advice.
+

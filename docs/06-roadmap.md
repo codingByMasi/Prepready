@@ -22,6 +22,7 @@
 - [x] English and Hindi language sets, so the SSC GD mock can include its language section
 - [x] Exam dates and notices page (official notices only, Hindi and English)
 - [x] Age and eligibility checker (official notices only, Hindi and English)
+- [x] SSC GD height, chest, race and BMI checker (official notice and corrigendum only, Hindi and English)
 - [ ] Search launch: Search Console, Bing, links from pdfshortener.com
 - [ ] Review on real phones, re-check 10% of answers by hand, then AdSense
 

@@ -15,10 +15,12 @@ import { TypingPage } from '../pages/TypingPage.jsx';
 import { MockPage } from '../pages/MockPage.jsx';
 import { DatesPage } from '../pages/DatesPage.jsx';
 import { EligibilityPage } from '../pages/EligibilityPage.jsx';
+import { PhysicalPage } from '../pages/PhysicalPage.jsx';
 
 const pages = {
   world: WorldHome, country: CountryHome, exam: ExamPage, practiceIndex: PracticeIndex, set: SetPage, info: InfoPage,
   daily: DailyPage, marks: MarksPage, typing: TypingPage, mock: MockPage, dates: DatesPage, eligibility: EligibilityPage,
+  gdPhysical: PhysicalPage,
 };
 
 export function App({ route, data }) {

@@ -43,6 +43,7 @@ export function EligibilityPage({ route, data, t }) {
       <p className="notice-box">{t('eligFinal', { date: showDate(data.lastChecked) })}</p>
       <EligibilityChecker cycles={data.cycles} t={t} />
       <p><a href={`/${country}/${lang}/exam-dates/`}>{t('eligDatesLink')}</a></p>
+      <p><a href={`/${country}/${lang}/ssc-gd-physical/`}>{t('examPhysLink')}</a></p>
 
       <h2>{t('eligRulesTitle')}</h2>
       {data.cycles.map((c) => <RuleCard key={c.id} c={c} t={t} country={country} lang={lang} />)}
