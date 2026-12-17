@@ -32,5 +32,7 @@
 
 ## From week 9
 - [x] Second set for the six English and Hindi language topics (SSC GD part D): 64 sets, 805 questions in all
-- [ ] New checked sets daily; UP Police, SSC CGL/CHSL
+- [x] UP Police Constable: exam guide from the UPPRPB notices (per-subject counts and negative marking not confirmed, so no mock or marks calculator yet), two UP GK sets, matching maths, reasoning and Hindi sets linked
+- [ ] UP Police Constable mock test and tools, once the full pattern is read in an official notice
+- [ ] New checked sets daily; SSC CGL/CHSL
 - [ ] Worldwide: US citizenship civics test first, then US driving permit tests, Canada and Australia citizenship

@@ -1,0 +1,309 @@
+{
+  "slug": "up-gk-set-2",
+  "subject": "awareness",
+  "topic": "up-gk",
+  "level": "easy",
+  "region": "up",
+  "exams": [
+    "up-police-constable"
+  ],
+  "title": {
+    "en": "UP GK set 2: symbols, history, crafts and festivals",
+    "hi": "UP GK सेट 2: प्रतीक, इतिहास, शिल्प और त्योहार"
+  },
+  "topicName": {
+    "en": "Uttar Pradesh general knowledge",
+    "hi": "उत्तर प्रदेश सामान्य ज्ञान"
+  },
+  "intro": {
+    "en": [
+      "More questions on Uttar Pradesh for the UP Police Constable General Knowledge part: state symbols, UP Day, the first Chief Minister, Kathak, the craft towns of Moradabad and Firozabad, and two famous festivals. Each answer was checked against the Wikipedia page named in its note."
+    ],
+    "hi": [
+      "UP पुलिस कांस्टेबल के सामान्य ज्ञान भाग के लिए उत्तर प्रदेश पर और प्रश्न: राज्य प्रतीक, उत्तर प्रदेश दिवस, पहले मुख्यमंत्री, कथक, मुरादाबाद और फ़िरोज़ाबाद के शिल्प, और दो प्रसिद्ध त्योहार। हर उत्तर उसके नोट में लिखे विकिपीडिया पेज से जाँचा गया है।"
+    ]
+  },
+  "lastChecked": "2026-12-17",
+  "questions": [
+    {
+      "id": "upgk2-01",
+      "q": {
+        "en": "Which animal is the state animal of Uttar Pradesh?",
+        "hi": "उत्तर प्रदेश का राज्य पशु कौन सा है?"
+      },
+      "options": {
+        "en": [
+          "Tiger",
+          "Barasingha (swamp deer)",
+          "Elephant",
+          "Blackbuck"
+        ],
+        "hi": [
+          "बाघ",
+          "बारहसिंगा",
+          "हाथी",
+          "काला हिरण"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Barasingha, or swamp deer, is the state animal of Uttar Pradesh. The tiger is India's national animal.",
+        "hi": "बारहसिंगा उत्तर प्रदेश का राज्य पशु है। बाघ भारत का राष्ट्रीय पशु है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Uttar Pradesh (en.wikipedia.org/wiki/Uttar_Pradesh, read 17 Dec 2026), infobox (state symbols): 'Mammal: Barasingha'; image caption calls it the state animal."
+    },
+    {
+      "id": "upgk2-02",
+      "q": {
+        "en": "Which flower is the state flower of Uttar Pradesh?",
+        "hi": "उत्तर प्रदेश का राज्य पुष्प कौन सा है?"
+      },
+      "options": {
+        "en": [
+          "Lotus",
+          "Rose",
+          "Palash",
+          "Marigold"
+        ],
+        "hi": [
+          "कमल",
+          "गुलाब",
+          "पलाश",
+          "गेंदा"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Palash, with its bright orange flowers, is the state flower of Uttar Pradesh. The lotus is India's national flower.",
+        "hi": "चमकीले नारंगी फूलों वाला पलाश उत्तर प्रदेश का राज्य पुष्प है। कमल भारत का राष्ट्रीय पुष्प है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Uttar Pradesh (en.wikipedia.org/wiki/Uttar_Pradesh, read 17 Dec 2026), infobox (state symbols): 'Flower: Palash'."
+    },
+    {
+      "id": "upgk2-03",
+      "q": {
+        "en": "Which tree is the state tree of Uttar Pradesh?",
+        "hi": "उत्तर प्रदेश का राज्य वृक्ष कौन सा है?"
+      },
+      "options": {
+        "en": [
+          "Ashoka",
+          "Banyan",
+          "Neem",
+          "Peepal"
+        ],
+        "hi": [
+          "अशोक",
+          "बरगद",
+          "नीम",
+          "पीपल"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The Ashoka is the state tree of Uttar Pradesh. The banyan is India's national tree.",
+        "hi": "अशोक उत्तर प्रदेश का राज्य वृक्ष है। बरगद भारत का राष्ट्रीय वृक्ष है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Uttar Pradesh (en.wikipedia.org/wiki/Uttar_Pradesh, read 17 Dec 2026), infobox (state symbols): 'Tree: Ashoka'."
+    },
+    {
+      "id": "upgk2-04",
+      "q": {
+        "en": "Uttar Pradesh Day (UP Diwas) is marked on which date, the day the state got its present name in 1950?",
+        "hi": "उत्तर प्रदेश दिवस किस तारीख़ को मनाया जाता है, जिस दिन 1950 में राज्य को उसका आज का नाम मिला?"
+      },
+      "options": {
+        "en": [
+          "15 August",
+          "26 January",
+          "1 November",
+          "24 January"
+        ],
+        "hi": [
+          "15 अगस्त",
+          "26 जनवरी",
+          "1 नवंबर",
+          "24 जनवरी"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The name Uttar Pradesh came into effect on 24 January 1950, and the state's foundation day, Uttar Pradesh Day, is kept on 24 January.",
+        "hi": "उत्तर प्रदेश नाम 24 जनवरी 1950 से लागू हुआ, और राज्य का स्थापना दिवस, उत्तर प्रदेश दिवस, 24 जनवरी को मनाया जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Uttar Pradesh (en.wikipedia.org/wiki/Uttar_Pradesh, read 17 Dec 2026), infobox: 'Formation: 24 January 1950', 'Foundation day: Uttar Pradesh Day'; History: 'with the change coming into effect on 24 January 1950.'"
+    },
+    {
+      "id": "upgk2-05",
+      "q": {
+        "en": "Who was the first Chief Minister of Uttar Pradesh?",
+        "hi": "उत्तर प्रदेश के पहले मुख्यमंत्री कौन थे?"
+      },
+      "options": {
+        "en": [
+          "Sampurnanand",
+          "Govind Ballabh Pant",
+          "Charan Singh",
+          "Sucheta Kripalani"
+        ],
+        "hi": [
+          "संपूर्णानंद",
+          "गोविंद बल्लभ पंत",
+          "चरण सिंह",
+          "सुचेता कृपलानी"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Govind Ballabh Pant was the first Chief Minister of Uttar Pradesh, from 26 January 1950 to 27 December 1954.",
+        "hi": "गोविंद बल्लभ पंत उत्तर प्रदेश के पहले मुख्यमंत्री थे, 26 जनवरी 1950 से 27 दिसंबर 1954 तक।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Govind Ballabh Pant (en.wikipedia.org/wiki/Govind_Ballabh_Pant, read 17 Dec 2026): 'was the first Chief Minister of Uttar Pradesh'; infobox term 26 January 1950 to 27 December 1954."
+    },
+    {
+      "id": "upgk2-06",
+      "q": {
+        "en": "The Lucknow gharana is a well-known school of which classical dance?",
+        "hi": "लखनऊ घराना किस शास्त्रीय नृत्य का जाना-माना घराना है?"
+      },
+      "options": {
+        "en": [
+          "Kathakali",
+          "Odissi",
+          "Kathak",
+          "Kuchipudi"
+        ],
+        "hi": [
+          "कथकली",
+          "ओडिसी",
+          "कथक",
+          "कुचिपुड़ी"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Lucknow gharana is one of the main schools of Kathak, known for grace. Wajid Ali Shah, the Nawab of Awadh, himself practised Kathak. Kathakali is from Kerala, a common mix-up.",
+        "hi": "लखनऊ घराना कथक के मुख्य घरानों में से एक है, जो अपनी नज़ाकत के लिए जाना जाता है। अवध के नवाब वाजिद अली शाह ख़ुद कथक करते थे। कथकली केरल का नृत्य है, इसलिए दोनों में भ्रम होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Kathak (en.wikipedia.org/wiki/Kathak, read 17 Dec 2026): Kathak has four main gharanas including Lucknow; 'Emperor Wajid Ali Shah himself was a practitioner of Kathak.'"
+    },
+    {
+      "id": "upgk2-07",
+      "q": {
+        "en": "Which city of Uttar Pradesh is called Pital Nagri (Brass City)?",
+        "hi": "उत्तर प्रदेश के किस शहर को पीतल नगरी कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Aligarh",
+          "Moradabad",
+          "Firozabad",
+          "Bhadohi"
+        ],
+        "hi": [
+          "अलीगढ़",
+          "मुरादाबाद",
+          "फ़िरोज़ाबाद",
+          "भदोही"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Moradabad is called Pital Nagri, the Brass City, for its brass handicrafts sold all over the world.",
+        "hi": "मुरादाबाद को पीतल नगरी कहते हैं, क्योंकि यहाँ के पीतल के हस्तशिल्प पूरी दुनिया में बिकते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Moradabad (en.wikipedia.org/wiki/Moradabad, read 17 Dec 2026): 'The city is sometimes called Pital Nagri (\"Brass City\") for its brass handicrafts'."
+    },
+    {
+      "id": "upgk2-08",
+      "q": {
+        "en": "Firozabad in Uttar Pradesh is best known for which product?",
+        "hi": "उत्तर प्रदेश का फ़िरोज़ाबाद किस चीज़ के लिए सबसे ज़्यादा जाना जाता है?"
+      },
+      "options": {
+        "en": [
+          "Glass bangles",
+          "Carpets",
+          "Locks",
+          "Leather shoes"
+        ],
+        "hi": [
+          "काँच की चूड़ियाँ",
+          "कालीन",
+          "ताले",
+          "चमड़े के जूते"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Firozabad is the centre of India's glassmaking industry and the largest maker of bangles in India.",
+        "hi": "फ़िरोज़ाबाद भारत में काँच उद्योग का केंद्र है और देश में सबसे ज़्यादा चूड़ियाँ यहीं बनती हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Firozabad (en.wikipedia.org/wiki/Firozabad, read 17 Dec 2026): 'the centre of India's glassmaking industry and is known for the quality of the bangles'; 'the single largest producer of bangles in India'."
+    },
+    {
+      "id": "upgk2-09",
+      "q": {
+        "en": "Lathmar Holi is celebrated in Barsana and which other town?",
+        "hi": "लट्ठमार होली बरसाना और किस दूसरे कस्बे में मनाई जाती है?"
+      },
+      "options": {
+        "en": [
+          "Ayodhya",
+          "Nandgaon",
+          "Chitrakoot",
+          "Jhansi"
+        ],
+        "hi": [
+          "अयोध्या",
+          "नंदगाँव",
+          "चित्रकूट",
+          "झाँसी"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Lathmar Holi is celebrated in the twin towns of Barsana and Nandgaon in the Braj area.",
+        "hi": "लट्ठमार होली ब्रज क्षेत्र के दो कस्बों, बरसाना और नंदगाँव में मनाई जाती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Lathmar Holi (en.wikipedia.org/wiki/Lathmar_Holi, read 17 Dec 2026): 'celebrated in the twin towns of Barsana and Nandgaon'."
+    },
+    {
+      "id": "upgk2-10",
+      "q": {
+        "en": "Dev Deepawali, held on Kartik Purnima, is famous in which city?",
+        "hi": "कार्तिक पूर्णिमा पर होने वाली देव दीपावली किस शहर में प्रसिद्ध है?"
+      },
+      "options": {
+        "en": [
+          "Varanasi",
+          "Mathura",
+          "Lucknow",
+          "Meerut"
+        ],
+        "hi": [
+          "वाराणसी",
+          "मथुरा",
+          "लखनऊ",
+          "मेरठ"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Dev Deepawali is the Kartik Purnima festival of Varanasi, held on the full moon of the month of Kartika.",
+        "hi": "देव दीपावली वाराणसी का कार्तिक पूर्णिमा का त्योहार है, जो कार्तिक महीने की पूर्णिमा को होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Dev Deepawali (Varanasi) (en.wikipedia.org/wiki/Dev_Deepawali_(Varanasi), read 17 Dec 2026): 'the festival of Kartik Poornima celebrated in the city of Varanasi, Uttar Pradesh, India.'"
+    }
+  ]
+}

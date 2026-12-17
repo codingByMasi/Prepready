@@ -1,3 +1,4 @@
+# Security and cache headers that Cloudflare Pages adds to responses (read at deploy, not served as a file).
 /*
   Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
   X-Content-Type-Options: nosniff
@@ -8,3 +9,10 @@
 
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
+
+# Keep the Cloudflare test addresses (*.pages.dev) out of Google; only readyprep.org should be found.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
