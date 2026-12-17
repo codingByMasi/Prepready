@@ -19,6 +19,7 @@
 - [x] Two full mocks per exam with timer and negative marking (SSC GD mock asks the visitor to pick English or Hindi for the language section)
 - [x] Typing test, English and Hindi (Hindi uses the device's own keyboard)
 - [x] Built-in Hindi Inscript and Remington GAIL key layouts for the typing test
+- [x] Typing test RRB exam mode (1 minute warm-up, break, 10 minute test), scoring checked against the CEN 05/2024 and CEN 06/2024 typing notices, 10 passages per language
 - [x] English and Hindi language sets, so the SSC GD mock can include its language section
 - [x] Exam dates and notices page (official notices only, Hindi and English)
 - [x] Age and eligibility checker (official notices only, Hindi and English)

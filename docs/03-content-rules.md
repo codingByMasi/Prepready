@@ -118,3 +118,10 @@ Each exam pack names its source and `lastChecked` date, and the guide page shows
 - No item word or sentence repeats one in the existing English and Hindi practice sets; the test checks this.
 - `src/content/language.test.js` checks: the 12 topics in order, both languages, the same numbers in English and Hindi, 400 to 650 words of notes, at least 5 facts, exactly 15 questions with ids `en-xxx-nn` or `hi-xxx-nn`, one answer among 4 different options (via `questionProblems`), a checkNote with the date read, sources on allowed hosts, SSC GD as the exam, related sets of the same subject that link back (`languageForSet`), the `notes-` quiz id, and no repeat of an existing set question.
 - No ad slot on these pages.
+
+## Typing passages (`src/content/typing/passages.js`)
+- Write every passage fresh for the site. Never copy from a book, a coaching site, a past paper or another typing site.
+- Everyday topics with no facts to check (home, walks, rain, travel, study habits). No names of real people, no numbers that could be wrong.
+- English: plain words and normal punctuation, no curly quotes or long dashes. Hindi: Devanagari only, simple words, correct matras, । at the end of a sentence.
+- About 200 words each, 10 per language. A test checks the count, the length, the spacing and the script.
+- Typing rules on the page (format, speed bars, mistakes) come only from an official RRB notice, named with its CEN number, date and point number. Anything a notice does not say (which errors are half mistakes, backspace) is said to be not confirmed.

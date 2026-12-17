@@ -10,7 +10,8 @@ Question files are turned into finished HTML pages at build time; in the browser
 - `src/pages/` one component per page type.
 - `src/features/practice/` the practice set engine (answer tapping, score, saving progress).
 - `src/features/daily/`, `mock/`, `marks/`, `typing/` the daily quiz, mock tests, marks calculator and typing test. `src/app/toolData.js` builds their page data (the daily pool, each mock's questions).
-- `src/content/typing/passages.js` typing test passages, written for the site.
+- `src/content/typing/passages.js` typing test passages, written for the site (10 per language).
+- Typing test parts: `TypingTest.jsx` (state), `TypingSetup.jsx` (choices), `TypingArea.jsx` (clock, passage, box), `RrbExam.jsx` (warm-up, break, 10 minute test), `typingScore.js` (RRB formula).
 - `src/shared/ui/` header, footer, layout, ad slot. `src/shared/lib/` small helpers. `src/shared/i18n/` all interface words.
 - `src/entryClient.jsx` runs in the browser. `src/entryServer.jsx` renders pages at build time.
 - `scripts/prerender.js` writes one HTML file per address. `scripts/sitemap.js` writes sitemap.xml.
