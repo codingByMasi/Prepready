@@ -1,0 +1,499 @@
+{
+  "slug": "hindi-vakya-shuddhi",
+  "order": 5,
+  "area": "hindi",
+  "syllabusItem": {
+    "en": "Hindi language: वाक्य शुद्धि (sentence correction)",
+    "hi": "हिंदी भाषा: वाक्य शुद्धि"
+  },
+  "exams": [
+    "ssc-gd"
+  ],
+  "related": [
+    "hindi-ling-vachan-set-1",
+    "hindi-ling-vachan-set-2"
+  ],
+  "name": {
+    "en": "Hindi sentence correction (वाक्य शुद्धि)",
+    "hi": "वाक्य शुद्धि"
+  },
+  "summary": {
+    "en": "Seven rules for agreement, ने, respect forms and spelling, with 15 practice questions.",
+    "hi": "मेल, ने, आदरसूचक रूप और वर्तनी के सात नियम, साथ में 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    {
+      "name": "English Wikipedia: Hindustani grammar",
+      "url": "https://en.wikipedia.org/wiki/Hindustani_grammar"
+    },
+    {
+      "name": "Rekhta dictionary",
+      "url": "https://www.rekhta.org/urdudictionary"
+    }
+  ],
+  "notes": {
+    "en": [
+      "Sentence correction (वाक्य शुद्धि) questions give a sentence with a mistake and ask for the correct form. Most mistakes are about agreement: the verb, adjective or possessive must match the right noun in gender and number. A few are about spelling. Learn the handful of rules below and most questions become easy.",
+      "Rule 1: without ने, the verb follows the subject. छात्राएँ खेल रही हैं: the subject is feminine plural, so the verb is feminine plural. मेरी छोटी बहन स्कूल जाती है: बहन is feminine, so मेरी, छोटी and जाती are all feminine.",
+      "Rule 2: with ने, the verb follows the object. In the past tense of a transitive verb, the subject takes ने and the verb matches the object. मैंने रोटी खाई (रोटी is feminine). सीता ने गीत गाया (गीत is masculine, so the verb is masculine even though सीता is female). मैंने दो केले खाए (masculine plural).",
+      "Rule 3: if the object has को, the verb takes the default form. माँ ने बेटी को बुलाया, not बुलाई. When both ने and को appear, the verb does not agree with either noun and stays masculine singular.",
+      "Rule 4: when ने is used. ने comes only with transitive verbs, and only in completed actions. वह घर गया is right because जाना is intransitive. वह कल पत्र लिखेगा is right because the future tense never takes ने.",
+      "Rule 5: respect and तुम/आप. आप and respected people take plural forms: आप कब आएँगे, पिताजी आ गए हैं. तुम also takes the plural verb: तुम कहाँ जा रहे हो. Standard Hindi uses मुझे, not मेरे को.",
+      "Rule 6: gender of nouns. You must know whether a noun is masculine or feminine. Some common ones that students get wrong: दही is masculine (दही खट्टा है), फूल is masculine (गुलाब का फूल), गीत is masculine. When unsure, check a dictionary.",
+      "Rule 7: spelling. Watch words with a half र्. The correct form is आशीर्वाद: the half र् sits on top of वा. Read slowly and say the word in parts. In an exam, the wrong spellings are made to look very close to the right one.",
+      "How to solve: find the main noun and decide whether ने is present. Then check every word that must agree: possessive, adjective and verb. Cross out every option with even one wrong ending. An option can look right at the start and still go wrong in the very last word, so always read every option to the end before you choose."
+    ],
+    "hi": [
+      "वाक्य शुद्धि प्रश्नों में गलती वाला वाक्य देकर उसका शुद्ध रूप पूछा जाता है। ज़्यादातर गलतियाँ मेल (अन्विति) की होती हैं: क्रिया, विशेषण या संबंधसूचक शब्द को सही संज्ञा से लिंग और वचन में मेल खाना चाहिए। कुछ गलतियाँ वर्तनी की होती हैं। नीचे दिए कुछ नियम सीख लें तो ज़्यादातर प्रश्न आसान हो जाते हैं।",
+      "नियम 1: ने न हो तो क्रिया कर्ता के अनुसार। छात्राएँ खेल रही हैं: कर्ता स्त्रीलिंग बहुवचन है, इसलिए क्रिया भी स्त्रीलिंग बहुवचन। मेरी छोटी बहन स्कूल जाती है: बहन स्त्रीलिंग है, इसलिए मेरी, छोटी और जाती सब स्त्रीलिंग।",
+      "नियम 2: ने हो तो क्रिया कर्म के अनुसार। सकर्मक क्रिया के भूतकाल में कर्ता के साथ ने आता है और क्रिया कर्म से मेल खाती है। मैंने रोटी खाई (रोटी स्त्रीलिंग)। सीता ने गीत गाया (गीत पुल्लिंग, इसलिए क्रिया पुल्लिंग, भले ही सीता स्त्रीलिंग है)। मैंने दो केले खाए (पुल्लिंग बहुवचन)।",
+      "नियम 3: कर्म के साथ को हो तो क्रिया सामान्य रूप में। माँ ने बेटी को बुलाया, बुलाई नहीं। जब ने और को दोनों हों, तो क्रिया किसी संज्ञा से मेल नहीं खाती और पुल्लिंग एकवचन रहती है।",
+      "नियम 4: ने कब आता है। ने केवल सकर्मक क्रिया के साथ और केवल पूरी हो चुकी क्रिया में आता है। वह घर गया सही है क्योंकि जाना अकर्मक है। वह कल पत्र लिखेगा सही है क्योंकि भविष्य काल में ने कभी नहीं आता।",
+      "नियम 5: आदर और तुम/आप। आप और आदरणीय लोगों के साथ बहुवचन रूप आता है: आप कब आएँगे, पिताजी आ गए हैं। तुम के साथ भी बहुवचन क्रिया आती है: तुम कहाँ जा रहे हो। मानक हिंदी में मुझे लिखा जाता है, मेरे को नहीं।",
+      "नियम 6: संज्ञा का लिंग। यह जानना ज़रूरी है कि संज्ञा पुल्लिंग है या स्त्रीलिंग। कुछ आम शब्द जिनमें छात्र गलती करते हैं: दही पुल्लिंग है (दही खट्टा है), फूल पुल्लिंग है (गुलाब का फूल), गीत पुल्लिंग है। संदेह हो तो शब्दकोश देखें।",
+      "नियम 7: वर्तनी। आधे र् वाले शब्दों पर ध्यान दें। सही रूप आशीर्वाद है: आधा र् वा के ऊपर लगता है। धीरे पढ़ें और शब्द को टुकड़ों में बोलें। परीक्षा में गलत वर्तनियाँ सही वर्तनी से बहुत मिलती-जुलती बनाई जाती हैं।",
+      "हल करने का तरीका: मुख्य संज्ञा ढूँढें और देखें कि ने है या नहीं। फिर हर वह शब्द जाँचें जिसे मेल खाना है: संबंधसूचक, विशेषण और क्रिया। जिस विकल्प में एक भी अंत गलत हो, उसे काट दें। कोई विकल्प शुरू में सही लग सकता है और फिर भी आखिरी शब्द में गलत हो सकता है, इसलिए चुनने से पहले हर विकल्प अंत तक पढ़ें।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "Without ने, the verb agrees with the subject (बहन जाती है).",
+      "With ने, the verb agrees with the object (मैंने रोटी खाई).",
+      "With both ने and को, the verb stays masculine singular (बुलाया).",
+      "ने never comes with intransitive verbs (गया) or the future tense.",
+      "आप, तुम and respected people take plural verb forms.",
+      "दही, फूल and गीत are masculine; the spelling is आशीर्वाद."
+    ],
+    "hi": [
+      "ने न हो तो क्रिया कर्ता के अनुसार (बहन जाती है)।",
+      "ने हो तो क्रिया कर्म के अनुसार (मैंने रोटी खाई)।",
+      "ने और को दोनों हों तो क्रिया पुल्लिंग एकवचन (बुलाया)।",
+      "अकर्मक क्रिया (गया) और भविष्य काल में ने कभी नहीं आता।",
+      "आप, तुम और आदरणीय लोगों के साथ बहुवचन क्रिया आती है।",
+      "दही, फूल और गीत पुल्लिंग हैं; सही वर्तनी आशीर्वाद है।"
+    ]
+  },
+  "questions": [
+    {
+      "id": "hi-vks-01",
+      "q": {
+        "en": "Choose the correct form of the sentence \"मैंने रोटी खाया।\"",
+        "hi": "वाक्य \"मैंने रोटी खाया।\" का शुद्ध रूप चुनें।"
+      },
+      "options": {
+        "en": [
+          "मैंने रोटी खाई।",
+          "मैंने रोटी खाया।",
+          "मैं रोटी खाई।",
+          "मैंने रोटी खाए।"
+        ],
+        "hi": [
+          "मैंने रोटी खाई।",
+          "मैंने रोटी खाया।",
+          "मैं रोटी खाई।",
+          "मैंने रोटी खाए।"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "With ने, the verb agrees with the object. रोटी is feminine singular, so the verb is खाई.",
+        "hi": "ने के साथ क्रिया कर्म के अनुसार चलती है। रोटी स्त्रीलिंग एकवचन है, इसलिए क्रिया खाई होगी।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "English Wikipedia, Hindustani grammar (en.wikipedia.org/wiki/Hindustani_grammar): with the ergative ने the verb agrees with the object; Rekhta dictionary (rekhta.org/urdudictionary?keyword=रोटी): feminine (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-vks-02",
+      "q": {
+        "en": "Choose the correct form of the sentence \"आप कब आओगे?\"",
+        "hi": "वाक्य \"आप कब आओगे?\" का शुद्ध रूप चुनें।"
+      },
+      "options": {
+        "en": [
+          "आप कब आओगे?",
+          "आप कब आएँगे?",
+          "आप कब आएगा?",
+          "आप कब आऊँगा?"
+        ],
+        "hi": [
+          "आप कब आओगे?",
+          "आप कब आएँगे?",
+          "आप कब आएगा?",
+          "आप कब आऊँगा?"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "आप is the respectful \"you\" and takes the plural verb form आएँगे. आओगे goes with तुम.",
+        "hi": "आप आदरसूचक है और बहुवचन क्रिया आएँगे लेता है। आओगे तुम के साथ आता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "English Wikipedia, Hindustani grammar (en.wikipedia.org/wiki/Hindustani_grammar): आप takes plural agreement, तुम takes the -ओगे form (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-vks-03",
+      "q": {
+        "en": "Choose the correct form of the sentence \"दही खट्टी है।\"",
+        "hi": "वाक्य \"दही खट्टी है।\" का शुद्ध रूप चुनें।"
+      },
+      "options": {
+        "en": [
+          "दही खट्टी है।",
+          "दही खट्टे है।",
+          "दही खट्टा है।",
+          "दही खट्टी हैं।"
+        ],
+        "hi": [
+          "दही खट्टी है।",
+          "दही खट्टे है।",
+          "दही खट्टा है।",
+          "दही खट्टी हैं।"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "दही is masculine in standard Hindi, so the adjective is खट्टा.",
+        "hi": "मानक हिंदी में दही पुल्लिंग है, इसलिए विशेषण खट्टा होगा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=दही): listed as masculine (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-vks-04",
+      "q": {
+        "en": "Choose the correct form of the sentence \"उसने मेरे को गुलाब की एक फूल दी।\"",
+        "hi": "वाक्य \"उसने मेरे को गुलाब की एक फूल दी।\" का शुद्ध रूप चुनें।"
+      },
+      "options": {
+        "en": [
+          "उसने मेरे को गुलाब की एक फूल दी।",
+          "उसने मुझे गुलाब की एक फूल दी।",
+          "उसने मेरे को गुलाब का एक फूल दिया।",
+          "उसने मुझे गुलाब का एक फूल दिया।"
+        ],
+        "hi": [
+          "उसने मेरे को गुलाब की एक फूल दी।",
+          "उसने मुझे गुलाब की एक फूल दी।",
+          "उसने मेरे को गुलाब का एक फूल दिया।",
+          "उसने मुझे गुलाब का एक फूल दिया।"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Standard Hindi uses मुझे, not मेरे को. फूल is masculine, so it is गुलाब का फूल and the verb is दिया.",
+        "hi": "मानक हिंदी में मुझे लिखा जाता है, मेरे को नहीं। फूल पुल्लिंग है, इसलिए गुलाब का फूल और क्रिया दिया होगी।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=फूल): listed as masculine; English Wikipedia, Hindustani grammar (en.wikipedia.org/wiki/Hindustani_grammar): मुझे is the standard object form of मैं (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-vks-05",
+      "q": {
+        "en": "Choose the correct form of the sentence \"उन्होंने मुझे आर्शीवाद दिया।\"",
+        "hi": "वाक्य \"उन्होंने मुझे आर्शीवाद दिया।\" का शुद्ध रूप चुनें।"
+      },
+      "options": {
+        "en": [
+          "उन्होंने मुझे आशीर्वाद दिया।",
+          "उन्होंने मुझे आर्शीवाद दिया।",
+          "उन्होंने मुझे आशिर्वाद दिया।",
+          "उन्होंने मुझे आर्शिवाद दिया।"
+        ],
+        "hi": [
+          "उन्होंने मुझे आशीर्वाद दिया।",
+          "उन्होंने मुझे आर्शीवाद दिया।",
+          "उन्होंने मुझे आशिर्वाद दिया।",
+          "उन्होंने मुझे आर्शिवाद दिया।"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The correct spelling is आशीर्वाद: आशी (long ई) + र्वाद, with the half र् on वा.",
+        "hi": "सही वर्तनी आशीर्वाद है: आशी (दीर्घ ई) और वा पर आधा र्।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=आशीर्वाद): spelling आशीर्वाद (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-vks-06",
+      "q": {
+        "en": "Choose the correct form of the sentence \"सीता ने गीत गाई।\"",
+        "hi": "वाक्य \"सीता ने गीत गाई।\" का शुद्ध रूप चुनें।"
+      },
+      "options": {
+        "en": [
+          "सीता ने गीत गाई।",
+          "सीता ने गीत गाया।",
+          "सीता गीत गाया।",
+          "सीता ने गीत गाती।"
+        ],
+        "hi": [
+          "सीता ने गीत गाई।",
+          "सीता ने गीत गाया।",
+          "सीता गीत गाया।",
+          "सीता ने गीत गाती।"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "With ने, the verb follows the object. गीत is masculine, so the verb is गाया, even though सीता is female.",
+        "hi": "ने के साथ क्रिया कर्म के अनुसार चलती है। गीत पुल्लिंग है, इसलिए क्रिया गाया होगी, भले ही सीता स्त्रीलिंग है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "English Wikipedia, Hindustani grammar (en.wikipedia.org/wiki/Hindustani_grammar): ergative agreement with the object; Rekhta dictionary (rekhta.org/urdudictionary?keyword=गीत): listed as masculine (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-vks-07",
+      "q": {
+        "en": "Choose the correct form of the sentence \"छात्राएँ खेल रहा है।\"",
+        "hi": "वाक्य \"छात्राएँ खेल रहा है।\" का शुद्ध रूप चुनें।"
+      },
+      "options": {
+        "en": [
+          "छात्राएँ खेल रहा है।",
+          "छात्राएँ खेल रहे हैं।",
+          "छात्राएँ खेल रही है।",
+          "छात्राएँ खेल रही हैं।"
+        ],
+        "hi": [
+          "छात्राएँ खेल रहा है।",
+          "छात्राएँ खेल रहे हैं।",
+          "छात्राएँ खेल रही है।",
+          "छात्राएँ खेल रही हैं।"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Without ने, the verb agrees with the subject. छात्राएँ is feminine plural, so: खेल रही हैं.",
+        "hi": "ने न हो तो क्रिया कर्ता के अनुसार चलती है। छात्राएँ स्त्रीलिंग बहुवचन है, इसलिए: खेल रही हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "English Wikipedia, Hindustani grammar (en.wikipedia.org/wiki/Hindustani_grammar): without ने the verb agrees with the subject in gender and number (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-vks-08",
+      "q": {
+        "en": "Choose the correct form of the sentence \"पिताजी आ गया है।\"",
+        "hi": "वाक्य \"पिताजी आ गया है।\" का शुद्ध रूप चुनें।"
+      },
+      "options": {
+        "en": [
+          "पिताजी आ गए हैं।",
+          "पिताजी आ गया है।",
+          "पिताजी आ गई हैं।",
+          "पिताजी आ गया हैं।"
+        ],
+        "hi": [
+          "पिताजी आ गए हैं।",
+          "पिताजी आ गया है।",
+          "पिताजी आ गई हैं।",
+          "पिताजी आ गया हैं।"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "For elders we use the respectful plural form: पिताजी आ गए हैं.",
+        "hi": "बड़ों के लिए आदरसूचक बहुवचन रूप आता है: पिताजी आ गए हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "English Wikipedia, Hindustani grammar (en.wikipedia.org/wiki/Hindustani_grammar): respected persons take plural agreement (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-vks-09",
+      "q": {
+        "en": "Choose the correct form of the sentence \"मेरा छोटी बहन स्कूल जाता है।\"",
+        "hi": "वाक्य \"मेरा छोटी बहन स्कूल जाता है।\" का शुद्ध रूप चुनें।"
+      },
+      "options": {
+        "en": [
+          "मेरा छोटी बहन स्कूल जाता है।",
+          "मेरी छोटा बहन स्कूल जाती है।",
+          "मेरी छोटी बहन स्कूल जाता है।",
+          "मेरी छोटी बहन स्कूल जाती है।"
+        ],
+        "hi": [
+          "मेरा छोटी बहन स्कूल जाता है।",
+          "मेरी छोटा बहन स्कूल जाती है।",
+          "मेरी छोटी बहन स्कूल जाता है।",
+          "मेरी छोटी बहन स्कूल जाती है।"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "बहन is feminine, so मेरी, छोटी and जाती all take the feminine form.",
+        "hi": "बहन स्त्रीलिंग है, इसलिए मेरी, छोटी और जाती सब स्त्रीलिंग रूप में होंगे।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "English Wikipedia, Hindustani grammar (en.wikipedia.org/wiki/Hindustani_grammar): possessives, adjectives and verbs agree with a feminine noun (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-vks-10",
+      "q": {
+        "en": "Choose the correct form of the sentence \"वह ने घर गया।\"",
+        "hi": "वाक्य \"वह ने घर गया।\" का शुद्ध रूप चुनें।"
+      },
+      "options": {
+        "en": [
+          "वह ने घर गया।",
+          "उसने घर गया।",
+          "वह घर गया।",
+          "वह घर गई थे।"
+        ],
+        "hi": [
+          "वह ने घर गया।",
+          "उसने घर गया।",
+          "वह घर गया।",
+          "वह घर गई थे।"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "जाना is intransitive (it takes no object), so ने is not used: वह घर गया.",
+        "hi": "जाना अकर्मक क्रिया है (इसका कर्म नहीं होता), इसलिए ने नहीं लगता: वह घर गया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "English Wikipedia, Hindustani grammar (en.wikipedia.org/wiki/Hindustani_grammar): ने is used with transitive verbs in perfective tenses, not with intransitive verbs like जाना (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-vks-11",
+      "q": {
+        "en": "Choose the correct form of the sentence \"मैंने दो केला खाया।\"",
+        "hi": "वाक्य \"मैंने दो केला खाया।\" का शुद्ध रूप चुनें।"
+      },
+      "options": {
+        "en": [
+          "मैंने दो केले खाए।",
+          "मैंने दो केला खाया।",
+          "मैंने दो केले खाया।",
+          "मैं दो केले खाए।"
+        ],
+        "hi": [
+          "मैंने दो केले खाए।",
+          "मैंने दो केला खाया।",
+          "मैंने दो केले खाया।",
+          "मैं दो केले खाए।"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "दो needs the plural केले, and with ने the verb follows the masculine plural object: खाए.",
+        "hi": "दो के साथ बहुवचन केले आएगा, और ने के साथ क्रिया पुल्लिंग बहुवचन कर्म के अनुसार खाए होगी।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "English Wikipedia, Hindustani grammar (en.wikipedia.org/wiki/Hindustani_grammar): ergative agreement with a masculine plural object gives -ए (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-vks-12",
+      "q": {
+        "en": "Choose the correct form of the sentence \"माँ ने बेटी को बुलाई।\"",
+        "hi": "वाक्य \"माँ ने बेटी को बुलाई।\" का शुद्ध रूप चुनें।"
+      },
+      "options": {
+        "en": [
+          "माँ ने बेटी को बुलाई।",
+          "माँ ने बेटी को बुलाया।",
+          "माँ बेटी को बुलाया।",
+          "माँ ने बेटी को बुलाए।"
+        ],
+        "hi": [
+          "माँ ने बेटी को बुलाई।",
+          "माँ ने बेटी को बुलाया।",
+          "माँ बेटी को बुलाया।",
+          "माँ ने बेटी को बुलाए।"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "When the object has को, the verb does not agree with anyone and takes the default form बुलाया.",
+        "hi": "जब कर्म के साथ को हो, तो क्रिया किसी के अनुसार नहीं बदलती और सामान्य रूप बुलाया लेती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "English Wikipedia, Hindustani grammar (en.wikipedia.org/wiki/Hindustani_grammar): when both subject and object are marked (ने and को), the verb takes the default masculine singular form (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-vks-13",
+      "q": {
+        "en": "Choose the correct form of the sentence \"ये अच्छा कुत्ते हैं।\"",
+        "hi": "वाक्य \"ये अच्छा कुत्ते हैं।\" का शुद्ध रूप चुनें।"
+      },
+      "options": {
+        "en": [
+          "ये अच्छा कुत्ते हैं।",
+          "ये अच्छे कुत्ता हैं।",
+          "ये अच्छे कुत्ते हैं।",
+          "ये अच्छे कुत्ते है।"
+        ],
+        "hi": [
+          "ये अच्छा कुत्ते हैं।",
+          "ये अच्छे कुत्ता हैं।",
+          "ये अच्छे कुत्ते हैं।",
+          "ये अच्छे कुत्ते है।"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "An adjective ending in आ changes to ए before a masculine plural noun: अच्छे कुत्ते, and the verb is हैं.",
+        "hi": "आ पर खत्म होने वाला विशेषण पुल्लिंग बहुवचन संज्ञा से पहले ए बन जाता है: अच्छे कुत्ते, और क्रिया हैं होगी।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "English Wikipedia, Hindustani grammar (en.wikipedia.org/wiki/Hindustani_grammar): adjectives ending in -आ take -ए with masculine plural nouns (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-vks-14",
+      "q": {
+        "en": "Choose the correct form of the sentence \"तुम कहाँ जा रहा हो?\"",
+        "hi": "वाक्य \"तुम कहाँ जा रहा हो?\" का शुद्ध रूप चुनें।"
+      },
+      "options": {
+        "en": [
+          "तुम कहाँ जा रहा हो?",
+          "तुम कहाँ जा रहे हो?",
+          "तुम कहाँ जा रहे हैं?",
+          "तुम कहाँ जा रहा है?"
+        ],
+        "hi": [
+          "तुम कहाँ जा रहा हो?",
+          "तुम कहाँ जा रहे हो?",
+          "तुम कहाँ जा रहे हैं?",
+          "तुम कहाँ जा रहा है?"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "तुम takes the plural form: जा रहे हो (or जा रही हो when speaking to a girl or woman).",
+        "hi": "तुम बहुवचन रूप लेता है: जा रहे हो (लड़की या महिला से बात करते समय जा रही हो)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "English Wikipedia, Hindustani grammar (en.wikipedia.org/wiki/Hindustani_grammar): तुम takes plural agreement with हो (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-vks-15",
+      "q": {
+        "en": "Choose the correct form of the sentence \"उसने कल पत्र लिखेगा।\"",
+        "hi": "वाक्य \"उसने कल पत्र लिखेगा।\" का शुद्ध रूप चुनें।"
+      },
+      "options": {
+        "en": [
+          "उसने कल पत्र लिखेगा।",
+          "उसने कल पत्र लिखेगी।",
+          "वह कल पत्र लिखेगा।",
+          "वह ने कल पत्र लिखेगा।"
+        ],
+        "hi": [
+          "उसने कल पत्र लिखेगा।",
+          "उसने कल पत्र लिखेगी।",
+          "वह कल पत्र लिखेगा।",
+          "वह ने कल पत्र लिखेगा।"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "ने is used only in completed (past) actions, never with the future tense. So: वह कल पत्र लिखेगा.",
+        "hi": "ने केवल पूरी हो चुकी (भूतकाल की) क्रिया में आता है, भविष्य काल में कभी नहीं। इसलिए: वह कल पत्र लिखेगा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "English Wikipedia, Hindustani grammar (en.wikipedia.org/wiki/Hindustani_grammar): ने appears only with perfective forms (read 17 Dec 2026)"
+    }
+  ]
+}

@@ -17,7 +17,7 @@ export function SetPage({ route, data, t }) {
         <summary>{t('setAbout')}</summary>
         {set.intro.map((p) => <p key={p}>{p}</p>)}
       </details>
-      {notes && <p><a href={`/${country}/${lang}/notes/${notes.slug}/`}>{t(notes.area === 'awareness' ? 'setGaNotesLink' : 'setNotesLink', { topic: notes.name })}</a></p>}
+      {notes && <p><a href={`/${country}/${lang}/notes/${notes.slug}/`}>{t(notes.area === 'awareness' ? 'setGaNotesLink' : notes.area === 'english' || notes.area === 'hindi' ? 'setLangNotesLink' : 'setNotesLink', { topic: notes.name })}</a></p>}
       <p className="small">
         {t('setUsefulFor')}
         {set.exams.map((e, i) => <span key={e.id}>{i ? ', ' : ''}<a href={`/${country}/${lang}/${e.id}/`}>{e.name}</a></span>)}

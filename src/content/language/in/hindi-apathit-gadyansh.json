@@ -1,0 +1,492 @@
+{
+  "slug": "hindi-apathit-gadyansh",
+  "order": 6,
+  "area": "hindi",
+  "syllabusItem": {
+    "en": "Hindi language: अपठित गद्यांश (unseen passage)",
+    "hi": "हिंदी भाषा: अपठित गद्यांश"
+  },
+  "exams": [
+    "ssc-gd"
+  ],
+  "related": [],
+  "name": {
+    "en": "Hindi unseen passage (अपठित गद्यांश)",
+    "hi": "अपठित गद्यांश"
+  },
+  "summary": {
+    "en": "A short original Hindi passage with a six-step method and 15 practice questions.",
+    "hi": "एक छोटा मौलिक हिंदी गद्यांश, छह कदम का तरीका और 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    {
+      "name": "Rekhta dictionary",
+      "url": "https://www.rekhta.org/urdudictionary"
+    }
+  ],
+  "notes": {
+    "en": [
+      "An unseen passage (अपठित गद्यांश) question gives a short Hindi passage you have not read before and asks questions about it. The answers are always inside the passage. Read the passage below, then use the method that follows it.",
+      "गद्यांश, पहला अनुच्छेद: हमारे गाँव के पास एक छोटी नदी बहती है। पहले उसका पानी इतना साफ़ था कि तल के पत्थर दिखाई देते थे। धीरे-धीरे लोग किनारे पर प्लास्टिक की थैलियाँ और कचरा फेंकने लगे। पानी गंदा हो गया। कचरे की गंदगी पानी में फैल गई और मछलियाँ मरने लगीं।",
+      "गद्यांश, दूसरा अनुच्छेद: 2022 में गाँव के विद्यालय के बच्चों ने नदी को बचाने का अभियान शुरू किया। वे हर रविवार सुबह दो घंटे किनारे की सफ़ाई करते थे। बच्चों ने हर घर में कपड़े के थैले बाँटे, ताकि लोग प्लास्टिक की थैलियाँ न लें। यह देखकर गाँव के बड़े भी उनके साथ जुड़ गए। फिर पंचायत ने किनारे पर तीन कूड़ेदान रखवाए। आज नदी फिर से साफ़ है। गाँव के लोग कहते हैं कि नदी की ज़िम्मेदारी किसी एक की नहीं, सबकी है, और छोटे हाथ भी बड़ा बदलाव ला सकते हैं।",
+      "Step 1: read the questions first. A quick look tells you what to search for: a year, a number of hours, a person, a reason or a word meaning. Then read the passage once, slowly, from the beginning to the end.",
+      "Step 2: find the exact line. For a fact question, go back and find the sentence that answers it. \"पंचायत ने क्या किया?\" is answered in one sentence of the second paragraph. Do not add facts from your own knowledge; an option that sounds sensible but is not in the passage, like a factory, is wrong.",
+      "Step 3: keep numbers apart. This passage has a year, two hours and three dustbins. Options often swap them, so check which number goes with which thing.",
+      "Step 4: order of events. Some questions ask what happened first or when something happened. Here the children started the campaign, then gave cloth bags, then the adults joined, and then the panchayat placed dustbins. Write the order in the margin if it helps.",
+      "Step 5: word questions. Synonym and antonym questions may use a word from the passage, such as विद्यालय, साफ़ or किनारा. Use what you learned on the synonym and antonym page: for an antonym, cross out the options that mean the same thing.",
+      "Step 6: title, lesson and NOT TRUE questions. A good title covers the whole passage. The lesson is often in the last line. For a NOT TRUE question, check every option against the passage and choose the one the passage does not support."
+    ],
+    "hi": [
+      "अपठित गद्यांश प्रश्न में एक ऐसा छोटा हिंदी गद्यांश दिया जाता है जो आपने पहले नहीं पढ़ा, और उस पर प्रश्न पूछे जाते हैं। उत्तर हमेशा गद्यांश के अंदर ही होते हैं। नीचे दिया गद्यांश पढ़ें, फिर उसके बाद लिखा तरीका अपनाएँ।",
+      "गद्यांश, पहला अनुच्छेद: हमारे गाँव के पास एक छोटी नदी बहती है। पहले उसका पानी इतना साफ़ था कि तल के पत्थर दिखाई देते थे। धीरे-धीरे लोग किनारे पर प्लास्टिक की थैलियाँ और कचरा फेंकने लगे। पानी गंदा हो गया। कचरे की गंदगी पानी में फैल गई और मछलियाँ मरने लगीं।",
+      "गद्यांश, दूसरा अनुच्छेद: 2022 में गाँव के विद्यालय के बच्चों ने नदी को बचाने का अभियान शुरू किया। वे हर रविवार सुबह दो घंटे किनारे की सफ़ाई करते थे। बच्चों ने हर घर में कपड़े के थैले बाँटे, ताकि लोग प्लास्टिक की थैलियाँ न लें। यह देखकर गाँव के बड़े भी उनके साथ जुड़ गए। फिर पंचायत ने किनारे पर तीन कूड़ेदान रखवाए। आज नदी फिर से साफ़ है। गाँव के लोग कहते हैं कि नदी की ज़िम्मेदारी किसी एक की नहीं, सबकी है, और छोटे हाथ भी बड़ा बदलाव ला सकते हैं।",
+      "कदम 1: पहले प्रश्न पढ़ें। एक नज़र डालने से पता चलता है कि क्या ढूँढना है: कोई साल, घंटों की संख्या, कोई व्यक्ति, कारण या किसी शब्द का अर्थ। फिर गद्यांश को शुरू से अंत तक एक बार धीरे-धीरे पढ़ें।",
+      "कदम 2: ठीक वही पंक्ति ढूँढें। तथ्य वाले प्रश्न के लिए वापस जाकर वह वाक्य ढूँढें जिसमें उत्तर है। \"पंचायत ने क्या किया?\" का उत्तर दूसरे अनुच्छेद के एक वाक्य में है। अपने ज्ञान से तथ्य न जोड़ें; जो विकल्प समझदारी भरा लगे पर गद्यांश में न हो, जैसे कारखाना, वह गलत है।",
+      "कदम 3: संख्याओं को अलग रखें। इस गद्यांश में एक साल, दो घंटे और तीन कूड़ेदान हैं। विकल्प अक्सर इन्हें आपस में बदल देते हैं, इसलिए जाँचें कि कौन-सी संख्या किस चीज़ की है।",
+      "कदम 4: घटनाओं का क्रम। कुछ प्रश्न पूछते हैं कि पहले क्या हुआ या कोई बात कब हुई। यहाँ बच्चों ने अभियान शुरू किया, फिर कपड़े के थैले बाँटे, फिर बड़े जुड़े, और फिर पंचायत ने कूड़ेदान रखवाए। ज़रूरत हो तो क्रम हाशिये पर लिख लें।",
+      "कदम 5: शब्द वाले प्रश्न। पर्यायवाची और विलोम प्रश्नों में गद्यांश का कोई शब्द आ सकता है, जैसे विद्यालय, साफ़ या किनारा। पर्यायवाची-विलोम वाले पेज की सीख अपनाएँ: विलोम के लिए समान अर्थ वाले विकल्प काट दें।",
+      "कदम 6: शीर्षक, सीख और \"सही नहीं\" वाले प्रश्न। अच्छा शीर्षक पूरे गद्यांश को समेटता है। सीख अक्सर अंतिम पंक्ति में होती है। \"सही नहीं\" वाले प्रश्न में हर विकल्प को गद्यांश से मिलाएँ और वह चुनें जिसका गद्यांश समर्थन नहीं करता।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "Every answer is inside the passage; do not add outside facts.",
+      "Read the questions first, then the passage once, slowly.",
+      "Keep numbers apart: a year, hours and counts are easy to swap.",
+      "Note the order of events if the passage tells a story.",
+      "The lesson is often in the last line; the title covers the whole passage.",
+      "For NOT TRUE, choose the option the passage does not support."
+    ],
+    "hi": [
+      "हर उत्तर गद्यांश के अंदर है; बाहर के तथ्य न जोड़ें।",
+      "पहले प्रश्न पढ़ें, फिर गद्यांश एक बार धीरे-धीरे।",
+      "संख्याओं को अलग रखें: साल, घंटे और गिनती आसानी से बदल जाते हैं।",
+      "अगर गद्यांश कहानी बताता है तो घटनाओं का क्रम लिख लें।",
+      "सीख अक्सर अंतिम पंक्ति में होती है; शीर्षक पूरे गद्यांश को समेटता है।",
+      "\"सही नहीं\" वाले प्रश्न में वह विकल्प चुनें जिसका गद्यांश समर्थन नहीं करता।"
+    ]
+  },
+  "questions": [
+    {
+      "id": "hi-gdy-01",
+      "q": {
+        "en": "According to the passage (गद्यांश के अनुसार): पहले नदी का पानी कैसा था?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: पहले नदी का पानी कैसा था?"
+      },
+      "options": {
+        "en": [
+          "गंदा",
+          "खारा",
+          "साफ़",
+          "गरम"
+        ],
+        "hi": [
+          "गंदा",
+          "खारा",
+          "साफ़",
+          "गरम"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The passage says the water was so clean that the stones on the bed could be seen.",
+        "hi": "गद्यांश में लिखा है कि पानी इतना साफ़ था कि तल के पत्थर दिखाई देते थे।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-gdy-02",
+      "q": {
+        "en": "According to the passage (गद्यांश के अनुसार): नदी का पानी गंदा क्यों हुआ?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: नदी का पानी गंदा क्यों हुआ?"
+      },
+      "options": {
+        "en": [
+          "बारिश न होने से",
+          "लोगों के प्लास्टिक और कचरा फेंकने से",
+          "कारखाने के पानी से",
+          "मछलियों के मरने से"
+        ],
+        "hi": [
+          "बारिश न होने से",
+          "लोगों के प्लास्टिक और कचरा फेंकने से",
+          "कारखाने के पानी से",
+          "मछलियों के मरने से"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "People began throwing plastic bags and rubbish on the bank. A factory is not mentioned.",
+        "hi": "लोग किनारे पर प्लास्टिक की थैलियाँ और कचरा फेंकने लगे। कारखाने की कोई बात गद्यांश में नहीं है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-gdy-03",
+      "q": {
+        "en": "According to the passage (गद्यांश के अनुसार): मछलियाँ क्यों मरने लगीं?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: मछलियाँ क्यों मरने लगीं?"
+      },
+      "options": {
+        "en": [
+          "पानी में कचरे की गंदगी फैलने से",
+          "ठंड बढ़ने से",
+          "लोगों के पकड़ने से",
+          "नदी सूखने से"
+        ],
+        "hi": [
+          "पानी में कचरे की गंदगी फैलने से",
+          "ठंड बढ़ने से",
+          "लोगों के पकड़ने से",
+          "नदी सूखने से"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The dirt from the rubbish spread in the water and the fish began to die.",
+        "hi": "कचरे की गंदगी पानी में फैल गई और मछलियाँ मरने लगीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-gdy-04",
+      "q": {
+        "en": "According to the passage (गद्यांश के अनुसार): नदी बचाने का अभियान किसने शुरू किया?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: नदी बचाने का अभियान किसने शुरू किया?"
+      },
+      "options": {
+        "en": [
+          "पंचायत ने",
+          "गाँव के बड़ों ने",
+          "विद्यालय के बच्चों ने",
+          "शिक्षकों ने"
+        ],
+        "hi": [
+          "पंचायत ने",
+          "गाँव के बड़ों ने",
+          "विद्यालय के बच्चों ने",
+          "शिक्षकों ने"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The children of the village school started the campaign; the adults joined later.",
+        "hi": "अभियान गाँव के विद्यालय के बच्चों ने शुरू किया; बड़े बाद में जुड़े।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-gdy-05",
+      "q": {
+        "en": "According to the passage (गद्यांश के अनुसार): अभियान किस साल शुरू हुआ?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: अभियान किस साल शुरू हुआ?"
+      },
+      "options": {
+        "en": [
+          "2019 में",
+          "2020 में",
+          "2021 में",
+          "2022 में"
+        ],
+        "hi": [
+          "2019 में",
+          "2020 में",
+          "2021 में",
+          "2022 में"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The passage says the campaign started in 2022.",
+        "hi": "गद्यांश के अनुसार अभियान 2022 में शुरू हुआ।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-gdy-06",
+      "q": {
+        "en": "According to the passage (गद्यांश के अनुसार): बच्चे सफ़ाई कब करते थे?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: बच्चे सफ़ाई कब करते थे?"
+      },
+      "options": {
+        "en": [
+          "हर शनिवार शाम",
+          "हर रविवार सुबह",
+          "रोज़ सुबह",
+          "महीने में एक बार"
+        ],
+        "hi": [
+          "हर शनिवार शाम",
+          "हर रविवार सुबह",
+          "रोज़ सुबह",
+          "महीने में एक बार"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "They cleaned the bank every Sunday morning.",
+        "hi": "वे हर रविवार सुबह किनारे की सफ़ाई करते थे।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-gdy-07",
+      "q": {
+        "en": "According to the passage (गद्यांश के अनुसार): बच्चे एक बार में कितने घंटे सफ़ाई करते थे?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: बच्चे एक बार में कितने घंटे सफ़ाई करते थे?"
+      },
+      "options": {
+        "en": [
+          "दो",
+          "एक",
+          "तीन",
+          "चार"
+        ],
+        "hi": [
+          "दो",
+          "एक",
+          "तीन",
+          "चार"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The passage says they cleaned for two hours. Three is the number of dustbins, not hours.",
+        "hi": "गद्यांश में दो घंटे लिखा है। तीन कूड़ेदानों की संख्या है, घंटों की नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-gdy-08",
+      "q": {
+        "en": "According to the passage (गद्यांश के अनुसार): गाँव के बड़े अभियान से कब जुड़े?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: गाँव के बड़े अभियान से कब जुड़े?"
+      },
+      "options": {
+        "en": [
+          "पंचायत के कहने पर",
+          "बच्चों के कपड़े के थैले बाँटने के बाद",
+          "नदी साफ़ होने के बाद",
+          "मछलियाँ मरने पर"
+        ],
+        "hi": [
+          "पंचायत के कहने पर",
+          "बच्चों के कपड़े के थैले बाँटने के बाद",
+          "नदी साफ़ होने के बाद",
+          "मछलियाँ मरने पर"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The adults joined after they saw the children giving cloth bags to every house.",
+        "hi": "बच्चों को हर घर में कपड़े के थैले बाँटते देखकर बड़े भी जुड़ गए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-gdy-09",
+      "q": {
+        "en": "According to the passage (गद्यांश के अनुसार): पंचायत ने क्या किया?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: पंचायत ने क्या किया?"
+      },
+      "options": {
+        "en": [
+          "नदी पर पुल बनाया",
+          "बच्चों को इनाम दिया",
+          "किनारे पर पेड़ लगाए",
+          "किनारे पर तीन कूड़ेदान रखवाए"
+        ],
+        "hi": [
+          "नदी पर पुल बनाया",
+          "बच्चों को इनाम दिया",
+          "किनारे पर पेड़ लगाए",
+          "किनारे पर तीन कूड़ेदान रखवाए"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The panchayat placed three dustbins on the bank.",
+        "hi": "पंचायत ने किनारे पर तीन कूड़ेदान रखवाए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-gdy-10",
+      "q": {
+        "en": "According to the passage (गद्यांश के अनुसार): \"विद्यालय\" शब्द का पर्यायवाची क्या है?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: \"विद्यालय\" शब्द का पर्यायवाची क्या है?"
+      },
+      "options": {
+        "en": [
+          "पाठशाला",
+          "पुस्तकालय",
+          "अस्पताल",
+          "बाज़ार"
+        ],
+        "hi": [
+          "पाठशाला",
+          "पुस्तकालय",
+          "अस्पताल",
+          "बाज़ार"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"पाठशाला\" means the same as \"विद्यालय\" (school). पुस्तकालय is a library.",
+        "hi": "\"पाठशाला\" और \"विद्यालय\" का अर्थ एक ही है। पुस्तकालय का अर्थ library है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=पाठशाला): meaning given as pathshala, a schoolhouse, college (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-gdy-11",
+      "q": {
+        "en": "According to the passage (गद्यांश के अनुसार): \"साफ़\" शब्द का विलोम क्या है?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: \"साफ़\" शब्द का विलोम क्या है?"
+      },
+      "options": {
+        "en": [
+          "स्वच्छ",
+          "गंदा",
+          "निर्मल",
+          "उजला"
+        ],
+        "hi": [
+          "स्वच्छ",
+          "गंदा",
+          "निर्मल",
+          "उजला"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"गंदा\" is the opposite of \"साफ़\". स्वच्छ and निर्मल mean clean, so they are synonyms, not antonyms.",
+        "hi": "\"साफ़\" का उल्टा \"गंदा\" है। स्वच्छ और निर्मल का अर्थ भी साफ़ है, इसलिए वे पर्यायवाची हैं, विलोम नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=गंदा): meaning given as dirty, filthy; स्वच्छ and निर्मल mean clean (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-gdy-12",
+      "q": {
+        "en": "According to the passage (गद्यांश के अनुसार): गद्यांश का सबसे अच्छा शीर्षक कौन-सा है?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: गद्यांश का सबसे अच्छा शीर्षक कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "मछलियों का मेला",
+          "गाँव का विद्यालय",
+          "बच्चों ने नदी बचाई",
+          "रविवार की छुट्टी"
+        ],
+        "hi": [
+          "मछलियों का मेला",
+          "गाँव का विद्यालय",
+          "बच्चों ने नदी बचाई",
+          "रविवार की छुट्टी"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The whole passage is about how the children saved the river; the other titles are about small details or are not in it.",
+        "hi": "पूरा गद्यांश इस बारे में है कि बच्चों ने नदी कैसे बचाई; बाकी शीर्षक छोटी बातों पर हैं या गद्यांश में हैं ही नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-gdy-13",
+      "q": {
+        "en": "According to the passage (गद्यांश के अनुसार): गद्यांश से क्या सीख मिलती है?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: गद्यांश से क्या सीख मिलती है?"
+      },
+      "options": {
+        "en": [
+          "नदी में नहाना मना है",
+          "मछली पकड़ना गलत है",
+          "पंचायत ही सब काम करती है",
+          "छोटे हाथ भी बड़ा बदलाव ला सकते हैं"
+        ],
+        "hi": [
+          "नदी में नहाना मना है",
+          "मछली पकड़ना गलत है",
+          "पंचायत ही सब काम करती है",
+          "छोटे हाथ भी बड़ा बदलाव ला सकते हैं"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The last line gives the lesson: even small hands can bring a big change.",
+        "hi": "अंतिम पंक्ति सीख बताती है: छोटे हाथ भी बड़ा बदलाव ला सकते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-gdy-14",
+      "q": {
+        "en": "According to the passage (गद्यांश के अनुसार): कौन-सा कथन गद्यांश के अनुसार सही नहीं है?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: कौन-सा कथन गद्यांश के अनुसार सही नहीं है?"
+      },
+      "options": {
+        "en": [
+          "पंचायत ने अभियान रोक दिया",
+          "बच्चे हर रविवार सफ़ाई करते थे",
+          "बच्चों ने कपड़े के थैले बाँटे",
+          "आज नदी फिर से साफ़ है"
+        ],
+        "hi": [
+          "पंचायत ने अभियान रोक दिया",
+          "बच्चे हर रविवार सफ़ाई करते थे",
+          "बच्चों ने कपड़े के थैले बाँटे",
+          "आज नदी फिर से साफ़ है"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The panchayat helped by placing dustbins; it did not stop the campaign. The other three are stated in the passage.",
+        "hi": "पंचायत ने कूड़ेदान रखवाकर मदद की; अभियान नहीं रोका। बाकी तीनों बातें गद्यांश में हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "answer stated in our own passage on this page (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-gdy-15",
+      "q": {
+        "en": "According to the passage (गद्यांश के अनुसार): \"किनारा\" शब्द का पर्यायवाची क्या है?",
+        "hi": "गद्यांश के अनुसार उत्तर दें: \"किनारा\" शब्द का पर्यायवाची क्या है?"
+      },
+      "options": {
+        "en": [
+          "धारा",
+          "तट",
+          "लहर",
+          "गहराई"
+        ],
+        "hi": [
+          "धारा",
+          "तट",
+          "लहर",
+          "गहराई"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"तट\" means the same as \"किनारा\" (bank or shore). धारा is the current of a river.",
+        "hi": "\"तट\" और \"किनारा\" का अर्थ एक ही है। धारा नदी का बहाव है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=तट): meaning given as bank, shore (read 17 Dec 2026)"
+    }
+  ]
+}
