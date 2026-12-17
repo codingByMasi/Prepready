@@ -24,14 +24,18 @@ export function pathFor(r) {
     case 'notesIndex': return `/${r.country}/${r.lang}/notes/`;
     case 'notesTopic': return `/${r.country}/${r.lang}/notes/${r.topic}/`;
     case 'mistakes': return `/${r.country}/${r.lang}/mistakes/`;
+    case 'search': return `/${r.country}/${r.lang}/search/`;
     case 'mock': return `/${r.country}/${r.lang}/${r.exam}/mock-test-${r.mock}/`;
     case 'info': return `/${r.lang}/${r.page}/`;
     default: return '/404';
   }
 }
 
-// Private pages (built from this browser's own data) that search engines should not list.
-export const isNoindex = (r) => r.kind === 'notFound' || r.kind === 'mistakes';
+// Pages search engines should not list: private pages built from this browser's own data, and the site search page (its results are made in the browser).
+export const isNoindex = (r) => r.kind === 'notFound' || r.kind === 'mistakes' || r.kind === 'search';
+
+// Where the browser fetches the site search index from: one file per country and language.
+export const searchIndexUrl = (country, lang) => `/data/${country}/${lang}/search.json`;
 
 // Languages this page exists in.
 export function langsFor(r) {

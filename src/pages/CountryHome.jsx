@@ -1,8 +1,9 @@
-// Country home: hero, exam cards, the visitor's own progress, and sets by subject.
+// Country home: hero, search box, exam cards, the visitor's own progress, and sets by subject.
 import { SetList, bySubject } from '../shared/ui/SetList.jsx';
 import { MyProgress } from '../features/practice/MyProgress.jsx';
 import { ToolCards } from '../shared/ui/ToolCards.jsx';
 import { ExamGroups } from './ExamGroups.jsx';
+import { SearchBox } from '../shared/ui/SearchBox.jsx';
 
 export function CountryHome({ route, data, t }) {
   const { country, lang } = route;
@@ -17,6 +18,8 @@ export function CountryHome({ route, data, t }) {
           {first && <a className="button" href={`/${country}/${lang}/practice/${first.slug}/`}>{t('countryStart')}</a>}
         </div>
       </section>
+
+      <SearchBox action={`/${country}/${lang}/search/`} t={t} />
 
       <h2>{t('countryChooseExam')}</h2>
       <ExamGroups groups={data.groups} exams={data.exams} country={country} lang={lang} t={t} />

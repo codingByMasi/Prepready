@@ -1,4 +1,4 @@
-// After the build: writes one finished HTML file per address, plus 404.html, sitemap.xml and robots.txt.
+// After the build: writes one finished HTML file per address, the data files (question bank, search index), 404.html, sitemap.xml and robots.txt.
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -18,7 +18,7 @@ for (const route of ssr.allRoutes()) {
   writeFileSync(file, fillTemplate(template, ssr.renderPage(route)));
   count += 1;
 }
-for (const f of ssr.questionFiles()) {
+for (const f of [...ssr.questionFiles(), ...ssr.searchFiles()]) {
   const file = join(dist, f.path);
   mkdirSync(dirname(file), { recursive: true });
   writeFileSync(file, f.json);

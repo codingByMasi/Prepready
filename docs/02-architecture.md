@@ -12,7 +12,8 @@ Question files are turned into finished HTML pages at build time; in the browser
 - `src/features/daily/`, `mock/`, `marks/`, `typing/` the daily quiz, mock tests, marks calculator and typing test. `src/app/toolData.js` builds their page data (the daily pool, each mock's questions).
 - `src/content/typing/passages.js` typing test passages, written for the site (10 per language).
 - Typing test parts: `TypingTest.jsx` (state), `TypingSetup.jsx` (choices), `TypingArea.jsx` (clock, passage, box), `RrbExam.jsx` (warm-up, break, 10 minute test), `typingScore.js` (RRB formula).
-- `src/shared/ui/` header, footer, layout, ad slot. `src/shared/lib/` small helpers. `src/shared/i18n/` all interface words.
+- `src/app/searchIndex.js` builds the site search index for each country and language from `allRoutes()` (build time). `src/content/searchAliases.js` is the Hinglish word list. `src/features/search/` is the search page part: `SiteSearch.jsx` (box and states), `matchSearch.js` (ranking), `useSearchIndex.js` (fetch on first use), `SearchResults.jsx`, `SearchIdeas.jsx`. `src/shared/lib/searchText.js` holds the word rules shared by both sides.
+- `src/shared/ui/` header, footer, layout, ad slot, the home page search box. `src/shared/lib/` small helpers. `src/shared/i18n/` all interface words.
 - `src/entryClient.jsx` runs in the browser. `src/entryServer.jsx` renders pages at build time.
 - `scripts/prerender.js` writes one HTML file per address. `scripts/sitemap.js` writes sitemap.xml.
 - `scripts/checkDeploy.js` (`npm run check:deploy`) checks the built dist folder is ready for Cloudflare Pages; its helpers are in `scripts/deployChecks.js`.
@@ -24,6 +25,9 @@ Question files are turned into finished HTML pages at build time; in the browser
 4. In the browser, `entryClient.jsx` reads that block and hydrates the same component. The browser bundle never contains the whole question bank, so it stays small however many sets we add.
 
 Links between pages are normal links (full page loads). Pages are small and static, so this is fast and simple.
+
+## Site search
+`scripts/prerender.js` writes `/data/<country>/<lang>/search.json` next to the question bank. The search page (`/<country>/<lang>/search/`, noindex) fetches it the first time the box is used, then matches in the browser as the visitor types. The header links to the search page; the country home has a plain form that opens it with `?q=`.
 
 ## Saving progress
 `src/features/practice/progressStore.js` keeps `{ setSlug: { best, last, total, at } }` in localStorage under one key. The daily quiz (`readyprep.daily.v1`) and mocks (`readyprep.mocks.v1`) have their own keys. If storage is blocked (private mode), practice still works; only saving is skipped.

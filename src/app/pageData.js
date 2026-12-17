@@ -1,7 +1,7 @@
 // Build time: lists every page and picks only the data each page needs (plus its title and description).
 import { countries, examById, examsIn, setBySlug, setsForExam, setsIn } from '../content/catalog.js';
 import { makeT, pick } from '../shared/i18n/i18n.js';
-import { infoPages, mockNumbers } from './routes.js';
+import { infoPages, mockNumbers, searchIndexUrl } from './routes.js';
 import { dailyData, mockData, typingData } from './toolData.js';
 import { marksData } from './marksData.js';
 import { siteLangs } from '../content/countries.js';
@@ -38,6 +38,7 @@ export function allRoutes() {
       list.push({ kind: 'marks', country: c.id, lang });
       list.push({ kind: 'typing', country: c.id, lang });
       list.push({ kind: 'mistakes', country: c.id, lang });
+      list.push({ kind: 'search', country: c.id, lang });
       if (datesData(c.id, lang)) list.push({ kind: 'dates', country: c.id, lang });
       if (eligibilityData(c.id, lang)) list.push({ kind: 'eligibility', country: c.id, lang });
       if (physicalData(c.id, lang)) list.push({ kind: 'gdPhysical', country: c.id, lang });
@@ -130,6 +131,8 @@ export function dataFor(r) {
       return { seo: { title: t('marksSeoTitle'), description: t('marksSeoDesc') }, ...marksData(r.country, lang) };
     case 'mistakes':
       return { seo: { title: t('mistakesSeoTitle'), description: t('mistakesSeoDesc') }, bankUrl: bankUrl(r.country, lang) };
+    case 'search':
+      return { seo: { title: t('searchSeoTitle'), description: t('searchSeoDesc') }, indexUrl: searchIndexUrl(r.country, lang), notes: notesPages(r.country).length > 0, science: scienceIn(r.country).length > 0 };
     case 'typing':
       return { seo: { title: t('typingSeoTitle'), description: t('typingSeoDesc') }, ...typingData() };
     case 'dates': {

@@ -9,6 +9,7 @@ import './styles/physical.css';
 import './styles/marks.css';
 import './styles/science.css';
 import './styles/notes.css';
+import './styles/search.css';
 
 const block = document.getElementById('page-data');
 const root = document.getElementById('root');
