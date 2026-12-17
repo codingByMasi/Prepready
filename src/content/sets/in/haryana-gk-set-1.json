@@ -1,0 +1,590 @@
+{
+  "slug": "haryana-gk-set-1",
+  "subject": "awareness",
+  "topic": "haryana-gk",
+  "level": "easy",
+  "region": "haryana",
+  "exams": [
+    "haryana-cet-group-c",
+    "haryana-police-constable"
+  ],
+  "title": {
+    "en": "Haryana GK set 1: history, geography and state symbols",
+    "hi": "हरियाणा GK सेट 1: इतिहास, भूगोल और राज्य प्रतीक"
+  },
+  "topicName": {
+    "en": "Haryana general knowledge",
+    "hi": "हरियाणा सामान्य ज्ञान"
+  },
+  "intro": {
+    "en": [
+      "Questions on Haryana itself, for the General Knowledge of Haryana part of the Haryana CET and the Haryana Police Constable Knowledge Test: the state's formation, history, land and rivers, protected areas and state symbols. Every answer was checked against a Haryana government page (haryana.gov.in or haryanaforest.gov.in) named in its note."
+    ],
+    "hi": [
+      "हरियाणा पर प्रश्न, हरियाणा CET के 'हरियाणा का सामान्य ज्ञान' भाग और हरियाणा पुलिस कांस्टेबल की ज्ञान परीक्षा के लिए: राज्य का गठन, इतिहास, भूमि और नदियाँ, संरक्षित क्षेत्र और राज्य प्रतीक। हर उत्तर उसके नोट में लिखे हरियाणा सरकार के पेज (haryana.gov.in या haryanaforest.gov.in) से जाँचा गया है।"
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "questions": [
+    {
+      "id": "hrgk1-01",
+      "q": {
+        "en": "When did Haryana become a separate state?",
+        "hi": "हरियाणा अलग राज्य कब बना?"
+      },
+      "options": {
+        "en": [
+          "1 November 1956",
+          "1 November 1966",
+          "26 January 1950",
+          "15 August 1966"
+        ],
+        "hi": [
+          "1 नवंबर 1956",
+          "1 नवंबर 1966",
+          "26 जनवरी 1950",
+          "15 अगस्त 1966"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Haryana became a separate state of the Indian Republic on 1 November 1966.",
+        "hi": "हरियाणा 1 नवंबर 1966 को भारतीय गणराज्य का अलग राज्य बना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Haryana Government, About Haryana (haryana.gov.in/about-haryana/, read 18 Dec 2026): 'Haryana emerged as a separate State ... on November 1,1966.'"
+    },
+    {
+      "id": "hrgk1-02",
+      "q": {
+        "en": "The Mahabharata calls Haryana the 'land of plentiful grains'. Which word does it use?",
+        "hi": "महाभारत में हरियाणा को 'भरपूर अनाज की भूमि' कहा गया है। इसके लिए कौन-सा शब्द आया है?"
+      },
+      "options": {
+        "en": [
+          "Magadha",
+          "Avanti",
+          "Bahudhanyaka",
+          "Vatsa"
+        ],
+        "hi": [
+          "मगध",
+          "अवंति",
+          "बहुधान्यक",
+          "वत्स"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Bahudhanyaka means a land rich in grain, which is how the Mahabharata describes Haryana.",
+        "hi": "बहुधान्यक का अर्थ है अनाज से भरपूर भूमि; महाभारत हरियाणा का यही वर्णन करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Haryana Government, About Haryana (haryana.gov.in/about-haryana/, read 18 Dec 2026): 'The Mahabharata knows Haryana as the land of plentiful grains (Bahudhanyaka)'"
+    },
+    {
+      "id": "hrgk1-03",
+      "q": {
+        "en": "In the battle of Panipat in 1526, who defeated the Lodhis?",
+        "hi": "1526 में पानीपत की लड़ाई में लोदियों को किसने हराया?"
+      },
+      "options": {
+        "en": [
+          "The Mughals",
+          "The Marathas",
+          "The Sikhs",
+          "The British"
+        ],
+        "hi": [
+          "मुग़ल",
+          "मराठा",
+          "सिख",
+          "अंग्रेज़"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "In 1526 the Mughals defeated the Lodhis at Panipat, in today's Haryana. This is the First Battle of Panipat.",
+        "hi": "1526 में मुग़लों ने आज के हरियाणा में पानीपत में लोदियों को हराया। यह पानीपत की पहली लड़ाई है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Haryana Government, About Haryana (haryana.gov.in/about-haryana/, read 18 Dec 2026): 'the Mughals defeated the Lodhis in the historic battle of Panipat in the year 1526'"
+    },
+    {
+      "id": "hrgk1-04",
+      "q": {
+        "en": "After 1526, another decisive battle was fought at Panipat. In which year?",
+        "hi": "1526 के बाद पानीपत में एक और निर्णायक लड़ाई हुई। किस वर्ष?"
+      },
+      "options": {
+        "en": [
+          "1556",
+          "1576",
+          "1739",
+          "1857"
+        ],
+        "hi": [
+          "1556",
+          "1576",
+          "1739",
+          "1857"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The Second Battle of Panipat was fought in 1556, at the same site as the battle of 1526.",
+        "hi": "पानीपत की दूसरी लड़ाई 1556 में उसी जगह लड़ी गई जहाँ 1526 की लड़ाई हुई थी।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Haryana Government, About Haryana (haryana.gov.in/about-haryana/, read 18 Dec 2026): 'Another decisive battle was fought in the year 1556 at this very site'"
+    },
+    {
+      "id": "hrgk1-05",
+      "q": {
+        "en": "According to the Vamana Purana, which king ploughed the field of Kurukshetra with a golden ploughshare?",
+        "hi": "वामन पुराण के अनुसार किस राजा ने सोने के हल से कुरुक्षेत्र का खेत जोता?"
+      },
+      "options": {
+        "en": [
+          "Bharata",
+          "Pandu",
+          "Yudhishthira",
+          "Kuru"
+        ],
+        "hi": [
+          "भरत",
+          "पांडु",
+          "युधिष्ठिर",
+          "कुरु"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The Vamana Purana says King Kuru ploughed Kurukshetra with a golden ploughshare; the place is named after him.",
+        "hi": "वामन पुराण कहता है कि राजा कुरु ने सोने के हल से कुरुक्षेत्र जोता; इस जगह का नाम उन्हीं पर है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Haryana Government, About Haryana (haryana.gov.in/about-haryana/, read 18 Dec 2026): 'King Kuru ploughed the field of Kurukshetra with a golden ploughshare'"
+    },
+    {
+      "id": "hrgk1-06",
+      "q": {
+        "en": "Sihi in Faridabad district is the birthplace of which Hindi poet?",
+        "hi": "फ़रीदाबाद ज़िले का सीही गाँव किस हिंदी कवि की जन्मभूमि है?"
+      },
+      "options": {
+        "en": [
+          "Tulsidas",
+          "Surdas",
+          "Kabir",
+          "Raskhan"
+        ],
+        "hi": [
+          "तुलसीदास",
+          "सूरदास",
+          "कबीर",
+          "रसखान"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Haryana government names Sihi in Faridabad as the birthplace of the great Hindi poet Surdas.",
+        "hi": "हरियाणा सरकार फ़रीदाबाद के सीही को महान हिंदी कवि सूरदास की जन्मभूमि बताती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Haryana Government, About Haryana (haryana.gov.in/about-haryana/, read 18 Dec 2026): 'Sihi in Faridabad, the birth place of great Hindi poet Surdas'"
+    },
+    {
+      "id": "hrgk1-07",
+      "q": {
+        "en": "About what share of India's total geographical area does Haryana cover?",
+        "hi": "भारत के कुल भौगोलिक क्षेत्रफल का लगभग कितना हिस्सा हरियाणा में है?"
+      },
+      "options": {
+        "en": [
+          "0.37%",
+          "1.37%",
+          "3.37%",
+          "5.37%"
+        ],
+        "hi": [
+          "0.37%",
+          "1.37%",
+          "3.37%",
+          "5.37%"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Haryana is a small state: it covers just 1.37% of India's geographical area.",
+        "hi": "हरियाणा एक छोटा राज्य है: इसमें भारत के भौगोलिक क्षेत्रफल का सिर्फ़ 1.37% हिस्सा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Haryana Government, About Haryana (haryana.gov.in/about-haryana/, read 18 Dec 2026): 'With just 1.37% of the total geographical area'"
+    },
+    {
+      "id": "hrgk1-08",
+      "q": {
+        "en": "What is the geographical area of Haryana?",
+        "hi": "हरियाणा का भौगोलिक क्षेत्रफल कितना है?"
+      },
+      "options": {
+        "en": [
+          "34,212 sq km",
+          "44,212 sq km",
+          "54,212 sq km",
+          "64,212 sq km"
+        ],
+        "hi": [
+          "34,212 वर्ग किमी",
+          "44,212 वर्ग किमी",
+          "54,212 वर्ग किमी",
+          "64,212 वर्ग किमी"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Haryana's geographical area is 44,212 square kilometres.",
+        "hi": "हरियाणा का भौगोलिक क्षेत्रफल 44,212 वर्ग किलोमीटर है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Haryana Forest Department, State Biodiversity Board, About Haryana (sbb.haryanaforest.gov.in/about-haryana/, read 18 Dec 2026): 'The geographical area of the state is 44212 sq. km'"
+    },
+    {
+      "id": "hrgk1-09",
+      "q": {
+        "en": "Which river forms Haryana's eastern border with Uttarakhand and Uttar Pradesh?",
+        "hi": "कौन-सी नदी उत्तराखंड और उत्तर प्रदेश के साथ हरियाणा की पूर्वी सीमा बनाती है?"
+      },
+      "options": {
+        "en": [
+          "Ghaggar",
+          "Markanda",
+          "Yamuna",
+          "Sutlej"
+        ],
+        "hi": [
+          "घग्गर",
+          "मारकंडा",
+          "यमुना",
+          "सतलुज"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The Yamuna runs along Haryana's eastern edge and forms its border with Uttarakhand and Uttar Pradesh.",
+        "hi": "यमुना हरियाणा के पूर्वी किनारे पर बहती है और उत्तराखंड और उत्तर प्रदेश के साथ उसकी सीमा बनाती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Haryana Forest Department, State Biodiversity Board, About Haryana (sbb.haryanaforest.gov.in/about-haryana/, read 18 Dec 2026): 'The river Yamuna defines its eastern border with Uttarakhand and Uttar Pradesh.'"
+    },
+    {
+      "id": "hrgk1-10",
+      "q": {
+        "en": "Which two hill areas are called Haryana's biodiversity hot spots?",
+        "hi": "किन दो पहाड़ी क्षेत्रों को हरियाणा के जैव विविधता हॉट स्पॉट कहा गया है?"
+      },
+      "options": {
+        "en": [
+          "Western Ghats and Aravallis",
+          "Shiwaliks and the Thar",
+          "Nilgiris and Shiwaliks",
+          "Aravallis and Shiwaliks"
+        ],
+        "hi": [
+          "पश्चिमी घाट और अरावली",
+          "शिवालिक और थार",
+          "नीलगिरि और शिवालिक",
+          "अरावली और शिवालिक"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Haryana's forests lie mainly in the Shiwalik hills in the north and the Aravalli hills in the south; these two are its biodiversity hot spots.",
+        "hi": "हरियाणा के वन मुख्य रूप से उत्तर में शिवालिक पहाड़ियों और दक्षिण में अरावली पहाड़ियों में हैं; यही दोनों उसके जैव विविधता हॉट स्पॉट हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Haryana Forest Department, State Biodiversity Board, About Haryana (sbb.haryanaforest.gov.in/about-haryana/, read 18 Dec 2026): 'The Aravallis and the Shiwaliks are its two biodiversity hot spots.'"
+    },
+    {
+      "id": "hrgk1-11",
+      "q": {
+        "en": "The Bagar, the sandy plain of south-west Haryana, lies next to which desert?",
+        "hi": "दक्षिण-पश्चिम हरियाणा का रेतीला मैदान बागड़ किस मरुस्थल से सटा है?"
+      },
+      "options": {
+        "en": [
+          "Rann of Kutch",
+          "Ladakh cold desert",
+          "Sahara",
+          "Thar Desert"
+        ],
+        "hi": [
+          "कच्छ का रण",
+          "लद्दाख का ठंडा मरुस्थल",
+          "सहारा",
+          "थार मरुस्थल"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The Bagar lies in parts of Sirsa, Hisar and Bhiwani districts, next to the Thar Desert, and its climate is arid.",
+        "hi": "बागड़ सिरसा, हिसार और भिवानी ज़िलों के हिस्सों में, थार मरुस्थल से सटा है, और यहाँ की जलवायु शुष्क है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Haryana Government, Geography (haryana.gov.in/geography/, read 18 Dec 2026): the Bagar is 'adjacent to the thar desert'"
+    },
+    {
+      "id": "hrgk1-12",
+      "q": {
+        "en": "In Haryana, what is the floodplain of the Ghaggar river called?",
+        "hi": "हरियाणा में घग्गर नदी के बाढ़ के मैदान को क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Khadar",
+          "Nali",
+          "Bet",
+          "Rohi"
+        ],
+        "hi": [
+          "खादर",
+          "नाली",
+          "बेट",
+          "रोही"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Ghaggar's floodplain is the Nali. The Yamuna's is the Khadar and the Markanda's is the Bet.",
+        "hi": "घग्गर के बाढ़ के मैदान को नाली कहते हैं। यमुना के मैदान को खादर और मारकंडा के मैदान को बेट कहते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Haryana Government, Geography (haryana.gov.in/geography/, read 18 Dec 2026): 'Khadar of Yamuna, Nali of Ghaggar, and Bet of Markanda'"
+    },
+    {
+      "id": "hrgk1-13",
+      "q": {
+        "en": "Haryana's alluvial plain forms the water divide between which two river systems?",
+        "hi": "हरियाणा का जलोढ़ मैदान किन दो नदी तंत्रों के बीच जल-विभाजक बनाता है?"
+      },
+      "options": {
+        "en": [
+          "Ganga and Brahmaputra",
+          "Indus and Narmada",
+          "Ganga and Indus",
+          "Godavari and Krishna"
+        ],
+        "hi": [
+          "गंगा और ब्रह्मपुत्र",
+          "सिंधु और नर्मदा",
+          "गंगा और सिंधु",
+          "गोदावरी और कृष्णा"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The plain separates the Ganga system, which flows to the Bay of Bengal, from the Indus system, which flows to the Arabian Sea.",
+        "hi": "यह मैदान गंगा तंत्र, जो बंगाल की खाड़ी में जाता है, को सिंधु तंत्र, जो अरब सागर में जाता है, से अलग करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Haryana Government, Geography (haryana.gov.in/geography/, read 18 Dec 2026): 'the water divide between the two mighty river systems of the Ganga and the Indus'"
+    },
+    {
+      "id": "hrgk1-14",
+      "q": {
+        "en": "Which protected area of Haryana is known for dense Sal forests in the Shivalik foothills?",
+        "hi": "हरियाणा का कौन-सा संरक्षित क्षेत्र शिवालिक की तलहटी में घने साल वनों के लिए जाना जाता है?"
+      },
+      "options": {
+        "en": [
+          "Kalesar National Park",
+          "Sultanpur National Park",
+          "Bhindawas Wildlife Sanctuary",
+          "Chhilchhila Wildlife Sanctuary"
+        ],
+        "hi": [
+          "कलेसर राष्ट्रीय उद्यान",
+          "सुल्तानपुर राष्ट्रीय उद्यान",
+          "भिंडावास वन्यजीव अभयारण्य",
+          "छिलछिला वन्यजीव अभयारण्य"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Kalesar National Park has dense Sal forests in the Shivalik foothills and is a corridor for elephants and leopards. Sultanpur and Bhindawas are wetlands known for birds.",
+        "hi": "कलेसर राष्ट्रीय उद्यान में शिवालिक की तलहटी के घने साल वन हैं और यह हाथियों और तेंदुओं का गलियारा है। सुल्तानपुर और भिंडावास पक्षियों के लिए जाने जाने वाले आर्द्रभूमि क्षेत्र हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Haryana Forest Department, Wildlife wing, Introduction (wildlife.haryanaforest.gov.in/introduction/, read 18 Dec 2026): 'Kalesar National Park comprises dense Sal forests' in the Shivalik foothills"
+    },
+    {
+      "id": "hrgk1-15",
+      "q": {
+        "en": "Along with Sultanpur National Park, which Haryana sanctuary is recognised as a Ramsar site?",
+        "hi": "सुल्तानपुर राष्ट्रीय उद्यान के साथ हरियाणा का कौन-सा अभयारण्य रामसर स्थल माना गया है?"
+      },
+      "options": {
+        "en": [
+          "Chhilchhila Wildlife Sanctuary",
+          "Kalesar National Park",
+          "Morni Hills",
+          "Bhindawas Wildlife Sanctuary"
+        ],
+        "hi": [
+          "छिलछिला वन्यजीव अभयारण्य",
+          "कलेसर राष्ट्रीय उद्यान",
+          "मोरनी हिल्स",
+          "भिंडावास वन्यजीव अभयारण्य"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Sultanpur National Park and Bhindawas Wildlife Sanctuary are both Ramsar sites, wetlands of international importance for birds.",
+        "hi": "सुल्तानपुर राष्ट्रीय उद्यान और भिंडावास वन्यजीव अभयारण्य दोनों रामसर स्थल हैं, यानी पक्षियों के लिए अंतरराष्ट्रीय महत्व की आर्द्रभूमि।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Haryana Forest Department, Wildlife wing, Introduction (wildlife.haryanaforest.gov.in/introduction/, read 18 Dec 2026): Sultanpur and Bhindawas are 'recognized as Ramsar sites'"
+    },
+    {
+      "id": "hrgk1-16",
+      "q": {
+        "en": "What is the state tree of Haryana?",
+        "hi": "हरियाणा का राज्य वृक्ष कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Neem",
+          "Pipal",
+          "Banyan",
+          "Mango"
+        ],
+        "hi": [
+          "नीम",
+          "पीपल",
+          "बरगद",
+          "आम"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Pipal (Ficus religiosa), a native tree of India, is the state tree of Haryana.",
+        "hi": "पीपल (Ficus religiosa), भारत का देशी वृक्ष, हरियाणा का राज्य वृक्ष है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Haryana Forest Department, Haryana State's Emblems (haryanaforest.gov.in/haryana-states-emblems/, read 18 Dec 2026): 'Pipal tree (Ficus religiosa) ... has been declared state tree of Haryana.'"
+    },
+    {
+      "id": "hrgk1-17",
+      "q": {
+        "en": "What is the state flower of Haryana?",
+        "hi": "हरियाणा का राज्य पुष्प कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Rose",
+          "Marigold",
+          "Lotus",
+          "Sunflower"
+        ],
+        "hi": [
+          "गुलाब",
+          "गेंदा",
+          "कमल",
+          "सूरजमुखी"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The Lotus is Haryana's state flower. It grows in shallow water and has broad floating leaves.",
+        "hi": "कमल हरियाणा का राज्य पुष्प है। यह उथले पानी में उगता है और इसकी चौड़ी पत्तियाँ पानी पर तैरती हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Haryana Forest Department, Haryana State's Emblems (haryanaforest.gov.in/haryana-states-emblems/, read 18 Dec 2026): the state emblems list 'State Flower: Lotus'"
+    },
+    {
+      "id": "hrgk1-18",
+      "q": {
+        "en": "What is the state animal of Haryana?",
+        "hi": "हरियाणा का राज्य पशु कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Nilgai",
+          "Chinkara",
+          "Blackbuck",
+          "Leopard"
+        ],
+        "hi": [
+          "नीलगाय",
+          "चिंकारा",
+          "काला हिरण",
+          "तेंदुआ"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The Blackbuck (Kala Hiran), an antelope, is Haryana's state animal.",
+        "hi": "काला हिरण (ब्लैकबक), एक मृग, हरियाणा का राज्य पशु है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Haryana Forest Department, Haryana State's Emblems (haryanaforest.gov.in/haryana-states-emblems/, read 18 Dec 2026): the state emblems list 'State Animal: Black Buck (Antelope)'"
+    },
+    {
+      "id": "hrgk1-19",
+      "q": {
+        "en": "What is the state bird of Haryana?",
+        "hi": "हरियाणा का राज्य पक्षी कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Peacock",
+          "Black Francolin",
+          "Sarus Crane",
+          "Greater Flamingo"
+        ],
+        "hi": [
+          "मोर",
+          "काला तीतर",
+          "सारस",
+          "बड़ा राजहंस (ग्रेटर फ़्लेमिंगो)"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Black Francolin, called Kala Teetar in Hindi, is Haryana's state bird.",
+        "hi": "काला तीतर (ब्लैक फ़्रैंकोलिन) हरियाणा का राज्य पक्षी है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Haryana Forest Department, Haryana State's Emblems (haryanaforest.gov.in/haryana-states-emblems/, read 18 Dec 2026): the state emblems list 'State Bird: Black Francolin', also called 'Kala Teetar'"
+    },
+    {
+      "id": "hrgk1-20",
+      "q": {
+        "en": "The sandy plains of south-west Haryana rise towards the south-east and end in the Sohana Plateau. It is part of which range?",
+        "hi": "दक्षिण-पश्चिम हरियाणा के रेतीले मैदान दक्षिण-पूर्व की ओर ऊँचे होते जाते हैं और सोहना पठार पर ख़त्म होते हैं। यह किस पर्वतमाला का हिस्सा है?"
+      },
+      "options": {
+        "en": [
+          "Shiwalik",
+          "Aravalli",
+          "Vindhya",
+          "Satpura"
+        ],
+        "hi": [
+          "शिवालिक",
+          "अरावली",
+          "विंध्य",
+          "सतपुड़ा"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Sohana Plateau belongs to the Aravalli ranges in the south of Haryana. The Shiwaliks are in the north.",
+        "hi": "सोहना पठार हरियाणा के दक्षिण में अरावली पर्वतमाला का हिस्सा है। शिवालिक उत्तर में हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Haryana Government, Geography (haryana.gov.in/geography/, read 18 Dec 2026): 'terminating in Sohana Plateau of Aravalli ranges'"
+    }
+  ]
+}
