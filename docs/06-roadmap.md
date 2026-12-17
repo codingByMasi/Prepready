@@ -31,6 +31,7 @@
 - [x] General awareness notes: 8 topics (Indian Constitution, history milestones, geography, economy basics, Indian Railways, sports and awards, national symbols and days, science and technology in India), notes, quick facts and 15 hand-checked practice questions each, linked both ways with the polity, history and geography sets, Hindi and English
 - [x] Computer basics for RRB NTPC: notes page with a 15-question quiz, plus practice set 1 (15 questions), Hindi and English, linked from the NTPC guide (the official NTPC notice could not be opened, so the syllabus line is not confirmed)
 - [x] English and Hindi language notes for SSC GD: 12 topics (6 English, 6 Hindi), notes, quick facts and 15 hand-checked practice questions each, linked both ways with the language sets and the SSC GD guide, Hindi and English
+- [x] My mistakes page: wrong answers from practice sets, quizzes, the daily quiz and mock tests, with the right answer, the solution, a remove button and a 20-question retry quiz; ids saved on the phone only, page kept out of search (noindex), Hindi and English
 - [ ] Search launch: Search Console, Bing, links from pdfshortener.com
 - [x] Re-check 10% of answers by hand (118 of 1,185, all correct; docs/07-answer-recheck.md)
 - [ ] Review on real phones, then AdSense

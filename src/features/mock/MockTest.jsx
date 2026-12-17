@@ -6,6 +6,7 @@ import { scoreMock } from './mockScore.js';
 import { readMocks, saveMock } from './mockStore.js';
 import { applyChoice, choiceKeys } from './applyChoice.js';
 import { MockChoice } from './MockChoice.jsx';
+import { addMistakes } from '../mistakes/mistakesStore.js';
 
 export function MockTest({ mock: full, country, lang, t }) {
   const keys = choiceKeys(full);
@@ -37,6 +38,8 @@ export function MockTest({ mock: full, country, lang, t }) {
   };
   const finish = () => {
     setSaved(saveMock(id, score.total, score.max));
+    // Questions left blank are not mistakes; only wrong answers go to "My mistakes".
+    addMistakes(flat.filter((q) => answers[q.id] !== undefined && answers[q.id] !== q.answer).map((q) => q.id));
     setPhase('done');
     window.scrollTo(0, 0);
   };

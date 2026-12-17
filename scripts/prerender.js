@@ -18,6 +18,11 @@ for (const route of ssr.allRoutes()) {
   writeFileSync(file, fillTemplate(template, ssr.renderPage(route)));
   count += 1;
 }
+for (const f of ssr.questionFiles()) {
+  const file = join(dist, f.path);
+  mkdirSync(dirname(file), { recursive: true });
+  writeFileSync(file, f.json);
+}
 writeFileSync(join(dist, '404.html'), fillTemplate(template, ssr.renderPage({ kind: 'notFound' })));
 writeFileSync(join(dist, 'sitemap.xml'), buildSitemap(ssr, new Date().toISOString().slice(0, 10)));
 writeFileSync(join(dist, 'robots.txt'), buildRobots(ssr.config.siteUrl));

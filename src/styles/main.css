@@ -190,3 +190,9 @@ details[open] > summary { margin-bottom: 0.25rem; }
 .mock-choice legend { padding: 0 6px; font-weight: 600; }
 .mock-choice .choice { display: flex; align-items: center; gap: 10px; min-height: 52px; cursor: pointer; }
 .mock-choice input { width: 22px; height: 22px; accent-color: var(--brand); }
+
+/* My mistakes */
+.mistake-list { margin-top: 1rem; }
+.mistake .answer-line { font-weight: 600; }
+.mistake .button { margin-top: 0.5rem; }
+#mistakes-empty .button { margin-top: 0.5rem; }

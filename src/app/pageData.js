@@ -17,6 +17,7 @@ import { languageIn } from '../content/language.js';
 import { datesFor } from '../content/examDates.js';
 import { eligibilityFor } from '../content/eligibility.js';
 import { markingFor } from '../content/marking.js';
+import { bankUrl } from './questionBank.js';
 
 // Mock tests only for exams whose full pattern was confirmed from an official notice.
 const mocksFor = (e) => (e.patternConfirmed === false ? [] : mockNumbers);
@@ -30,6 +31,7 @@ export function allRoutes() {
       list.push({ kind: 'daily', country: c.id, lang });
       list.push({ kind: 'marks', country: c.id, lang });
       list.push({ kind: 'typing', country: c.id, lang });
+      list.push({ kind: 'mistakes', country: c.id, lang });
       if (datesData(c.id, lang)) list.push({ kind: 'dates', country: c.id, lang });
       if (eligibilityData(c.id, lang)) list.push({ kind: 'eligibility', country: c.id, lang });
       if (physicalData(c.id, lang)) list.push({ kind: 'gdPhysical', country: c.id, lang });
@@ -115,6 +117,8 @@ export function dataFor(r) {
       return { seo: { title: t('dailySeoTitle'), description: t('dailySeoDesc') }, ...dailyData(r.country, lang) };
     case 'marks':
       return { seo: { title: t('marksSeoTitle'), description: t('marksSeoDesc') }, ...marksData(r.country, lang) };
+    case 'mistakes':
+      return { seo: { title: t('mistakesSeoTitle'), description: t('mistakesSeoDesc') }, bankUrl: bankUrl(r.country, lang) };
     case 'typing':
       return { seo: { title: t('typingSeoTitle'), description: t('typingSeoDesc') }, ...typingData() };
     case 'dates': {
