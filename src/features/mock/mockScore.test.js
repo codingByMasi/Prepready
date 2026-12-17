@@ -19,4 +19,32 @@ describe('scoreMock', () => {
     expect(r.total).toBe(3 * 2 - 2 * 0.25);
     expect(r.max).toBe(10);
   });
+
+  it('gives each section its own marks and cuts one fourth of that question\'s marks (IBPS PO style)', () => {
+    const qs = (p, k) => Array.from({ length: k }, (_, i) => ({ id: `${p}${i}`, answer: 0 }));
+    const ibps = [
+      { name: 'English', questions: qs('e', 30), sectionMarks: 30, sectionQuestions: 30 },
+      { name: 'Maths', questions: qs('m', 35), sectionMarks: 30, sectionQuestions: 35 },
+      { name: 'Reasoning', questions: qs('r', 35), sectionMarks: 40, sectionQuestions: 35 },
+    ];
+    const all = Object.fromEntries(ibps.flatMap((s) => s.questions.map((q) => [q.id, 0])));
+    const full = scoreMock(ibps, all, null, 0.25, true);
+    expect(full.rows.map((r) => r.max)).toEqual([30, 30, 40]);
+    expect(full.rows.map((r) => r.marks)).toEqual([30, 30, 40]);
+    expect(full).toMatchObject({ total: 100, max: 100 });
+    // Maths: 7 right (6 marks), 7 wrong (7 × 30/35 × 1/4 = 1.5 cut). Reasoning: 7 right (8 marks), 1 wrong (40/35 × 1/4 = 0.29 cut).
+    const some = {};
+    for (let i = 0; i < 7; i += 1) { some[`m${i}`] = 0; some[`m${i + 7}`] = 1; some[`r${i}`] = 0; }
+    some.r7 = 2;
+    const r = scoreMock(ibps, some, null, 0.25, true);
+    expect(r.rows[0]).toEqual({ name: 'English', right: 0, wrong: 0, left: 30, marks: 0, max: 30 });
+    expect(r.rows[1]).toEqual({ name: 'Maths', right: 7, wrong: 7, left: 21, marks: 4.5, max: 30 });
+    expect(r.rows[2]).toMatchObject({ right: 7, wrong: 1, left: 27, marks: 7.71 });
+    expect(r.total).toBe(12.21);
+  });
+  it('keeps a plain absolute cut when negOfQuestion is not set', () => {
+    const a = scoreMock(sections, { a1: 1 }, 2, 0.5);
+    expect(a.total).toBe(-0.5);
+    expect(scoreMock(sections, { a1: 1 }, 2, 0.25, true).total).toBe(-0.5);
+  });
 });

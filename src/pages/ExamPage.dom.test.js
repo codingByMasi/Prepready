@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-// Wakes the UP Police Constable guide in a fake browser: unconfirmed counts say so, no mock or tool links, sources shown, UP GK sets listed.
+// Wakes exam guides in a fake browser: UP Police Constable shows only what is confirmed, IBPS PO shows section marks, and the no-mock note fits each case.
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { act, createElement } from 'react';
 import { hydrateRoot } from 'react-dom/client';
@@ -55,5 +55,25 @@ describe('UP Police Constable guide', () => {
       for (const set of ['up-gk-set-1', 'up-gk-set-2']) expect(r.some((x) => x.kind === 'set' && x.lang === lang && x.set === set)).toBe(true);
     }
     expect(r.some((x) => x.kind === 'mock' && x.exam === 'up-police-constable')).toBe(false);
+  });
+});
+
+describe('exam guides with section marks and without mocks', () => {
+  const rows = () => [...document.querySelectorAll('.pattern-table tr')].map((tr) => [...tr.children].map((c) => c.textContent));
+  it.each(['en', 'hi'])('%s: IBPS PO shows each section\'s marks, the total and its mocks', (lang) => {
+    const { errors, root } = mount({ kind: 'exam', country: 'in', lang, exam: 'ibps-po' });
+    expect(errors).not.toHaveBeenCalled();
+    expect(rows().slice(1).map((r) => r.slice(1))).toEqual([['30', '30'], ['35', '30'], ['35', '40'], ['100', '100']]);
+    expect(links()).toContain(`/in/${lang}/ibps-po/mock-test-1/`);
+    act(() => root.unmount());
+  });
+  it('says a confirmed pattern is confirmed when there is no mock, and an unconfirmed one is not', () => {
+    let { root } = mount({ kind: 'exam', country: 'in', lang: 'en', exam: 'ctet' });
+    expect(document.body.textContent).toContain('The pattern above is confirmed, but there is no full mock test');
+    act(() => root.unmount());
+    ({ root } = mount({ kind: 'exam', country: 'in', lang: 'en', exam: 'up-police-constable' }));
+    expect(document.body.textContent).toContain('is not confirmed from an official notice');
+    expect(document.body.textContent).not.toContain('The pattern above is confirmed');
+    act(() => root.unmount());
   });
 });

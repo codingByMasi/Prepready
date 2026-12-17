@@ -65,4 +65,17 @@ describe('mock tests', () => {
     const { pool } = dailyData('in', 'en');
     for (const k of ['maths', 'reasoning', 'science', 'awareness']) expect(pool[k].length).toBeGreaterThan(10);
   });
+  it('gives IBPS PO mocks each section\'s own marks and a cut that is a share of the question\'s marks', () => {
+    const m = mockData('in', 'ibps-po', 1, 'en');
+    expect(m.skipped).toHaveLength(0);
+    expect(m.exam.negOfQuestion).toBe(true);
+    expect(m.sections.map((s) => [s.questions.length, s.sectionMarks, s.sectionQuestions])).toEqual([[30, 30, 30], [35, 30, 35], [35, 40, 35]]);
+  });
+  it('leaves every other exam\'s mock on one mark per question', () => {
+    for (const e of examsIn('in').filter((x) => x.id !== 'ibps-po' && x.patternConfirmed !== false && x.mock !== false)) {
+      const m = mockData('in', e.id, 1, 'en');
+      expect(m.exam.negOfQuestion, e.id).toBeUndefined();
+      expect(m.sections.some((s) => 'sectionMarks' in s), e.id).toBe(false);
+    }
+  });
 });

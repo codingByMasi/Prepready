@@ -69,7 +69,8 @@ const localFact = (f, lang) => ({ label: pick(f.label, lang), value: pick(f.valu
 const localExam = (e, lang) => ({
   ...examSummary(e, lang), fullName: pick(e.fullName, lang), marksPerQuestion: e.marksPerQuestion, totalMarks: e.totalMarks ?? null,
   facts: (e.facts || []).map((f) => localFact(f, lang)), notConfirmed: e.notConfirmed ? pick(e.notConfirmed, lang) : [],
-  sections: e.sections.map((s) => ({ name: pick(s.name, lang), questions: s.questions })),
+  sections: e.sections.map((s) => ({ name: pick(s.name, lang), questions: s.questions, ...(s.marks != null && { marks: s.marks }) })),
+  ...(e.mock === false && e.patternConfirmed !== false && { mockLater: true }),
   source: e.source, official: { name: pick(e.official.name, lang), url: e.official.url },
   lastChecked: e.lastChecked, intro: pick(e.intro, lang), prepTips: pick(e.prepTips, lang),
   syllabus: (e.syllabus || []).map((s) => ({ name: pick(s.name, lang), topics: pick(s.topics, lang) })), syllabusSource: e.syllabusSource || null,

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.20.0 (not released)
+- Exams whose sections carry different marks (IBPS PO prelims: English 30 questions for 30 marks, Quantitative Aptitude 35 for 30, Reasoning 35 for 40) now show each section's marks and the right total in the pattern table, instead of "not confirmed".
+- Mock tests can score such exams: each section's question is worth its section marks divided by its questions, and a wrong answer can cut a share of that question's own marks (`negative.ofQuestion`, one fourth for IBPS PO). Every other exam scores exactly as before. The mock page shows a marks column for these exams.
+- IBPS PO now has its 3 mock tests (one 60-minute timer for the whole paper; the real exam times each section for 20 minutes, and asks you to pass each one, which the mock does not check).
+- The exam guide's "no mock" note now has two versions: one for a pattern that is not confirmed, and one for a confirmed pattern with no mock yet (practice does not cover every part, or the mock cannot score it yet).
+- src/content/exams.test.js checks section marks: numbers on every section or none, adding up to totalMarks.
+
 ## 0.19.0 (not released)
 - 41 new exam guides in English and Hindi, 45 exams in all, each from official notices (or SATHEE, the IIT Kanpur government portal, where the official site could not be read here; the page names it). Central: SSC CGL, CHSL, MTS, CPO, Stenographer, JE and Delhi Police Constable; RRB ALP, JE, Section Controller, Paramedical, Isolated Categories, RPF Constable and RPF SI; IBPS Clerk, RRB Office Assistant, RRB Officer Scale I, SBI PO, SBI Clerk, RBI Assistant, RBI Grade B, LIC AAO; UPSC CSE Prelims, NDA and NA, CDS, CAPF AC; Agniveervayu, Navy Agniveer SSR and MR, Coast Guard Navik GD; CTET, KVS, NVS. States: Bihar Police SI and Constable, RPSC RAS, Haryana CET Group C and Police Constable, DSSSB MTS, Maharashtra Police Constable, WB Police Constable.
 - Mock tests (3 each) for every exam whose full pattern (questions per section, marks, time and negative marking) was read in an official source and whose practice pool is big enough: 12 exams now (SSC GD, SSC CGL, RRB Group D, RRB NTPC, RRB JE, RPF Constable, RPF SI, IBPS Clerk, IBPS RRB Office Assistant, SBI PO, SBI Clerk, RBI Assistant). 12 more have a confirmed pattern but no mock yet (`mock: false`), because a section has no practice bank (computer, engineering, pedagogy, professional ability) or the pool is too small. 21 are guides only, with a "not confirmed" list.
