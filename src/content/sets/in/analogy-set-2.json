@@ -57,30 +57,30 @@
     {
       "id": "an2-02",
       "q": {
-        "en": "Pen : Write :: Knife : ?",
-        "hi": "कलम : लिखना :: चाकू : ?"
+        "en": "Brush : Paint :: Spade : ?",
+        "hi": "ब्रश : रंगना :: फावड़ा : ?"
       },
       "options": {
         "en": [
-          "Sharp",
-          "Kitchen",
-          "Steel",
-          "Cut"
+          "Garden",
+          "Dig",
+          "Soil",
+          "Iron"
         ],
         "hi": [
-          "तेज़",
-          "रसोई",
-          "स्टील",
-          "काटना"
+          "बगीचा",
+          "खोदना",
+          "मिट्टी",
+          "लोहा"
         ]
       },
-      "answer": 3,
+      "answer": 1,
       "explain": {
-        "en": "A pen is used to write, and a knife is used to cut.",
-        "hi": "कलम से लिखा जाता है, और चाकू से काटा जाता है।"
+        "en": "A brush is used to paint, and a spade is used to dig.",
+        "hi": "ब्रश से रंगा जाता है, और फावड़े से खोदा जाता है।"
       },
       "checkedBy": "hand",
-      "checkNote": "Tool and its use: pen is for writing, knife is for cutting. The other options describe a knife, not its use."
+      "checkNote": "Tool and its use: brush is for painting, spade is for digging. Garden and soil are where a spade is used, iron is what it is made of."
     },
     {
       "id": "an2-03",
@@ -139,30 +139,30 @@
     {
       "id": "an2-05",
       "q": {
-        "en": "Eye : See :: Ear : ?",
-        "hi": "आँख : देखना :: कान : ?"
+        "en": "Nose : Smell :: Tongue : ?",
+        "hi": "नाक : सूँघना :: जीभ : ?"
       },
       "options": {
         "en": [
-          "Sound",
-          "Music",
-          "Hear",
-          "Nose"
+          "Mouth",
+          "Taste",
+          "Sweet",
+          "Teeth"
         ],
         "hi": [
-          "ध्वनि",
-          "संगीत",
-          "सुनना",
-          "नाक"
+          "मुँह",
+          "स्वाद लेना",
+          "मीठा",
+          "दाँत"
         ]
       },
-      "answer": 2,
+      "answer": 1,
       "explain": {
-        "en": "We see with the eye, and we hear with the ear.",
-        "hi": "हम आँख से देखते हैं, और कान से सुनते हैं।"
+        "en": "We smell with the nose, and we taste with the tongue.",
+        "hi": "हम नाक से सूँघते हैं, और जीभ से स्वाद लेते हैं।"
       },
       "checkedBy": "hand",
-      "checkNote": "Sense organ and its work: eye sees, ear hears. Sound and music are what is heard, not the work of the ear."
+      "checkNote": "Sense organ and its work: nose smells, tongue tastes. Sweet is one taste, and mouth and teeth are nearby body parts, not the work of the tongue."
     },
     {
       "id": "an2-06",
@@ -221,30 +221,30 @@
     {
       "id": "an2-08",
       "q": {
-        "en": "Bird : Nest :: Bee : ?",
-        "hi": "पक्षी : घोंसला :: मधुमक्खी : ?"
+        "en": "Horse : Stable :: Cow : ?",
+        "hi": "घोड़ा : अस्तबल :: गाय : ?"
       },
       "options": {
         "en": [
-          "Honey",
-          "Hive",
-          "Flower",
-          "Cave"
+          "Milk",
+          "Grass",
+          "Shed",
+          "Den"
         ],
         "hi": [
-          "शहद",
-          "छत्ता",
-          "फूल",
-          "गुफा"
+          "दूध",
+          "घास",
+          "गौशाला",
+          "माँद"
         ]
       },
-      "answer": 1,
+      "answer": 2,
       "explain": {
-        "en": "A bird lives in a nest, and a bee lives in a hive.",
-        "hi": "पक्षी घोंसले में रहता है, और मधुमक्खी छत्ते में रहती है।"
+        "en": "A horse is kept in a stable, and a cow is kept in a shed.",
+        "hi": "घोड़ा अस्तबल में रहता है, और गाय गौशाला में रहती है।"
       },
       "checkedBy": "hand",
-      "checkNote": "Animal and its home: bird lives in a nest, bee lives in a hive. Honey is what bees make, not their home."
+      "checkNote": "Animal and the place it is kept: horse in a stable, cow in a shed (cowshed). Milk and grass are what a cow gives and eats; a den is a wild animal's home."
     },
     {
       "id": "an2-09",

@@ -30,56 +30,56 @@
     {
       "id": "as2-01",
       "q": {
-        "en": "Find the next term: B, E, H, K, ?",
-        "hi": "अगला पद ज्ञात करें: B, E, H, K, ?"
+        "en": "Find the next term: D, H, L, P, ?",
+        "hi": "अगला पद ज्ञात करें: D, H, L, P, ?"
       },
       "options": {
         "en": [
-          "M",
-          "N",
-          "O",
-          "L"
+          "S",
+          "T",
+          "U",
+          "R"
         ],
         "hi": [
-          "M",
-          "N",
-          "O",
-          "L"
+          "S",
+          "T",
+          "U",
+          "R"
         ]
       },
       "answer": 1,
       "explain": {
-        "en": "Each letter is 3 places after the one before: K(11) + 3 = N(14).",
-        "hi": "हर अक्षर पिछले से 3 स्थान आगे है: K(11) + 3 = N(14)।"
+        "en": "Each letter is 4 places after the one before: P(16) + 4 = T(20).",
+        "hi": "हर अक्षर पिछले से 4 स्थान आगे है: P(16) + 4 = T(20)।"
       },
-      "check": "shift('K',3)"
+      "check": "shift('P',4)"
     },
     {
       "id": "as2-02",
       "q": {
-        "en": "Find the next term: Z, X, V, T, ?",
-        "hi": "अगला पद ज्ञात करें: Z, X, V, T, ?"
+        "en": "Find the next term: W, T, Q, N, ?",
+        "hi": "अगला पद ज्ञात करें: W, T, Q, N, ?"
       },
       "options": {
         "en": [
-          "S",
-          "Q",
-          "P",
-          "R"
+          "L",
+          "J",
+          "K",
+          "M"
         ],
         "hi": [
-          "S",
-          "Q",
-          "P",
-          "R"
+          "L",
+          "J",
+          "K",
+          "M"
         ]
       },
-      "answer": 3,
+      "answer": 2,
       "explain": {
-        "en": "Each letter is 2 places before the one before: T(20) − 2 = R(18).",
-        "hi": "हर अक्षर पिछले से 2 स्थान पीछे है: T(20) − 2 = R(18)।"
+        "en": "Each letter is 3 places before the one before: N(14) − 3 = K(11).",
+        "hi": "हर अक्षर पिछले से 3 स्थान पीछे है: N(14) − 3 = K(11)।"
       },
-      "check": "shift('T',-2)"
+      "check": "shift('N',-3)"
     },
     {
       "id": "as2-03",
@@ -165,56 +165,56 @@
     {
       "id": "as2-06",
       "q": {
-        "en": "Find the next term: A, B, D, G, K, ?",
-        "hi": "अगला पद ज्ञात करें: A, B, D, G, K, ?"
+        "en": "Find the next term: C, D, F, I, M, ?",
+        "hi": "अगला पद ज्ञात करें: C, D, F, I, M, ?"
       },
       "options": {
         "en": [
-          "P",
-          "O",
           "Q",
-          "N"
+          "R",
+          "S",
+          "P"
         ],
         "hi": [
-          "P",
-          "O",
           "Q",
-          "N"
+          "R",
+          "S",
+          "P"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "explain": {
-        "en": "The gaps are +1, +2, +3, +4, so the next gap is +5.\nK(11) + 5 = P(16).",
-        "hi": "अंतर +1, +2, +3, +4 हैं, तो अगला अंतर +5 है।\nK(11) + 5 = P(16)।"
+        "en": "The gaps are +1, +2, +3, +4, so the next gap is +5.\nM(13) + 5 = R(18).",
+        "hi": "अंतर +1, +2, +3, +4 हैं, तो अगला अंतर +5 है।\nM(13) + 5 = R(18)।"
       },
-      "check": "shift('K',5)"
+      "check": "shift('M',5)"
     },
     {
       "id": "as2-07",
       "q": {
-        "en": "Find the next term: Y, W, T, P, ?",
-        "hi": "अगला पद ज्ञात करें: Y, W, T, P, ?"
+        "en": "Find the next term: Z, X, U, Q, ?",
+        "hi": "अगला पद ज्ञात करें: Z, X, U, Q, ?"
       },
       "options": {
         "en": [
-          "L",
-          "J",
           "M",
-          "K"
+          "K",
+          "L",
+          "N"
         ],
         "hi": [
-          "L",
-          "J",
           "M",
-          "K"
+          "K",
+          "L",
+          "N"
         ]
       },
-      "answer": 3,
+      "answer": 2,
       "explain": {
-        "en": "The letters go back by 2, 3, 4, so next by 5.\nP(16) − 5 = K(11).",
-        "hi": "अक्षर 2, 3, 4 स्थान पीछे जाते हैं, तो अगली बार 5।\nP(16) − 5 = K(11)।"
+        "en": "The letters go back by 2, 3, 4, so next by 5.\nQ(17) − 5 = L(12).",
+        "hi": "अक्षर 2, 3, 4 स्थान पीछे जाते हैं, तो अगली बार 5।\nQ(17) − 5 = L(12)।"
       },
-      "check": "shift('P',-5)"
+      "check": "shift('Q',-5)"
     },
     {
       "id": "as2-08",

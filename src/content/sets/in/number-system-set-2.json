@@ -219,29 +219,29 @@
     {
       "id": "ns-hcf2-08",
       "q": {
-        "en": "What is the sum of the first 20 natural numbers?",
-        "hi": "पहली 20 प्राकृत संख्याओं का योग क्या है?"
+        "en": "What is the sum of the first 15 odd numbers?",
+        "hi": "पहली 15 विषम संख्याओं का योग क्या है?"
       },
       "options": {
         "en": [
-          "200",
+          "225",
+          "240",
           "210",
-          "220",
-          "190"
+          "196"
         ],
         "hi": [
-          "200",
+          "225",
+          "240",
           "210",
-          "220",
-          "190"
+          "196"
         ]
       },
-      "answer": 1,
+      "answer": 0,
       "explain": {
-        "en": "Sum = n(n + 1) ÷ 2 = 20 × 21 ÷ 2 = 210.",
-        "hi": "योग = n(n + 1) ÷ 2 = 20 × 21 ÷ 2 = 210।"
+        "en": "The sum of the first n odd numbers is n².\n15² = 225.",
+        "hi": "पहली n विषम संख्याओं का योग n² होता है।\n15² = 225।"
       },
-      "check": "20*21/2"
+      "check": "15*15"
     },
     {
       "id": "ns-hcf2-09",

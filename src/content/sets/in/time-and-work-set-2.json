@@ -138,29 +138,29 @@
     {
       "id": "tw2-05",
       "q": {
-        "en": "One pipe fills a tank in 6 hours and another empties it in 9 hours. If both are open, how long does the tank take to fill?",
-        "hi": "एक नल टंकी को 6 घंटे में भरता है और दूसरा 9 घंटे में खाली करता है। दोनों खुले हों तो टंकी कितने समय में भरेगी?"
+        "en": "One pipe fills a tank in 9 hours and another empties it in 12 hours. If both are open, how long does the tank take to fill?",
+        "hi": "एक नल टंकी को 9 घंटे में भरता है और दूसरा 12 घंटे में खाली करता है। दोनों खुले हों तो टंकी कितने समय में भरेगी?"
       },
       "options": {
         "en": [
-          "15 hours",
-          "12 hours",
-          "18 hours",
-          "3.6 hours"
+          "30 hours",
+          "36 hours",
+          "24 hours",
+          "21 hours"
         ],
         "hi": [
-          "15 घंटे",
-          "12 घंटे",
-          "18 घंटे",
-          "3.6 घंटे"
+          "30 घंटे",
+          "36 घंटे",
+          "24 घंटे",
+          "21 घंटे"
         ]
       },
-      "answer": 2,
+      "answer": 1,
       "explain": {
-        "en": "Filled per hour = 1/6 − 1/9 = 1/18.\nTime = 18 hours.",
-        "hi": "प्रति घंटे भराव = 1/6 − 1/9 = 1/18।\nसमय = 18 घंटे।"
+        "en": "Filled per hour = 1/9 − 1/12 = 1/36.\nTime = 36 hours.",
+        "hi": "प्रति घंटे भराव = 1/9 − 1/12 = 1/36।\nसमय = 36 घंटे।"
       },
-      "check": "1/(1/6-1/9)"
+      "check": "1/(1/9-1/12)"
     },
     {
       "id": "tw2-06",
@@ -246,29 +246,29 @@
     {
       "id": "tw2-09",
       "q": {
-        "en": "Two pipes fill a tank in 20 minutes and 30 minutes. How long do they take together?",
-        "hi": "दो नल एक टंकी को 20 मिनट और 30 मिनट में भरते हैं। दोनों मिलकर कितना समय लेंगे?"
+        "en": "Two pipes fill a tank in 12 minutes and 24 minutes. How long do they take together?",
+        "hi": "दो नल एक टंकी को 12 मिनट और 24 मिनट में भरते हैं। दोनों मिलकर कितना समय लेंगे?"
       },
       "options": {
         "en": [
-          "12 minutes",
-          "10 minutes",
-          "15 minutes",
-          "25 minutes"
+          "8 minutes",
+          "6 minutes",
+          "18 minutes",
+          "9 minutes"
         ],
         "hi": [
-          "12 मिनट",
-          "10 मिनट",
-          "15 मिनट",
-          "25 मिनट"
+          "8 मिनट",
+          "6 मिनट",
+          "18 मिनट",
+          "9 मिनट"
         ]
       },
       "answer": 0,
       "explain": {
-        "en": "Together per minute = 1/20 + 1/30 = 1/12.\nTime = 12 minutes.",
-        "hi": "मिलकर प्रति मिनट = 1/20 + 1/30 = 1/12।\nसमय = 12 मिनट।"
+        "en": "Together per minute = 1/12 + 1/24 = 1/8.\nTime = 8 minutes.",
+        "hi": "मिलकर प्रति मिनट = 1/12 + 1/24 = 1/8।\nसमय = 8 मिनट।"
       },
-      "check": "20*30/(20+30)"
+      "check": "12*24/(12+24)"
     },
     {
       "id": "tw2-10",
