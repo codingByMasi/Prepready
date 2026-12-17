@@ -1,0 +1,590 @@
+{
+  "slug": "physics-basics-set-3",
+  "subject": "science",
+  "topic": "physics",
+  "level": "easy",
+  "exams": [
+    "rrb-group-d",
+    "rrb-ntpc",
+    "ssc-gd"
+  ],
+  "title": {
+    "en": "General science: physics set 3",
+    "hi": "सामान्य विज्ञान: भौतिकी सेट 3"
+  },
+  "topicName": {
+    "en": "physics",
+    "hi": "भौतिकी"
+  },
+  "intro": {
+    "en": [
+      "These questions follow the NCERT Class 9 Science book: sound, motion, force and work. Each answer was checked against the NCERT chapter."
+    ],
+    "hi": [
+      "ये प्रश्न NCERT कक्षा 9 विज्ञान की पुस्तक पर आधारित हैं: ध्वनि, गति, बल और कार्य। हर उत्तर NCERT अध्याय से जाँचा गया है।"
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "questions": [
+    {
+      "id": "phy3-01",
+      "q": {
+        "en": "What is the audible range of human hearing?",
+        "hi": "मनुष्य के सुनने की श्रव्य सीमा (परास) क्या है?"
+      },
+      "options": {
+        "en": [
+          "2 Hz to 2,000 Hz",
+          "20 Hz to 20,000 Hz",
+          "200 Hz to 200,000 Hz",
+          "20 Hz to 2,000 Hz"
+        ],
+        "hi": [
+          "2 Hz से 2,000 Hz",
+          "20 Hz से 20,000 Hz",
+          "200 Hz से 200,000 Hz",
+          "20 Hz से 2,000 Hz"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Humans can hear sounds from 20 Hz to 20,000 Hz (20 kHz).",
+        "hi": "मनुष्य 20 Hz से 20,000 Hz (20 kHz) तक की ध्वनि सुन सकते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 10 Sound Waves: Characteristics and Applications (ncert.nic.in/textbook/pdf/iesc110.pdf, read 18 Dec 2026): 'the human hearing range is from 20 Hz to 20,000 Hz (20 kHz)'"
+    },
+    {
+      "id": "phy3-02",
+      "q": {
+        "en": "Sound waves with a frequency below 20 Hz are called:",
+        "hi": "20 Hz से कम आवृत्ति वाली ध्वनि तरंगें क्या कहलाती हैं?"
+      },
+      "options": {
+        "en": [
+          "Ultrasonic waves",
+          "Audible waves",
+          "Radio waves",
+          "Infrasonic waves"
+        ],
+        "hi": [
+          "पराश्रव्य तरंगें",
+          "श्रव्य तरंगें",
+          "रेडियो तरंगें",
+          "अवश्रव्य तरंगें"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Sound below 20 Hz is infrasonic; sound above 20 kHz is ultrasonic.",
+        "hi": "20 Hz से कम की ध्वनि अवश्रव्य होती है; 20 kHz से अधिक की ध्वनि पराश्रव्य होती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 10 Sound Waves: Characteristics and Applications (ncert.nic.in/textbook/pdf/iesc110.pdf, read 18 Dec 2026): 'Sound waves with frequency below 20 Hz are called infrasonic waves.'"
+    },
+    {
+      "id": "phy3-03",
+      "q": {
+        "en": "Bats find nearby objects by sending out short bursts of which kind of sound?",
+        "hi": "चमगादड़ पास की वस्तुओं का पता किस प्रकार की ध्वनि के छोटे-छोटे स्पंदन भेजकर लगाते हैं?"
+      },
+      "options": {
+        "en": [
+          "Ultrasonic waves",
+          "Infrasonic waves",
+          "Audible sound only",
+          "No sound; they use light"
+        ],
+        "hi": [
+          "पराश्रव्य तरंगें",
+          "अवश्रव्य तरंगें",
+          "केवल श्रव्य ध्वनि",
+          "कोई ध्वनि नहीं; वे प्रकाश का उपयोग करते हैं"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Most bats send out ultrasonic waves and listen for the echoes from objects around them.",
+        "hi": "अधिकांश चमगादड़ पराश्रव्य तरंगें भेजते हैं और आसपास की वस्तुओं से लौटी प्रतिध्वनि सुनते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 10 Sound Waves: Characteristics and Applications (ncert.nic.in/textbook/pdf/iesc110.pdf, read 18 Dec 2026): 'Most bats emit short bursts of ultrasonic waves'"
+    },
+    {
+      "id": "phy3-04",
+      "q": {
+        "en": "Which of these animals can detect infrasound?",
+        "hi": "इनमें से कौन सा जानवर अवश्रव्य ध्वनि का पता लगा सकता है?"
+      },
+      "options": {
+        "en": [
+          "Dolphin",
+          "Bat",
+          "Elephant",
+          "Cat"
+        ],
+        "hi": [
+          "डॉल्फ़िन",
+          "चमगादड़",
+          "हाथी",
+          "बिल्ली"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Elephants can detect infrasound. Dogs, cats, bats and dolphins can detect ultrasound.",
+        "hi": "हाथी अवश्रव्य ध्वनि का पता लगा सकते हैं। कुत्ते, बिल्ली, चमगादड़ और डॉल्फ़िन पराश्रव्य ध्वनि का पता लगा सकते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 10 Sound Waves: Characteristics and Applications (ncert.nic.in/textbook/pdf/iesc110.pdf, read 18 Dec 2026): 'Dogs, cats, bats, dolphins can detect ultrasound, while elephants can detect infrasound.'"
+    },
+    {
+      "id": "phy3-05",
+      "q": {
+        "en": "In which of these does sound travel fastest?",
+        "hi": "इनमें से किसमें ध्वनि सबसे तेज़ चलती है?"
+      },
+      "options": {
+        "en": [
+          "Air",
+          "Water",
+          "Steel",
+          "Vacuum"
+        ],
+        "hi": [
+          "वायु",
+          "पानी",
+          "स्टील",
+          "निर्वात"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Sound is fastest in solids, slower in liquids and slowest in gases. In steel it travels at about 5000 m/s, and it cannot travel in a vacuum at all.",
+        "hi": "ध्वनि ठोस में सबसे तेज़, द्रव में उससे धीमी और गैस में सबसे धीमी चलती है। स्टील में इसकी चाल लगभग 5000 m/s है, और निर्वात में यह चल ही नहीं सकती।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 10 Sound Waves: Characteristics and Applications (ncert.nic.in/textbook/pdf/iesc110.pdf, read 18 Dec 2026): 'It travels fastest in solids, slower in liquids, and slowest in gases.'"
+    },
+    {
+      "id": "phy3-06",
+      "q": {
+        "en": "Sound cannot travel through a vacuum because:",
+        "hi": "ध्वनि निर्वात में नहीं चल सकती, क्योंकि:"
+      },
+      "options": {
+        "en": [
+          "It needs a medium to travel",
+          "It moves too fast",
+          "It is a light wave",
+          "Its frequency becomes zero"
+        ],
+        "hi": [
+          "इसे चलने के लिए माध्यम चाहिए",
+          "यह बहुत तेज़ चलती है",
+          "यह प्रकाश तरंग है",
+          "इसकी आवृत्ति शून्य हो जाती है"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Sound needs a medium (solid, liquid or gas) to travel. A vacuum has no particles, so sound cannot pass through it.",
+        "hi": "ध्वनि को चलने के लिए माध्यम (ठोस, द्रव या गैस) चाहिए। निर्वात में कोई कण नहीं होते, इसलिए ध्वनि उसमें से नहीं गुज़र सकती।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 10 Sound Waves: Characteristics and Applications (ncert.nic.in/textbook/pdf/iesc110.pdf, read 18 Dec 2026): 'Sound needs a medium to propagate.'"
+    },
+    {
+      "id": "phy3-07",
+      "q": {
+        "en": "What type of wave is sound?",
+        "hi": "ध्वनि किस प्रकार की तरंग है?"
+      },
+      "options": {
+        "en": [
+          "Transverse electromagnetic wave",
+          "A wave that needs no medium",
+          "Transverse light wave",
+          "Longitudinal mechanical wave"
+        ],
+        "hi": [
+          "अनुप्रस्थ विद्युत चुंबकीय तरंग",
+          "ऐसी तरंग जिसे माध्यम नहीं चाहिए",
+          "अनुप्रस्थ प्रकाश तरंग",
+          "अनुदैर्ध्य यांत्रिक तरंग"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Sound is a longitudinal mechanical wave: it travels as compressions and rarefactions and needs a medium.",
+        "hi": "ध्वनि एक अनुदैर्ध्य यांत्रिक तरंग है: यह संपीडन और विरलन के रूप में चलती है और इसे माध्यम चाहिए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 10 Sound Waves: Characteristics and Applications (ncert.nic.in/textbook/pdf/iesc110.pdf, read 18 Dec 2026): 'Sound is a longitudinal mechanical wave that needs a medium to travel.'"
+    },
+    {
+      "id": "phy3-08",
+      "q": {
+        "en": "In which unit is the loudness of sound commonly measured?",
+        "hi": "ध्वनि की प्रबलता (लाउडनेस) आमतौर पर किस इकाई में मापी जाती है?"
+      },
+      "options": {
+        "en": [
+          "Hertz",
+          "Decibel",
+          "Newton",
+          "Watt"
+        ],
+        "hi": [
+          "हर्ट्ज़",
+          "डेसिबल",
+          "न्यूटन",
+          "वाट"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Loudness is measured in decibels (dB). Hertz is the unit of frequency.",
+        "hi": "प्रबलता डेसिबल (dB) में मापी जाती है। हर्ट्ज़ आवृत्ति की इकाई है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 10 Sound Waves: Characteristics and Applications (ncert.nic.in/textbook/pdf/iesc110.pdf, read 18 Dec 2026): 'Sound loudness is commonly measured in decibels (dB).'"
+    },
+    {
+      "id": "phy3-09",
+      "q": {
+        "en": "The pitch of a sound depends mainly on its:",
+        "hi": "किसी ध्वनि का तारत्व (पिच) मुख्य रूप से उसकी किस चीज़ पर निर्भर करता है?"
+      },
+      "options": {
+        "en": [
+          "Amplitude",
+          "Frequency",
+          "Speed",
+          "Medium"
+        ],
+        "hi": [
+          "आयाम",
+          "आवृत्ति",
+          "चाल",
+          "माध्यम"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Pitch is how we hear frequency: a high-pitched sound has a higher frequency. Amplitude decides loudness.",
+        "hi": "तारत्व वह है जिस रूप में हम आवृत्ति को सुनते हैं: ऊँचे तारत्व की ध्वनि की आवृत्ति अधिक होती है। आयाम प्रबलता तय करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 10 Sound Waves: Characteristics and Applications (ncert.nic.in/textbook/pdf/iesc110.pdf, read 18 Dec 2026): 'How frequency is perceived by humans is called pitch.'"
+    },
+    {
+      "id": "phy3-10",
+      "q": {
+        "en": "To hear a clear echo in air, the reflecting surface must be at least about how far away?",
+        "hi": "वायु में साफ़ प्रतिध्वनि सुनने के लिए परावर्तक सतह कम से कम लगभग कितनी दूर होनी चाहिए?"
+      },
+      "options": {
+        "en": [
+          "1.7 m",
+          "34 m",
+          "170 m",
+          "17 m"
+        ],
+        "hi": [
+          "1.7 m",
+          "34 m",
+          "170 m",
+          "17 m"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Two sounds must reach us at least 0.1 s apart to be heard separately. In 0.1 s sound goes about 34 m, there and back, so the surface must be about 17 m away.",
+        "hi": "दो ध्वनियाँ अलग-अलग सुनाई देने के लिए कम से कम 0.1 s के अंतर से पहुँचनी चाहिए। 0.1 s में ध्वनि लगभग 34 m (जाना और लौटना) चलती है, इसलिए सतह लगभग 17 m दूर होनी चाहिए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 10 Sound Waves: Characteristics and Applications (ncert.nic.in/textbook/pdf/iesc110.pdf, read 18 Dec 2026): 'Hence, the minimum echo distance is half of this or 17 m.'"
+    },
+    {
+      "id": "phy3-11",
+      "q": {
+        "en": "Sound that keeps going on in a big hall after the source stops, because of many reflections, is called:",
+        "hi": "बड़े हॉल में स्रोत रुकने के बाद भी कई परावर्तनों के कारण ध्वनि का बना रहना क्या कहलाता है?"
+      },
+      "options": {
+        "en": [
+          "Reverberation",
+          "Refraction",
+          "Resonance",
+          "Rarefaction"
+        ],
+        "hi": [
+          "अनुरणन",
+          "अपवर्तन",
+          "अनुनाद",
+          "विरलन"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Many reflections make sound last after the source stops. This is reverberation.",
+        "hi": "कई परावर्तनों से ध्वनि स्रोत रुकने के बाद भी बनी रहती है। इसे अनुरणन कहते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 10 Sound Waves: Characteristics and Applications (ncert.nic.in/textbook/pdf/iesc110.pdf, read 18 Dec 2026): 'Multiple reflections make sound persist ... a phenomenon called reverberation.'"
+    },
+    {
+      "id": "phy3-12",
+      "q": {
+        "en": "What is the SI unit of acceleration?",
+        "hi": "त्वरण का SI मात्रक क्या है?"
+      },
+      "options": {
+        "en": [
+          "m/s",
+          "m",
+          "m/s²",
+          "N/kg²"
+        ],
+        "hi": [
+          "m/s",
+          "m",
+          "m/s²",
+          "N/kg²"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Acceleration is change in velocity divided by time, so its unit is metre per second squared (m/s²).",
+        "hi": "त्वरण वेग में परिवर्तन को समय से भाग देने पर मिलता है, इसलिए इसका मात्रक मीटर प्रति सेकंड वर्ग (m/s²) है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 4 Describing Motion Around Us (ncert.nic.in/textbook/pdf/iesc104.pdf, read 18 Dec 2026): 'The SI unit of average acceleration is m s –2 or m/s2.'"
+    },
+    {
+      "id": "phy3-13",
+      "q": {
+        "en": "The area enclosed by a velocity-time graph and the time axis gives the:",
+        "hi": "वेग-समय ग्राफ़ और समय-अक्ष के बीच घिरा क्षेत्रफल क्या बताता है?"
+      },
+      "options": {
+        "en": [
+          "Acceleration",
+          "Force",
+          "Displacement",
+          "Mass"
+        ],
+        "hi": [
+          "त्वरण",
+          "बल",
+          "विस्थापन",
+          "द्रव्यमान"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The area under a velocity-time graph equals the displacement. The slope of the same graph gives the acceleration.",
+        "hi": "वेग-समय ग्राफ़ के नीचे का क्षेत्रफल विस्थापन के बराबर होता है। इसी ग्राफ़ का ढलान त्वरण बताता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 4 Describing Motion Around Us (ncert.nic.in/textbook/pdf/iesc104.pdf, read 18 Dec 2026): 'area enclosed by the velocity-time graph and the time axis ... displacement'"
+    },
+    {
+      "id": "phy3-14",
+      "q": {
+        "en": "An object moves in a circle at a constant speed. Why is its motion called accelerated?",
+        "hi": "कोई वस्तु एक वृत्त में स्थिर चाल से चलती है। उसकी गति को त्वरित क्यों कहा जाता है?"
+      },
+      "options": {
+        "en": [
+          "The direction of its velocity keeps changing",
+          "Its speed keeps increasing",
+          "Its mass keeps changing",
+          "It is not accelerated"
+        ],
+        "hi": [
+          "उसके वेग की दिशा लगातार बदलती है",
+          "उसकी चाल लगातार बढ़ती है",
+          "उसका द्रव्यमान लगातार बदलता है",
+          "वह त्वरित नहीं है"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "In uniform circular motion the speed stays the same, but the direction keeps changing, so the velocity changes and the motion is accelerated.",
+        "hi": "एकसमान वृत्तीय गति में चाल वही रहती है, पर दिशा बदलती रहती है, इसलिए वेग बदलता है और गति त्वरित होती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 4 Describing Motion Around Us (ncert.nic.in/textbook/pdf/iesc104.pdf, read 18 Dec 2026): 'is accelerated because the direction of its velocity continuously changes'"
+    },
+    {
+      "id": "phy3-15",
+      "q": {
+        "en": "One newton is the force that gives a mass of 1 kg an acceleration of:",
+        "hi": "एक न्यूटन वह बल है जो 1 kg द्रव्यमान को कितना त्वरण देता है?"
+      },
+      "options": {
+        "en": [
+          "0.1 m/s²",
+          "9.8 m/s²",
+          "10 m/s²",
+          "1 m/s²"
+        ],
+        "hi": [
+          "0.1 m/s²",
+          "9.8 m/s²",
+          "10 m/s²",
+          "1 m/s²"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "From F = ma: 1 N = 1 kg × 1 m/s².",
+        "hi": "F = ma से: 1 N = 1 kg × 1 m/s²।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 6 How Forces Affect Motion (ncert.nic.in/textbook/pdf/iesc106.pdf, read 18 Dec 2026): 'produces an acceleration of 1 m s–2 on an object of mass 1 kg'"
+    },
+    {
+      "id": "phy3-16",
+      "q": {
+        "en": "What is the value of the acceleration due to gravity (g) near the Earth's surface?",
+        "hi": "पृथ्वी की सतह के पास गुरुत्वीय त्वरण (g) का मान क्या है?"
+      },
+      "options": {
+        "en": [
+          "8.9 m/s²",
+          "9.8 m/s²",
+          "98 m/s²",
+          "1.6 m/s²"
+        ],
+        "hi": [
+          "8.9 m/s²",
+          "9.8 m/s²",
+          "98 m/s²",
+          "1.6 m/s²"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Near the Earth's surface g is about 9.8 m/s², and it does not depend on the mass of the falling object.",
+        "hi": "पृथ्वी की सतह के पास g लगभग 9.8 m/s² है, और यह गिरती वस्तु के द्रव्यमान पर निर्भर नहीं करता।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 6 How Forces Affect Motion (ncert.nic.in/textbook/pdf/iesc106.pdf, read 18 Dec 2026): 'acceleration due to gravitational force by the Earth is g = 9.8 m s–2'"
+    },
+    {
+      "id": "phy3-17",
+      "q": {
+        "en": "The momentum of an object is defined as:",
+        "hi": "किसी वस्तु का संवेग किस प्रकार परिभाषित किया जाता है?"
+      },
+      "options": {
+        "en": [
+          "Mass × acceleration",
+          "Mass × velocity",
+          "Force × time ÷ mass",
+          "Mass ÷ velocity"
+        ],
+        "hi": [
+          "द्रव्यमान × त्वरण",
+          "द्रव्यमान × वेग",
+          "बल × समय ÷ द्रव्यमान",
+          "द्रव्यमान ÷ वेग"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Momentum = mass × velocity, and it points in the same direction as the velocity. Mass × acceleration is force.",
+        "hi": "संवेग = द्रव्यमान × वेग, और इसकी दिशा वेग की दिशा ही होती है। द्रव्यमान × त्वरण बल है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 6 How Forces Affect Motion (ncert.nic.in/textbook/pdf/iesc106.pdf, read 18 Dec 2026): 'momentum of an object is defined as the product of its mass and velocity'"
+    },
+    {
+      "id": "phy3-18",
+      "q": {
+        "en": "According to Newton's third law, the action and reaction forces:",
+        "hi": "न्यूटन के तीसरे नियम के अनुसार, क्रिया और प्रतिक्रिया बल:"
+      },
+      "options": {
+        "en": [
+          "Act on the same object and cancel out",
+          "Act in the same direction",
+          "Are unequal in size",
+          "Act on two different objects"
+        ],
+        "hi": [
+          "एक ही वस्तु पर लगते हैं और एक-दूसरे को निरस्त कर देते हैं",
+          "एक ही दिशा में लगते हैं",
+          "आकार में असमान होते हैं",
+          "दो अलग-अलग वस्तुओं पर लगते हैं"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Action and reaction are equal and opposite, but they act on two different objects, so they do not cancel each other.",
+        "hi": "क्रिया और प्रतिक्रिया बराबर और विपरीत होते हैं, पर वे दो अलग-अलग वस्तुओं पर लगते हैं, इसलिए एक-दूसरे को निरस्त नहीं करते।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 6 How Forces Affect Motion (ncert.nic.in/textbook/pdf/iesc106.pdf, read 18 Dec 2026): 'these two forces act on two different objects.'"
+    },
+    {
+      "id": "phy3-19",
+      "q": {
+        "en": "One horsepower is equal to:",
+        "hi": "एक अश्वशक्ति (हॉर्सपावर) कितने के बराबर है?"
+      },
+      "options": {
+        "en": [
+          "746 W",
+          "500 W",
+          "100 W",
+          "1000 W"
+        ],
+        "hi": [
+          "746 W",
+          "500 W",
+          "100 W",
+          "1000 W"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "1 horsepower = 746 watt. The watt is the SI unit of power (1 W = 1 J of work per second).",
+        "hi": "1 अश्वशक्ति = 746 वाट। वाट शक्ति का SI मात्रक है (1 W = प्रति सेकंड 1 J कार्य)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 7 Work, Energy, and Simple Machines (ncert.nic.in/textbook/pdf/iesc107.pdf, read 18 Dec 2026): 'One horsepower is equal to 746 W.'"
+    },
+    {
+      "id": "phy3-20",
+      "q": {
+        "en": "A wheelbarrow is an example of which class of lever?",
+        "hi": "पहिया ठेला (व्हीलबैरो) किस वर्ग के उत्तोलक का उदाहरण है?"
+      },
+      "options": {
+        "en": [
+          "Class I",
+          "Class III",
+          "Class II",
+          "It is not a lever"
+        ],
+        "hi": [
+          "प्रथम वर्ग",
+          "तृतीय वर्ग",
+          "द्वितीय वर्ग",
+          "यह उत्तोलक नहीं है"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "In a wheelbarrow the load lies between the fulcrum (wheel) and the effort, which makes it a Class II lever. A lemon squeezer and a bottle opener are also Class II.",
+        "hi": "पहिया ठेले में भार आलंब (पहिया) और प्रयास के बीच होता है, इसलिए यह द्वितीय वर्ग का उत्तोलक है। नींबू निचोड़ने वाला और बोतल खोलने वाला भी द्वितीय वर्ग के हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 9 Science, ch. 7 Work, Energy, and Simple Machines (ncert.nic.in/textbook/pdf/iesc107.pdf, read 18 Dec 2026): 'Lemon squeezer, wheel barrow, bottle opener'"
+    }
+  ]
+}
