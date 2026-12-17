@@ -3,6 +3,7 @@ import { hydrateRoot, createRoot } from 'react-dom/client';
 import { App } from './app/App.jsx';
 import './styles/main.css';
 import './styles/dates.css';
+import './styles/home.css';
 import './styles/eligibility.css';
 import './styles/physical.css';
 import './styles/marks.css';

@@ -3,6 +3,7 @@ import { SetList } from '../shared/ui/SetList.jsx';
 import { AdSlot } from '../shared/ui/AdSlot.jsx';
 import { showDate } from '../shared/lib/dates.js';
 import { ExamFacts } from './ExamFacts.jsx';
+import { ExamSyllabus } from './ExamSyllabus.jsx';
 
 export function ExamPage({ route, data, t }) {
   const { exam, sets } = data;
@@ -33,6 +34,7 @@ export function ExamPage({ route, data, t }) {
       </ul>
       <p className="small">{t('examLastChecked', { date: showDate(exam.lastChecked, lang) })}<a href={exam.source.url} rel="noopener">{exam.source.name}</a></p>
       <ExamFacts exam={exam} t={t} />
+      <ExamSyllabus exam={exam} t={t} />
       {data.tools.dates && <p><a href={`/${country}/${lang}/exam-dates/#${exam.id}`}>{t('examDatesLink', { exam: exam.name })}</a></p>}
       {data.tools.eligibility && <p><a href={`/${country}/${lang}/eligibility/#${exam.id}`}>{t('examEligLink', { exam: exam.name })}</a></p>}
       {exam.id === 'ssc-gd' && <p><a href={`/${country}/${lang}/ssc-gd-physical/`}>{t('examPhysLink')}</a></p>}
@@ -42,7 +44,7 @@ export function ExamPage({ route, data, t }) {
       {data.langNotes && <p><a href={`/${country}/${lang}/notes/#english-notes`}>{t('examLangNotesLink', { exam: exam.name })}</a></p>}
       <p className="small">{t('examOfficial')}<a href={exam.official.url} rel="noopener">{exam.official.name}</a>. {t('examOfficialNote')}</p>
 
-      <h2>{t('examMocksTitle')}</h2>
+      <h2 id="mocks">{t('examMocksTitle')}</h2>
       {!data.mocks.length && <p>{t('examNoMock')}</p>}
       {data.mocks.length > 0 && <ul className="set-list">
         {data.mocks.map((n) => (

@@ -2,6 +2,7 @@
 import { SetList, bySubject } from '../shared/ui/SetList.jsx';
 import { MyProgress } from '../features/practice/MyProgress.jsx';
 import { ToolCards } from '../shared/ui/ToolCards.jsx';
+import { ExamGroups } from './ExamGroups.jsx';
 
 export function CountryHome({ route, data, t }) {
   const { country, lang } = route;
@@ -18,30 +19,21 @@ export function CountryHome({ route, data, t }) {
       </section>
 
       <h2>{t('countryChooseExam')}</h2>
-      <ul className="card-list">
-        {data.exams.map((e) => (
-          <li key={e.id}>
-            <a className="card card-link" href={`/${country}/${lang}/${e.id}/`}>
-              <span className="card-title">{e.name}</span>
-              <span className="card-meta">{t('examCardMeta', { q: e.questions, min: e.minutes, neg: e.neg })}</span>
-            </a>
-          </li>
-        ))}
-      </ul>
+      <ExamGroups groups={data.groups} exams={data.exams} country={country} lang={lang} t={t} />
 
       <h2>{t('countryTools')}</h2>
       <ToolCards country={country} lang={lang} t={t} />
 
       <h2>{t('countryMocks')}</h2>
       <ul className="set-list">
-        {data.exams.filter((e) => e.mock).flatMap((e) => data.mocks.map((n) => (
-          <li key={`${e.id}-${n}`}>
-            <a className="set-link" href={`/${country}/${lang}/${e.id}/mock-test-${n}/`}>
-              <span className="set-link-title">{e.name}: {t('mockName', { n })}</span>
+        {data.exams.filter((e) => e.mock).map((e) => (
+          <li key={e.id}>
+            <a className="set-link" href={`/${country}/${lang}/${e.id}/#mocks`}>
+              <span className="set-link-title">{t('countryMockCount', { exam: e.name, n: data.mocks.length })}</span>
               <span className="set-link-meta">{t('mockCardMeta')}</span>
             </a>
           </li>
-        )))}
+        ))}
       </ul>
 
       <MyProgress sets={data.sets} country={country} lang={lang} t={t} />

@@ -1,0 +1,4 @@
+/* Country home: one folding list of exams per state. */
+.state-group { border: 1px solid var(--line); border-radius: var(--radius); margin: 0 0 12px; background: var(--card); }
+.state-group > summary { min-height: 52px; padding: 14px 16px; cursor: pointer; font-weight: 600; }
+.state-group > .card-list { padding: 0 12px 12px; }

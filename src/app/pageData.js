@@ -9,6 +9,7 @@ import { datesData } from './datesData.js';
 import { eligibilityData } from './eligibilityData.js';
 import { physicalData } from './physicalData.js';
 import { scienceIndexData, scienceTopicData } from './scienceData.js';
+import { poolOf } from '../content/examGroups.js';
 import { scienceIn } from '../content/science.js';
 import { notesIndexData, notesLinkForSet, notesPages, notesTopicData } from './notesData.js';
 import { notesIn } from '../content/notes.js';
@@ -18,6 +19,10 @@ import { datesFor } from '../content/examDates.js';
 import { eligibilityFor } from '../content/eligibility.js';
 import { markingFor } from '../content/marking.js';
 import { bankUrl } from './questionBank.js';
+import { examGroupsFor } from './examGroupsData.js';
+
+// True when any of these notes is for this exam or an exam it borrows practice from.
+const forPool = (e, list) => list.some((s) => poolOf(e).some((id) => s.exams.includes(id)));
 
 // Mock tests only for exams whose full pattern was confirmed from an official notice.
 const mocksFor = (e) => (e.patternConfirmed === false ? [] : mockNumbers);
@@ -55,7 +60,7 @@ const gaOwnFor = (country, exam, lang) => awarenessIn(country).filter((s) => s.e
 const setSummary = (s, lang) => ({ slug: s.slug, title: pick(s.title, lang), subject: s.subject, level: s.level, count: s.questions.length });
 
 const examSummary = (e, lang) => ({
-  id: e.id, name: pick(e.name, lang), minutes: e.minutes, neg: pick(e.negative.label, lang),
+  id: e.id, name: pick(e.name, lang), minutes: e.minutes, neg: pick(e.negative.label, lang), group: e.group, state: e.state || null,
   questions: e.totalQuestions ?? e.sections.reduce((n, s) => n + s.questions, 0), mock: mocksFor(e).length > 0,
 });
 
@@ -67,6 +72,8 @@ const localExam = (e, lang) => ({
   sections: e.sections.map((s) => ({ name: pick(s.name, lang), questions: s.questions })),
   source: e.source, official: { name: pick(e.official.name, lang), url: e.official.url },
   lastChecked: e.lastChecked, intro: pick(e.intro, lang), prepTips: pick(e.prepTips, lang),
+  syllabus: (e.syllabus || []).map((s) => ({ name: pick(s.name, lang), topics: pick(s.topics, lang) })), syllabusSource: e.syllabusSource || null,
+  pay: (e.pay || []).map((f) => localFact(f, lang)),
 });
 
 const localSet = (s, lang) => {
@@ -97,7 +104,7 @@ export function dataFor(r) {
     case 'country':
       return {
         seo: { title: t('countrySeoTitle'), description: t('countrySeoDesc') },
-        exams: examsIn(r.country).map((e) => examSummary(e, lang)), sets: setsIn(r.country).map((s) => setSummary(s, lang)), mocks: mockNumbers, science: scienceIn(r.country).length > 0, notes: notesIn(r.country).length > 0, gaNotes: awarenessIn(r.country).length > 0, langNotes: languageIn(r.country).length > 0,
+        exams: examsIn(r.country).map((e) => examSummary(e, lang)), groups: examGroupsFor(r.country, lang), sets: setsIn(r.country).map((s) => setSummary(s, lang)), mocks: mockNumbers, science: scienceIn(r.country).length > 0, notes: notesIn(r.country).length > 0, gaNotes: awarenessIn(r.country).length > 0, langNotes: languageIn(r.country).length > 0,
       };
     case 'practiceIndex':
       return { seo: { title: t('practiceSeoTitle'), description: t('practiceSeoDesc') }, sets: setsIn(r.country).map((s) => setSummary(s, lang)), science: scienceIn(r.country).length > 0, notes: notesIn(r.country).length > 0, gaNotes: awarenessIn(r.country).length > 0, langNotes: languageIn(r.country).length > 0 };
@@ -105,7 +112,7 @@ export function dataFor(r) {
       const e = examById(r.country, r.exam);
       if (!e) return null;
       const name = pick(e.name, lang);
-      return { seo: { title: t('examSeoTitle', { exam: name }), description: t('examSeoDesc', { exam: name }) }, exam: localExam(e, lang), sets: setsForExam(e).map((s) => setSummary(s, lang)), mocks: mocksFor(e), tools: examTools(r.country, e.id), science: scienceIn(r.country).some((s) => s.exams.includes(e.id)), notes: notesIn(r.country).some((s) => s.exams.includes(e.id)), gaNotes: awarenessIn(r.country).some((s) => s.exams.includes(e.id)), langNotes: languageIn(r.country).some((s) => s.exams.includes(e.id)), gaOwn: gaOwnFor(r.country, e.id, lang) };
+      return { seo: { title: t('examSeoTitle', { exam: name }), description: t('examSeoDesc', { exam: name }) }, exam: localExam(e, lang), sets: setsForExam(e).map((s) => setSummary(s, lang)), mocks: mocksFor(e), tools: examTools(r.country, e.id), science: forPool(e, scienceIn(r.country)), notes: forPool(e, notesIn(r.country)), gaNotes: forPool(e, awarenessIn(r.country)), langNotes: forPool(e, languageIn(r.country)), gaOwn: gaOwnFor(r.country, e.id, lang) };
     }
     case 'set': {
       const s = setBySlug(r.country, r.set);
