@@ -1,6 +1,6 @@
 # Check later: facts and official sites we could not confirm
 
-Everything here is skipped or marked "not confirmed" on the site because the official source could not be read from our build machine. Updated 18 Dec 2026. Each line can be closed by reading the official notice (for example, the owner downloading the PDF in India) and updating the exam pack in src/content/exams/in/.
+Everything here is skipped or marked "not confirmed" on the site because the official source could not be read from our build machine. Updated 18 Dec 2026 (states round 2 added). Each line can be closed by reading the official notice (for example, the owner downloading the PDF in India) and updating the exam pack in src/content/exams/in/.
 
 ## How we read official sites
 - Many Indian government sites refuse connections from servers outside India, so they time out for our tools. This hits ssc.gov.in, the defence recruitment sites and many state sites.
@@ -21,10 +21,14 @@ Everything here is skipped or marked "not confirmed" on the site because the off
 - mppsc.mp.gov.in, esb.mp.gov.in.
 - gpsc.gujarat.gov.in, gsssb.gujarat.gov.in, wbpsc.gov.in, kolkatapolice.gov.in.
 - bseh.org.in (showed "under maintenance"), bsebstet.org links (lead to a page that refuses access).
-- Not tried again this round: psc.cg.gov.in, hpsc.gov.in, hppsc.hp.gov.in, sssb.punjab.gov.in, punjabpolice.gov.in, psc.uk.gov.in, jpsc.gov.in; rrbcdg.gov.in English RPF notices and rrbmumbai.gov.in (Hindi copies used for RPF).
+- Tried again on 18 Dec 2026 (page reader, one try each; all failed with "site rules could not be read", the usual sign of a server that does not answer from outside India): police.rajasthan.gov.in, rssb.rajasthan.gov.in notice PDFs, rajeduboard.rajasthan.gov.in, mppsc.mp.gov.in (including the State Service Exam 2026 advertisement PDF dated 31.12.2025), esb.mp.gov.in, gpsc.gujarat.gov.in, gprb.gujarat.gov.in, ojas.gujarat.gov.in notice PDFs (police recruitment board files GPRB_202627_1 and GPRB_202324_1), wbpsc.gov.in and its new address psc.wb.gov.in (WBCS 2025 and Clerkship PDFs; only an old stored list of titles opened), wbpolice.gov.in "Information to Applicants" PDFs, kpsc.kar.nic.in, kea.kar.nic.in, psc.ap.gov.in and its PDFs (portal-psc.ap.gov.in pages open but the Group-II documents are on psc.ap.gov.in), jssc.jharkhand.gov.in and jssc.nic.in, punjabpolice.gov.in, slrcg3.sebaonline.org and assam.gov.in department copies of the ADRE papers, joinindianarmy.nic.in, joinindiannavy.gov.in, afcat.edcil.co.in (site error).
+- ossc.gov.in opens, but its lists give no address for the CGL advertisement PDFs (Advt 5751/OSSC of 12.12.2025).
+- Not tried again this round: psc.cg.gov.in, hpsc.gov.in, hppsc.hp.gov.in, sssb.punjab.gov.in, psc.uk.gov.in, jpsc.gov.in; rrbcdg.gov.in English RPF notices and rrbmumbai.gov.in (Hindi copies used for RPF).
 
 ## Exams not built yet (no readable official notice)
-NABARD Grade A, Army Agniveer CEE, AFCAT, UPSSSC PET, Rajasthan Police Constable, RSSB CET and Patwari, MPPSC, MP Police Constable, MPSC State Services and Group-C, GPSC, GSSSB, WBCS, Kolkata Police, UPTET, REET, MP TET, Bihar STET and TRE, Bihar Police Constable (Operator) Advt 02/2026, and the other states.
+NABARD Grade A, AFCAT, UPSSSC PET, Rajasthan Police Constable, RSSB CET and Patwari, REET, MPPSC Prelims, MP Police Constable, MP TET, MPSC State Services and Group-C, GPSC Class 1-2, Gujarat Police Lokrakshak (LRD), GSSSB, WBCS, WBPSC Clerkship, Karnataka KPSC and KEA exams, APPSC Group 2, OSSC CGL, JSSC CGL, Punjab Police Constable, Assam ADRE, UPTET, Bihar STET and TRE, Bihar Police Constable (Operator) Advt 02/2026, and the other states.
+
+Added on 18 Dec 2026 as guides only (see "States, round 2" below): TNPSC Group 4, TGPSC Group-II, Kerala PSC LDC, Kolkata Police Constable, Army Agniveer CEE.
 
 ## Facts to re-check in the official notice
 
@@ -75,6 +79,13 @@ NABARD Grade A, Army Agniveer CEE, AFCAT, UPSSSC PET, Rajasthan Police Constable
 - MPSC: Group-C 2026 pattern, age and pay (only posts, 16,717, and cadre-choice dates were read); State Services prelims pattern.
 - Maharashtra Police Constable: question count and negative marking; education, height and chest; the NCC bonus amendment (scanned).
 - RPSC RAS exact negative marking ("1/3 mark"), age and education; Haryana CET questions per subject; Haryana Police knowledge test count and time; DSSSB MTS and WB Police question counts worked out from marks; WB Police notices after 2024.
+
+### States, round 2 (18 Dec 2026)
+- TNPSC Group 4 (Notification 11/2026): negative marking (not mentioned anywhere in the notification); the marks of Part B and Part C on their own (one shared cell of 150 marks); the new upper age limit for each post after G.O. No. 68 of 30.10.2026 (the press release gives only "five years for all categories").
+- TGPSC Group-II: negative marking (not in Notification 28/2022 or the scheme); whether a Group-II notification newer than 28/2022 exists (none on the notifications page, read from a stored copy of 15 Dec 2026); exam dates and results of the 28/2022 round.
+- Kerala PSC LDC: number of questions per part and the time (the syllabus for Cat. 503/2023 and 504/2023 gives only marks); the 1/3 negative mark is from Kerala PSC's general OMR instructions, which do not name the exam; age, education, posts and dates (LDC notification not read); any newer LDC notification.
+- Kolkata Police Constable 2024: the whole test pattern, physical standards, later stages and pay (the "Information to Applicants" PDFs on wbpolice.gov.in and prb.wb.gov.in did not open); the one hour shown comes from the test schedule of 21.12.2025.
+- Army Agniveer CEE (2027 year, ARO Secunderabad notice on telangana.gov.in): which categories take 50 questions in an hour and which 100 in two hours; subjects and their split; negative marking (not in the marking clauses); the 9 ft ditch and zig-zag balance rules; height and chest for other regions.
 
 ## Shared-file notes
 - HTET uses group 'state' (state 'haryana'), not 'teaching', because exams.test.js forbids a state on non-state groups. If HTET should also show under Teaching exams, the group model needs a change.
