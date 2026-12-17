@@ -20,6 +20,10 @@ describe('applyChoice', () => {
     expect(m.sections[1]).toEqual({ name: 'English or Hindi: Hindi language', questions: [{ id: 'h1' }] });
     expect(m.sections[0]).toBe(mock.sections[0]);
   });
+  it('keeps a section\'s own marks on the picked block', () => {
+    const own = { ...mock, sections: [{ ...mock.sections[1], sectionMarks: 30, sectionQuestions: 35 }] };
+    expect(applyChoice(own, 'hindi').sections[0]).toEqual({ name: 'English or Hindi: Hindi language', questions: [{ id: 'h1' }], sectionMarks: 30, sectionQuestions: 35 });
+  });
   it('falls back to the first choice', () => expect(applyChoice(mock, 'x').sections[1].questions[0].id).toBe('e1'));
   it('returns a mock without choices as it is', () => expect(choiceKeys({ sections: [] })).toEqual([]));
 });

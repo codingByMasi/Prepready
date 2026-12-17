@@ -11,14 +11,13 @@ export default {
   // The tests carry different marks (Quantitative Aptitude 35 questions for 30 marks, Reasoning 35 for 40), so there is no single mark per question.
   marksPerQuestion: null,
   totalMarks: 100,
-  negative: { value: 0.25, label: { en: 'one fourth (0.25) of the marks of that question', hi: 'उस प्रश्न के अंकों का एक-चौथाई (0.25)' } },
+  // The cut is one fourth of that question's own marks (ofQuestion), so it is smaller in maths than in reasoning.
+  negative: { value: 0.25, ofQuestion: true, label: { en: 'one fourth (0.25) of the marks of that question', hi: 'उस प्रश्न के अंकों का एक-चौथाई (0.25)' } },
   sections: [
     { subject: 'english', name: { en: 'English Language (30 marks, 20 minutes)', hi: 'अंग्रेज़ी भाषा (30 अंक, 20 मिनट)' }, questions: 30, marks: 30 },
     { subject: 'maths', name: { en: 'Quantitative Aptitude (30 marks, 20 minutes)', hi: 'संख्यात्मक अभियोग्यता (Quantitative Aptitude) (30 अंक, 20 मिनट)' }, questions: 35, marks: 30 },
     { subject: 'reasoning', name: { en: 'Reasoning Ability (40 marks, 20 minutes)', hi: 'तर्कशक्ति (Reasoning Ability) (40 अंक, 20 मिनट)' }, questions: 35, marks: 40 },
   ],
-  // Our mock tests give every question the same marks, which would score this exam wrongly, so there is no mock test.
-  mock: false,
   setsFrom: ['ssc-gd', 'rrb-ntpc'],
   source: { name: 'IBPS, CRP PO/MT-XVI detailed notice (2026), page 12 (preliminary exam)', url: notice },
   official: { name: { en: 'Institute of Banking Personnel Selection, ibps.in', hi: 'बैंकिंग कार्मिक चयन संस्थान (IBPS), ibps.in' }, url: 'https://www.ibps.in/' },
