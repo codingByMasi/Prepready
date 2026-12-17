@@ -1,0 +1,204 @@
+{
+  "slug": "national-symbols-and-days",
+  "order": 7,
+  "area": "awareness",
+  "syllabusItem": {
+    "en": "Culture and any other subject of importance (RRB); Culture (SSC GD)",
+    "hi": "संस्कृति और महत्व का कोई अन्य विषय (RRB); संस्कृति (SSC GD)"
+  },
+  "exams": ["rrb-group-d", "rrb-ntpc", "ssc-gd"],
+  "related": [],
+  "name": { "en": "National symbols and important days", "hi": "राष्ट्रीय प्रतीक और महत्वपूर्ण दिवस" },
+  "summary": {
+    "en": "The flag, emblem, anthem, song, calendar and other symbols, and the national days most often asked, with 15 practice questions.",
+    "hi": "ध्वज, प्रतीक, राष्ट्रगान, राष्ट्रगीत, पंचांग और दूसरे प्रतीक, और सबसे ज़्यादा पूछे जाने वाले राष्ट्रीय दिवस, साथ में 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    { "name": "Know India: National Flag", "url": "https://knowindia.india.gov.in/national-identity-elements/national-flag.php" },
+    { "name": "Know India: State Emblem", "url": "https://knowindia.india.gov.in/national-identity-elements/state-emblem.php" },
+    { "name": "Know India: National Anthem", "url": "https://knowindia.india.gov.in/national-identity-elements/national-anthem.php" },
+    { "name": "Wikipedia: National symbols of India", "url": "https://en.wikipedia.org/wiki/National_symbols_of_India" }
+  ],
+  "notes": {
+    "en": [
+      "National symbols and special days are easy marks if you learn them once. Questions ask for a date, a number, a source or the person a day remembers.",
+      "The national flag has three equal bands: deep saffron at the top, white in the middle and dark green at the bottom. The ratio of its width to its length is 2:3. In the centre of the white band is a navy blue wheel with 24 spokes, taken from the abacus of the Sarnath Lion Capital of Ashoka. The Constituent Assembly adopted this design on 22 July 1947.",
+      "The State Emblem is adapted from the Lion Capital of Ashoka at Sarnath. It was adopted on 26 January 1950. Four lions stand back to back, though only three are seen from the front. Below them is the motto Satyameva Jayate, meaning truth alone triumphs, taken from the Mundaka Upanishad and written in Devanagari script.",
+      "The national anthem, Jana-gana-mana, was written by Rabindranath Tagore. The Constituent Assembly adopted it on 24 January 1950. The full version takes about 52 seconds to play, and a short version of the first and last lines takes about 20 seconds. The national song, Vande Mataram, was written by Bankimchandra Chatterji and comes from his novel Anandamath. It has equal status with the anthem.",
+      "The national calendar is based on the Saka era. Its first month is Chaitra, and it was adopted from 22 March 1957 for official use alongside the Gregorian calendar. Other symbols include the tiger as national animal, the peacock as national bird, the lotus as national flower, the banyan as national tree and the mango as national fruit. The Ganga is the national river, the Ganges river dolphin is the national aquatic animal and the elephant is the national heritage animal.",
+      "Many important days remember a person or an event. National Youth Day on 12 January marks the birth anniversary of Swami Vivekananda. National Voters' Day on 25 January marks the founding of the Election Commission of India in 1950. National Science Day on 28 February marks the discovery of the Raman Effect by C. V. Raman, who won the Nobel Prize in Physics in 1930.",
+      "Later in the year, Teachers' Day on 5 September marks the birth anniversary of Dr. Sarvepalli Radhakrishnan. Hindi Diwas on 14 September remembers the day in 1949 when the Constituent Assembly chose Hindi in Devanagari script as an official language of the Union. Rashtriya Ekta Diwas, or National Unity Day, on 31 October marks the birth anniversary of Sardar Vallabhbhai Patel.",
+      "A good way to revise is to make a calendar page with each date and its reason written beside it."
+    ],
+    "hi": [
+      "राष्ट्रीय प्रतीक और विशेष दिवस एक बार सीख लेने पर आसान अंक दिलाते हैं। प्रश्नों में कोई तिथि, कोई संख्या, कोई स्रोत या वह व्यक्ति पूछा जाता है जिसकी याद में दिन मनाया जाता है।",
+      "राष्ट्रीय ध्वज में तीन बराबर पट्टियाँ हैं: ऊपर गहरा केसरिया, बीच में सफ़ेद और नीचे गहरा हरा। इसकी चौड़ाई और लंबाई का अनुपात 2:3 है। सफ़ेद पट्टी के बीच में 24 तीलियों वाला गहरा नीला चक्र है, जो अशोक के सारनाथ सिंह स्तंभ के शीर्ष से लिया गया है। संविधान सभा ने यह रूप 22 जुलाई 1947 को अपनाया।",
+      "राजकीय प्रतीक सारनाथ के अशोक सिंह स्तंभ से लिया गया है। इसे 26 जनवरी 1950 को अपनाया गया। चार सिंह पीठ से पीठ सटाकर खड़े हैं, पर सामने से केवल तीन दिखते हैं। इनके नीचे देवनागरी लिपि में आदर्श वाक्य सत्यमेव जयते लिखा है, जिसका अर्थ है सत्य की ही जीत होती है, और यह मुंडक उपनिषद से लिया गया है।",
+      "राष्ट्रगान, जन-गण-मन, रवींद्रनाथ टैगोर ने लिखा। संविधान सभा ने इसे 24 जनवरी 1950 को अपनाया। पूरा राष्ट्रगान लगभग 52 सेकंड में गाया जाता है, और पहली व अंतिम पंक्तियों वाला छोटा रूप लगभग 20 सेकंड का है। राष्ट्रगीत, वंदे मातरम्, बंकिमचंद्र चटर्जी ने लिखा और यह उनके उपन्यास आनंदमठ से है। इसका दर्जा राष्ट्रगान के बराबर है।",
+      "राष्ट्रीय पंचांग शक संवत पर आधारित है। इसका पहला महीना चैत्र है, और इसे 22 मार्च 1957 से ग्रेगोरियन कैलेंडर के साथ सरकारी उपयोग के लिए अपनाया गया। दूसरे प्रतीकों में राष्ट्रीय पशु बाघ, राष्ट्रीय पक्षी मोर, राष्ट्रीय पुष्प कमल, राष्ट्रीय वृक्ष बरगद और राष्ट्रीय फल आम हैं। गंगा राष्ट्रीय नदी है, गंगा नदी डॉल्फ़िन राष्ट्रीय जलीय जीव है और हाथी राष्ट्रीय धरोहर पशु है।",
+      "कई महत्वपूर्ण दिवस किसी व्यक्ति या घटना की याद में मनाए जाते हैं। 12 जनवरी को राष्ट्रीय युवा दिवस स्वामी विवेकानंद की जयंती पर है। 25 जनवरी को राष्ट्रीय मतदाता दिवस 1950 में भारत निर्वाचन आयोग की स्थापना की याद में है। 28 फ़रवरी को राष्ट्रीय विज्ञान दिवस सी. वी. रमन द्वारा रमन प्रभाव की खोज की याद में है, जिन्हें 1930 में भौतिकी का नोबेल पुरस्कार मिला।",
+      "साल में आगे, 5 सितंबर को शिक्षक दिवस डॉ. सर्वपल्ली राधाकृष्णन की जयंती पर है। 14 सितंबर को हिंदी दिवस 1949 के उस दिन की याद में है जब संविधान सभा ने देवनागरी लिपि में हिंदी को संघ की राजभाषा चुना। 31 अक्टूबर को राष्ट्रीय एकता दिवस सरदार वल्लभभाई पटेल की जयंती पर है।",
+      "दोहराने का अच्छा तरीका है एक कैलेंडर पेज बनाना, जिसमें हर तिथि के आगे उसका कारण लिखा हो।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "Flag: ratio 2:3; navy blue wheel with 24 spokes; adopted 22 July 1947",
+      "State Emblem: from the Lion Capital at Sarnath; adopted 26 January 1950",
+      "Satyameva Jayate: from the Mundaka Upanishad",
+      "Anthem: by Tagore, adopted 24 January 1950, about 52 seconds",
+      "National song Vande Mataram: by Bankimchandra Chatterji",
+      "National calendar: Saka era, first month Chaitra, from 22 March 1957",
+      "12 January Youth Day; 25 January Voters' Day; 28 February Science Day",
+      "5 September Teachers' Day; 14 September Hindi Diwas; 31 October Ekta Diwas"
+    ],
+    "hi": [
+      "ध्वज: अनुपात 2:3; 24 तीलियों वाला गहरा नीला चक्र; 22 जुलाई 1947 को अपनाया",
+      "राजकीय प्रतीक: सारनाथ के सिंह स्तंभ से; 26 जनवरी 1950 को अपनाया",
+      "सत्यमेव जयते: मुंडक उपनिषद से",
+      "राष्ट्रगान: टैगोर द्वारा, 24 जनवरी 1950 को अपनाया, लगभग 52 सेकंड",
+      "राष्ट्रगीत वंदे मातरम्: बंकिमचंद्र चटर्जी द्वारा",
+      "राष्ट्रीय पंचांग: शक संवत, पहला महीना चैत्र, 22 मार्च 1957 से",
+      "12 जनवरी युवा दिवस; 25 जनवरी मतदाता दिवस; 28 फ़रवरी विज्ञान दिवस",
+      "5 सितंबर शिक्षक दिवस; 14 सितंबर हिंदी दिवस; 31 अक्टूबर एकता दिवस"
+    ]
+  },
+  "questions": [
+    {
+      "id": "ga-sym-01",
+      "q": { "en": "What is the ratio of the width to the length of the national flag?", "hi": "राष्ट्रीय ध्वज की चौड़ाई और लंबाई का अनुपात क्या है?" },
+      "options": { "en": ["1:2", "2:3", "3:4", "3:5"], "hi": ["1:2", "2:3", "3:4", "3:5"] },
+      "answer": 1,
+      "explain": { "en": "The width of the flag to its length is 2:3.", "hi": "ध्वज की चौड़ाई और लंबाई का अनुपात 2:3 है।" },
+      "checkedBy": "hand",
+      "checkNote": "Know India, National Flag (knowindia.india.gov.in/national-identity-elements/national-flag.php, read 17 Dec 2026): 'The ratio of width of the flag to its length is two to three.'"
+    },
+    {
+      "id": "ga-sym-02",
+      "q": { "en": "How many spokes does the wheel on the national flag have?", "hi": "राष्ट्रीय ध्वज के चक्र में कितनी तीलियाँ हैं?" },
+      "options": { "en": ["12", "22", "24", "32"], "hi": ["12", "22", "24", "32"] },
+      "answer": 2,
+      "explain": { "en": "The navy blue wheel in the white band has 24 spokes.", "hi": "सफ़ेद पट्टी में बने गहरे नीले चक्र में 24 तीलियाँ हैं।" },
+      "checkedBy": "hand",
+      "checkNote": "Know India, National Flag (knowindia.india.gov.in/national-identity-elements/national-flag.php, read 17 Dec 2026): 'In the centre of the white band is a navy-blue wheel with 24 equally spaced spokes'."
+    },
+    {
+      "id": "ga-sym-03",
+      "q": { "en": "On which date did the Constituent Assembly adopt the design of the national flag?", "hi": "संविधान सभा ने राष्ट्रीय ध्वज का रूप किस तिथि को अपनाया?" },
+      "options": { "en": ["15 August 1947", "22 July 1947", "26 January 1950", "24 January 1950"], "hi": ["15 अगस्त 1947", "22 जुलाई 1947", "26 जनवरी 1950", "24 जनवरी 1950"] },
+      "answer": 1,
+      "explain": { "en": "The design of the flag was adopted on 22 July 1947. 24 January 1950 is when the anthem was adopted, and 26 January 1950 is when the emblem was adopted.", "hi": "ध्वज का रूप 22 जुलाई 1947 को अपनाया गया। 24 जनवरी 1950 को राष्ट्रगान और 26 जनवरी 1950 को राजकीय प्रतीक अपनाया गया।" },
+      "checkedBy": "hand",
+      "checkNote": "Know India, National Flag (knowindia.india.gov.in/national-identity-elements/national-flag.php, read 17 Dec 2026): 'The design of the National Flag was adopted by the Constituent Assembly of India on 22 July 1947.'"
+    },
+    {
+      "id": "ga-sym-04",
+      "q": { "en": "The State Emblem of India is adapted from the Lion Capital of Ashoka at:", "hi": "भारत का राजकीय प्रतीक अशोक के किस स्थान के सिंह स्तंभ से लिया गया है?" },
+      "options": { "en": ["Sanchi", "Sarnath", "Bodh Gaya", "Kushinagar"], "hi": ["साँची", "सारनाथ", "बोधगया", "कुशीनगर"] },
+      "answer": 1,
+      "explain": { "en": "The emblem is an adaptation of the Lion Capital of Ashoka at Sarnath. It was adopted on 26 January 1950.", "hi": "राजकीय प्रतीक सारनाथ के अशोक सिंह स्तंभ का रूपांतर है। इसे 26 जनवरी 1950 को अपनाया गया।" },
+      "checkedBy": "hand",
+      "checkNote": "Know India, State Emblem (knowindia.india.gov.in/national-identity-elements/state-emblem.php, read 17 Dec 2026): 'The State Emblem is an adaptation of the Lion Capital of Asoka at Sarnath', adopted on January 26, 1950."
+    },
+    {
+      "id": "ga-sym-05",
+      "q": { "en": "The motto Satyameva Jayate is taken from:", "hi": "आदर्श वाक्य सत्यमेव जयते कहाँ से लिया गया है?" },
+      "options": { "en": ["the Rigveda", "the Mundaka Upanishad", "the Bhagavad Gita", "the Arthashastra"], "hi": ["ऋग्वेद", "मुंडक उपनिषद", "भगवद गीता", "अर्थशास्त्र"] },
+      "answer": 1,
+      "explain": { "en": "Satyameva Jayate, meaning truth alone triumphs, comes from the Mundaka Upanishad. It is written below the State Emblem.", "hi": "सत्यमेव जयते, जिसका अर्थ है सत्य की ही जीत होती है, मुंडक उपनिषद से है। यह राजकीय प्रतीक के नीचे लिखा है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Satyameva Jayate (en.wikipedia.org/wiki/Satyameva_Jayate, read 17 Dec 2026): a mantra from the Mundaka Upanishad, inscribed below the national emblem."
+    },
+    {
+      "id": "ga-sym-06",
+      "q": { "en": "About how long does the full national anthem take to play?", "hi": "पूरा राष्ट्रगान गाने में लगभग कितना समय लगता है?" },
+      "options": { "en": ["20 seconds", "52 seconds", "65 seconds", "90 seconds"], "hi": ["20 सेकंड", "52 सेकंड", "65 सेकंड", "90 सेकंड"] },
+      "answer": 1,
+      "explain": { "en": "The full anthem takes about 52 seconds. A short version, with the first and last lines, takes about 20 seconds.", "hi": "पूरा राष्ट्रगान लगभग 52 सेकंड का है। पहली और अंतिम पंक्तियों वाला छोटा रूप लगभग 20 सेकंड का है।" },
+      "checkedBy": "hand",
+      "checkNote": "Know India, National Anthem (knowindia.india.gov.in/national-identity-elements/national-anthem.php, read 17 Dec 2026): playing time of the full version is approximately 52 seconds; the short version takes about 20 seconds; adopted 24 January 1950."
+    },
+    {
+      "id": "ga-sym-07",
+      "q": { "en": "Who wrote the national song Vande Mataram?", "hi": "राष्ट्रगीत वंदे मातरम् किसने लिखा?" },
+      "options": { "en": ["Rabindranath Tagore", "Bankimchandra Chatterji", "Sarojini Naidu", "Muhammad Iqbal"], "hi": ["रवींद्रनाथ टैगोर", "बंकिमचंद्र चटर्जी", "सरोजिनी नायडू", "मुहम्मद इक़बाल"] },
+      "answer": 1,
+      "explain": { "en": "Vande Mataram was written by Bankimchandra Chatterji. Rabindranath Tagore wrote the national anthem, Jana-gana-mana.", "hi": "वंदे मातरम् बंकिमचंद्र चटर्जी ने लिखा। राष्ट्रगान जन-गण-मन रवींद्रनाथ टैगोर ने लिखा।" },
+      "checkedBy": "hand",
+      "checkNote": "Know India, National Song (knowindia.india.gov.in/national-identity-elements/national-song.php, read 17 Dec 2026): the song Vande Mataram, composed in Sanskrit by Bankimchandra Chatterji, has equal status with Jana-gana-mana."
+    },
+    {
+      "id": "ga-sym-08",
+      "q": { "en": "The national calendar of India is based on which era?", "hi": "भारत का राष्ट्रीय पंचांग किस संवत पर आधारित है?" },
+      "options": { "en": ["Vikram era", "Saka era", "Gupta era", "Hijri era"], "hi": ["विक्रम संवत", "शक संवत", "गुप्त संवत", "हिजरी संवत"] },
+      "answer": 1,
+      "explain": { "en": "The national calendar is based on the Saka era, with Chaitra as its first month. It was adopted from 22 March 1957.", "hi": "राष्ट्रीय पंचांग शक संवत पर आधारित है, और इसका पहला महीना चैत्र है। इसे 22 मार्च 1957 से अपनाया गया।" },
+      "checkedBy": "hand",
+      "checkNote": "Know India, National Calendar (knowindia.india.gov.in/national-identity-elements/national-calendar.php, read 17 Dec 2026): national calendar based on the Saka era with Chaitra as its first month, adopted from 22 March 1957."
+    },
+    {
+      "id": "ga-sym-09",
+      "q": { "en": "What is the national aquatic animal of India?", "hi": "भारत का राष्ट्रीय जलीय जीव कौन-सा है?" },
+      "options": { "en": ["Olive ridley turtle", "Ganges river dolphin", "Gharial", "Blue whale"], "hi": ["ओलिव रिडले कछुआ", "गंगा नदी डॉल्फ़िन", "घड़ियाल", "ब्लू व्हेल"] },
+      "answer": 1,
+      "explain": { "en": "The Ganges river dolphin was declared the national aquatic animal in 2010.", "hi": "गंगा नदी डॉल्फ़िन को 2010 में राष्ट्रीय जलीय जीव घोषित किया गया।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, National symbols of India (en.wikipedia.org/wiki/National_symbols_of_India, read 17 Dec 2026): national aquatic animal, Ganges river dolphin, declared in May 2010."
+    },
+    {
+      "id": "ga-sym-10",
+      "q": { "en": "Which animal is India's national heritage animal?", "hi": "भारत का राष्ट्रीय धरोहर पशु कौन-सा है?" },
+      "options": { "en": ["Elephant", "Asiatic lion", "One-horned rhinoceros", "Snow leopard"], "hi": ["हाथी", "एशियाई शेर", "एक सींग वाला गैंडा", "हिम तेंदुआ"] },
+      "answer": 0,
+      "explain": { "en": "The elephant was declared the national heritage animal in 2010. The tiger is the national animal.", "hi": "हाथी को 2010 में राष्ट्रीय धरोहर पशु घोषित किया गया। बाघ राष्ट्रीय पशु है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, National symbols of India (en.wikipedia.org/wiki/National_symbols_of_India, read 17 Dec 2026): national heritage animal, Indian elephant, declared 22 October 2010; national animal, tiger."
+    },
+    {
+      "id": "ga-sym-11",
+      "q": { "en": "National Science Day on 28 February marks:", "hi": "28 फ़रवरी को राष्ट्रीय विज्ञान दिवस किसकी याद में मनाया जाता है?" },
+      "options": { "en": ["the launch of Aryabhata", "the discovery of the Raman Effect", "India's first nuclear test", "the founding of ISRO"], "hi": ["आर्यभट का प्रक्षेपण", "रमन प्रभाव की खोज", "भारत का पहला परमाणु परीक्षण", "ISRO की स्थापना"] },
+      "answer": 1,
+      "explain": { "en": "National Science Day marks the discovery of the Raman Effect by C. V. Raman, who received the Nobel Prize in Physics in 1930 for it.", "hi": "राष्ट्रीय विज्ञान दिवस सी. वी. रमन द्वारा रमन प्रभाव की खोज की याद में है, जिसके लिए उन्हें 1930 में भौतिकी का नोबेल पुरस्कार मिला।" },
+      "checkedBy": "hand",
+      "checkNote": "PIB background note on National Science Day 2024 (static.pib.gov.in/WriteReadData/specificdocs/documents/2024/feb/doc2024228314801.pdf, read 17 Dec 2026): observed on 28 February to mark the discovery of the Raman Effect; Raman won the Nobel Prize in 1930."
+    },
+    {
+      "id": "ga-sym-12",
+      "q": { "en": "National Youth Day on 12 January marks the birth anniversary of:", "hi": "12 जनवरी को राष्ट्रीय युवा दिवस किसकी जयंती पर मनाया जाता है?" },
+      "options": { "en": ["Subhas Chandra Bose", "Swami Vivekananda", "Bhagat Singh", "Mahatma Gandhi"], "hi": ["सुभाष चंद्र बोस", "स्वामी विवेकानंद", "भगत सिंह", "महात्मा गांधी"] },
+      "answer": 1,
+      "explain": { "en": "National Youth Day is celebrated on 12 January, the birth anniversary of Swami Vivekananda.", "hi": "राष्ट्रीय युवा दिवस 12 जनवरी को, स्वामी विवेकानंद की जयंती पर, मनाया जाता है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, National Youth Day (India) (en.wikipedia.org/wiki/National_Youth_Day_(India), read 17 Dec 2026): celebrated on 12 January, the birthday of Swami Vivekananda."
+    },
+    {
+      "id": "ga-sym-13",
+      "q": { "en": "National Voters' Day on 25 January marks the founding of:", "hi": "25 जनवरी को राष्ट्रीय मतदाता दिवस किसकी स्थापना की याद में है?" },
+      "options": { "en": ["the Election Commission of India", "the Constituent Assembly", "the Lok Sabha", "the Supreme Court"], "hi": ["भारत निर्वाचन आयोग", "संविधान सभा", "लोकसभा", "सर्वोच्च न्यायालय"] },
+      "answer": 0,
+      "explain": { "en": "The Election Commission of India was founded on 25 January 1950. National Voters' Day has been observed on this date since 2011.", "hi": "भारत निर्वाचन आयोग की स्थापना 25 जनवरी 1950 को हुई। 2011 से इस तिथि को राष्ट्रीय मतदाता दिवस मनाया जाता है।" },
+      "checkedBy": "hand",
+      "checkNote": "PIB background note on National Voters' Day 2026 (static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc2026124767401.pdf, read 17 Dec 2026): observed on 25 January, the foundation day of the Election Commission of India (1950), since 2011."
+    },
+    {
+      "id": "ga-sym-14",
+      "q": { "en": "Teachers' Day on 5 September marks the birth anniversary of:", "hi": "5 सितंबर को शिक्षक दिवस किसकी जयंती पर मनाया जाता है?" },
+      "options": { "en": ["Dr. Sarvepalli Radhakrishnan", "Dr. Rajendra Prasad", "Dr. A. P. J. Abdul Kalam", "Savitribai Phule"], "hi": ["डॉ. सर्वपल्ली राधाकृष्णन", "डॉ. राजेंद्र प्रसाद", "डॉ. ए. पी. जे. अब्दुल कलाम", "सावित्रीबाई फुले"] },
+      "answer": 0,
+      "explain": { "en": "Teachers' Day in India is on 5 September, the birth anniversary of Dr. Sarvepalli Radhakrishnan, a teacher and philosopher who later became President.", "hi": "भारत में शिक्षक दिवस 5 सितंबर को है, जो शिक्षक और दार्शनिक डॉ. सर्वपल्ली राधाकृष्णन की जयंती है, जो बाद में राष्ट्रपति बने।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia, Teachers' Day (en.wikipedia.org/wiki/Teachers%27_Day, read 17 Dec 2026): in India, 5 September, the birthday of Sarvepalli Radhakrishnan."
+    },
+    {
+      "id": "ga-sym-15",
+      "q": { "en": "Rashtriya Ekta Diwas (National Unity Day) on 31 October marks the birth anniversary of:", "hi": "31 अक्टूबर को राष्ट्रीय एकता दिवस किसकी जयंती पर मनाया जाता है?" },
+      "options": { "en": ["Jawaharlal Nehru", "Sardar Vallabhbhai Patel", "Lal Bahadur Shastri", "B. R. Ambedkar"], "hi": ["जवाहरलाल नेहरू", "सरदार वल्लभभाई पटेल", "लाल बहादुर शास्त्री", "बी. आर. आंबेडकर"] },
+      "answer": 1,
+      "explain": { "en": "Rashtriya Ekta Diwas is observed on 31 October, the birth anniversary of Sardar Vallabhbhai Patel, who helped unite the princely states with India.", "hi": "राष्ट्रीय एकता दिवस 31 अक्टूबर को, सरदार वल्लभभाई पटेल की जयंती पर, मनाया जाता है, जिन्होंने रियासतों को भारत से जोड़ने में मदद की।" },
+      "checkedBy": "hand",
+      "checkNote": "PIB background note on Rashtriya Ekta Diwas 2025 (static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251030680401.pdf, read 17 Dec 2026): observed on 31 October, the birth anniversary of Sardar Vallabhbhai Patel, since 2014."
+    }
+  ]
+}

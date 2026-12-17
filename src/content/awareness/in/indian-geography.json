@@ -1,0 +1,204 @@
+{
+  "slug": "indian-geography",
+  "order": 3,
+  "area": "awareness",
+  "syllabusItem": {
+    "en": "Any other subject of importance (RRB); Geography (SSC GD)",
+    "hi": "महत्व का कोई अन्य विषय (RRB); भूगोल (SSC GD)"
+  },
+  "exams": ["rrb-group-d", "rrb-ntpc", "ssc-gd"],
+  "related": ["indian-geography-set-1", "indian-geography-set-2"],
+  "name": { "en": "Indian geography: rivers, states and national parks", "hi": "भारत का भूगोल: नदियाँ, राज्य और राष्ट्रीय उद्यान" },
+  "summary": {
+    "en": "States and Union Territories, the coastline, the main rivers and the best-known national parks, with 15 practice questions.",
+    "hi": "राज्य और केंद्रशासित प्रदेश, तटरेखा, मुख्य नदियाँ और प्रसिद्ध राष्ट्रीय उद्यान, साथ में 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    { "name": "Know India (Government of India): States and Union Territories", "url": "https://knowindia.india.gov.in/states-uts/" },
+    { "name": "NCERT Class 11 Geography, India: Physical Environment, ch. 1 and ch. 3", "url": "https://ncert.nic.in/textbook/pdf/kegy103.pdf" },
+    { "name": "Wikipedia: List of national parks of India", "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_India" },
+    { "name": "Wikipedia: States and union territories of India", "url": "https://en.wikipedia.org/wiki/States_and_union_territories_of_India" }
+  ],
+  "notes": {
+    "en": [
+      "India has 28 states and 8 Union Territories. States have their own elected governments. Union Territories are run more directly by the Union government, though Delhi, Puducherry and Jammu and Kashmir have their own assemblies. Rajasthan is the largest state by area and Goa is the smallest. Uttar Pradesh has the most people.",
+      "India has a mainland coastline of about 6,100 km. With the Andaman and Nicobar Islands and Lakshadweep, the whole coastline is about 7,517 km. The Arabian Sea lies to the west, the Bay of Bengal to the east and the Indian Ocean to the south.",
+      "The rivers of India fall into two groups. Himalayan rivers such as the Indus, the Ganga and the Brahmaputra are fed by snow and rain, so they flow all year. Peninsular rivers depend on rain. The Ganga is 2,525 km long. The Yamuna, which rises at the Yamunotri glacier, is its westernmost and longest tributary. The Kosi is called the sorrow of Bihar because it often changes its course and floods. The Damodar was once called the sorrow of Bengal. The Satluj feeds the canals of the Bhakra Nangal project.",
+      "Most Peninsular rivers, such as the Mahanadi, the Godavari, the Krishna and the Kaveri, flow east into the Bay of Bengal and form deltas. The Narmada and the Tapi are the main exceptions: they flow west through rift valleys into the Arabian Sea and make estuaries, not deltas. The Krishna rises near Mahabaleshwar, and the Kaveri rises in the Brahmagiri hills of Karnataka.",
+      "Lakes are also asked about. Chilika in Odisha is a large lagoon of brackish water, that is, a mix of sea water and fresh water, on the east coast.",
+      "National parks protect wild animals and their homes. India's first national park was set up in 1936 as Hailey National Park; today it is Jim Corbett National Park in Uttarakhand. Kaziranga in Assam has the largest number of one-horned (Indian) rhinoceros. Gir in Gujarat is the only place in Asia where Asiatic lions live in the wild. Sundarbans in West Bengal is a tiger reserve in the mangrove forests of the Ganga delta. Ranthambore in Rajasthan is known for tigers, and Keoladeo in Rajasthan for birds. Periyar in Kerala is an elephant and tiger reserve, Bandipur is in Karnataka and Kanha is in Madhya Pradesh.",
+      "A simple way to learn parks is to tie each one to its state and to one famous animal. For rivers, learn where each one rises, which way it flows and which sea it reaches.",
+      "Keep a blank outline map of India and mark the states, the main rivers and a few parks on it. Seeing them on a map makes them much easier to remember than a list."
+    ],
+    "hi": [
+      "भारत में 28 राज्य और 8 केंद्रशासित प्रदेश हैं। राज्यों की अपनी चुनी हुई सरकारें होती हैं। केंद्रशासित प्रदेशों को केंद्र सरकार अधिक सीधे चलाती है, हालाँकि दिल्ली, पुडुचेरी और जम्मू-कश्मीर की अपनी विधानसभाएँ हैं। क्षेत्रफल में राजस्थान सबसे बड़ा राज्य है और गोवा सबसे छोटा। उत्तर प्रदेश की जनसंख्या सबसे अधिक है।",
+      "भारत की मुख्य भूमि की तटरेखा लगभग 6,100 km है। अंडमान और निकोबार द्वीप समूह तथा लक्षद्वीप को मिलाकर पूरी तटरेखा लगभग 7,517 km है। पश्चिम में अरब सागर, पूर्व में बंगाल की खाड़ी और दक्षिण में हिंद महासागर है।",
+      "भारत की नदियाँ दो समूहों में आती हैं। सिंधु, गंगा और ब्रह्मपुत्र जैसी हिमालयी नदियों को बर्फ़ और वर्षा दोनों से पानी मिलता है, इसलिए वे साल भर बहती हैं। प्रायद्वीपीय नदियाँ वर्षा पर निर्भर हैं। गंगा 2,525 km लंबी है। यमुना, जो यमुनोत्री हिमनद से निकलती है, इसकी सबसे पश्चिमी और सबसे लंबी सहायक नदी है। कोसी को बिहार का शोक कहते हैं, क्योंकि यह बार-बार रास्ता बदलती है और बाढ़ लाती है। दामोदर को कभी बंगाल का शोक कहा जाता था। सतलुज भाखड़ा नांगल परियोजना की नहरों को पानी देती है।",
+      "महानदी, गोदावरी, कृष्णा और कावेरी जैसी ज़्यादातर प्रायद्वीपीय नदियाँ पूर्व की ओर बहकर बंगाल की खाड़ी में गिरती हैं और डेल्टा बनाती हैं। नर्मदा और तापी मुख्य अपवाद हैं: ये भ्रंश घाटियों से होकर पश्चिम की ओर अरब सागर में गिरती हैं और डेल्टा नहीं, ज्वारनदमुख बनाती हैं। कृष्णा महाबलेश्वर के पास से निकलती है, और कावेरी कर्नाटक की ब्रह्मगिरि पहाड़ियों से।",
+      "झीलों के बारे में भी पूछा जाता है। ओडिशा की चिल्का पूर्वी तट पर खारे पानी की एक बड़ी लैगून है, यानी इसमें समुद्र और मीठे पानी का मेल है।",
+      "राष्ट्रीय उद्यान वन्य जीवों और उनके घरों की रक्षा करते हैं। भारत का पहला राष्ट्रीय उद्यान 1936 में हेली राष्ट्रीय उद्यान के रूप में बना; आज यह उत्तराखंड का जिम कॉर्बेट राष्ट्रीय उद्यान है। असम के काज़ीरंगा में एक सींग वाले (भारतीय) गैंडे सबसे अधिक हैं। गुजरात का गिर एशिया में एकमात्र जगह है जहाँ एशियाई शेर जंगल में रहते हैं। पश्चिम बंगाल का सुंदरबन गंगा डेल्टा के मैंग्रोव वनों में एक बाघ अभयारण्य है। राजस्थान का रणथंभौर बाघों के लिए और राजस्थान का केवलादेव पक्षियों के लिए जाना जाता है। केरल का पेरियार हाथी और बाघ अभयारण्य है, बांदीपुर कर्नाटक में और कान्हा मध्य प्रदेश में है।",
+      "उद्यान याद करने का सरल तरीका है हर उद्यान को उसके राज्य और एक प्रसिद्ध जानवर से जोड़ना। नदियों के लिए याद रखें कि हर नदी कहाँ से निकलती है, किस ओर बहती है और किस सागर में गिरती है।",
+      "भारत का एक खाली रेखा मानचित्र रखें और उस पर राज्य, मुख्य नदियाँ और कुछ उद्यान चिह्नित करें। मानचित्र पर देखने से ये सूची की तुलना में कहीं आसानी से याद रहते हैं।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "28 states and 8 Union Territories",
+      "Largest state by area: Rajasthan. Smallest: Goa",
+      "Mainland coastline about 6,100 km; whole coastline about 7,517 km",
+      "Ganga: 2,525 km long; Yamuna is its longest tributary",
+      "Narmada and Tapi flow west into the Arabian Sea through rift valleys",
+      "Kosi: sorrow of Bihar. Satluj feeds the Bhakra Nangal canals",
+      "First national park (1936): Jim Corbett, Uttarakhand",
+      "Kaziranga (Assam): rhinoceros. Gir (Gujarat): Asiatic lions. Sundarbans (West Bengal): tigers"
+    ],
+    "hi": [
+      "28 राज्य और 8 केंद्रशासित प्रदेश",
+      "क्षेत्रफल में सबसे बड़ा राज्य: राजस्थान। सबसे छोटा: गोवा",
+      "मुख्य भूमि की तटरेखा लगभग 6,100 km; पूरी तटरेखा लगभग 7,517 km",
+      "गंगा: 2,525 km लंबी; यमुना इसकी सबसे लंबी सहायक नदी",
+      "नर्मदा और तापी भ्रंश घाटियों से होकर पश्चिम में अरब सागर में गिरती हैं",
+      "कोसी: बिहार का शोक। सतलुज भाखड़ा नांगल की नहरों को पानी देती है",
+      "पहला राष्ट्रीय उद्यान (1936): जिम कॉर्बेट, उत्तराखंड",
+      "काज़ीरंगा (असम): गैंडा। गिर (गुजरात): एशियाई शेर। सुंदरबन (पश्चिम बंगाल): बाघ"
+    ]
+  },
+  "questions": [
+    {
+      "id": "ga-geo-01",
+      "q": { "en": "How many states does India have at present?", "hi": "वर्तमान में भारत में कितने राज्य हैं?" },
+      "options": { "en": ["25", "28", "29", "30"], "hi": ["25", "28", "29", "30"] },
+      "answer": 1,
+      "explain": { "en": "India has 28 states and 8 Union Territories. The number was 29 before Jammu and Kashmir became a Union Territory in 2019.", "hi": "भारत में 28 राज्य और 8 केंद्रशासित प्रदेश हैं। 2019 में जम्मू-कश्मीर के केंद्रशासित प्रदेश बनने से पहले यह संख्या 29 थी।" },
+      "checkedBy": "hand",
+      "checkNote": "Know India, Government of India (knowindia.india.gov.in/states-uts/, read 17 Dec 2026): 'There are 28 states and 8 Union territories in the country.'"
+    },
+    {
+      "id": "ga-geo-02",
+      "q": { "en": "How many Union Territories does India have at present?", "hi": "वर्तमान में भारत में कितने केंद्रशासित प्रदेश हैं?" },
+      "options": { "en": ["6", "7", "8", "9"], "hi": ["6", "7", "8", "9"] },
+      "answer": 2,
+      "explain": { "en": "There are 8 Union Territories, among them Delhi, Puducherry, Ladakh, Lakshadweep and Jammu and Kashmir.", "hi": "8 केंद्रशासित प्रदेश हैं, जिनमें दिल्ली, पुडुचेरी, लद्दाख, लक्षद्वीप और जम्मू-कश्मीर शामिल हैं।" },
+      "checkedBy": "hand",
+      "checkNote": "Know India, Government of India (knowindia.india.gov.in/states-uts/, read 17 Dec 2026): 'There are 28 states and 8 Union territories in the country.'"
+    },
+    {
+      "id": "ga-geo-03",
+      "q": { "en": "Which is the largest state of India by area?", "hi": "क्षेत्रफल में भारत का सबसे बड़ा राज्य कौन-सा है?" },
+      "options": { "en": ["Madhya Pradesh", "Maharashtra", "Uttar Pradesh", "Rajasthan"], "hi": ["मध्य प्रदेश", "महाराष्ट्र", "उत्तर प्रदेश", "राजस्थान"] },
+      "answer": 3,
+      "explain": { "en": "Rajasthan is the largest state, at about 3.42 lakh sq km. Madhya Pradesh comes second. Uttar Pradesh is the largest by population, not by area.", "hi": "राजस्थान लगभग 3.42 लाख वर्ग km के साथ सबसे बड़ा राज्य है। मध्य प्रदेश दूसरे स्थान पर है। उत्तर प्रदेश जनसंख्या में सबसे बड़ा है, क्षेत्रफल में नहीं।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: States and union territories of India (en.wikipedia.org/wiki/States_and_union_territories_of_India, read 17 Dec 2026): largest state by area Rajasthan, about 342,269 sq km; most populous Uttar Pradesh."
+    },
+    {
+      "id": "ga-geo-04",
+      "q": { "en": "Which is the smallest state of India by area?", "hi": "क्षेत्रफल में भारत का सबसे छोटा राज्य कौन-सा है?" },
+      "options": { "en": ["Goa", "Sikkim", "Tripura", "Mizoram"], "hi": ["गोवा", "सिक्किम", "त्रिपुरा", "मिज़ोरम"] },
+      "answer": 0,
+      "explain": { "en": "Goa is the smallest state, at about 3,702 sq km. Sikkim is the second smallest.", "hi": "गोवा लगभग 3,702 वर्ग km के साथ सबसे छोटा राज्य है। सिक्किम दूसरा सबसे छोटा है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: States and union territories of India (en.wikipedia.org/wiki/States_and_union_territories_of_India, read 17 Dec 2026): smallest state by area Goa, about 3,702 sq km."
+    },
+    {
+      "id": "ga-geo-05",
+      "q": { "en": "About how long is India's mainland coastline?", "hi": "भारत की मुख्य भूमि की तटरेखा लगभग कितनी लंबी है?" },
+      "options": { "en": ["About 3,200 km", "About 6,100 km", "About 9,800 km", "About 15,200 km"], "hi": ["लगभग 3,200 km", "लगभग 6,100 km", "लगभग 9,800 km", "लगभग 15,200 km"] },
+      "answer": 1,
+      "explain": { "en": "The mainland coastline is about 6,100 km. With the island groups, the whole coastline is about 7,517 km.", "hi": "मुख्य भूमि की तटरेखा लगभग 6,100 km है। द्वीप समूहों को मिलाकर पूरी तटरेखा लगभग 7,517 km है।" },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography, India: Physical Environment, ch. 1 (ncert.nic.in/textbook/pdf/kegy101.pdf, read 17 Dec 2026): 'a coastline of 6,100 km in the mainland and 7,517 km in the entire geographical coast'."
+    },
+    {
+      "id": "ga-geo-06",
+      "q": { "en": "Which of these rivers flows west through a rift valley into the Arabian Sea?", "hi": "इनमें से कौन-सी नदी भ्रंश घाटी से होकर पश्चिम में अरब सागर में गिरती है?" },
+      "options": { "en": ["Godavari", "Krishna", "Narmada", "Mahanadi"], "hi": ["गोदावरी", "कृष्णा", "नर्मदा", "महानदी"] },
+      "answer": 2,
+      "explain": { "en": "The Narmada and the Tapi flow west through rift valleys. The Godavari, Krishna and Mahanadi flow east into the Bay of Bengal.", "hi": "नर्मदा और तापी भ्रंश घाटियों से होकर पश्चिम की ओर बहती हैं। गोदावरी, कृष्णा और महानदी पूर्व में बंगाल की खाड़ी में गिरती हैं।" },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography ch. 3 Drainage System (ncert.nic.in/textbook/pdf/kegy103.pdf, read 17 Dec 2026): 'The Narmada and the Tapi which flow through the rift valley are, however, exceptions' to the east-flowing Peninsular rivers."
+    },
+    {
+      "id": "ga-geo-07",
+      "q": { "en": "Which river is known as the 'sorrow of Bihar'?", "hi": "किस नदी को 'बिहार का शोक' कहा जाता है?" },
+      "options": { "en": ["Kosi", "Gandak", "Son", "Damodar"], "hi": ["कोसी", "गंडक", "सोन", "दामोदर"] },
+      "answer": 0,
+      "explain": { "en": "The Kosi often changes its course and causes floods, so it is called the sorrow of Bihar. The Damodar was once called the sorrow of Bengal.", "hi": "कोसी बार-बार रास्ता बदलती है और बाढ़ लाती है, इसलिए इसे बिहार का शोक कहते हैं। दामोदर को कभी बंगाल का शोक कहा जाता था।" },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography ch. 3 (ncert.nic.in/textbook/pdf/kegy103.pdf, read 17 Dec 2026): 'River Kosi, also know as the sorrow of Bihar, has been notorious for frequently changing its course'; the Damodar was 'Once known as the sorrow of Bengal'."
+    },
+    {
+      "id": "ga-geo-08",
+      "q": { "en": "Which is the longest tributary of the Ganga?", "hi": "गंगा की सबसे लंबी सहायक नदी कौन-सी है?" },
+      "options": { "en": ["Son", "Yamuna", "Ghaghara", "Gomti"], "hi": ["सोन", "यमुना", "घाघरा", "गोमती"] },
+      "answer": 1,
+      "explain": { "en": "The Yamuna is the westernmost and longest tributary of the Ganga. It rises at the Yamunotri glacier and joins the Ganga at Prayagraj.", "hi": "यमुना गंगा की सबसे पश्चिमी और सबसे लंबी सहायक नदी है। यह यमुनोत्री हिमनद से निकलती है और प्रयागराज में गंगा से मिलती है।" },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography ch. 3 (ncert.nic.in/textbook/pdf/kegy103.pdf, read 17 Dec 2026): 'The Yamuna, the western most and the longest tributary of the Ganga, has its source in the Yamunotri glacier'."
+    },
+    {
+      "id": "ga-geo-09",
+      "q": { "en": "The canals of the Bhakra Nangal project are fed by which river?", "hi": "भाखड़ा नांगल परियोजना की नहरों को किस नदी से पानी मिलता है?" },
+      "options": { "en": ["Beas", "Ravi", "Satluj", "Chenab"], "hi": ["ब्यास", "रावी", "सतलुज", "चिनाब"] },
+      "answer": 2,
+      "explain": { "en": "The Satluj, a tributary of the Indus, feeds the canal system of the Bhakra Nangal project.", "hi": "सिंधु की सहायक नदी सतलुज भाखड़ा नांगल परियोजना की नहर प्रणाली को पानी देती है।" },
+      "checkedBy": "hand",
+      "checkNote": "NCERT Class 11 Geography ch. 3 (ncert.nic.in/textbook/pdf/kegy103.pdf, read 17 Dec 2026), on the Satluj: 'It is a very important tributary as it feeds the canal system of the Bhakra Nangal project.'"
+    },
+    {
+      "id": "ga-geo-10",
+      "q": { "en": "Which was India's first national park, set up in 1936 as Hailey National Park?", "hi": "भारत का पहला राष्ट्रीय उद्यान कौन-सा था, जो 1936 में हेली राष्ट्रीय उद्यान के रूप में बना?" },
+      "options": { "en": ["Kanha", "Jim Corbett", "Gir", "Kaziranga"], "hi": ["कान्हा", "जिम कॉर्बेट", "गिर", "काज़ीरंगा"] },
+      "answer": 1,
+      "explain": { "en": "Jim Corbett National Park in Uttarakhand began in 1936 as Hailey National Park and is India's first national park.", "hi": "उत्तराखंड का जिम कॉर्बेट राष्ट्रीय उद्यान 1936 में हेली राष्ट्रीय उद्यान के रूप में शुरू हुआ और भारत का पहला राष्ट्रीय उद्यान है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: List of national parks of India (en.wikipedia.org/wiki/List_of_national_parks_of_India, read 17 Dec 2026): Jim Corbett, Uttarakhand, 'First national park in India (established in 1936 as Hailey National Park)'."
+    },
+    {
+      "id": "ga-geo-11",
+      "q": { "en": "Kaziranga National Park, home to the most one-horned (Indian) rhinoceros, is in which state?", "hi": "सबसे अधिक एक सींग वाले (भारतीय) गैंडों वाला काज़ीरंगा राष्ट्रीय उद्यान किस राज्य में है?" },
+      "options": { "en": ["West Bengal", "Assam", "Meghalaya", "Arunachal Pradesh"], "hi": ["पश्चिम बंगाल", "असम", "मेघालय", "अरुणाचल प्रदेश"] },
+      "answer": 1,
+      "explain": { "en": "Kaziranga is in Assam. It has the world's largest population of the Indian rhinoceros and is a UNESCO World Heritage Site.", "hi": "काज़ीरंगा असम में है। यहाँ दुनिया में सबसे अधिक भारतीय गैंडे हैं और यह यूनेस्को विश्व धरोहर स्थल है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Kaziranga National Park (en.wikipedia.org/wiki/Kaziranga_National_Park, read 17 Dec 2026): in Assam, with 'the world's largest population of the Indian rhinoceros'; World Heritage Site since 1985."
+    },
+    {
+      "id": "ga-geo-12",
+      "q": { "en": "Gir National Park, the only place in Asia with wild Asiatic lions, is in which state?", "hi": "एशिया में जंगली एशियाई शेरों की एकमात्र जगह गिर राष्ट्रीय उद्यान किस राज्य में है?" },
+      "options": { "en": ["Rajasthan", "Madhya Pradesh", "Gujarat", "Maharashtra"], "hi": ["राजस्थान", "मध्य प्रदेश", "गुजरात", "महाराष्ट्र"] },
+      "answer": 2,
+      "explain": { "en": "Gir is in Gujarat. It is the only area in Asia where Asiatic lions live in the wild.", "hi": "गिर गुजरात में है। यह एशिया में एकमात्र क्षेत्र है जहाँ एशियाई शेर जंगल में रहते हैं।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Gir National Park (en.wikipedia.org/wiki/Gir_National_Park, read 17 Dec 2026): 'it is the only area in Asia where Asiatic lions occur'. List of national parks of India: Gujarat, 'Only habitat of Asiatic Lion'."
+    },
+    {
+      "id": "ga-geo-13",
+      "q": { "en": "Sundarbans National Park, a tiger reserve in the mangroves of the Ganga delta, is in which state?", "hi": "गंगा डेल्टा के मैंग्रोव में बाघ अभयारण्य सुंदरबन राष्ट्रीय उद्यान किस राज्य में है?" },
+      "options": { "en": ["Odisha", "West Bengal", "Assam", "Andhra Pradesh"], "hi": ["ओडिशा", "पश्चिम बंगाल", "असम", "आंध्र प्रदेश"] },
+      "answer": 1,
+      "explain": { "en": "Sundarbans National Park is in West Bengal. It is a tiger reserve, a Ramsar site and a UNESCO World Heritage Site.", "hi": "सुंदरबन राष्ट्रीय उद्यान पश्चिम बंगाल में है। यह बाघ अभयारण्य, रामसर स्थल और यूनेस्को विश्व धरोहर स्थल है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: List of national parks of India (en.wikipedia.org/wiki/List_of_national_parks_of_India, read 17 Dec 2026): Sundarbans National Park, West Bengal, 'UNESCO World Heritage Site Ramsar site Tiger reserve'."
+    },
+    {
+      "id": "ga-geo-14",
+      "q": { "en": "Periyar National Park, an elephant and tiger reserve, is in which state?", "hi": "हाथी और बाघ अभयारण्य पेरियार राष्ट्रीय उद्यान किस राज्य में है?" },
+      "options": { "en": ["Kerala", "Tamil Nadu", "Karnataka", "Goa"], "hi": ["केरल", "तमिलनाडु", "कर्नाटक", "गोवा"] },
+      "answer": 0,
+      "explain": { "en": "Periyar National Park is in Kerala and is both an elephant reserve and a tiger reserve. Bandipur is in Karnataka.", "hi": "पेरियार राष्ट्रीय उद्यान केरल में है और हाथी तथा बाघ दोनों का अभयारण्य है। बांदीपुर कर्नाटक में है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: List of national parks of India (en.wikipedia.org/wiki/List_of_national_parks_of_India, read 17 Dec 2026): Periyar National Park, Kerala, 'An elephant reserve and a tiger reserve'; Bandipur under Karnataka."
+    },
+    {
+      "id": "ga-geo-15",
+      "q": { "en": "Chilika, a large lagoon of brackish water on the east coast, is in which state?", "hi": "पूर्वी तट पर खारे पानी की बड़ी लैगून चिल्का किस राज्य में है?" },
+      "options": { "en": ["Andhra Pradesh", "Tamil Nadu", "Odisha", "West Bengal"], "hi": ["आंध्र प्रदेश", "तमिलनाडु", "ओडिशा", "पश्चिम बंगाल"] },
+      "answer": 2,
+      "explain": { "en": "Chilika is in Odisha. It is the largest brackish water lagoon along the east coast of India.", "hi": "चिल्का ओडिशा में है। यह भारत के पूर्वी तट पर खारे पानी की सबसे बड़ी लैगून है।" },
+      "checkedBy": "hand",
+      "checkNote": "Wikipedia: Chilika Lake (en.wikipedia.org/wiki/Chilika_Lake, read 17 Dec 2026): a brackish water lagoon in Odisha, the 'largest brackish water lagoon with estuarine characteristics along the east coast of Indian sub-continent'."
+    }
+  ]
+}
