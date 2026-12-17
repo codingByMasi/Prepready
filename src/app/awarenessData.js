@@ -1,6 +1,7 @@
-// Build time: one general awareness notes page (notes, key facts, a 15-question quiz and related sets) in the page language.
+// Build time: one quiz notes page (general awareness, English or Hindi: notes, key facts, a 15-question quiz and related sets) in the page language.
 import { examById, setBySlug } from '../content/catalog.js';
 import { awarenessIn, awarenessQuizSlug, awarenessSyllabus, awarenessTopic } from '../content/awareness.js';
+import { languageIn, languageSyllabus, languageTopic } from '../content/language.js';
 import { pick } from '../shared/i18n/i18n.js';
 
 export const awarenessSummary = (s, lang) => ({ slug: s.slug, area: s.area, name: pick(s.name, lang), summary: pick(s.summary, lang), count: s.questions.length });
@@ -9,10 +10,19 @@ const relatedSet = (s, lang) => ({ slug: s.slug, title: pick(s.title, lang), sub
 
 const question = (q, lang) => ({ id: q.id, q: pick(q.q, lang), options: pick(q.options, lang), answer: q.answer, explain: pick(q.explain, lang) });
 
-export function awarenessTopicData(country, slug, lang) {
-  const s = awarenessTopic(country, slug);
+// Finds a quiz notes topic and the list it belongs to: general awareness, or the language pages of the same area (English or Hindi).
+function findTopic(country, slug) {
+  const ga = awarenessTopic(country, slug);
+  if (ga) return { s: ga, list: awarenessIn(country), syllabus: awarenessSyllabus[country] || [] };
+  const s = languageTopic(country, slug);
   if (!s) return null;
-  const list = awarenessIn(country);
+  return { s, list: languageIn(country).filter((t) => t.area === s.area), syllabus: languageSyllabus[country] || [] };
+}
+
+export function awarenessTopicData(country, slug, lang) {
+  const found = findTopic(country, slug);
+  if (!found) return null;
+  const { s, list, syllabus } = found;
   const after = list[(list.indexOf(s) + 1) % list.length];
   const related = s.related.map((r) => setBySlug(country, r)).filter(Boolean).map((r) => relatedSet(r, lang));
   return {
@@ -25,6 +35,6 @@ export function awarenessTopicData(country, slug, lang) {
     quiz: { slug: awarenessQuizSlug(s.slug), title: pick(s.name, lang), questions: s.questions.map((q) => question(q, lang)), next: related[0] || null },
     related,
     nextTopic: after && after !== s ? awarenessSummary(after, lang) : null,
-    syllabus: (awarenessSyllabus[country] || []).map((n) => ({ ...n, exam: pick(examById(country, n.exam)?.name, lang) })),
+    syllabus: syllabus.map((n) => ({ ...n, exam: pick(examById(country, n.exam)?.name, lang) })),
   };
 }

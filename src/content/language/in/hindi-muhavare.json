@@ -1,0 +1,496 @@
+{
+  "slug": "hindi-muhavare",
+  "order": 4,
+  "area": "hindi",
+  "syllabusItem": {
+    "en": "Hindi language: मुहावरे (idioms)",
+    "hi": "हिंदी भाषा: मुहावरे"
+  },
+  "exams": [
+    "ssc-gd"
+  ],
+  "related": [],
+  "name": {
+    "en": "Hindi idioms (मुहावरे)",
+    "hi": "मुहावरे"
+  },
+  "summary": {
+    "en": "Common muhavare grouped by body part and feeling, how to avoid the literal trap, and 15 practice questions.",
+    "hi": "शरीर के अंगों और भावों के हिसाब से आम मुहावरे, शाब्दिक जाल से बचने का तरीका और 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    {
+      "name": "Rekhta dictionary",
+      "url": "https://www.rekhta.org/urdudictionary"
+    },
+    {
+      "name": "Hindi Wikipedia: मुहावरा",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A5%81%E0%A4%B9%E0%A4%BE%E0%A4%B5%E0%A4%B0%E0%A4%BE"
+    }
+  ],
+  "notes": {
+    "en": [
+      "A muhavara (मुहावरा) is a group of words with a special meaning that is different from the meaning of its single words. \"नौ दो ग्यारह होना\" has nothing to do with arithmetic: it means to run away. A muhavara usually ends in a verb such as होना, करना or जाना, and it is used inside a sentence. A लोकोक्ति (proverb) is different: it is a complete saying that can stand alone.",
+      "Why muhavare are tricky. One option is usually built from the literal words. For \"दाँतों तले उँगली दबाना\", an option like \"दाँत का दर्द होना\" uses the real words, but the meaning is to be greatly surprised. For \"हाथ पीले करना\", \"हल्दी लगाना\" is the literal trap; the muhavara means to get a daughter married.",
+      "Learn by body parts. Many muhavare use parts of the body. आँख का तारा = very dear. नाक में दम करना = to trouble a lot. कान भरना = to turn someone against another. मुँह में पानी भर आना = to long for something. अपने पैरों पर कुल्हाड़ी मारना = to harm yourself by your own action.",
+      "Learn by feelings. Anger: आग बबूला होना. Shame: पानी-पानी होना. Surprise: दाँतों तले उँगली दबाना. Joy: घी के दीये जलाना. Noise and fuss: आसमान सिर पर उठाना. Grouping by feeling makes it easy to match a muhavara to the mood of a sentence.",
+      "Other useful muhavare. ईद का चाँद होना = to be seen very rarely. टेढ़ी खीर = a difficult task. उल्टी गंगा बहाना = to act against the usual custom.",
+      "Forms can differ slightly. Dictionaries sometimes list a muhavara with a different word: पाँव for पैर, चराग़ for दीया, बगूला for बबूला. The meaning stays the same, so do not be confused when the wording changes a little.",
+      "The verb changes, the rest does not. In a sentence, the verb at the end of a muhavara takes the tense and person of the sentence: चोर पुलिस को देखकर नौ दो ग्यारह हो गया. The other words stay fixed. So learn each muhavara in its basic form with होना or करना, and then fit the verb to the sentence.",
+      "How to solve: first cross out the literal option. Then think of a sentence in which you have heard the muhavara, and ask what the speaker felt or did. If the muhavara is inside a sentence, read the whole sentence; the situation often gives the meaning away.",
+      "To practise, write one sentence of your own for each muhavara, and learn five new ones each week."
+    ],
+    "hi": [
+      "मुहावरा शब्दों का ऐसा समूह है जिसका एक खास अर्थ होता है, जो उसके अलग-अलग शब्दों के अर्थ से अलग है। \"नौ दो ग्यारह होना\" का गणित से कोई लेना-देना नहीं: इसका अर्थ है भाग जाना। मुहावरा आमतौर पर होना, करना या जाना जैसी क्रिया पर खत्म होता है, और वाक्य के अंदर प्रयोग होता है। लोकोक्ति (कहावत) अलग है: वह एक पूरा कथन है जो अकेले भी बोला जा सकता है।",
+      "मुहावरे कठिन क्यों लगते हैं। एक विकल्प अक्सर शाब्दिक शब्दों से बना होता है। \"दाँतों तले उँगली दबाना\" के लिए \"दाँत का दर्द होना\" जैसा विकल्प असली शब्दों से बना है, पर अर्थ है बहुत हैरान होना। \"हाथ पीले करना\" के लिए \"हल्दी लगाना\" शाब्दिक जाल है; मुहावरे का अर्थ है बेटी का विवाह करना।",
+      "शरीर के अंगों से सीखें। बहुत से मुहावरों में शरीर के अंग आते हैं। आँख का तारा = बहुत प्यारा। नाक में दम करना = बहुत परेशान करना। कान भरना = किसी को दूसरे के विरुद्ध भड़काना। मुँह में पानी भर आना = किसी चीज़ के लिए ललचाना। अपने पैरों पर कुल्हाड़ी मारना = अपने ही काम से अपना नुकसान करना।",
+      "भावों से सीखें। गुस्सा: आग बबूला होना। शर्म: पानी-पानी होना। हैरानी: दाँतों तले उँगली दबाना। खुशी: घी के दीये जलाना। शोर और हंगामा: आसमान सिर पर उठाना। भाव के हिसाब से समूह बनाने से वाक्य के भाव से मुहावरा मिलाना आसान हो जाता है।",
+      "कुछ और काम के मुहावरे। ईद का चाँद होना = बहुत कम दिखाई देना। टेढ़ी खीर = कठिन काम। उल्टी गंगा बहाना = रीति के विरुद्ध काम करना।",
+      "रूप थोड़े अलग हो सकते हैं। शब्दकोश कभी-कभी मुहावरे को किसी दूसरे शब्द के साथ लिखते हैं: पैर की जगह पाँव, दीया की जगह चराग़, बबूला की जगह बगूला। अर्थ वही रहता है, इसलिए शब्द थोड़े बदलें तो उलझें नहीं।",
+      "क्रिया बदलती है, बाकी नहीं। वाक्य में मुहावरे के अंत की क्रिया वाक्य के काल और पुरुष के हिसाब से बदलती है: चोर पुलिस को देखकर नौ दो ग्यारह हो गया। बाकी शब्द वैसे ही रहते हैं। इसलिए हर मुहावरा होना या करना वाले मूल रूप में सीखें, फिर क्रिया को वाक्य के हिसाब से ढालें।",
+      "हल करने का तरीका: पहले शाब्दिक विकल्प काटें। फिर कोई ऐसा वाक्य सोचें जिसमें आपने यह मुहावरा सुना हो, और सोचें कि बोलने वाले ने क्या महसूस किया या क्या किया। अगर मुहावरा वाक्य के अंदर हो, तो पूरा वाक्य पढ़ें; स्थिति से अक्सर अर्थ पता चल जाता है।",
+      "अभ्यास के लिए हर मुहावरे का अपना एक वाक्य लिखें, और हर हफ़्ते पाँच नए मुहावरे सीखें।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "A muhavara has a special meaning, not the meaning of its words.",
+      "A muhavara is used inside a sentence; a लोकोक्ति stands alone.",
+      "Cross out the literal option first (हल्दी लगाना for हाथ पीले करना).",
+      "आग बबूला होना = very angry; पानी-पानी होना = deeply ashamed.",
+      "ईद का चाँद होना = rarely seen; टेढ़ी खीर = a difficult task.",
+      "Small changes in wording (पैर / पाँव) do not change the meaning."
+    ],
+    "hi": [
+      "मुहावरे का खास अर्थ होता है, उसके शब्दों का सीधा अर्थ नहीं।",
+      "मुहावरा वाक्य के अंदर प्रयोग होता है; लोकोक्ति अकेले बोली जा सकती है।",
+      "पहले शाब्दिक विकल्प काटें (हाथ पीले करना के लिए हल्दी लगाना)।",
+      "आग बबूला होना = बहुत गुस्सा; पानी-पानी होना = बहुत लज्जित।",
+      "ईद का चाँद होना = बहुत कम दिखना; टेढ़ी खीर = कठिन काम।",
+      "शब्दों के छोटे बदलाव (पैर / पाँव) से अर्थ नहीं बदलता।"
+    ]
+  },
+  "questions": [
+    {
+      "id": "hi-mhv-01",
+      "q": {
+        "en": "Choose the meaning of the muhavara (मुहावरा) \"नौ दो ग्यारह होना\".",
+        "hi": "मुहावरे \"नौ दो ग्यारह होना\" का अर्थ चुनें।"
+      },
+      "options": {
+        "en": [
+          "हिसाब लगाना",
+          "भाग जाना",
+          "जल्दी गिनना",
+          "धोखा देना"
+        ],
+        "hi": [
+          "हिसाब लगाना",
+          "भाग जाना",
+          "जल्दी गिनना",
+          "धोखा देना"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "It means to run away. The numbers are only a picture; nothing is being counted.",
+        "hi": "इसका अर्थ है भाग जाना। संख्याएँ केवल तस्वीर हैं; कुछ गिना नहीं जा रहा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=नौ दो ग्यारह होना): meaning given as to run away (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-mhv-02",
+      "q": {
+        "en": "Choose the meaning of the muhavara (मुहावरा) \"आँख का तारा\".",
+        "hi": "मुहावरे \"आँख का तारा\" का अर्थ चुनें।"
+      },
+      "options": {
+        "en": [
+          "आँख की बीमारी",
+          "आसमान का तारा",
+          "बहुत प्यारा",
+          "बहुत चतुर"
+        ],
+        "hi": [
+          "आँख की बीमारी",
+          "आसमान का तारा",
+          "बहुत प्यारा",
+          "बहुत चतुर"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "It means someone very dear, like \"the apple of one's eye\" in English.",
+        "hi": "इसका अर्थ है बहुत प्यारा व्यक्ति, जैसे अंग्रेज़ी में \"apple of one's eye\"।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=आँख का तारा): meaning given as apple of one's eye, a very dear person (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-mhv-03",
+      "q": {
+        "en": "Choose the meaning of the muhavara (मुहावरा) \"दाँतों तले उँगली दबाना\".",
+        "hi": "मुहावरे \"दाँतों तले उँगली दबाना\" का अर्थ चुनें।"
+      },
+      "options": {
+        "en": [
+          "दाँत का दर्द होना",
+          "चुप रहना",
+          "डर जाना",
+          "हैरान होना"
+        ],
+        "hi": [
+          "दाँत का दर्द होना",
+          "चुप रहना",
+          "डर जाना",
+          "हैरान होना"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "It means to be greatly surprised.",
+        "hi": "इसका अर्थ है बहुत हैरान (आश्चर्यचकित) होना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=दाँतों तले उँगली दबाना): to be astonished (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-mhv-04",
+      "q": {
+        "en": "Choose the meaning of the muhavara (मुहावरा) \"अपने पैरों पर कुल्हाड़ी मारना\".",
+        "hi": "मुहावरे \"अपने पैरों पर कुल्हाड़ी मारना\" का अर्थ चुनें।"
+      },
+      "options": {
+        "en": [
+          "अपना ही नुकसान करना",
+          "कड़ी मेहनत करना",
+          "लकड़ी काटना",
+          "दूसरों की मदद करना"
+        ],
+        "hi": [
+          "अपना ही नुकसान करना",
+          "कड़ी मेहनत करना",
+          "लकड़ी काटना",
+          "दूसरों की मदद करना"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "It means to harm yourself by your own action.",
+        "hi": "इसका अर्थ है अपने ही काम से अपना नुकसान करना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=अपने पाँव पर आप कुल्हाड़ी मारना): to harm oneself; listed there with पाँव, the form with पैरों is the common Hindi form (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-mhv-05",
+      "q": {
+        "en": "Choose the meaning of the muhavara (मुहावरा) \"नाक में दम करना\".",
+        "hi": "मुहावरे \"नाक में दम करना\" का अर्थ चुनें।"
+      },
+      "options": {
+        "en": [
+          "साँस रोकना",
+          "बहुत परेशान करना",
+          "घमंड करना",
+          "ज़ुकाम होना"
+        ],
+        "hi": [
+          "साँस रोकना",
+          "बहुत परेशान करना",
+          "घमंड करना",
+          "ज़ुकाम होना"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "It means to trouble someone a lot.",
+        "hi": "इसका अर्थ है किसी को बहुत परेशान करना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=नाक में दम करना): to harass, to pester (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-mhv-06",
+      "q": {
+        "en": "Choose the meaning of the muhavara (मुहावरा) \"आसमान सिर पर उठाना\".",
+        "hi": "मुहावरे \"आसमान सिर पर उठाना\" का अर्थ चुनें।"
+      },
+      "options": {
+        "en": [
+          "बहुत ऊँचा कूदना",
+          "भारी बोझ उठाना",
+          "बहुत शोर मचाना",
+          "बहुत घमंड करना"
+        ],
+        "hi": [
+          "बहुत ऊँचा कूदना",
+          "भारी बोझ उठाना",
+          "बहुत शोर मचाना",
+          "बहुत घमंड करना"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "It means to make a great fuss or noise.",
+        "hi": "इसका अर्थ है बहुत शोर या हंगामा मचाना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=आसमान सिर पर उठाना): to make much fuss, to raise a great noise (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-mhv-07",
+      "q": {
+        "en": "Choose the meaning of the muhavara (मुहावरा) \"ईद का चाँद होना\".",
+        "hi": "मुहावरे \"ईद का चाँद होना\" का अर्थ चुनें।"
+      },
+      "options": {
+        "en": [
+          "त्योहार मनाना",
+          "बहुत सुंदर होना",
+          "रात में घूमना",
+          "बहुत दिनों बाद दिखाई देना"
+        ],
+        "hi": [
+          "त्योहार मनाना",
+          "बहुत सुंदर होना",
+          "रात में घूमना",
+          "बहुत दिनों बाद दिखाई देना"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "It means to be seen very rarely, like a friend who seldom visits.",
+        "hi": "इसका अर्थ है बहुत कम या बहुत दिनों बाद दिखाई देना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=ईद का चाँद): one who is rarely seen (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-mhv-08",
+      "q": {
+        "en": "Choose the meaning of the muhavara (मुहावरा) \"घी के दीये जलाना\".",
+        "hi": "मुहावरे \"घी के दीये जलाना\" का अर्थ चुनें।"
+      },
+      "options": {
+        "en": [
+          "खुशी मनाना",
+          "पैसा बर्बाद करना",
+          "पूजा करना",
+          "अँधेरा दूर करना"
+        ],
+        "hi": [
+          "खुशी मनाना",
+          "पैसा बर्बाद करना",
+          "पूजा करना",
+          "अँधेरा दूर करना"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "It means to celebrate with great joy.",
+        "hi": "इसका अर्थ है बहुत खुशी मनाना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=घी के चराग़ जलाना): to rejoice, to celebrate; listed there with चराग़, the form with दीये is the common Hindi form (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-mhv-09",
+      "q": {
+        "en": "Choose the meaning of the muhavara (मुहावरा) \"हाथ पीले करना\".",
+        "hi": "मुहावरे \"हाथ पीले करना\" का अर्थ चुनें।"
+      },
+      "options": {
+        "en": [
+          "हल्दी लगाना",
+          "बेटी का विवाह करना",
+          "बीमार पड़ना",
+          "डर जाना"
+        ],
+        "hi": [
+          "हल्दी लगाना",
+          "बेटी का विवाह करना",
+          "बीमार पड़ना",
+          "डर जाना"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "It means to get a daughter married. Turmeric on the hands is part of the wedding custom.",
+        "hi": "इसका अर्थ है बेटी का विवाह करना। हाथों पर हल्दी लगाना विवाह की रस्म है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=हाथ पीले करना): to marry off a daughter (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-mhv-10",
+      "q": {
+        "en": "Choose the meaning of the muhavara (मुहावरा) \"कान भरना\".",
+        "hi": "मुहावरे \"कान भरना\" का अर्थ चुनें।"
+      },
+      "options": {
+        "en": [
+          "ध्यान से सुनना",
+          "कान का इलाज करना",
+          "किसी के विरुद्ध भड़काना",
+          "ऊँची आवाज़ में बोलना"
+        ],
+        "hi": [
+          "ध्यान से सुनना",
+          "कान का इलाज करना",
+          "किसी के विरुद्ध भड़काना",
+          "ऊँची आवाज़ में बोलना"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "It means to turn someone against another person with complaints.",
+        "hi": "इसका अर्थ है चुगली करके किसी को दूसरे के विरुद्ध भड़काना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=कान भरना): to poison someone's mind against another (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-mhv-11",
+      "q": {
+        "en": "Choose the meaning of the muhavara (मुहावरा) \"मुँह में पानी भर आना\".",
+        "hi": "मुहावरे \"मुँह में पानी भर आना\" का अर्थ चुनें।"
+      },
+      "options": {
+        "en": [
+          "प्यास लगना",
+          "रो पड़ना",
+          "चुप हो जाना",
+          "किसी चीज़ के लिए ललचाना"
+        ],
+        "hi": [
+          "प्यास लगना",
+          "रो पड़ना",
+          "चुप हो जाना",
+          "किसी चीज़ के लिए ललचाना"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "It means to feel a strong wish to have something, usually tasty food.",
+        "hi": "इसका अर्थ है किसी चीज़, अक्सर स्वादिष्ट भोजन, के लिए ललचाना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=मुँह में पानी भर आना): the mouth waters, to covet (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-mhv-12",
+      "q": {
+        "en": "Choose the meaning of the muhavara (मुहावरा) \"पानी-पानी होना\".",
+        "hi": "मुहावरे \"पानी-पानी होना\" का अर्थ चुनें।"
+      },
+      "options": {
+        "en": [
+          "बहुत लज्जित होना",
+          "बहुत प्यासा होना",
+          "बाढ़ आना",
+          "बहुत खुश होना"
+        ],
+        "hi": [
+          "बहुत लज्जित होना",
+          "बहुत प्यासा होना",
+          "बाढ़ आना",
+          "बहुत खुश होना"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "It means to feel deeply ashamed.",
+        "hi": "इसका अर्थ है बहुत लज्जित (शर्मिंदा) होना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=पानी-पानी होना): to be overwhelmed with shame (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-mhv-13",
+      "q": {
+        "en": "Choose the meaning of the muhavara (मुहावरा) \"टेढ़ी खीर\".",
+        "hi": "मुहावरे \"टेढ़ी खीर\" का अर्थ चुनें।"
+      },
+      "options": {
+        "en": [
+          "मीठा भोजन",
+          "कठिन काम",
+          "टेढ़ा रास्ता",
+          "आसान बात"
+        ],
+        "hi": [
+          "मीठा भोजन",
+          "कठिन काम",
+          "टेढ़ा रास्ता",
+          "आसान बात"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "It means a difficult task.",
+        "hi": "इसका अर्थ है कठिन काम।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=टेढ़ी खीर): a difficult matter (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-mhv-14",
+      "q": {
+        "en": "Choose the meaning of the muhavara (मुहावरा) \"उल्टी गंगा बहाना\".",
+        "hi": "मुहावरे \"उल्टी गंगा बहाना\" का अर्थ चुनें।"
+      },
+      "options": {
+        "en": [
+          "नदी में तैरना",
+          "बहुत दान करना",
+          "रीति के विरुद्ध काम करना",
+          "बाढ़ रोकना"
+        ],
+        "hi": [
+          "नदी में तैरना",
+          "बहुत दान करना",
+          "रीति के विरुद्ध काम करना",
+          "बाढ़ रोकना"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "It means to do something against the usual custom or order.",
+        "hi": "इसका अर्थ है रीति या चलन के विरुद्ध काम करना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=उल्टी गंगा बहाना): to act against custom, to do the contrary (read 17 Dec 2026)"
+    },
+    {
+      "id": "hi-mhv-15",
+      "q": {
+        "en": "Choose the meaning of the muhavara (मुहावरा) \"आग बबूला होना\".",
+        "hi": "मुहावरे \"आग बबूला होना\" का अर्थ चुनें।"
+      },
+      "options": {
+        "en": [
+          "आग लगाना",
+          "बहुत खुश होना",
+          "बीमार होना",
+          "बहुत गुस्सा होना"
+        ],
+        "hi": [
+          "आग लगाना",
+          "बहुत खुश होना",
+          "बीमार होना",
+          "बहुत गुस्सा होना"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "It means to become very angry.",
+        "hi": "इसका अर्थ है बहुत गुस्सा होना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Rekhta dictionary (rekhta.org/urdudictionary?keyword=आग-बगूला होना): to be mad with fury; listed there as बगूला, the form बबूला is the common Hindi form (read 17 Dec 2026)"
+    }
+  ]
+}

@@ -1,0 +1,488 @@
+{
+  "slug": "english-idioms-phrases",
+  "order": 5,
+  "area": "english",
+  "syllabusItem": {
+    "en": "English language: idioms and phrases",
+    "hi": "अंग्रेज़ी भाषा: idioms और phrases"
+  },
+  "exams": [
+    "ssc-gd"
+  ],
+  "related": [],
+  "name": {
+    "en": "English idioms and phrases",
+    "hi": "अंग्रेज़ी idioms और phrases"
+  },
+  "summary": {
+    "en": "How to find an idiom's meaning without falling for the literal option, with 15 practice questions.",
+    "hi": "शाब्दिक अर्थ वाले जाल से बचकर idiom का अर्थ कैसे पहचानें, साथ में 15 अभ्यास प्रश्न।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    {
+      "name": "Merriam-Webster dictionary",
+      "url": "https://www.merriam-webster.com/"
+    }
+  ],
+  "notes": {
+    "en": [
+      "An idiom is a group of words whose meaning is different from the meanings of the single words. \"A piece of cake\" in an exam question is not about food: it means something very easy. Idiom questions usually give the idiom, often inside a sentence, and ask you to choose its meaning from four options.",
+      "Why idioms are tricky. One option is usually the literal meaning. For \"break the ice\", an option like \"cool a drink\" uses the real words, ice and cold, but it is wrong. Examiners add such options on purpose. Your first step is to cross out the option that only repeats the picture in the words.",
+      "Use the sentence. When the idiom comes inside a sentence, read the whole sentence. In \"It was getting dark, so the workers decided to call it a day\", the darkness tells you they stopped working. In \"Rohit stayed home because he was feeling under the weather\", staying home suggests illness, not rain. The sentence is your best clue.",
+      "Learn idioms by theme. Easy and hard: a piece of cake (very easy), bite the bullet (accept something hard and go on). Time: once in a blue moon (very rarely), burn the midnight oil (study late at night), call it a day (stop work for now). Trouble: in hot water (in trouble), face the music (accept the results of your actions). Talking: break the ice (start a conversation), beat about the bush (avoid the point), let the cat out of the bag (tell a secret), hit the nail on the head (be exactly right).",
+      "More useful idioms. An arm and a leg is a very large amount of money. Under the weather means slightly ill. See eye to eye means agree. Get cold feet means become nervous and want to back out of a plan. Notice that none of these meanings can be guessed from the single words, which is exactly why you must learn them as whole units.",
+      "British and American forms. Some idioms have two forms. Indian exams often use the British \"beat about the bush\", while American dictionaries list \"beat around the bush\". Both mean the same thing, so do not be confused if you see either.",
+      "How to practise: write each idiom with one sentence of your own, read the list aloud once a day, and test yourself by covering the meanings. Learning ten idioms well is better than reading a hundred once."
+    ],
+    "hi": [
+      "idiom (मुहावरा) शब्दों का ऐसा समूह है जिसका अर्थ अलग-अलग शब्दों के अर्थ से अलग होता है। परीक्षा में \"a piece of cake\" का खाने से कोई लेना-देना नहीं: इसका अर्थ है बहुत आसान काम। idiom प्रश्नों में आमतौर पर idiom, अक्सर एक वाक्य के अंदर, दिया जाता है और चार विकल्पों में से उसका अर्थ पूछा जाता है।",
+      "idiom कठिन क्यों लगते हैं। एक विकल्प अक्सर शब्दों का सीधा (शाब्दिक) अर्थ होता है। \"break the ice\" के लिए \"cool a drink\" जैसा विकल्प असली शब्दों, बर्फ़ और ठंड, से बना है, पर गलत है। परीक्षक ऐसे विकल्प जानबूझकर देते हैं। पहला कदम है वह विकल्प काटना जो सिर्फ़ शब्दों की तस्वीर दोहराता है।",
+      "वाक्य का सहारा लें। जब idiom वाक्य के अंदर हो, तो पूरा वाक्य पढ़ें। \"It was getting dark, so the workers decided to call it a day\" में अँधेरा बताता है कि उन्होंने काम बंद किया। \"Rohit stayed home because he was feeling under the weather\" में घर पर रहना बीमारी की ओर इशारा करता है, बारिश की ओर नहीं। वाक्य ही आपका सबसे अच्छा सुराग है।",
+      "idiom विषय के हिसाब से सीखें। आसान और कठिन: a piece of cake (बहुत आसान), bite the bullet (कठिन बात स्वीकार कर आगे बढ़ना)। समय: once in a blue moon (बहुत कम), burn the midnight oil (देर रात तक पढ़ना), call it a day (अभी के लिए काम बंद करना)। मुसीबत: in hot water (मुसीबत में), face the music (अपने किए का नतीजा भुगतना)। बातचीत: break the ice (बातचीत शुरू करना), beat about the bush (असली बात टालना), let the cat out of the bag (राज़ खोलना), hit the nail on the head (बिल्कुल सही कहना)।",
+      "कुछ और काम के idiom। an arm and a leg यानी बहुत ज़्यादा पैसा। under the weather यानी थोड़ी तबीयत खराब। see eye to eye यानी सहमत होना। get cold feet यानी घबराकर किसी योजना से पीछे हटने का मन होना। ध्यान दें कि इनमें से कोई भी अर्थ अलग-अलग शब्दों से अंदाज़ा नहीं लगाया जा सकता, इसीलिए इन्हें पूरी इकाई के रूप में सीखना ज़रूरी है।",
+      "ब्रिटिश और अमेरिकी रूप। कुछ idiom के दो रूप होते हैं। भारतीय परीक्षाओं में अक्सर ब्रिटिश \"beat about the bush\" आता है, जबकि अमेरिकी शब्दकोश \"beat around the bush\" लिखते हैं। दोनों का अर्थ एक ही है, इसलिए कोई भी रूप दिखे तो उलझें नहीं।",
+      "अभ्यास कैसे करें: हर idiom के साथ अपना एक वाक्य लिखें, सूची रोज़ एक बार ज़ोर से पढ़ें, और अर्थ ढककर खुद को जाँचें। दस idiom अच्छी तरह सीखना सौ idiom एक बार पढ़ने से बेहतर है।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "An idiom's meaning is not the sum of its words.",
+      "Cross out the literal option first; it is usually a trap.",
+      "Read the whole sentence: it often shows the meaning.",
+      "in hot water = in trouble; face the music = accept the results.",
+      "once in a blue moon = very rarely; call it a day = stop work for now.",
+      "beat about the bush (British) = beat around the bush (American)."
+    ],
+    "hi": [
+      "idiom का अर्थ उसके शब्दों के अर्थ को जोड़ने से नहीं बनता।",
+      "पहले शाब्दिक अर्थ वाला विकल्प काटें; वह अक्सर जाल होता है।",
+      "पूरा वाक्य पढ़ें: उससे अक्सर अर्थ पता चल जाता है।",
+      "in hot water = मुसीबत में; face the music = अपने किए का नतीजा भुगतना।",
+      "once in a blue moon = बहुत कम; call it a day = अभी के लिए काम बंद।",
+      "beat about the bush (ब्रिटिश) = beat around the bush (अमेरिकी)।"
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-idm-01",
+      "q": {
+        "en": "Choose the meaning of the idiom \"a piece of cake\" as used here: For Ravi, the spelling test was a piece of cake.",
+        "hi": "मुहावरे \"a piece of cake\" का अर्थ चुनें, जैसा यहाँ प्रयोग हुआ है: For Ravi, the spelling test was a piece of cake."
+      },
+      "options": {
+        "en": [
+          "something very tasty",
+          "something easily done",
+          "a small reward",
+          "a hard task"
+        ],
+        "hi": [
+          "something very tasty",
+          "something easily done",
+          "a small reward",
+          "a hard task"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"A piece of cake\" is something easily done.",
+        "hi": "\"a piece of cake\" का अर्थ है बहुत आसान काम।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/piece of cake: \"something easily done : cinch, breeze\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-idm-02",
+      "q": {
+        "en": "Choose the meaning of the idiom \"once in a blue moon\" as used here: My uncle visits us once in a blue moon.",
+        "hi": "मुहावरे \"once in a blue moon\" का अर्थ चुनें, जैसा यहाँ प्रयोग हुआ है: My uncle visits us once in a blue moon."
+      },
+      "options": {
+        "en": [
+          "every night",
+          "on full-moon nights",
+          "very rarely",
+          "very often"
+        ],
+        "hi": [
+          "every night",
+          "on full-moon nights",
+          "very rarely",
+          "very often"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"Once in a blue moon\" means very rarely.",
+        "hi": "\"once in a blue moon\" का अर्थ है बहुत कम, कभी-कभार।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/once in a blue moon: \"very rarely\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-idm-03",
+      "q": {
+        "en": "Choose the meaning of the idiom \"break the ice\" as used here: The new monitor told a joke to break the ice.",
+        "hi": "मुहावरे \"break the ice\" का अर्थ चुनें, जैसा यहाँ प्रयोग हुआ है: The new monitor told a joke to break the ice."
+      },
+      "options": {
+        "en": [
+          "start a quarrel",
+          "end a meeting",
+          "cool a drink",
+          "get a conversation started"
+        ],
+        "hi": [
+          "start a quarrel",
+          "end a meeting",
+          "cool a drink",
+          "get a conversation started"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "To \"break the ice\" is to get past the first awkward moments and start talking.",
+        "hi": "\"break the ice\" का अर्थ है झिझक तोड़कर बातचीत शुरू करना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/break the ice: \"to make a beginning; to get through the first difficulties in starting a conversation\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-idm-04",
+      "q": {
+        "en": "Choose the meaning of the idiom \"hit the nail on the head\" as used here: You hit the nail on the head when you said the plan needs more time.",
+        "hi": "मुहावरे \"hit the nail on the head\" का अर्थ चुनें, जैसा यहाँ प्रयोग हुआ है: You hit the nail on the head when you said the plan needs more time."
+      },
+      "options": {
+        "en": [
+          "were exactly right",
+          "hurt someone",
+          "worked very hard",
+          "made a mistake"
+        ],
+        "hi": [
+          "were exactly right",
+          "hurt someone",
+          "worked very hard",
+          "made a mistake"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "To \"hit the nail on the head\" is to be exactly right.",
+        "hi": "\"hit the nail on the head\" का अर्थ है बिल्कुल सही बात कहना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/hit the nail on the head: \"to be exactly right\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-idm-05",
+      "q": {
+        "en": "Choose the meaning of the idiom \"burn the midnight oil\" as used here: Before the exam, Meena burned the midnight oil.",
+        "hi": "मुहावरे \"burn the midnight oil\" का अर्थ चुनें, जैसा यहाँ प्रयोग हुआ है: Before the exam, Meena burned the midnight oil."
+      },
+      "options": {
+        "en": [
+          "wasted money",
+          "studied late into the night",
+          "slept early",
+          "cooked a meal"
+        ],
+        "hi": [
+          "wasted money",
+          "studied late into the night",
+          "slept early",
+          "cooked a meal"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "To \"burn the midnight oil\" is to work or study far into the night.",
+        "hi": "\"burn the midnight oil\" का अर्थ है देर रात तक पढ़ना या काम करना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/burn the midnight oil: \"to work or study far into the night\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-idm-06",
+      "q": {
+        "en": "Choose the meaning of the idiom \"beat about the bush\" as used here: Stop beating about the bush and tell me what happened.",
+        "hi": "मुहावरे \"beat about the bush\" का अर्थ चुनें, जैसा यहाँ प्रयोग हुआ है: Stop beating about the bush and tell me what happened."
+      },
+      "options": {
+        "en": [
+          "avoid coming to the point",
+          "walk in a garden",
+          "search everywhere",
+          "speak loudly"
+        ],
+        "hi": [
+          "avoid coming to the point",
+          "walk in a garden",
+          "search everywhere",
+          "speak loudly"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "To \"beat about the bush\" (American form: beat around the bush) is to avoid coming to the point.",
+        "hi": "\"beat about the bush\" (अमेरिकी रूप: beat around the bush) का अर्थ है असली बात पर न आना, घुमा-फिराकर बोलना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/beat around the bush: \"to fail or refuse to come to the point\"; the British form with \"about\" is used here (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-idm-07",
+      "q": {
+        "en": "Choose the meaning of the idiom \"bite the bullet\" as used here: The road was closed, so we bit the bullet and walked the last five kilometres.",
+        "hi": "मुहावरे \"bite the bullet\" का अर्थ चुनें, जैसा यहाँ प्रयोग हुआ है: The road was closed, so we bit the bullet and walked the last five kilometres."
+      },
+      "options": {
+        "en": [
+          "ran away",
+          "got angry",
+          "accepted a hard situation and went ahead",
+          "made a loud noise"
+        ],
+        "hi": [
+          "ran away",
+          "got angry",
+          "accepted a hard situation and went ahead",
+          "made a loud noise"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "To \"bite the bullet\" is to accept something difficult and go on with it.",
+        "hi": "\"bite the bullet\" का अर्थ है कठिन स्थिति को स्वीकार करके आगे बढ़ना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/bite the bullet: \"to enter with resignation upon a difficult or distressing course of action\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-idm-08",
+      "q": {
+        "en": "Choose the meaning of the idiom \"call it a day\" as used here: It was getting dark, so the workers decided to call it a day.",
+        "hi": "मुहावरे \"call it a day\" का अर्थ चुनें, जैसा यहाँ प्रयोग हुआ है: It was getting dark, so the workers decided to call it a day."
+      },
+      "options": {
+        "en": [
+          "give the day a name",
+          "telephone a friend",
+          "start early",
+          "stop working for now"
+        ],
+        "hi": [
+          "give the day a name",
+          "telephone a friend",
+          "start early",
+          "stop working for now"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "To \"call it a day\" is to stop the work you are doing, for now.",
+        "hi": "\"call it a day\" का अर्थ है उस दिन के लिए काम बंद करना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/call it a day: \"to stop for the remainder of the day\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-idm-09",
+      "q": {
+        "en": "Choose the meaning of the idiom \"let the cat out of the bag\" as used here: My brother let the cat out of the bag about the surprise party.",
+        "hi": "मुहावरे \"let the cat out of the bag\" का अर्थ चुनें, जैसा यहाँ प्रयोग हुआ है: My brother let the cat out of the bag about the surprise party."
+      },
+      "options": {
+        "en": [
+          "freed an animal",
+          "gave away a secret",
+          "made a mess",
+          "bought a gift"
+        ],
+        "hi": [
+          "freed an animal",
+          "gave away a secret",
+          "made a mess",
+          "bought a gift"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "To \"let the cat out of the bag\" is to give away a secret.",
+        "hi": "\"let the cat out of the bag\" का अर्थ है राज़ खोल देना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/let the cat out of the bag: \"to give away a secret\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-idm-10",
+      "q": {
+        "en": "Choose the meaning of the idiom \"cost an arm and a leg\" as used here: The new phone cost an arm and a leg.",
+        "hi": "मुहावरे \"cost an arm and a leg\" का अर्थ चुनें, जैसा यहाँ प्रयोग हुआ है: The new phone cost an arm and a leg."
+      },
+      "options": {
+        "en": [
+          "was very expensive",
+          "caused an injury",
+          "was very cheap",
+          "was a gift"
+        ],
+        "hi": [
+          "was very expensive",
+          "caused an injury",
+          "was very cheap",
+          "was a gift"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"An arm and a leg\" means a very large amount of money.",
+        "hi": "\"an arm and a leg\" का अर्थ है बहुत ज़्यादा पैसा, यानी बहुत महँगा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/arm and a leg: \"a very large amount of money\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-idm-11",
+      "q": {
+        "en": "Choose the meaning of the idiom \"under the weather\" as used here: Rohit stayed home because he was feeling under the weather.",
+        "hi": "मुहावरे \"under the weather\" का अर्थ चुनें, जैसा यहाँ प्रयोग हुआ है: Rohit stayed home because he was feeling under the weather."
+      },
+      "options": {
+        "en": [
+          "caught in the rain",
+          "very happy",
+          "slightly ill",
+          "very busy"
+        ],
+        "hi": [
+          "caught in the rain",
+          "very happy",
+          "slightly ill",
+          "very busy"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"Under the weather\" means ill or unwell.",
+        "hi": "\"under the weather\" का अर्थ है तबीयत ठीक न होना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/under the weather: \"ill\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-idm-12",
+      "q": {
+        "en": "Choose the meaning of the idiom \"face the music\" as used here: He broke the window, and now he must face the music.",
+        "hi": "मुहावरे \"face the music\" का अर्थ चुनें, जैसा यहाँ प्रयोग हुआ है: He broke the window, and now he must face the music."
+      },
+      "options": {
+        "en": [
+          "listen to a song",
+          "accept the results of his actions",
+          "join a band",
+          "hide from everyone"
+        ],
+        "hi": [
+          "listen to a song",
+          "accept the results of his actions",
+          "join a band",
+          "hide from everyone"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "To \"face the music\" is to meet the unpleasant results of what you did.",
+        "hi": "\"face the music\" का अर्थ है अपने किए का नतीजा भुगतना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/face the music: \"to meet an unpleasant situation ... or the consequences of one's actions\" (part of the entry) (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-idm-13",
+      "q": {
+        "en": "Choose the meaning of the idiom \"in hot water\" as used here: Anil was in hot water for missing three classes.",
+        "hi": "मुहावरे \"in hot water\" का अर्थ चुनें, जैसा यहाँ प्रयोग हुआ है: Anil was in hot water for missing three classes."
+      },
+      "options": {
+        "en": [
+          "in trouble",
+          "taking a bath",
+          "feeling warm",
+          "very rich"
+        ],
+        "hi": [
+          "in trouble",
+          "taking a bath",
+          "feeling warm",
+          "very rich"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"In hot water\" means in trouble.",
+        "hi": "\"in hot water\" का अर्थ है मुसीबत में होना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/hot water: \"a difficult or dangerous situation : trouble\", used with \"in\" or \"into\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-idm-14",
+      "q": {
+        "en": "Choose the meaning of the idiom \"see eye to eye\" as used here: The two captains do not see eye to eye on the team plan.",
+        "hi": "मुहावरे \"see eye to eye\" का अर्थ चुनें, जैसा यहाँ प्रयोग हुआ है: The two captains do not see eye to eye on the team plan."
+      },
+      "options": {
+        "en": [
+          "look at each other",
+          "meet often",
+          "agree",
+          "compete"
+        ],
+        "hi": [
+          "look at each other",
+          "meet often",
+          "agree",
+          "compete"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "To \"see eye to eye\" is to agree. \"Do not see eye to eye\" means they disagree.",
+        "hi": "\"see eye to eye\" का अर्थ है सहमत होना। \"do not see eye to eye\" यानी वे सहमत नहीं हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/see eye to eye: \"to have a common viewpoint : agree\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-idm-15",
+      "q": {
+        "en": "Choose the meaning of the idiom \"get cold feet\" as used here: Sunita got cold feet just before her first stage show.",
+        "hi": "मुहावरे \"get cold feet\" का अर्थ चुनें, जैसा यहाँ प्रयोग हुआ है: Sunita got cold feet just before her first stage show."
+      },
+      "options": {
+        "en": [
+          "caught a cold",
+          "became nervous and wanted to back out",
+          "walked in the snow",
+          "felt very confident"
+        ],
+        "hi": [
+          "caught a cold",
+          "became nervous and wanted to back out",
+          "walked in the snow",
+          "felt very confident"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "To \"get cold feet\" is to become afraid or doubtful just before doing something planned.",
+        "hi": "\"get cold feet\" का अर्थ है किसी तय काम से ठीक पहले डरकर पीछे हटने का मन होना।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/cold feet: \"apprehension or doubt strong enough to prevent a planned course of action\" (read 17 Dec 2026)"
+    }
+  ]
+}

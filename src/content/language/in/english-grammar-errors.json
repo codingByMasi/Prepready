@@ -1,0 +1,507 @@
+{
+  "slug": "english-grammar-errors",
+  "order": 1,
+  "area": "english",
+  "syllabusItem": {
+    "en": "English language: spotting grammar errors",
+    "hi": "अंग्रेज़ी भाषा: व्याकरण की गलतियाँ ढूँढना"
+  },
+  "exams": [
+    "ssc-gd"
+  ],
+  "related": [
+    "english-error-spotting-set-1",
+    "english-error-spotting-set-2"
+  ],
+  "name": {
+    "en": "English grammar errors (error spotting)",
+    "hi": "अंग्रेज़ी व्याकरण की गलतियाँ (error spotting)"
+  },
+  "summary": {
+    "en": "Six rules that explain most error spotting questions, with examples and 15 practice questions.",
+    "hi": "वे छह नियम जिनसे ज़्यादातर error spotting प्रश्न हल होते हैं, उदाहरणों और 15 अभ्यास प्रश्नों के साथ।"
+  },
+  "lastChecked": "2026-12-17",
+  "sources": [
+    {
+      "name": "British Council LearnEnglish: English grammar reference",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference"
+    },
+    {
+      "name": "British Council LearnEnglish: group nouns",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/group-nouns"
+    },
+    {
+      "name": "British Council LearnEnglish: uncount nouns",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/uncount-nouns"
+    },
+    {
+      "name": "Merriam-Webster dictionary",
+      "url": "https://www.merriam-webster.com/"
+    }
+  ],
+  "notes": {
+    "en": [
+      "Error spotting questions give a sentence cut into three parts and ask which part has a mistake. The last option is \"No error\". Most mistakes come from a short list of rules, so once you know the rules, these questions become quick marks.",
+      "Rule 1: the verb agrees with its subject. A singular subject takes a singular verb: \"She plays\", \"The bus leaves at six\". Two subjects joined by \"and\" take a plural verb: \"My uncle and aunt live in Pune\". Some nouns look plural but take a singular verb, such as mathematics, physics and news: \"The news is good\". \"The police\" is always plural: \"The police are here\". \"Every\" and \"each\" go with a singular noun: \"Every child gets a book\".",
+      "Rule 2: uncount nouns have no plural. Information, advice, furniture, luggage and equipment never take -s, and they do not go with \"a\", \"an\" or \"many\". Say \"some useful advice\" or \"a lot of information\".",
+      "Rule 3: pronouns. Use I, he, she, we and they as the subject, and me, him, her, us and them as the object of a verb or after a preposition. \"The coach chose my friend and me\" is right, because \"me\" is the object. A quick test: take away the other person and read it again. \"The coach chose I\" sounds wrong at once.",
+      "Rule 4: tenses and time words. Use the past simple with a finished time such as yesterday or last week: \"I met him yesterday\", not \"I have met him yesterday\". Use the present perfect with since and for: \"since 2020\" gives the starting point, \"for three years\" gives the length. When one past action happened before another, use the past perfect: \"When I reached the stop, the bus had left\".",
+      "Rule 5: small words that are often wrong. Use \"an\" before a vowel sound and \"a\" before a consonant sound: an hour, an egg, but a university, a European city. \"Prefer\" takes \"to\": \"I prefer walking to running\". \"Despite\" takes no \"of\": \"despite the heat\", but \"in spite of the heat\". \"Be used to\" is followed by an -ing form: \"She is used to working at night\".",
+      "Rule 6: questions and irregular verbs. In a question the helping verb comes before the subject: \"Where are you going?\", \"What does he want?\". Learn the common irregular verbs: bring, brought, brought; write, wrote, written; teach, taught, taught. A form like \"teached\" is always an error.",
+      "How to solve: read the whole sentence once. Then check, in this order, the subject and verb, the tense and time words, the pronouns, and the small words. If every part passes, choose \"No error\". Some sentences really are correct, so do not invent a mistake."
+    ],
+    "hi": [
+      "Error spotting प्रश्नों में एक वाक्य तीन भागों में बँटा होता है और पूछा जाता है कि किस भाग में गलती है। आख़िरी विकल्प \"No error\" (कोई गलती नहीं) होता है। ज़्यादातर गलतियाँ कुछ ही नियमों से आती हैं, इसलिए नियम याद हों तो ये प्रश्न जल्दी हल हो जाते हैं।",
+      "नियम 1: क्रिया अपने कर्ता से मेल खाती है। एकवचन कर्ता के साथ एकवचन क्रिया: \"She plays\", \"The bus leaves at six\"। \"and\" से जुड़े दो कर्ताओं के साथ बहुवचन क्रिया: \"My uncle and aunt live in Pune\"। कुछ संज्ञाएँ बहुवचन जैसी दिखती हैं पर उनके साथ एकवचन क्रिया आती है, जैसे mathematics, physics और news: \"The news is good\"। \"The police\" हमेशा बहुवचन है: \"The police are here\"। \"every\" और \"each\" के साथ एकवचन संज्ञा आती है: \"Every child gets a book\"।",
+      "नियम 2: अगणनीय (uncount) संज्ञाओं का बहुवचन नहीं होता। information, advice, furniture, luggage और equipment पर कभी -s नहीं लगता, और इनके साथ \"a\", \"an\" या \"many\" नहीं आते। \"some useful advice\" या \"a lot of information\" कहें।",
+      "नियम 3: सर्वनाम। कर्ता के रूप में I, he, she, we, they और क्रिया के कर्म के रूप में या preposition के बाद me, him, her, us, them आते हैं। \"The coach chose my friend and me\" सही है, क्योंकि \"me\" कर्म है। आसान जाँच: दूसरे व्यक्ति को हटाकर फिर पढ़ें। \"The coach chose I\" तुरंत गलत लगता है।",
+      "नियम 4: काल और समय वाले शब्द। yesterday या last week जैसे बीते समय के साथ past simple आता है: \"I met him yesterday\", न कि \"I have met him yesterday\"। since और for के साथ present perfect आता है: \"since 2020\" शुरुआत का समय बताता है, \"for three years\" अवधि बताता है। जब भूतकाल का एक काम दूसरे से पहले हुआ हो, तो past perfect आता है: \"When I reached the stop, the bus had left\"।",
+      "नियम 5: छोटे शब्द जिनमें अक्सर गलती होती है। स्वर ध्वनि से पहले \"an\" और व्यंजन ध्वनि से पहले \"a\": an hour, an egg, पर a university, a European city। \"prefer\" के साथ \"to\" आता है: \"I prefer walking to running\"। \"despite\" के साथ \"of\" नहीं आता: \"despite the heat\", पर \"in spite of the heat\"। \"be used to\" के बाद -ing रूप आता है: \"She is used to working at night\"।",
+      "नियम 6: प्रश्न और अनियमित क्रियाएँ। प्रश्न में सहायक क्रिया कर्ता से पहले आती है: \"Where are you going?\", \"What does he want?\"। आम अनियमित क्रियाएँ याद करें: bring, brought, brought; write, wrote, written; teach, taught, taught। \"teached\" जैसा रूप हमेशा गलत है।",
+      "हल करने का तरीका: पूरा वाक्य एक बार पढ़ें। फिर इसी क्रम में जाँचें: कर्ता और क्रिया, काल और समय वाले शब्द, सर्वनाम, और छोटे शब्द। अगर हर भाग ठीक है, तो \"No error\" चुनें। कुछ वाक्य सच में सही होते हैं, इसलिए ज़बरदस्ती गलती न ढूँढें।"
+    ]
+  },
+  "facts": {
+    "en": [
+      "Singular subject, singular verb: \"She plays\". Two subjects with \"and\": \"They play\".",
+      "Mathematics and news take a singular verb; \"the police\" takes a plural verb.",
+      "Uncount nouns (information, advice, furniture, luggage) have no plural.",
+      "Object pronouns after a verb or preposition: me, him, her, us, them.",
+      "since + starting point; for + length of time (with the present perfect).",
+      "an + vowel sound (an hour); a + consonant sound (a university).",
+      "prefer A to B; despite + noun (no \"of\"); be used to + -ing."
+    ],
+    "hi": [
+      "एकवचन कर्ता, एकवचन क्रिया: \"She plays\"। \"and\" से जुड़े दो कर्ता: \"They play\"।",
+      "mathematics और news के साथ एकवचन क्रिया; \"the police\" के साथ बहुवचन क्रिया।",
+      "अगणनीय संज्ञाओं (information, advice, furniture, luggage) का बहुवचन नहीं होता।",
+      "क्रिया या preposition के बाद object pronoun: me, him, her, us, them।",
+      "since + शुरुआत का समय; for + अवधि (present perfect के साथ)।",
+      "an + स्वर ध्वनि (an hour); a + व्यंजन ध्वनि (a university)।",
+      "prefer A to B; despite + संज्ञा (\"of\" नहीं); be used to + -ing।"
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-err-01",
+      "q": {
+        "en": "Find the part of the sentence that has an error: The police has / arrested / the thief.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: The police has / arrested / the thief."
+      },
+      "options": {
+        "en": [
+          "The police has",
+          "arrested",
+          "the thief.",
+          "No error"
+        ],
+        "hi": [
+          "The police has",
+          "arrested",
+          "the thief.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"The police\" is always plural, so it takes \"have\": The police have arrested the thief.",
+        "hi": "\"The police\" हमेशा बहुवचन होता है, इसलिए \"have\" आएगा: The police have arrested the thief."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/group-nouns: \"the police is always plural\", example \"The police are offering a £5,000 reward\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-err-02",
+      "q": {
+        "en": "Find the part of the sentence that has an error: I prefer tea / than coffee / in the morning.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: I prefer tea / than coffee / in the morning."
+      },
+      "options": {
+        "en": [
+          "I prefer tea",
+          "than coffee",
+          "in the morning.",
+          "No error"
+        ],
+        "hi": [
+          "I prefer tea",
+          "than coffee",
+          "in the morning.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Prefer\" is followed by \"to\", not \"than\": I prefer tea to coffee.",
+        "hi": "\"prefer\" के बाद \"than\" नहीं, \"to\" आता है: I prefer tea to coffee."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/prefer: example \"prefers sports to reading\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-err-03",
+      "q": {
+        "en": "Find the part of the sentence that has an error: Before the trip / the guide gave us / many useful informations.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: Before the trip / the guide gave us / many useful informations."
+      },
+      "options": {
+        "en": [
+          "Before the trip",
+          "the guide gave us",
+          "many useful informations.",
+          "No error"
+        ],
+        "hi": [
+          "Before the trip",
+          "the guide gave us",
+          "many useful informations.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"Information\" is an uncount noun: no plural and no \"many\". Say \"a lot of useful information\".",
+        "hi": "\"information\" अगणनीय (uncount) संज्ञा है: इसका बहुवचन नहीं बनता और \"many\" नहीं लगता। सही: a lot of useful information."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/uncount-nouns: \"Some common nouns in English like information are uncount nouns\" and \"We do not use uncount nouns in the plural\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-err-04",
+      "q": {
+        "en": "Find the part of the sentence that has an error: Mathematics are / my favourite / subject.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: Mathematics are / my favourite / subject."
+      },
+      "options": {
+        "en": [
+          "Mathematics are",
+          "my favourite",
+          "subject.",
+          "No error"
+        ],
+        "hi": [
+          "Mathematics are",
+          "my favourite",
+          "subject.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"Mathematics\" looks plural but takes a singular verb: Mathematics is my favourite subject.",
+        "hi": "\"Mathematics\" बहुवचन जैसा दिखता है पर इसके साथ एकवचन क्रिया आती है: Mathematics is my favourite subject."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/mathematics: \"plural in form but usually singular in construction\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-err-05",
+      "q": {
+        "en": "Find the part of the sentence that has an error: On weekdays / I am used to / get up early.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: On weekdays / I am used to / get up early."
+      },
+      "options": {
+        "en": [
+          "On weekdays",
+          "I am used to",
+          "get up early.",
+          "No error"
+        ],
+        "hi": [
+          "On weekdays",
+          "I am used to",
+          "get up early.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "After \"be used to\" we use the -ing form: I am used to getting up early.",
+        "hi": "\"be used to\" के बाद क्रिया का -ing रूप आता है: I am used to getting up early."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/ing-forms: lists \"be used to\" among words followed by an -ing form, example \"I got used to waking up early in the morning\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-err-06",
+      "q": {
+        "en": "Find the part of the sentence that has an error: Our teacher asked / my sister and I / to help.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: Our teacher asked / my sister and I / to help."
+      },
+      "options": {
+        "en": [
+          "Our teacher asked",
+          "my sister and I",
+          "to help.",
+          "No error"
+        ],
+        "hi": [
+          "Our teacher asked",
+          "my sister and I",
+          "to help.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"My sister and I\" is the object of \"asked\", so use the object pronoun: asked my sister and me.",
+        "hi": "\"asked\" का कर्म (object) है, इसलिए object pronoun आएगा: asked my sister and me."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns: \"We use object pronouns as the object of a verb\" and \"after prepositions\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-err-07",
+      "q": {
+        "en": "Find the part of the sentence that has an error: She has been ill / with fever / since two days.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: She has been ill / with fever / since two days."
+      },
+      "options": {
+        "en": [
+          "She has been ill",
+          "with fever",
+          "since two days.",
+          "No error"
+        ],
+        "hi": [
+          "She has been ill",
+          "with fever",
+          "since two days.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"Two days\" is a length of time, so use \"for\": She has been ill with fever for two days. \"Since\" needs a starting point, such as \"since Monday\".",
+        "hi": "\"two days\" समय की अवधि है, इसलिए \"for\" आएगा: for two days. \"since\" के साथ शुरुआत का समय आता है, जैसे since Monday."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect: \"we often use a clause with since to show when something started in the past\"; its examples use \"for\" with a length of time (\"for nearly fifty years\") (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-err-08",
+      "q": {
+        "en": "Find the part of the sentence that has an error: We went for a walk / despite of / the rain.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: We went for a walk / despite of / the rain."
+      },
+      "options": {
+        "en": [
+          "We went for a walk",
+          "despite of",
+          "the rain.",
+          "No error"
+        ],
+        "hi": [
+          "We went for a walk",
+          "despite of",
+          "the rain.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"Despite\" takes its noun directly, with no \"of\": despite the rain. (\"In spite of\" does take \"of\".)",
+        "hi": "\"despite\" के बाद \"of\" नहीं आता: despite the rain. (\"in spite of\" में \"of\" आता है।)"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://www.merriam-webster.com/dictionary/despite: preposition meaning \"in spite of\", example \"played despite an injury\"; no \"despite of\" form is given (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-err-09",
+      "q": {
+        "en": "Find the part of the sentence that has an error: For school / he bought / an uniform.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: For school / he bought / an uniform."
+      },
+      "options": {
+        "en": [
+          "For school",
+          "he bought",
+          "an uniform.",
+          "No error"
+        ],
+        "hi": [
+          "For school",
+          "he bought",
+          "an uniform.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "\"Uniform\" begins with a \"yoo\" sound, a consonant sound, so it takes \"a\": a uniform.",
+        "hi": "\"uniform\" की शुरुआत \"यू\" ध्वनि से होती है, जो व्यंजन ध्वनि है, इसलिए \"a uniform\" सही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/indefinite-article: \"a\" before a consonant sound and \"an before a vowel sound\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-err-10",
+      "q": {
+        "en": "Find the part of the sentence that has an error: Every students / in the class / passed the test.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: Every students / in the class / passed the test."
+      },
+      "options": {
+        "en": [
+          "Every students",
+          "in the class",
+          "passed the test.",
+          "No error"
+        ],
+        "hi": [
+          "Every students",
+          "in the class",
+          "passed the test.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"Every\" goes with a singular noun: Every student in the class passed the test.",
+        "hi": "\"every\" के साथ एकवचन संज्ञा आती है: Every student in the class passed the test."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/quantifiers: \"We use the quantifiers every and each with singular nouns to mean all\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-err-11",
+      "q": {
+        "en": "Find the part of the sentence that has an error: When we reached / the hall, the show / has already started.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: When we reached / the hall, the show / has already started."
+      },
+      "options": {
+        "en": [
+          "When we reached",
+          "the hall, the show",
+          "has already started.",
+          "No error"
+        ],
+        "hi": [
+          "When we reached",
+          "the hall, the show",
+          "has already started.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The show started before we reached, and both are in the past, so use the past perfect: had already started.",
+        "hi": "शो हमारे पहुँचने से पहले शुरू हो चुका था और दोनों घटनाएँ भूतकाल की हैं, इसलिए past perfect आएगा: had already started."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-perfect: used for \"something that happened in the past and is important at a later time in the past\", example \"I couldn't get into the house. I had lost my keys.\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-err-12",
+      "q": {
+        "en": "Find the part of the sentence that has an error: Every morning / the shop open / at nine.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: Every morning / the shop open / at nine."
+      },
+      "options": {
+        "en": [
+          "Every morning",
+          "the shop open",
+          "at nine.",
+          "No error"
+        ],
+        "hi": [
+          "Every morning",
+          "the shop open",
+          "at nine.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "\"The shop\" is singular (it), so the present simple verb takes -s: the shop opens.",
+        "hi": "\"the shop\" एकवचन है (it), इसलिए present simple में क्रिया पर -s लगेगा: the shop opens."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-tense: LearnEnglish team answer \"He, she and it are third person singular. It uses the verb with s\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-err-13",
+      "q": {
+        "en": "Find the part of the sentence that has an error: He bringed / sweets for us / yesterday.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: He bringed / sweets for us / yesterday."
+      },
+      "options": {
+        "en": [
+          "He bringed",
+          "sweets for us",
+          "yesterday.",
+          "No error"
+        ],
+        "hi": [
+          "He bringed",
+          "sweets for us",
+          "yesterday.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "\"Bring\" is irregular: bring, brought, brought. He brought sweets for us yesterday.",
+        "hi": "\"bring\" अनियमित क्रिया है: bring, brought, brought. सही: He brought sweets for us yesterday."
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/irregular-verbs: table row \"bring | brought | brought\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-err-14",
+      "q": {
+        "en": "Find the part of the sentence that has an error: Where you are / going / this evening?",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: Where you are / going / this evening?"
+      },
+      "options": {
+        "en": [
+          "Where you are",
+          "going",
+          "this evening?",
+          "No error"
+        ],
+        "hi": [
+          "Where you are",
+          "going",
+          "this evening?",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "In a question the helping verb comes before the subject: Where are you going this evening?",
+        "hi": "प्रश्न में सहायक क्रिया कर्ता से पहले आती है: Where are you going this evening?"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/questions-negatives: wh-questions put \"the question word in front of a Yes/No question\", example \"Where are they working?\" (read 17 Dec 2026)"
+    },
+    {
+      "id": "en-err-15",
+      "q": {
+        "en": "Find the part of the sentence that has an error: The police are / looking for / the missing child.",
+        "hi": "वाक्य का वह भाग चुनें जिसमें गलती है: The police are / looking for / the missing child."
+      },
+      "options": {
+        "en": [
+          "The police are",
+          "looking for",
+          "the missing child.",
+          "No error"
+        ],
+        "hi": [
+          "The police are",
+          "looking for",
+          "the missing child.",
+          "कोई गलती नहीं"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "This sentence is correct. \"The police\" takes a plural verb, so \"are\" is right.",
+        "hi": "यह वाक्य सही है। \"The police\" के साथ बहुवचन क्रिया आती है, इसलिए \"are\" सही है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/group-nouns: \"the police is always plural\", example \"The police are offering a £5,000 reward\" (read 17 Dec 2026)"
+    }
+  ]
+}
