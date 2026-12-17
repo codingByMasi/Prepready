@@ -42,7 +42,7 @@ export function ExamPage({ route, data, t }) {
       </ul>
       <p className="small">{t('examLastChecked', { date: showDate(exam.lastChecked, lang) })}<a href={exam.source.url} rel="noopener">{exam.source.name}</a></p>
       <ExamFacts exam={exam} t={t} />
-      <ExamSyllabus exam={exam} t={t} />
+      <ExamSyllabus exam={exam} t={t} wtHref={data.tools.weightage ? `/${country}/${lang}/${exam.id}/topic-weightage/` : null} />
       {data.tools.dates && <p><a href={`/${country}/${lang}/exam-dates/#${exam.id}`}>{t('examDatesLink', { exam: exam.name })}</a></p>}
       {data.tools.eligibility && <p><a href={`/${country}/${lang}/eligibility/#${exam.id}`}>{t('examEligLink', { exam: exam.name })}</a></p>}
       {exam.id === 'ssc-gd' && <p><a href={`/${country}/${lang}/ssc-gd-physical/`}>{t('examPhysLink')}</a></p>}
@@ -68,6 +68,7 @@ export function ExamPage({ route, data, t }) {
       </ul>}
       {data.tools.marks && <p><a href={`/${country}/${lang}/marks-calculator/#${exam.id}`}>{t('examMarksLink', { exam: exam.name })}</a></p>}
       {data.tools.cutoff && <p><a href={`/${country}/${lang}/${exam.id}/cut-off/`}>{t('examCutoffLink', { exam: exam.name })}</a></p>}
+      {data.tools.weightage && <p><a href={`/${country}/${lang}/${exam.id}/topic-weightage/`}>{t('examWtLink', { exam: exam.name })}</a></p>}
       {data.tools.standards && <p><a href={`/${country}/${lang}/physical-standards/#${exam.id}`}>{t('examStdLink', { exam: exam.name })}</a></p>}
 
       <h2>{t('examPrepTitle')}</h2>

@@ -14,6 +14,38 @@ export default {
     { subject: 'reasoning', name: { en: 'General Intelligence and Reasoning', hi: 'सामान्य बुद्धि और रीज़निंग' }, questions: 30 },
     { subject: 'awareness', name: { en: 'General Awareness and Current Affairs', hi: 'सामान्य जागरूकता और करंट अफ़ेयर्स' }, questions: 20 },
   ],
+  // Syllabus as listed in para 14.1 of the official notice (the notice says the list is illustrative, not complete). The topic weightage page uses the same lists (a test checks).
+  syllabus: [
+    {
+      name: { en: 'Mathematics', hi: 'गणित' },
+      topics: {
+        en: ['Number system', 'BODMAS', 'Decimals', 'Fractions', 'LCM and HCF', 'Ratio and proportion', 'Percentages', 'Mensuration', 'Time and work', 'Time and distance', 'Simple and compound interest', 'Profit and loss', 'Algebra', 'Geometry and trigonometry', 'Elementary statistics', 'Square root', 'Age calculations', 'Calendar and clock', 'Pipes and cistern'],
+        hi: ['संख्या पद्धति', 'BODMAS', 'दशमलव', 'भिन्न', 'LCM और HCF', 'अनुपात और समानुपात', 'प्रतिशत', 'क्षेत्रमिति', 'समय और कार्य', 'समय और दूरी', 'साधारण और चक्रवृद्धि ब्याज', 'लाभ और हानि', 'बीजगणित', 'ज्यामिति और त्रिकोणमिति', 'प्रारंभिक सांख्यिकी', 'वर्गमूल', 'आयु संबंधी गणना', 'कैलेंडर और घड़ी', 'पाइप और टंकी'],
+      },
+    },
+    {
+      name: { en: 'General Intelligence and Reasoning', hi: 'सामान्य बुद्धि और रीज़निंग' },
+      topics: {
+        en: ['Analogies', 'Alphabetical and number series', 'Coding and decoding', 'Mathematical operations', 'Relationships', 'Syllogism', 'Jumbling', 'Venn diagram', 'Data interpretation and sufficiency', 'Conclusions and decision making', 'Similarities and differences', 'Analytical reasoning', 'Classification', 'Directions', 'Statement, arguments and assumptions'],
+        hi: ['सादृश्यता (एनालॉजी)', 'वर्णमाला और संख्या श्रृंखला', 'कोडिंग और डिकोडिंग', 'गणितीय संक्रियाएँ', 'संबंध', 'न्याय निगमन (सिलोजिज़्म)', 'जंबलिंग', 'वेन आरेख', 'आँकड़ों की व्याख्या और पर्याप्तता', 'निष्कर्ष और निर्णय लेना', 'समानताएँ और अंतर', 'विश्लेषणात्मक तर्क', 'वर्गीकरण', 'दिशाएँ', 'कथन, तर्क और पूर्वधारणाएँ'],
+      },
+    },
+    {
+      name: { en: 'General Science', hi: 'सामान्य विज्ञान' },
+      topics: {
+        en: ['Physics, Chemistry and Life Sciences of 10th standard level (CBSE)'],
+        hi: ['10वीं कक्षा (CBSE) के स्तर की भौतिकी, रसायन विज्ञान और जीव विज्ञान'],
+      },
+    },
+    {
+      name: { en: 'General Awareness and Current Affairs', hi: 'सामान्य जागरूकता और करंट अफ़ेयर्स' },
+      topics: {
+        en: ['Current affairs in science and technology, sports, culture, personalities, economics, politics and any other subject of importance'],
+        hi: ['विज्ञान और प्रौद्योगिकी, खेल, संस्कृति, प्रसिद्ध व्यक्तित्व, अर्थशास्त्र, राजनीति और महत्व के अन्य विषयों पर करंट अफ़ेयर्स'],
+      },
+    },
+  ],
+  syllabusSource: { name: 'Railway Recruitment Boards, CEN No. 09/2025 (Level 1), para 14.1', url: 'https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf' },
   source: { name: 'SATHEE (IIT Kanpur), RRB Group D exam pattern', url: 'https://rrb.iitk.ac.in/sathee-railway-exams/rrb-exams/rrb-group-d/rrb-details/exam-pattern' },
   official: { name: { en: 'Your regional RRB website, for example rrbahmedabad.gov.in', hi: 'आपके क्षेत्र की RRB वेबसाइट, जैसे rrbahmedabad.gov.in' }, url: 'https://rrbahmedabad.gov.in/' },
   lastChecked: '2026-12-17',

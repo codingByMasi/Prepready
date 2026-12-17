@@ -1,7 +1,7 @@
 # Changelog
 
 ## 0.22.0 (not released)
-Round 2: five parts built side by side and combined on one branch (claude/readyprep-round-2). 551 pages and 404.html (was 513), 543 in the sitemap. 3,279 tests pass.
+Round 2: five parts built side by side and combined on one branch (claude/readyprep-round-2). 553 pages and 404.html (was 513), 545 in the sitemap. 3,293 tests pass.
 
 ### Site search (from 0.21.0, now with every new page)
 - The search index now also lists the cut-off pages, the normalisation explainer, the physical standards checker, saved questions and the current affairs hub, months, quizzes and daily quiz.
@@ -43,6 +43,15 @@ Round 2: five parts built side by side and combined on one branch (claude/readyp
 
 ### New state guides
 - Five exam guides from official notices, all guide only (pattern not confirmed, no mocks): TNPSC Group 4 (Notification 11/2026), TGPSC Group-II (Notification 28/2022, Paper I), Kerala PSC LDC (Cat. 503/2023 and 504/2023 syllabus), Kolkata Police Constable (WB Police Recruitment Board notices 2024/11, 2024/17, 2025/23) and Army Agniveer CEE (2027 intake notice, ARO Secunderabad). State language parts have no question bank and say so. 59 exam guides in all.
+
+### RRB Group D topic weightage page
+- New page per language at /in/<lang>/rrb-group-d/topic-weightage/ (route kind `weightage`, data in src/content/weightage/in.js, built by src/app/weightageData.js, shown by src/pages/WeightagePage.jsx). Linked from the RRB Group D guide and from its new syllabus section.
+- Built as a topic map: no official RRB question paper could be read (candidates see their questions and answer keys only through a time-limited link on the RRB sites), so every topic says "Not yet checked from official papers" instead of a number. Coaching copies of shift papers were not used.
+- Topics are the ones RRB CEN No. 09/2025 para 14.1 lists (19 maths, 15 reasoning, science as Physics, Chemistry and Life Sciences of Class 10 level, and the general awareness areas). Section counts and marks come from the exam pack and match para 14.1; the page repeats the notice's words that the split is indicative and the topic list illustrative.
+- The RRB Group D guide now shows that syllabus (pack fields `syllabus` and `syllabusSource`), so its FAQ also gains the syllabus question.
+- "Study first" order in our own words, only from the section question counts (Reasoning 30; Maths and Science 25 each; General Awareness 20), marked as our suggestion.
+- Each topic links to its notes page and first practice set where they exist; topics with no page say "Coming soon" with no link. Breadcrumb (Home › RRB Group D › Topic weightage), FAQPage built from the page's own numbers, sitemap date from the topic map file, Related links, no ad slot. Search finds it, with new Hinglish words weightage/vetej, topicwise/topik and vaar (wise).
+- Tests: every topic link resolves to a page in the sitemap, English and Hindi tables have the same rows, maths and reasoning topics equal the pack syllabus word for word, counts come from the pack, no per-topic count is filled in, general awareness rows link only to notes whose own syllabus line names that area, plus a fake-browser test of the page and the guide links.
 
 ## 0.21.0 (not released)
 - Site search in English and Hindi at /<country>/<lang>/search/. One box finds exam guides, mock tests, practice sets, maths, reasoning, GA, language and pedagogy notes, science notes, list pages, tools (daily quiz, marks calculator, typing test, exam dates, eligibility, SSC GD physical checker, My mistakes) and the About, How we check, Privacy and Contact pages. Results show as you type, best first: pages that match more of the words, then title matches, then guides and tools before single sets and mocks. At most 30 are shown.

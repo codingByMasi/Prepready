@@ -136,3 +136,8 @@ Each exam pack names its source and `lastChecked` date, and the guide page shows
 - English: plain words and normal punctuation, no curly quotes or long dashes. Hindi: Devanagari only, simple words, correct matras, । at the end of a sentence.
 - About 200 words each, 10 per language. A test checks the count, the length, the spacing and the script.
 - Typing rules on the page (format, speed bars, mistakes) come only from an official RRB notice, named with its CEN number, date and point number. Anything a notice does not say (which errors are half mistakes, backspace) is said to be not confirmed.
+
+## Topic weightage pages (`src/content/weightage/<country>.js`)
+- Topics are the ones the official notice lists, in its order and words (maths and reasoning must equal the exam pack's `syllabus` lists; a test checks). Section question counts and marks come from the exam pack.
+- `perShift` (questions per topic in a shift) stays `null` until it is counted from official question papers or response sheets published on an RRB (or other exam body) site. Never from coaching tables or general knowledge. The page then says "Not yet checked from official papers".
+- Each topic links only to notes or practice pages that exist (a test checks); a topic with none shows "Coming soon" with no link. The study order is our suggestion, worked out only from the official section counts.

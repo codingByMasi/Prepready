@@ -63,6 +63,9 @@
 - [ ] Still not readable from our build machine: RSSB CET and Patwari, Rajasthan Police Constable, REET, MP Police Constable, MPPSC Prelims, MP TET, GPSC Class 1-2, Gujarat Police LRD, GSSSB, WBPSC Clerkship, WBCS, Karnataka KPSC and KEA, APPSC Group 2, OSSC CGL, JSSC CGL, Punjab Police Constable, Assam ADRE, AFCAT, Navy, Coast Guard
 - [x] Cut-off history pages from official result PDFs (SSC GD, RRB NTPC, CTET)
 - [ ] Cut-offs for SSC CGL, RRB Group D and UP Police Constable (see docs/08-check-later.md)
+- [x] RRB Group D topic weightage page as a topic map from CEN 09/2025 para 14.1 (English and Hindi)
+- [ ] Questions per topic on the RRB Group D topic weightage page, counted from official RRB question papers (see docs/08-check-later.md)
+- [ ] Notes or practice for the Group D topics shown as "Coming soon" (decimals, fractions, algebra, geometry and trigonometry, square root, pipes and cistern, relationships, syllogism, jumbling, Venn diagram, data interpretation, conclusions, similarities, analytical reasoning, statement and assumptions)
 - [x] Normalisation explainer for SSC and RRB with a method calculator
 - [x] Eligibility checker for 21 exams with notice year
 - [x] Exam dates for 20 exams with Add to calendar

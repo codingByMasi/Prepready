@@ -8,3 +8,10 @@
 .dates-row dd .cal-button { align-self: flex-start; margin-top: 4px; min-height: 52px; white-space: normal; text-align: left; }
 .dates-others li { margin-bottom: 0.5rem; }
 .dates-others a { display: inline-flex; align-items: center; min-height: 52px; }
+
+/* Topic weightage page: topic tables wrap their text instead of scrolling, and each practice link is a full tap target. */
+.topic-table td, .topic-table th { white-space: normal; overflow-wrap: anywhere; }
+.topic-table td:not(:first-child), .topic-table th:not(:first-child) { text-align: left; white-space: normal; }
+.topic-links { list-style: none; margin: 0; padding: 0; }
+.topic-links a { display: inline-flex; align-items: center; min-height: 52px; max-width: 100%; overflow-wrap: anywhere; }
+.study-order li { margin-bottom: 0.4rem; }

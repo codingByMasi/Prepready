@@ -1,5 +1,6 @@
 // Exam guide part: the syllabus by subject and the posts and pay, each from an official notice with its source.
-export function ExamSyllabus({ exam, t }) {
+// wtHref: the exam's topic weightage page, linked from the syllabus, or null.
+export function ExamSyllabus({ exam, t, wtHref }) {
   return (
     <>
       {exam.syllabus.length > 0 && (
@@ -11,6 +12,7 @@ export function ExamSyllabus({ exam, t }) {
               <p>{s.topics.join(', ')}</p>
             </div>
           ))}
+          {wtHref && <p><a href={wtHref}>{t('examWtSylLink', { exam: exam.name })}</a></p>}
           {exam.syllabusSource && <p className="small">{t('examSourceLabel')}<a href={exam.syllabusSource.url} rel="noopener">{exam.syllabusSource.name}</a></p>}
         </section>
       )}

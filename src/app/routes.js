@@ -23,6 +23,7 @@ export function pathFor(r) {
     case 'normalisation': return `/${r.country}/${r.lang}/normalisation/`;
     case 'cutoffIndex': return `/${r.country}/${r.lang}/cut-off/`;
     case 'cutoff': return `/${r.country}/${r.lang}/${r.exam}/cut-off/`;
+    case 'weightage': return `/${r.country}/${r.lang}/${r.exam}/topic-weightage/`;
     case 'scienceIndex': return `/${r.country}/${r.lang}/science/`;
     case 'scienceTopic': return `/${r.country}/${r.lang}/science/${r.topic}/`;
     case 'notesIndex': return `/${r.country}/${r.lang}/notes/`;

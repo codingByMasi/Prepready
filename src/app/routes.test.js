@@ -15,6 +15,7 @@ describe('routes', () => {
     expect(pathFor({ kind: 'scienceTopic', country: 'in', lang: 'en', topic: 'light' })).toBe('/in/en/science/light/');
     expect(pathFor({ kind: 'notesIndex', country: 'in', lang: 'hi' })).toBe('/in/hi/notes/');
     expect(pathFor({ kind: 'notesTopic', country: 'in', lang: 'en', topic: 'time-and-work' })).toBe('/in/en/notes/time-and-work/');
+    expect(pathFor({ kind: 'weightage', country: 'in', lang: 'hi', exam: 'rrb-group-d' })).toBe('/in/hi/rrb-group-d/topic-weightage/');
   });
   it('switches language only where the page exists', () => {
     expect(inLang({ kind: 'exam', country: 'in', lang: 'en', exam: 'ssc-gd' }, 'hi').lang).toBe('hi');

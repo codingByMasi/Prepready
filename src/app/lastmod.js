@@ -8,6 +8,7 @@ import { pedagogyTopic } from '../content/pedagogy.js';
 import { datesFor } from '../content/examDates.js';
 import { eligibilityFor } from '../content/eligibility.js';
 import { physicalFor } from '../content/physical.js';
+import { weightageFor } from '../content/weightage.js';
 
 const iso = /^\d{4}-\d{2}-\d{2}$/;
 // The latest of several dates (an eligibility file has one per exam cycle).
@@ -22,6 +23,7 @@ function contentDate(r) {
     case 'dates': return datesFor(r.country)?.lastChecked;
     case 'eligibility': return latest([eligibilityFor(r.country)?.lastChecked, ...(eligibilityFor(r.country)?.cycles || []).map((c) => c.lastChecked)]);
     case 'gdPhysical': return latest([physicalFor(r.country)?.lastChecked, ...(physicalFor(r.country)?.groups || []).map((g) => g.lastChecked)]);
+    case 'weightage': return weightageFor(r.country)?.lastChecked;
     default: return null;
   }
 }

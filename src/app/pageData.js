@@ -21,6 +21,8 @@ import { eligibilityFor } from '../content/eligibility.js';
 import { bankUrl } from './questionBank.js';
 import { examGroupsFor } from './examGroupsData.js';
 import { cutoffExams, cutoffIndexData } from './cutoffData.js';
+import { weightageRoutes } from './weightageData.js';
+import { weightageExams } from '../content/weightage.js';
 import { standardsData } from './standardsData.js';
 import { calcExams } from '../content/calcExams.js';
 import { toolPageData } from './toolPageData.js';
@@ -52,6 +54,7 @@ export function allRoutes() {
       if (c.id === 'in') list.push({ kind: 'normalisation', country: c.id, lang });
       if (cutoffIndexData(c.id, lang)) list.push({ kind: 'cutoffIndex', country: c.id, lang });
       for (const exam of cutoffExams(c.id)) list.push({ kind: 'cutoff', country: c.id, lang, exam });
+      list.push(...weightageRoutes(c.id, lang));
       if (scienceIn(c.id).length) list.push({ kind: 'scienceIndex', country: c.id, lang });
       for (const s of scienceIn(c.id)) list.push({ kind: 'scienceTopic', country: c.id, lang, topic: s.slug });
       if (notesPages(c.id).length) list.push({ kind: 'notesIndex', country: c.id, lang });
@@ -104,12 +107,13 @@ const localSet = (s, lang) => {
   };
 };
 
-// Which exam tools (dates, eligibility, marks calculator, cut-offs, physical standards) carry this exam; only those are linked from its guide.
+// Which exam tools (dates, eligibility, marks calculator, cut-offs, topic weightage, physical standards) carry this exam; only those are linked from its guide.
 const examTools = (country, id) => ({
   dates: Boolean(datesFor(country)?.exams.some((x) => x.exam === id)),
   eligibility: Boolean(eligibilityFor(country)?.cycles.some((x) => x.exam === id)),
   marks: calcExams(country).some((x) => x.id === id),
   cutoff: cutoffExams(country).includes(id),
+  weightage: weightageExams(country).includes(id),
   standards: Boolean(standardsData(country, 'en')?.entries.some((e) => e.exams.some((x) => x.id === id))),
 });
 

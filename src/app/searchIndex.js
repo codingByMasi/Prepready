@@ -72,6 +72,10 @@ function describe(r, lang) {
       const e = examById(r.country, r.exam);
       return { title: t('cutTitle', { exam: pick(e.name, lang) }), kind: 'page', words: [...examWords(e), ...bothT('cutIndexShort')] };
     }
+    case 'weightage': {
+      const e = examById(r.country, r.exam);
+      return { title: t('wtTitle', { exam: pick(e.name, lang) }), kind: 'page', words: [...examWords(e), ...bothT('wtCrumb'), ...bothT('wtSearchWords')] };
+    }
     case 'info':
       return { title: t(infoTitles[r.page]), kind: 'page', words: bothT(infoTitles[r.page]) };
     default: {
