@@ -68,6 +68,9 @@
 - [ ] Notes or practice for the Group D topics shown as "Coming soon" (decimals, fractions, algebra, geometry and trigonometry, square root, pipes and cistern, relationships, syllogism, jumbling, Venn diagram, data interpretation, conclusions, similarities, analytical reasoning, statement and assumptions)
 - [x] Study plan pages (30, 60 or 90 days; 2, 4 or 6 hours) for RRB Group D, RRB NTPC and SSC GD, English and Hindi
 - [ ] Study plans for more exams once each has enough practice sets and confirmed section counts
+- [x] RRB NTPC CBT 2 (graduate posts): pattern guide with a CBT 1 comparison from CEN 05/2024 para 13.1 and 13.2.1, 7 practice sets (120 questions) by section and a full timed mock 1 with the official counts and marking, English and Hindi
+- [ ] RRB NTPC CBT 2 mocks 2 and 3, once there are at least twice as many CBT 2 questions per section (mock 1 uses all 120 today)
+- [ ] RRB NTPC CBT 2 for undergraduate (12th level) posts, once its notice (CEN 06/2024 or a later UG notice) can be read
 - [x] Normalisation explainer for SSC and RRB with a method calculator
 - [x] Eligibility checker for 21 exams with notice year
 - [x] Exam dates for 20 exams with Add to calendar

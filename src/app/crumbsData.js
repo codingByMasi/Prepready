@@ -33,6 +33,12 @@ export function crumbsFor(r, data) {
     case 'saved': return [home, under('mistakes', 'mistakesTitle'), here(t('savedTitle'))];
     case 'weightage': return [home, { name: data.exam.name, href: pathFor({ ...r, kind: 'exam' }) }, here(t('wtCrumb'))];
     case 'studyPlan': return [home, { name: data.exam.name, href: pathFor({ ...r, kind: 'exam' }) }, here(t('spCrumb'))];
+    case 'stage': case 'stagePractice': case 'stageMock': {
+      const s = data.stage;
+      const trail = [home, { name: s.examName, href: s.links.exam }];
+      if (r.kind === 'stage') return [...trail, here(s.short)];
+      return [...trail, { name: s.short, href: s.links.guide }, here(r.kind === 'stageMock' ? t('mockName', { n: r.mock }) : t('stgPracCrumb'))];
+    }
     case 'cutoff': return [home, under('cutoffIndex', 'cutIndexShort'), here(t('cutTitle', { exam: data.exam.name }))];
     default: return single[r.kind] ? [home, here(t(single[r.kind]))] : [];
   }

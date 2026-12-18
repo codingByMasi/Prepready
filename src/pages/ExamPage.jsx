@@ -67,6 +67,7 @@ export function ExamPage({ route, data, t }) {
           </li>
         ))}
       </ul>}
+      {(data.stages || []).map((x) => <p key={x.href}><a href={x.href}>{t('examStageLink', { name: x.name })}</a></p>)}
       {data.tools.marks && <p><a href={`/${country}/${lang}/marks-calculator/#${exam.id}`}>{t('examMarksLink', { exam: exam.name })}</a></p>}
       {data.tools.cutoff && <p><a href={`/${country}/${lang}/${exam.id}/cut-off/`}>{t('examCutoffLink', { exam: exam.name })}</a></p>}
       {data.tools.weightage && <p><a href={`/${country}/${lang}/${exam.id}/topic-weightage/`}>{t('examWtLink', { exam: exam.name })}</a></p>}

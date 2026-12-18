@@ -40,6 +40,9 @@ export function pathFor(r) {
     case 'caMonth': return `/${r.country}/${r.lang}/current-affairs/${r.month}/`;
     case 'caQuiz': return `/${r.country}/${r.lang}/current-affairs/${r.month}/quiz/`;
     case 'mock': return `/${r.country}/${r.lang}/${r.exam}/mock-test-${r.mock}/`;
+    case 'stage': return `/${r.country}/${r.lang}/${r.exam}/${r.stage}/`;
+    case 'stagePractice': return `/${r.country}/${r.lang}/${r.exam}/${r.stage}/practice/`;
+    case 'stageMock': return `/${r.country}/${r.lang}/${r.exam}/${r.stage}/mock-${r.mock}/`;
     case 'info': return `/${r.lang}/${r.page}/`;
     case 'offline': return `/${r.lang}/offline/`;
     default: return '/404';

@@ -1,0 +1,575 @@
+{
+  "slug": "ntpc-cbt-2-reasoning-set-1",
+  "subject": "reasoning",
+  "topic": "ntpc-cbt-2-reasoning",
+  "level": "hard",
+  "exams": [
+    "rrb-ntpc"
+  ],
+  "stage": "cbt-2",
+  "title": {
+    "en": "RRB NTPC CBT 2 reasoning practice set 1",
+    "hi": "RRB NTPC CBT 2 रीज़निंग अभ्यास सेट 1"
+  },
+  "topicName": {
+    "en": "RRB NTPC CBT 2 reasoning",
+    "hi": "RRB NTPC CBT 2 रीज़निंग"
+  },
+  "intro": {
+    "en": [
+      "This set is at the level of the RRB NTPC second stage (CBT 2), which asks 35 reasoning questions. It covers the topics the notice lists: series, coding, mathematical operations, analogies, relations, directions, ranking, syllogism, statements and conclusions, courses of action, Venn diagrams, puzzles and reading a table."
+    ],
+    "hi": [
+      "यह सेट RRB NTPC के दूसरे चरण (CBT 2) के स्तर का है, जिसमें रीज़निंग के 35 प्रश्न आते हैं। इसमें सूचना में दिए विषय हैं: श्रृंखला, कोडिंग, गणितीय संक्रियाएँ, सादृश्यता, संबंध, दिशा, क्रम, न्याय निगमन, कथन और निष्कर्ष, कार्यवाही, वेन आरेख, पहेली और तालिका पढ़ना।"
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "questions": [
+    {
+      "id": "n2r1-01",
+      "q": {
+        "en": "Find the next number: 3, 8, 18, 38, 78, ?",
+        "hi": "अगली संख्या ज्ञात करें: 3, 8, 18, 38, 78, ?"
+      },
+      "options": {
+        "en": [
+          "160",
+          "158",
+          "156",
+          "148"
+        ],
+        "hi": [
+          "160",
+          "158",
+          "156",
+          "148"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Each number is doubled and 2 is added: 3 × 2 + 2 = 8, 8 × 2 + 2 = 18, 18 × 2 + 2 = 38, 38 × 2 + 2 = 78.\nNext: 78 × 2 + 2 = 158.",
+        "hi": "हर संख्या को दोगुना करके 2 जोड़ा गया है: 3 × 2 + 2 = 8, 8 × 2 + 2 = 18, 18 × 2 + 2 = 38, 38 × 2 + 2 = 78।\nअगली: 78 × 2 + 2 = 158।"
+      },
+      "check": "78*2+2"
+    },
+    {
+      "id": "n2r1-02",
+      "q": {
+        "en": "Find the next number: 2, 6, 12, 20, 30, 42, ?",
+        "hi": "अगली संख्या ज्ञात करें: 2, 6, 12, 20, 30, 42, ?"
+      },
+      "options": {
+        "en": [
+          "52",
+          "60",
+          "56",
+          "54"
+        ],
+        "hi": [
+          "52",
+          "60",
+          "56",
+          "54"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The terms are 1 × 2, 2 × 3, 3 × 4, 4 × 5, 5 × 6, 6 × 7.\nNext: 7 × 8 = 56. (The gaps 4, 6, 8, 10, 12 grow by 2, and 42 + 14 = 56.)",
+        "hi": "पद 1 × 2, 2 × 3, 3 × 4, 4 × 5, 5 × 6, 6 × 7 हैं।\nअगला: 7 × 8 = 56। (अंतर 4, 6, 8, 10, 12 हर बार 2 बढ़ते हैं, और 42 + 14 = 56।)"
+      },
+      "check": "7*8"
+    },
+    {
+      "id": "n2r1-03",
+      "q": {
+        "en": "Find the missing number: 121, 144, 169, ?, 225",
+        "hi": "लुप्त संख्या ज्ञात करें: 121, 144, 169, ?, 225"
+      },
+      "options": {
+        "en": [
+          "186",
+          "200",
+          "190",
+          "196"
+        ],
+        "hi": [
+          "186",
+          "200",
+          "190",
+          "196"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "These are squares: 11², 12², 13², ?, 15².\nThe missing one is 14² = 196.",
+        "hi": "ये वर्ग संख्याएँ हैं: 11², 12², 13², ?, 15²।\nलुप्त संख्या 14² = 196 है।"
+      },
+      "check": "14*14"
+    },
+    {
+      "id": "n2r1-04",
+      "q": {
+        "en": "Find the next letter: B, E, I, N, ?",
+        "hi": "अगला अक्षर ज्ञात करें: B, E, I, N, ?"
+      },
+      "options": {
+        "en": [
+          "T",
+          "S",
+          "U",
+          "R"
+        ],
+        "hi": [
+          "T",
+          "S",
+          "U",
+          "R"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Positions: B = 2, E = 5, I = 9, N = 14. The gaps are +3, +4, +5.\nNext gap +6: 14 + 6 = 20 = T.",
+        "hi": "स्थान: B = 2, E = 5, I = 9, N = 14। अंतर +3, +4, +5 हैं।\nअगला अंतर +6: 14 + 6 = 20 = T।"
+      },
+      "check": "shift('N',6)"
+    },
+    {
+      "id": "n2r1-05",
+      "q": {
+        "en": "Find the next pair: AZ, CX, EV, GT, ?",
+        "hi": "अगला जोड़ा ज्ञात करें: AZ, CX, EV, GT, ?"
+      },
+      "options": {
+        "en": [
+          "JR",
+          "IR",
+          "HS",
+          "IS"
+        ],
+        "hi": [
+          "JR",
+          "IR",
+          "HS",
+          "IS"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "First letters move forward by 2: A, C, E, G, I.\nSecond letters move back by 2: Z, X, V, T, R.\nNext pair: IR.",
+        "hi": "पहला अक्षर 2 आगे बढ़ता है: A, C, E, G, I।\nदूसरा अक्षर 2 पीछे जाता है: Z, X, V, T, R।\nअगला जोड़ा: IR।"
+      },
+      "check": "shift('G',2)+shift('T',-2)"
+    },
+    {
+      "id": "n2r1-06",
+      "q": {
+        "en": "If PLANT is coded as QMBOU, how is FRUIT coded?",
+        "hi": "यदि PLANT को QMBOU लिखा जाता है, तो FRUIT को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "ESTHS",
+          "GTVJU",
+          "GSVJU",
+          "GSVJT"
+        ],
+        "hi": [
+          "ESTHS",
+          "GTVJU",
+          "GSVJU",
+          "GSVJT"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Each letter moves one step forward: P→Q, L→M, A→B, N→O, T→U.\nFRUIT: F→G, R→S, U→V, I→J, T→U = GSVJU.",
+        "hi": "हर अक्षर एक कदम आगे जाता है: P→Q, L→M, A→B, N→O, T→U।\nFRUIT: F→G, R→S, U→V, I→J, T→U = GSVJU।"
+      },
+      "check": "shift('FRUIT',1)"
+    },
+    {
+      "id": "n2r1-07",
+      "q": {
+        "en": "If MOBILE is written as ELIBOM, how is SCREEN written?",
+        "hi": "यदि MOBILE को ELIBOM लिखा जाता है, तो SCREEN को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "NEECRS",
+          "NERECS",
+          "NEERSC",
+          "NEERCS"
+        ],
+        "hi": [
+          "NEECRS",
+          "NERECS",
+          "NEERSC",
+          "NEERCS"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The word is written backwards: MOBILE → ELIBOM.\nSCREEN backwards is NEERCS.",
+        "hi": "शब्द को उल्टा लिखा गया है: MOBILE → ELIBOM।\nSCREEN उल्टा NEERCS है।"
+      },
+      "check": "rev('SCREEN')"
+    },
+    {
+      "id": "n2r1-08",
+      "q": {
+        "en": "In a code, GOLD is written as TLOW. How is SILK written in that code?",
+        "hi": "किसी कूट में GOLD को TLOW लिखा जाता है। उसी कूट में SILK को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "HROP",
+          "HRPO",
+          "GROP",
+          "HQOP"
+        ],
+        "hi": [
+          "HROP",
+          "HRPO",
+          "GROP",
+          "HQOP"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Each letter is replaced by its opposite letter (A↔Z, B↔Y ...): G↔T, O↔L, L↔O, D↔W.\nSILK: S↔H, I↔R, L↔O, K↔P = HROP.",
+        "hi": "हर अक्षर की जगह उसका विपरीत अक्षर (A↔Z, B↔Y ...) लिखा गया है: G↔T, O↔L, L↔O, D↔W।\nSILK: S↔H, I↔R, L↔O, K↔P = HROP।"
+      },
+      "check": "opp('SILK')"
+    },
+    {
+      "id": "n2r1-09",
+      "q": {
+        "en": "If '+' means '×', '×' means '−', '−' means '÷' and '÷' means '+', find the value of 18 − 6 + 4 ÷ 9 × 5.",
+        "hi": "यदि '+' का अर्थ '×', '×' का अर्थ '−', '−' का अर्थ '÷' और '÷' का अर्थ '+' हो, तो 18 − 6 + 4 ÷ 9 × 5 का मान ज्ञात करें।"
+      },
+      "options": {
+        "en": [
+          "14",
+          "16",
+          "12",
+          "20"
+        ],
+        "hi": [
+          "14",
+          "16",
+          "12",
+          "20"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Change the signs: 18 ÷ 6 × 4 + 9 − 5.\nBy BODMAS: 18 ÷ 6 = 3; 3 × 4 = 12; 12 + 9 − 5 = 16.",
+        "hi": "चिह्न बदलें: 18 ÷ 6 × 4 + 9 − 5।\nBODMAS से: 18 ÷ 6 = 3; 3 × 4 = 12; 12 + 9 − 5 = 16।"
+      },
+      "check": "18/6*4+9-5"
+    },
+    {
+      "id": "n2r1-10",
+      "q": {
+        "en": "Find the missing number: 7 : 50 :: 9 : ?",
+        "hi": "लुप्त संख्या ज्ञात करें: 7 : 50 :: 9 : ?"
+      },
+      "options": {
+        "en": [
+          "90",
+          "82",
+          "81",
+          "80"
+        ],
+        "hi": [
+          "90",
+          "82",
+          "81",
+          "80"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "7² + 1 = 49 + 1 = 50.\nIn the same way, 9² + 1 = 81 + 1 = 82.",
+        "hi": "7² + 1 = 49 + 1 = 50।\nइसी तरह 9² + 1 = 81 + 1 = 82।"
+      },
+      "check": "9*9+1"
+    },
+    {
+      "id": "n2r1-11",
+      "q": {
+        "en": "Which number is the odd one out?",
+        "hi": "कौन-सी संख्या बाकी से अलग है?"
+      },
+      "options": {
+        "en": [
+          "11",
+          "5",
+          "9",
+          "3"
+        ],
+        "hi": [
+          "11",
+          "5",
+          "9",
+          "3"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "3, 5 and 11 are prime numbers: each has only two factors, 1 and itself.\n9 = 3 × 3 is not prime, so 9 is the odd one out.",
+        "hi": "3, 5 और 11 अभाज्य संख्याएँ हैं: इनके केवल दो गुणनखंड हैं, 1 और स्वयं।\n9 = 3 × 3 अभाज्य नहीं है, इसलिए 9 अलग है।"
+      },
+      "check": "[9,3,11,5].find(n=>[2,3,4,5,6,7,8,9,10].some(d=>d<n&&n%d===0))"
+    },
+    {
+      "id": "n2r1-12",
+      "q": {
+        "en": "Pointing to a man, Riya said, \"His mother is the only daughter of my mother.\" How is the man related to Riya?",
+        "hi": "एक आदमी की ओर इशारा करते हुए रिया ने कहा, \"इसकी माँ मेरी माँ की इकलौती बेटी है।\" वह आदमी रिया का क्या लगता है?"
+      },
+      "options": {
+        "en": [
+          "Brother",
+          "Nephew",
+          "Cousin",
+          "Son"
+        ],
+        "hi": [
+          "भाई",
+          "भतीजा",
+          "चचेरा भाई",
+          "बेटा"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Riya's mother has only one daughter, and Riya is that daughter.\nSo the man's mother is Riya herself, and the man is her son.",
+        "hi": "रिया की माँ की केवल एक बेटी है, और वह बेटी रिया ही है।\nइसलिए उस आदमी की माँ स्वयं रिया है, और वह आदमी उसका बेटा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Hand-checked on 2026-12-18 by working the steps in the explanation: the only daughter of Riya's mother is Riya, so the man's mother is Riya; no other option fits."
+    },
+    {
+      "id": "n2r1-13",
+      "q": {
+        "en": "A man walks 8 m north, turns right and walks 9 m, turns right again and walks 20 m, then turns left and walks 7 m. How far is he from his starting point?",
+        "hi": "एक व्यक्ति 8 मीटर उत्तर चलता है, दाएँ मुड़कर 9 मीटर चलता है, फिर दाएँ मुड़कर 20 मीटर चलता है, फिर बाएँ मुड़कर 7 मीटर चलता है। वह अपने आरंभ स्थान से कितनी दूर है?"
+      },
+      "options": {
+        "en": [
+          "20 m",
+          "28 m",
+          "16 m",
+          "24 m"
+        ],
+        "hi": [
+          "20 मीटर",
+          "28 मीटर",
+          "16 मीटर",
+          "24 मीटर"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "North 8, then right = east 9, then right = south 20, then left of south = east 7.\nEast in all: 9 + 7 = 16 m. South in all: 20 − 8 = 12 m.\nDistance = √(16² + 12²) = √400 = 20 m.",
+        "hi": "उत्तर 8, फिर दाएँ = पूर्व 9, फिर दाएँ = दक्षिण 20, फिर दक्षिण से बाएँ = पूर्व 7।\nकुल पूर्व: 9 + 7 = 16 मीटर। कुल दक्षिण: 20 − 8 = 12 मीटर।\nदूरी = √(16² + 12²) = √400 = 20 मीटर।"
+      },
+      "check": "Math.hypot(9+7,20-8)"
+    },
+    {
+      "id": "n2r1-14",
+      "q": {
+        "en": "In a row of 45 students, Amit is 17th from the left. What is his position from the right?",
+        "hi": "45 विद्यार्थियों की एक पंक्ति में अमित बाएँ से 17वें स्थान पर है। दाएँ से उसका स्थान क्या है?"
+      },
+      "options": {
+        "en": [
+          "27th",
+          "29th",
+          "28th",
+          "30th"
+        ],
+        "hi": [
+          "27वाँ",
+          "29वाँ",
+          "28वाँ",
+          "30वाँ"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Position from right = total − position from left + 1.\n= 45 − 17 + 1 = 29th.",
+        "hi": "दाएँ से स्थान = कुल − बाएँ से स्थान + 1।\n= 45 − 17 + 1 = 29वाँ।"
+      },
+      "check": "45-17+1"
+    },
+    {
+      "id": "n2r1-15",
+      "q": {
+        "en": "Statements: All pens are books. Some books are bags.\nConclusions: I. Some pens are bags. II. Some bags are books.",
+        "hi": "कथन: सभी पेन किताबें हैं। कुछ किताबें बैग हैं।\nनिष्कर्ष: I. कुछ पेन बैग हैं। II. कुछ बैग किताबें हैं।"
+      },
+      "options": {
+        "en": [
+          "Both I and II follow",
+          "Neither I nor II follows",
+          "Only II follows",
+          "Only I follows"
+        ],
+        "hi": [
+          "I और II दोनों निकलते हैं",
+          "न I निकलता है, न II",
+          "केवल II निकलता है",
+          "केवल I निकलता है"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "II: 'Some books are bags' can be turned round to 'Some bags are books', so II follows.\nI: the bags that are books may not include any pens, so I does not follow for certain.\nOnly II follows.",
+        "hi": "II: 'कुछ किताबें बैग हैं' को उलटकर 'कुछ बैग किताबें हैं' कह सकते हैं, इसलिए II निकलता है।\nI: जो किताबें बैग हैं, उनमें कोई पेन न हो, यह भी संभव है, इसलिए I पक्का नहीं निकलता।\nकेवल II निकलता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Hand-checked on 2026-12-18 by working the steps in the explanation with Venn diagrams: a diagram where the pens sit in the part of books with no bags makes I false while the statements stay true; II is the converse of the second statement."
+    },
+    {
+      "id": "n2r1-16",
+      "q": {
+        "en": "Statement: The railway has added extra coaches to trains on busy routes for the festival season.\nConclusions: I. More people travel on these routes in the festival season. II. Trains on other routes will run with fewer coaches.",
+        "hi": "कथन: रेलवे ने त्योहारों के मौसम के लिए व्यस्त मार्गों की ट्रेनों में अतिरिक्त डिब्बे जोड़े हैं।\nनिष्कर्ष: I. त्योहारों के मौसम में इन मार्गों पर ज़्यादा लोग यात्रा करते हैं। II. दूसरे मार्गों की ट्रेनें कम डिब्बों के साथ चलेंगी।"
+      },
+      "options": {
+        "en": [
+          "Only II follows",
+          "Both I and II follow",
+          "Neither I nor II follows",
+          "Only I follows"
+        ],
+        "hi": [
+          "केवल II निकलता है",
+          "I और II दोनों निकलते हैं",
+          "न I निकलता है, न II",
+          "केवल I निकलता है"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Coaches are added because more people want to travel, so I follows.\nNothing in the statement says where the coaches come from, so II does not follow.",
+        "hi": "डिब्बे इसलिए जोड़े गए क्योंकि ज़्यादा लोग यात्रा करना चाहते हैं, इसलिए I निकलता है।\nकथन में यह नहीं है कि डिब्बे कहाँ से आए, इसलिए II नहीं निकलता।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Hand-checked on 2026-12-18 by working the steps in the explanation: I is the reason the statement implies; II adds a fact the statement does not give."
+    },
+    {
+      "id": "n2r1-17",
+      "q": {
+        "en": "Statement: Water is leaking from a pipeline next to a railway track.\nCourses of action: I. The authority in charge should be told at once to repair the pipeline. II. All trains in the country should be stopped.",
+        "hi": "कथन: रेलवे पटरी के पास एक पाइपलाइन से पानी रिस रहा है।\nकार्यवाही: I. संबंधित अधिकारी को तुरंत पाइपलाइन ठीक करने के लिए बताया जाना चाहिए। II. देश की सभी ट्रेनें रोक दी जानी चाहिए।"
+      },
+      "options": {
+        "en": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither I nor II follows"
+        ],
+        "hi": [
+          "केवल I अपनाने योग्य है",
+          "केवल II अपनाने योग्य है",
+          "I और II दोनों अपनाने योग्य हैं",
+          "न I अपनाने योग्य है, न II"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "I deals with the problem directly and sensibly, so it follows.\nII is far too extreme: one leak at one place is no reason to stop every train in the country.",
+        "hi": "I समस्या को सीधे और समझदारी से सुलझाता है, इसलिए यह अपनाने योग्य है।\nII बहुत ज़्यादा है: एक जगह के एक रिसाव के लिए देश की हर ट्रेन रोकना ठीक नहीं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Hand-checked on 2026-12-18 by working the steps in the explanation: a course of action must be practical and in proportion to the problem; II is not."
+    },
+    {
+      "id": "n2r1-18",
+      "q": {
+        "en": "Which group of words can be shown as three circles, each one fully inside the next?",
+        "hi": "शब्दों के किस समूह को तीन ऐसे वृत्तों से दिखाया जा सकता है, जिनमें हर वृत्त अगले वृत्त के पूरी तरह अंदर हो?"
+      },
+      "options": {
+        "en": [
+          "Cat, Dog, Animal",
+          "Delhi, India, Asia",
+          "Doctor, Man, Father",
+          "Pen, Pencil, Eraser"
+        ],
+        "hi": [
+          "बिल्ली, कुत्ता, जानवर",
+          "दिल्ली, भारत, एशिया",
+          "डॉक्टर, आदमी, पिता",
+          "पेन, पेंसिल, रबर"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Delhi is a part of India, and India is a part of Asia: three circles, one inside the other.\nDoctor, man and father overlap; pen, pencil and eraser are separate; cat and dog are two separate circles inside animal.",
+        "hi": "दिल्ली भारत का भाग है, और भारत एशिया का भाग है: तीन वृत्त, एक के अंदर दूसरा।\nडॉक्टर, आदमी और पिता आपस में आंशिक रूप से मिलते हैं; पेन, पेंसिल और रबर अलग-अलग हैं; बिल्ली और कुत्ता जानवर के अंदर दो अलग वृत्त हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Hand-checked on 2026-12-18 by working the steps in the explanation: only the first group is a chain of whole parts (city in country in continent)."
+    },
+    {
+      "id": "n2r1-19",
+      "q": {
+        "en": "Five friends P, Q, R, S and T sit in a row facing north. R sits in the middle. P sits at the left end. Q sits just to the right of R. T does not sit next to P. Who sits second from the left?",
+        "hi": "पाँच मित्र P, Q, R, S और T उत्तर की ओर मुँह करके एक पंक्ति में बैठे हैं। R बीच में बैठा है। P बाएँ छोर पर है। Q, R के ठीक दाएँ बैठा है। T, P के बगल में नहीं बैठा है। बाएँ से दूसरे स्थान पर कौन बैठा है?"
+      },
+      "options": {
+        "en": [
+          "Q",
+          "R",
+          "S",
+          "T"
+        ],
+        "hi": [
+          "Q",
+          "R",
+          "S",
+          "T"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Places 1 to 5 from the left: P is 1st, R is 3rd, Q is 4th.\nS and T take the 2nd and 5th places. T cannot be next to P, so T is 5th and S is 2nd.",
+        "hi": "बाएँ से स्थान 1 से 5: P पहला, R तीसरा, Q चौथा।\nS और T को दूसरा और पाँचवाँ स्थान मिलता है। T, P के बगल में नहीं हो सकता, इसलिए T पाँचवाँ और S दूसरा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Hand-checked on 2026-12-18 by working the steps in the explanation: the only order that meets every clue is P, S, R, Q, T."
+    },
+    {
+      "id": "n2r1-20",
+      "q": {
+        "en": "A table shows tickets sold at a counter (in thousands): Monday 12, Tuesday 15, Wednesday 9, Thursday 18, Friday 21. What is the average daily sale?",
+        "hi": "एक तालिका में एक काउंटर पर बिके टिकट (हज़ार में) दिए हैं: सोमवार 12, मंगलवार 15, बुधवार 9, गुरुवार 18, शुक्रवार 21। प्रति दिन औसत बिक्री कितनी है?"
+      },
+      "options": {
+        "en": [
+          "75 thousand",
+          "13 thousand",
+          "15 thousand",
+          "18 thousand"
+        ],
+        "hi": [
+          "75 हज़ार",
+          "13 हज़ार",
+          "15 हज़ार",
+          "18 हज़ार"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Total = 12 + 15 + 9 + 18 + 21 = 75 thousand.\nAverage = 75 ÷ 5 = 15 thousand a day.",
+        "hi": "कुल = 12 + 15 + 9 + 18 + 21 = 75 हज़ार।\nऔसत = 75 ÷ 5 = 15 हज़ार प्रति दिन।"
+      },
+      "check": "(12+15+9+18+21)/5"
+    }
+  ]
+}

@@ -11,6 +11,9 @@ export function examsUsing(country, ids) {
   return [...direct, ...others];
 }
 
+// The exams a practice set serves: a set made for a later stage (RRB NTPC CBT 2) serves only the exam it names, because borrowing exams never take it.
+export const setUsers = (country, s) => (s.stage ? examsUsing(country, s.exams).filter((e) => s.exams.includes(e.id)) : examsUsing(country, s.exams));
+
 // Short exam-family words for a title ("SSC, RRB and police"), at most three, in a fixed order.
 const groupOrder = ['ssc', 'railway', 'police', 'banking', 'defence', 'teaching', 'upsc', 'state'];
 const familyOf = (e) => (/police/.test(e.id) && e.group === 'state' ? 'police' : e.group);

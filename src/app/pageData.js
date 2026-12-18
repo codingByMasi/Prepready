@@ -26,7 +26,7 @@ import { weightageExams } from '../content/weightage.js';
 import { hasStudyPlan, studyPlanRoutes } from './studyPlanData.js';
 import { standardsData } from './standardsData.js';
 import { calcExams } from '../content/calcExams.js';
-import { toolPageData } from './toolPageData.js';
+import { stageLinks, stageRoutes, toolPageData } from './toolPageData.js';
 import { caForExam, caPageData, caRoutes, hasCurrentAffairs } from './currentAffairsData.js';
 
 // True when any of these notes is for this exam or an exam it borrows practice from.
@@ -53,7 +53,7 @@ export function allRoutes() {
       if (cutoffIndexData(c.id, lang)) list.push({ kind: 'cutoffIndex', country: c.id, lang });
       for (const exam of cutoffExams(c.id)) list.push({ kind: 'cutoff', country: c.id, lang, exam });
       list.push(...weightageRoutes(c.id, lang));
-      list.push(...studyPlanRoutes(c.id, lang));
+      list.push(...studyPlanRoutes(c.id, lang), ...stageRoutes(c.id, lang));
       if (scienceIn(c.id).length) list.push({ kind: 'scienceIndex', country: c.id, lang });
       for (const s of scienceIn(c.id)) list.push({ kind: 'scienceTopic', country: c.id, lang, topic: s.slug });
       if (notesPages(c.id).length) list.push({ kind: 'notesIndex', country: c.id, lang });
@@ -135,7 +135,7 @@ export function dataFor(r) {
       const e = examById(r.country, r.exam);
       if (!e) return null;
       const name = pick(e.name, lang);
-      return { seo: { title: t('examSeoTitle', { exam: name }), description: t('examSeoDesc', { exam: name }) }, exam: localExam(e, lang), sets: setsForExam(e).map((s) => setSummary(s, lang)), mocks: mocksFor(e), tools: examTools(r.country, e.id), science: forPool(e, scienceIn(r.country)), notes: forPool(e, notesIn(r.country)), gaNotes: forPool(e, awarenessIn(r.country)), langNotes: forPool(e, languageIn(r.country)), gaOwn: gaOwnFor(r.country, e.id, lang), pedNotes: pedNotesFor(r.country, e), ca: hasCurrentAffairs(r.country) && caForExam(e) };
+      return { seo: { title: t('examSeoTitle', { exam: name }), description: t('examSeoDesc', { exam: name }) }, exam: localExam(e, lang), sets: setsForExam(e).map((s) => setSummary(s, lang)), mocks: mocksFor(e), tools: examTools(r.country, e.id), science: forPool(e, scienceIn(r.country)), notes: forPool(e, notesIn(r.country)), gaNotes: forPool(e, awarenessIn(r.country)), langNotes: forPool(e, languageIn(r.country)), gaOwn: gaOwnFor(r.country, e.id, lang), pedNotes: pedNotesFor(r.country, e), ca: hasCurrentAffairs(r.country) && caForExam(e), stages: stageLinks(r.country, e.id, lang) };
     }
     case 'set': {
       const s = setBySlug(r.country, r.set);

@@ -133,5 +133,15 @@ Added on 18 Dec 2026 as guides only (see "States, round 2" below): TNPSC Group 4
 - Phone layout (stacked days under 480px), print layout and the 48px link taps were not checked in a real browser or on paper. Check on a real Android phone and an iPhone, and print one plan from Chrome.
 - Titles carry a year only for SSC GD (examYears.js). RRB Group D and RRB NTPC have none until their packs cite a dated notice.
 
+### RRB NTPC CBT 2 (18 Dec 2026)
+- The CBT 2 pattern (50 + 35 + 35 = 120 questions, 90 minutes, 120 minutes for eligible PwBD with a scribe, 1 mark each, −1/3 for a wrong answer) was read in CEN 05/2024 (NTPC Graduate), para 13.2.1, on rrbahmedabad.gov.in, published 13.09.2024. The reading tool said it read a stored copy of that official address, and the last part of the long notice (about the final sixth) was not read. Open the PDF on the site and confirm para 13.2, 13.2.1, 13.2.2 and 13.3 to 13.5 once.
+- The newer graduate notice CEN 06/2025 (dated 20.10.2025) and the undergraduate notices (CEN 06/2024, CEN 07/2025) could not be opened (RRB pages listed them without links, and some RRB hosts were not reachable from our servers). When one can be read, check that CBT 2 is still 50/35/35 in 90 minutes; if a new cycle changes it, update src/content/stages/in.js and the CBT 2 sets.
+- The CBT 1 pack (src/content/exams/in/rrbNtpc.js) still cites SATHEE, but CEN 05/2024 para 13.1 gives the same CBT 1 pattern (40/30/30, 90 minutes, −1/3). Moving the CBT 1 pack to the official source (and maybe a year in examYears.js) is a separate decision.
+- The CBT 2 titles have no year: the only notice read is the 2024 one, and the 2025 cycle notice was not read.
+- CBT 2 static general awareness answers were checked from what we know of NCERT and official sites named in each checkNote; those pages were not opened again online for this round. Recheck the 38 static GA questions (checkNote "Static fact") against the named source.
+- Only one CBT 2 mock exists because the 120 CBT 2 questions are exactly one full paper. Mocks 2 and 3 need about 120 more questions each.
+- The CBT 2 questions also join the daily quiz pool, My mistakes and site search like every other set; only mocks and exam lists keep them to CBT 2.
+- Not checked in a real browser: the CBT 2 guide's comparison table at 320px, the practice page and the mock on the exam screen. They reuse the existing table, set list and mock CSS and were checked only in a fake browser (jsdom).
+
 ## Shared-file notes
 - HTET uses group 'state' (state 'haryana'), not 'teaching', because exams.test.js forbids a state on non-state groups. If HTET should also show under Teaching exams, the group model needs a change.

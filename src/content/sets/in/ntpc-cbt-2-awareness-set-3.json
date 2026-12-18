@@ -1,0 +1,449 @@
+{
+  "slug": "ntpc-cbt-2-awareness-set-3",
+  "subject": "awareness",
+  "topic": "ntpc-cbt-2-awareness",
+  "level": "hard",
+  "exams": [
+    "rrb-ntpc"
+  ],
+  "stage": "cbt-2",
+  "title": {
+    "en": "RRB NTPC CBT 2 general awareness practice set 3",
+    "hi": "RRB NTPC CBT 2 सामान्य जागरूकता अभ्यास सेट 3"
+  },
+  "topicName": {
+    "en": "RRB NTPC CBT 2 general awareness",
+    "hi": "RRB NTPC CBT 2 सामान्य जागरूकता"
+  },
+  "intro": {
+    "en": [
+      "A third set at CBT 2 level: the freedom struggle, Panchayati Raj, soils, physics units, abbreviations, world organisations, cell biology, and current affairs from late 2026 (trade, sports, wildlife, space and the economy) taken from our PIB news summaries."
+    ],
+    "hi": [
+      "CBT 2 स्तर का तीसरा सेट: स्वतंत्रता संग्राम, पंचायती राज, मिट्टी, भौतिकी के मात्रक, संक्षिप्त रूप, विश्व संगठन, कोशिका जीव विज्ञान, और 2026 के अंत के करंट अफ़ेयर्स (व्यापार, खेल, वन्यजीव, अंतरिक्ष और अर्थव्यवस्था) जो हमारे PIB समाचार सारांशों से लिए गए हैं।"
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "questions": [
+    {
+      "id": "n2g3-01",
+      "q": {
+        "en": "Who was the first Governor-General of independent India?",
+        "hi": "स्वतंत्र भारत के पहले गवर्नर-जनरल कौन थे?"
+      },
+      "options": {
+        "en": [
+          "Lord Mountbatten",
+          "C. Rajagopalachari",
+          "Lord Wavell",
+          "Lord Canning"
+        ],
+        "hi": [
+          "लॉर्ड माउंटबेटन",
+          "सी. राजगोपालाचारी",
+          "लॉर्ड वेवेल",
+          "लॉर्ड कैनिंग"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Lord Mountbatten stayed on as Governor-General after 15 August 1947. C. Rajagopalachari followed him in 1948 as the first and only Indian Governor-General.",
+        "hi": "15 अगस्त 1947 के बाद लॉर्ड माउंटबेटन गवर्नर-जनरल बने रहे। 1948 में सी. राजगोपालाचारी उनके बाद पहले और एकमात्र भारतीय गवर्नर-जनरल बने।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against the Rashtrapati Bhavan page on former Governors-General (rashtrapatibhavan.gov.in)."
+    },
+    {
+      "id": "n2g3-02",
+      "q": {
+        "en": "Mahatma Gandhi withdrew the Non-Cooperation Movement after which incident?",
+        "hi": "महात्मा गांधी ने किस घटना के बाद असहयोग आंदोलन वापस लिया?"
+      },
+      "options": {
+        "en": [
+          "Champaran Satyagraha",
+          "Chauri Chaura incident",
+          "Jallianwala Bagh massacre",
+          "Kakori incident"
+        ],
+        "hi": [
+          "चंपारण सत्याग्रह",
+          "चौरी चौरा की घटना",
+          "जलियाँवाला बाग़ हत्याकांड",
+          "काकोरी कांड"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "In February 1922 a crowd set fire to a police station at Chauri Chaura (Gorakhpur). Gandhiji then called off the Non-Cooperation Movement.",
+        "hi": "फ़रवरी 1922 में चौरी चौरा (गोरखपुर) में भीड़ ने एक थाने में आग लगा दी। इसके बाद गांधीजी ने असहयोग आंदोलन वापस ले लिया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against NCERT Class 10 History, India and the Contemporary World II, chapter 2 'Nationalism in India' (Chauri Chaura, February 1922)."
+    },
+    {
+      "id": "n2g3-03",
+      "q": {
+        "en": "Panchayati Raj institutions got constitutional status through which amendment?",
+        "hi": "पंचायती राज संस्थाओं को संवैधानिक दर्जा किस संशोधन से मिला?"
+      },
+      "options": {
+        "en": [
+          "42nd Amendment",
+          "61st Amendment",
+          "73rd Amendment",
+          "74th Amendment"
+        ],
+        "hi": [
+          "42वाँ संशोधन",
+          "61वाँ संशोधन",
+          "73वाँ संशोधन",
+          "74वाँ संशोधन"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The Constitution (Seventy-third Amendment) Act, 1992 added Part IX on Panchayats. The 74th Amendment did the same for municipalities.",
+        "hi": "संविधान (तिहत्तरवाँ संशोधन) अधिनियम, 1992 ने पंचायतों पर भाग IX जोड़ा। 74वें संशोधन ने यही नगरपालिकाओं के लिए किया।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against the Constitution of India as published on legislative.gov.in (https://legislative.gov.in/constitution-of-india/), Part IX (Articles 243 to 243-O) and its footnote on the Seventy-third Amendment, 1992."
+    },
+    {
+      "id": "n2g3-04",
+      "q": {
+        "en": "Which type of soil is best suited to growing cotton?",
+        "hi": "कपास उगाने के लिए कौन-सी मिट्टी सबसे उपयुक्त है?"
+      },
+      "options": {
+        "en": [
+          "Laterite soil",
+          "Alluvial soil",
+          "Arid soil",
+          "Black soil"
+        ],
+        "hi": [
+          "लैटेराइट मिट्टी",
+          "जलोढ़ मिट्टी",
+          "शुष्क मिट्टी",
+          "काली मिट्टी"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Black soil (regur) holds moisture well and is ideal for cotton, which is why it is also called black cotton soil.",
+        "hi": "काली मिट्टी (रेगुर) नमी अच्छी तरह रोकती है और कपास के लिए सबसे अच्छी है, इसलिए इसे काली कपास मिट्टी भी कहते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against NCERT Class 10 Geography, Contemporary India II, chapter 1 'Resources and Development', section on black soil."
+    },
+    {
+      "id": "n2g3-05",
+      "q": {
+        "en": "What is the SI unit of electric charge?",
+        "hi": "विद्युत आवेश का SI मात्रक क्या है?"
+      },
+      "options": {
+        "en": [
+          "Coulomb",
+          "Ampere",
+          "Volt",
+          "Ohm"
+        ],
+        "hi": [
+          "कूलॉम",
+          "ऐम्पियर",
+          "वोल्ट",
+          "ओम"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Charge is measured in coulombs (C). Current is in amperes, potential difference in volts and resistance in ohms.",
+        "hi": "आवेश कूलॉम (C) में मापा जाता है। धारा ऐम्पियर में, विभवांतर वोल्ट में और प्रतिरोध ओम में मापा जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against NCERT Class 10 Science, chapter 'Electricity', section on electric current and charge."
+    },
+    {
+      "id": "n2g3-06",
+      "q": {
+        "en": "In ISRO's launch vehicles, what does PSLV stand for?",
+        "hi": "इसरो के प्रक्षेपण यानों में PSLV का पूरा नाम क्या है?"
+      },
+      "options": {
+        "en": [
+          "Polar Satellite Landing Vehicle",
+          "Polar Satellite Launch Vehicle",
+          "Polar Space Launch Vehicle",
+          "Primary Satellite Launch Vehicle"
+        ],
+        "hi": [
+          "Polar Satellite Landing Vehicle",
+          "Polar Satellite Launch Vehicle",
+          "Polar Space Launch Vehicle",
+          "Primary Satellite Launch Vehicle"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "PSLV is the Polar Satellite Launch Vehicle. GSLV is the Geosynchronous Satellite Launch Vehicle.",
+        "hi": "PSLV का पूरा नाम Polar Satellite Launch Vehicle (ध्रुवीय उपग्रह प्रक्षेपण यान) है। GSLV का पूरा नाम Geosynchronous Satellite Launch Vehicle है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against ISRO's launchers page on isro.gov.in (PSLV, Polar Satellite Launch Vehicle)."
+    },
+    {
+      "id": "n2g3-07",
+      "q": {
+        "en": "Which organisation publishes the World Economic Outlook report?",
+        "hi": "वर्ल्ड इकोनॉमिक आउटलुक रिपोर्ट कौन-सी संस्था प्रकाशित करती है?"
+      },
+      "options": {
+        "en": [
+          "World Trade Organization",
+          "United Nations Development Programme",
+          "International Monetary Fund",
+          "World Bank"
+        ],
+        "hi": [
+          "विश्व व्यापार संगठन",
+          "संयुक्त राष्ट्र विकास कार्यक्रम",
+          "अंतरराष्ट्रीय मुद्रा कोष",
+          "विश्व बैंक"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The IMF publishes the World Economic Outlook, usually twice a year. The UNDP publishes the Human Development Report.",
+        "hi": "IMF वर्ल्ड इकोनॉमिक आउटलुक प्रकाशित करता है, आमतौर पर साल में दो बार। UNDP मानव विकास रिपोर्ट प्रकाशित करता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against the IMF publications page 'World Economic Outlook' (imf.org/en/Publications/WEO)."
+    },
+    {
+      "id": "n2g3-08",
+      "q": {
+        "en": "In a plant cell, photosynthesis takes place mainly in which organelle?",
+        "hi": "पादप कोशिका में प्रकाश संश्लेषण मुख्यतः किस कोशिकांग में होता है?"
+      },
+      "options": {
+        "en": [
+          "Mitochondrion",
+          "Ribosome",
+          "Golgi body",
+          "Chloroplast"
+        ],
+        "hi": [
+          "माइटोकॉन्ड्रिया",
+          "राइबोसोम",
+          "गॉल्जी काय",
+          "हरितलवक (क्लोरोप्लास्ट)"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Chloroplasts hold chlorophyll and carry out photosynthesis. Mitochondria release energy from food.",
+        "hi": "हरितलवक में क्लोरोफ़िल होता है और वहीं प्रकाश संश्लेषण होता है। माइटोकॉन्ड्रिया भोजन से ऊर्जा मुक्त करते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against NCERT Class 9 Science, chapter 'The Fundamental Unit of Life', section on plastids."
+    },
+    {
+      "id": "n2g3-09",
+      "q": {
+        "en": "Under Sagarmala 2.0, approved by the Union Cabinet in December 2026, where is a Maritime Research Institute to be set up?",
+        "hi": "दिसंबर 2026 में केंद्रीय मंत्रिमंडल द्वारा मंज़ूर सागरमाला 2.0 के तहत समुद्री अनुसंधान संस्थान कहाँ बनाया जाएगा?"
+      },
+      "options": {
+        "en": [
+          "Lothal",
+          "Kochi",
+          "Visakhapatnam",
+          "Paradip"
+        ],
+        "hi": [
+          "लोथल",
+          "कोच्चि",
+          "विशाखापत्तनम",
+          "पारादीप"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Sagarmala 2.0 (outlay ₹8,872.85 crore for 10 years) plans a Maritime Research Institute at the National Maritime Heritage Complex, Lothal. Source: PIB press release (Government of India).",
+        "hi": "सागरमाला 2.0 (10 वर्ष के लिए ₹8,872.85 करोड़) में लोथल के राष्ट्रीय समुद्री विरासत परिसर में समुद्री अनुसंधान संस्थान बनाने की योजना है। स्रोत: PIB प्रेस विज्ञप्ति (भारत सरकार)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Current affairs: from this site's PIB current affairs bank, item ca-2026-12-09-sagarmala-2, written from PIB press release https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347430. Hand-checked against the bank item on 2026-12-18."
+    },
+    {
+      "id": "n2g3-10",
+      "q": {
+        "en": "India will be the Partner Country at the 2027 International Engineering Fair held in which Czech city?",
+        "hi": "भारत 2027 के अंतरराष्ट्रीय इंजीनियरिंग मेले में साझेदार देश होगा, जो चेक गणराज्य के किस शहर में होता है?"
+      },
+      "options": {
+        "en": [
+          "Brno",
+          "Prague",
+          "Ostrava",
+          "Plzen"
+        ],
+        "hi": [
+          "ब्रनो",
+          "प्राग",
+          "ओस्ट्रावा",
+          "प्लज़ेन"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "When India and the Czech Republic raised ties to a Strategic Partnership in December 2026, it was said that India will be the Partner Country at the 2027 International Engineering Fair in Brno. Source: PIB press release (Government of India).",
+        "hi": "दिसंबर 2026 में जब भारत और चेक गणराज्य ने संबंधों को रणनीतिक साझेदारी तक बढ़ाया, तब बताया गया कि भारत 2027 के ब्रनो अंतरराष्ट्रीय इंजीनियरिंग मेले में साझेदार देश होगा। स्रोत: PIB प्रेस विज्ञप्ति (भारत सरकार)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Current affairs: from this site's PIB current affairs bank, item ca-2026-12-11-india-czech, written from PIB press release https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348115. Hand-checked against the bank item on 2026-12-18."
+    },
+    {
+      "id": "n2g3-11",
+      "q": {
+        "en": "Where was the India-EU Free Trade Agreement signed in December 2026?",
+        "hi": "दिसंबर 2026 में भारत-यूरोपीय संघ मुक्त व्यापार समझौते पर कहाँ हस्ताक्षर हुए?"
+      },
+      "options": {
+        "en": [
+          "Geneva",
+          "Brussels",
+          "New Delhi",
+          "Strasbourg"
+        ],
+        "hi": [
+          "जिनेवा",
+          "ब्रसेल्स",
+          "नई दिल्ली",
+          "स्ट्रासबर्ग"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The agreement was signed at the India-EU Leaders' Meeting in Brussels on 16 December 2026. The talks had concluded in New Delhi in January 2026. Source: PIB press release (Government of India).",
+        "hi": "समझौते पर 16 दिसंबर 2026 को ब्रसेल्स में भारत-यूरोपीय संघ नेताओं की बैठक में हस्ताक्षर हुए। बातचीत जनवरी 2026 में नई दिल्ली में पूरी हुई थी। स्रोत: PIB प्रेस विज्ञप्ति (भारत सरकार)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Current affairs: from this site's PIB current affairs bank, item ca-2026-12-17-india-eu-fta, written from PIB press release https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350736. Hand-checked against the bank item on 2026-12-18."
+    },
+    {
+      "id": "n2g3-12",
+      "q": {
+        "en": "The fourth Youth Olympic Games, where India won 10 medals in December 2026, were held in which city?",
+        "hi": "चौथे यूथ ओलंपिक खेल, जिनमें दिसंबर 2026 में भारत ने 10 पदक जीते, किस शहर में हुए?"
+      },
+      "options": {
+        "en": [
+          "Nairobi",
+          "Cairo",
+          "Dakar",
+          "Buenos Aires"
+        ],
+        "hi": [
+          "नैरोबी",
+          "काहिरा",
+          "डकार",
+          "ब्यूनस आयर्स"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The fourth Youth Olympic Games were held in Dakar, Senegal. India won 10 medals: 2 gold, 3 silver and 5 bronze. Source: PIB press release (Government of India).",
+        "hi": "चौथे यूथ ओलंपिक खेल सेनेगल के डकार में हुए। भारत ने 10 पदक जीते: 2 स्वर्ण, 3 रजत और 5 कांस्य। स्रोत: PIB प्रेस विज्ञप्ति (भारत सरकार)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Current affairs: from this site's PIB current affairs bank, item ca-2026-12-17-youth-olympics-dakar, written from PIB press release https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351129. Hand-checked against the bank item on 2026-12-18."
+    },
+    {
+      "id": "n2g3-13",
+      "q": {
+        "en": "On International Cheetah Day 2026, the Environment Ministry said India now has how many cheetahs?",
+        "hi": "अंतरराष्ट्रीय चीता दिवस 2026 पर पर्यावरण मंत्रालय ने बताया कि भारत में अब कितने चीते हैं?"
+      },
+      "options": {
+        "en": [
+          "47",
+          "54",
+          "38",
+          "66"
+        ],
+        "hi": [
+          "47",
+          "54",
+          "38",
+          "66"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "India now has 66 cheetahs, of which 47 were born in India, after a female from Botswana gave birth to 4 cubs at Kuno. Source: PIB press release (Government of India).",
+        "hi": "भारत में अब 66 चीते हैं, जिनमें से 47 भारत में जन्मे हैं; बोत्सवाना से लाई गई एक मादा ने कूनो में 4 शावकों को जन्म दिया। स्रोत: PIB प्रेस विज्ञप्ति (भारत सरकार)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Current affairs: from this site's PIB current affairs bank, item ca-2026-12-04-cheetah-day, written from PIB press release https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345500. Hand-checked against the bank item on 2026-12-18."
+    },
+    {
+      "id": "n2g3-14",
+      "q": {
+        "en": "Which satellite, launched on GSLV-F18, became operational in December 2026 and restored the NavIC navigation system?",
+        "hi": "GSLV-F18 से छोड़ा गया कौन-सा उपग्रह दिसंबर 2026 में चालू हुआ और उसने NavIC नेविगेशन प्रणाली को बहाल किया?"
+      },
+      "options": {
+        "en": [
+          "NVS-03",
+          "EOS-05",
+          "NVS-01",
+          "GSAT-20"
+        ],
+        "hi": [
+          "NVS-03",
+          "EOS-05",
+          "NVS-01",
+          "GSAT-20"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "NVS-03, launched on GSLV-F18 on 30 October 2026, became operational on 3 December and restored NavIC with 4 satellites. EOS-05 went up on GSLV-F17. Source: PIB press release (Government of India).",
+        "hi": "30 अक्टूबर 2026 को GSLV-F18 से छोड़ा गया NVS-03 3 दिसंबर को चालू हुआ और 4 उपग्रहों के साथ NavIC को बहाल किया। EOS-05 को GSLV-F17 से छोड़ा गया था। स्रोत: PIB प्रेस विज्ञप्ति (भारत सरकार)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Current affairs: from this site's PIB current affairs bank, item ca-2026-12-17-space-year-review, written from PIB press release https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350944. Hand-checked against the bank item on 2026-12-18."
+    },
+    {
+      "id": "n2g3-15",
+      "q": {
+        "en": "What was India's real GDP growth in July-September 2026, as released in November 2026?",
+        "hi": "नवंबर 2026 में जारी आँकड़ों के अनुसार जुलाई-सितंबर 2026 में भारत की वास्तविक GDP वृद्धि कितनी रही?"
+      },
+      "options": {
+        "en": [
+          "9.6%",
+          "7.9%",
+          "12.5%",
+          "7.8%"
+        ],
+        "hi": [
+          "9.6%",
+          "7.9%",
+          "12.5%",
+          "7.8%"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Real GDP grew 7.9% in July-September 2026. Nominal GDP grew 12.5%, real GVA 7.8% and the secondary sector 9.6%. Source: PIB press release (Government of India).",
+        "hi": "जुलाई-सितंबर 2026 में वास्तविक GDP 7.9% बढ़ी। नाममात्र GDP 12.5%, वास्तविक GVA 7.8% और द्वितीयक क्षेत्र 9.6% बढ़ा। स्रोत: PIB प्रेस विज्ञप्ति (भारत सरकार)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Current affairs: from this site's PIB current affairs bank, item ca-2026-11-30-gdp-q2, written from PIB press release https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758. Hand-checked against the bank item on 2026-12-18."
+    }
+  ]
+}

@@ -1,0 +1,439 @@
+{
+  "slug": "ntpc-cbt-2-reasoning-set-2",
+  "subject": "reasoning",
+  "topic": "ntpc-cbt-2-reasoning",
+  "level": "hard",
+  "exams": [
+    "rrb-ntpc"
+  ],
+  "stage": "cbt-2",
+  "title": {
+    "en": "RRB NTPC CBT 2 reasoning practice set 2",
+    "hi": "RRB NTPC CBT 2 रीज़निंग अभ्यास सेट 2"
+  },
+  "topicName": {
+    "en": "RRB NTPC CBT 2 reasoning",
+    "hi": "RRB NTPC CBT 2 रीज़निंग"
+  },
+  "intro": {
+    "en": [
+      "A second mixed reasoning set at CBT 2 level. Besides series and coding, it has decision making and data sufficiency, which CBT 2 lists by name. In those, use only what the question gives you: a fact you add from your own head is the usual mistake."
+    ],
+    "hi": [
+      "CBT 2 स्तर का दूसरा मिला-जुला रीज़निंग सेट। श्रृंखला और कोडिंग के साथ इसमें निर्णय लेना और आँकड़ों की पर्याप्तता भी है, जिन्हें CBT 2 की सूचना नाम से गिनाती है। इनमें केवल वही जानकारी लें जो प्रश्न में दी है: अपनी ओर से कोई बात जोड़ना सबसे आम भूल है।"
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "questions": [
+    {
+      "id": "n2r2-01",
+      "q": {
+        "en": "Find the next number: 5, 11, 23, 47, 95, ?",
+        "hi": "अगली संख्या ज्ञात करें: 5, 11, 23, 47, 95, ?"
+      },
+      "options": {
+        "en": [
+          "189",
+          "193",
+          "191",
+          "190"
+        ],
+        "hi": [
+          "189",
+          "193",
+          "191",
+          "190"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Each number is doubled and 1 is added: 5 × 2 + 1 = 11, 11 × 2 + 1 = 23, and so on.\nNext: 95 × 2 + 1 = 191.",
+        "hi": "हर संख्या को दोगुना करके 1 जोड़ा गया है: 5 × 2 + 1 = 11, 11 × 2 + 1 = 23, इसी तरह आगे।\nअगली: 95 × 2 + 1 = 191।"
+      },
+      "check": "95*2+1"
+    },
+    {
+      "id": "n2r2-02",
+      "q": {
+        "en": "Find the next number: 1, 8, 27, 64, 125, ?",
+        "hi": "अगली संख्या ज्ञात करें: 1, 8, 27, 64, 125, ?"
+      },
+      "options": {
+        "en": [
+          "196",
+          "225",
+          "343",
+          "216"
+        ],
+        "hi": [
+          "196",
+          "225",
+          "343",
+          "216"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "These are cubes: 1³, 2³, 3³, 4³, 5³.\nNext: 6³ = 216.",
+        "hi": "ये घन संख्याएँ हैं: 1³, 2³, 3³, 4³, 5³।\nअगली: 6³ = 216।"
+      },
+      "check": "6**3"
+    },
+    {
+      "id": "n2r2-03",
+      "q": {
+        "en": "Find the next number: 7, 12, 22, 37, 57, ?",
+        "hi": "अगली संख्या ज्ञात करें: 7, 12, 22, 37, 57, ?"
+      },
+      "options": {
+        "en": [
+          "82",
+          "77",
+          "80",
+          "87"
+        ],
+        "hi": [
+          "82",
+          "77",
+          "80",
+          "87"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The gaps are 5, 10, 15, 20: they grow by 5 each time.\nNext gap 25: 57 + 25 = 82.",
+        "hi": "अंतर 5, 10, 15, 20 हैं: हर बार 5 बढ़ते हैं।\nअगला अंतर 25: 57 + 25 = 82।"
+      },
+      "check": "57+25"
+    },
+    {
+      "id": "n2r2-04",
+      "q": {
+        "en": "In a code, TRAIN is written as VTCKP. How is COACH written in that code?",
+        "hi": "किसी कूट में TRAIN को VTCKP लिखा जाता है। उसी कूट में COACH को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "EQDEJ",
+          "EQCEJ",
+          "EQCDJ",
+          "DPBDI"
+        ],
+        "hi": [
+          "EQDEJ",
+          "EQCEJ",
+          "EQCDJ",
+          "DPBDI"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Each letter moves two steps forward: T→V, R→T, A→C, I→K, N→P.\nCOACH: C→E, O→Q, A→C, C→E, H→J = EQCEJ.",
+        "hi": "हर अक्षर दो कदम आगे जाता है: T→V, R→T, A→C, I→K, N→P।\nCOACH: C→E, O→Q, A→C, C→E, H→J = EQCEJ।"
+      },
+      "check": "shift('COACH',2)"
+    },
+    {
+      "id": "n2r2-05",
+      "q": {
+        "en": "If CAT = 24, because 3 + 1 + 20 = 24 (each letter's place in the alphabet), what is DOG?",
+        "hi": "यदि CAT = 24 है, क्योंकि 3 + 1 + 20 = 24 (वर्णमाला में हर अक्षर का स्थान), तो DOG क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "28",
+          "25",
+          "26",
+          "24"
+        ],
+        "hi": [
+          "28",
+          "25",
+          "26",
+          "24"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Add the places of the letters: D = 4, O = 15, G = 7.\n4 + 15 + 7 = 26.",
+        "hi": "अक्षरों के स्थान जोड़ें: D = 4, O = 15, G = 7।\n4 + 15 + 7 = 26।"
+      },
+      "check": "pos('D')+pos('O')+pos('G')"
+    },
+    {
+      "id": "n2r2-06",
+      "q": {
+        "en": "ACE is related to BDF in the same way as GIK is related to ?",
+        "hi": "ACE का BDF से जो संबंध है, वही संबंध GIK का किससे है?"
+      },
+      "options": {
+        "en": [
+          "HIL",
+          "IJL",
+          "HKM",
+          "HJL"
+        ],
+        "hi": [
+          "HIL",
+          "IJL",
+          "HKM",
+          "HJL"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Each letter of ACE moves one step forward to give BDF.\nGIK moved one step forward gives HJL.",
+        "hi": "ACE का हर अक्षर एक कदम आगे जाकर BDF बनता है।\nGIK एक कदम आगे जाकर HJL बनता है।"
+      },
+      "check": "shift('GIK',1)"
+    },
+    {
+      "id": "n2r2-07",
+      "q": {
+        "en": "If the letters of the word STATION are arranged in alphabetical order, which letter will be in the middle?",
+        "hi": "यदि STATION शब्द के अक्षरों को वर्णमाला के क्रम में लगाया जाए, तो बीच में कौन-सा अक्षर होगा?"
+      },
+      "options": {
+        "en": [
+          "O",
+          "N",
+          "S",
+          "I"
+        ],
+        "hi": [
+          "O",
+          "N",
+          "S",
+          "I"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The 7 letters in alphabetical order: A, I, N, O, S, T, T.\nThe middle one is the 4th letter: O.",
+        "hi": "7 अक्षर वर्णमाला क्रम में: A, I, N, O, S, T, T।\nबीच का अक्षर चौथा है: O।"
+      },
+      "check": "'STATION'.split('').sort()[3]"
+    },
+    {
+      "id": "n2r2-08",
+      "q": {
+        "en": "If 3 # 4 = 25 and 5 # 12 = 169, then what is 6 # 8?",
+        "hi": "यदि 3 # 4 = 25 और 5 # 12 = 169 है, तो 6 # 8 क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "64",
+          "100",
+          "48",
+          "196"
+        ],
+        "hi": [
+          "64",
+          "100",
+          "48",
+          "196"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "a # b = a² + b²: 3² + 4² = 9 + 16 = 25 and 5² + 12² = 25 + 144 = 169.\n6 # 8 = 36 + 64 = 100.",
+        "hi": "a # b = a² + b²: 3² + 4² = 9 + 16 = 25 और 5² + 12² = 25 + 144 = 169।\n6 # 8 = 36 + 64 = 100।"
+      },
+      "check": "6*6+8*8"
+    },
+    {
+      "id": "n2r2-09",
+      "q": {
+        "en": "A is B's brother. C is A's father. D is C's mother. How is B related to D?",
+        "hi": "A, B का भाई है। C, A का पिता है। D, C की माँ है। B का D से क्या संबंध है?"
+      },
+      "options": {
+        "en": [
+          "Granddaughter",
+          "Son",
+          "Grandchild",
+          "Grandson"
+        ],
+        "hi": [
+          "पोती",
+          "बेटा",
+          "पोता या पोती",
+          "पोता"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "A and B are children of C, and D is C's mother, so B is D's grandchild.\nB's own gender is never given, so we cannot say grandson or granddaughter.",
+        "hi": "A और B, C की संतान हैं, और D, C की माँ है, इसलिए B, D का पोता या पोती है।\nB का लिंग कहीं नहीं दिया है, इसलिए पक्का पोता या पोती नहीं कह सकते।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Hand-checked on 2026-12-18 by working the steps in the explanation: B is a child of C (A's sibling), D is C's mother; B's gender is not stated, so only 'grandchild' is certain."
+    },
+    {
+      "id": "n2r2-10",
+      "q": {
+        "en": "A man faces east. He turns 90° clockwise, then 180° anticlockwise, then 45° clockwise. Which direction does he face now?",
+        "hi": "एक व्यक्ति पूर्व की ओर मुँह किए है। वह 90° दक्षिणावर्त, फिर 180° वामावर्त, फिर 45° दक्षिणावर्त घूमता है। अब उसका मुँह किस दिशा में है?"
+      },
+      "options": {
+        "en": [
+          "North-West",
+          "South-West",
+          "North-East",
+          "South-East"
+        ],
+        "hi": [
+          "उत्तर-पश्चिम",
+          "दक्षिण-पश्चिम",
+          "उत्तर-पूर्व",
+          "दक्षिण-पूर्व"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "East, then 90° clockwise = south.\nThen 180° anticlockwise = north.\nThen 45° clockwise = north-east.",
+        "hi": "पूर्व, फिर 90° दक्षिणावर्त = दक्षिण।\nफिर 180° वामावर्त = उत्तर।\nफिर 45° दक्षिणावर्त = उत्तर-पूर्व।"
+      },
+      "check": "['North','North-East','East','South-East','South','South-West','West','North-West'][(((90+90-180+45)%360)+360)%360/45]"
+    },
+    {
+      "id": "n2r2-11",
+      "q": {
+        "en": "Statements: All trains are vehicles. No vehicle is a tree.\nConclusions: I. No train is a tree. II. Some vehicles are trains.",
+        "hi": "कथन: सभी ट्रेनें वाहन हैं। कोई भी वाहन पेड़ नहीं है।\nनिष्कर्ष: I. कोई भी ट्रेन पेड़ नहीं है। II. कुछ वाहन ट्रेनें हैं।"
+      },
+      "options": {
+        "en": [
+          "Only I follows",
+          "Only II follows",
+          "Neither I nor II follows",
+          "Both I and II follow"
+        ],
+        "hi": [
+          "केवल I निकलता है",
+          "केवल II निकलता है",
+          "न I निकलता है, न II",
+          "I और II दोनों निकलते हैं"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Trains lie inside vehicles, and vehicles are kept apart from trees, so no train is a tree: I follows.\n'All trains are vehicles' turned round gives 'Some vehicles are trains': II follows.",
+        "hi": "ट्रेनें वाहनों के अंदर हैं, और वाहन पेड़ों से बिल्कुल अलग हैं, इसलिए कोई ट्रेन पेड़ नहीं: I निकलता है।\n'सभी ट्रेनें वाहन हैं' को उलटने पर 'कुछ वाहन ट्रेनें हैं' मिलता है: II निकलता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Hand-checked on 2026-12-18 by working the steps in the explanation with Venn diagrams: the trains circle sits inside vehicles, which does not touch trees (I); the converse of an 'all' statement is 'some' (II)."
+    },
+    {
+      "id": "n2r2-12",
+      "q": {
+        "en": "To be called for an interview, a candidate must be a graduate and must be 18 to 33 years old. Meena is a graduate and is 35 years old. What should be done?",
+        "hi": "इंटरव्यू के लिए बुलाए जाने के लिए उम्मीदवार का स्नातक होना और उसकी आयु 18 से 33 वर्ष होना ज़रूरी है। मीना स्नातक है और उसकी आयु 35 वर्ष है। क्या किया जाना चाहिए?"
+      },
+      "options": {
+        "en": [
+          "She should not be called",
+          "She should be called",
+          "The data is not enough to decide",
+          "She should be called only if seats are left"
+        ],
+        "hi": [
+          "उसे नहीं बुलाया जाना चाहिए",
+          "उसे बुलाया जाना चाहिए",
+          "निर्णय के लिए जानकारी पर्याप्त नहीं है",
+          "सीटें बचने पर ही उसे बुलाया जाए"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Both conditions must be met. Meena meets the degree condition, but 35 is above the upper age of 33.\nSo she should not be called.",
+        "hi": "दोनों शर्तें पूरी होनी चाहिए। मीना स्नातक है, पर 35 वर्ष, 33 की ऊपरी सीमा से ज़्यादा है।\nइसलिए उसे नहीं बुलाया जाना चाहिए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Hand-checked on 2026-12-18 by working the steps in the explanation: the age 35 is outside 18 to 33 and the rule gives no exception, so only 'not called' fits."
+    },
+    {
+      "id": "n2r2-13",
+      "q": {
+        "en": "What is Ravi's age?\nI. Ravi is 4 years older than Sunil.\nII. Sunil is 20 years old.",
+        "hi": "रवि की आयु कितनी है?\nI. रवि, सुनील से 4 वर्ष बड़ा है।\nII. सुनील की आयु 20 वर्ष है।"
+      },
+      "options": {
+        "en": [
+          "Even I and II together are not enough",
+          "Both I and II together are needed",
+          "I alone is enough",
+          "II alone is enough"
+        ],
+        "hi": [
+          "I और II मिलकर भी पर्याप्त नहीं हैं",
+          "I और II दोनों मिलकर चाहिए",
+          "केवल I पर्याप्त है",
+          "केवल II पर्याप्त है"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "I alone gives only the gap between the two ages. II alone gives only Sunil's age.\nTogether: Ravi = 20 + 4 = 24 years. Both are needed.",
+        "hi": "केवल I से दोनों की आयु का अंतर मिलता है। केवल II से सुनील की आयु मिलती है।\nदोनों मिलाकर: रवि = 20 + 4 = 24 वर्ष। दोनों कथन चाहिए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Hand-checked on 2026-12-18 by working the steps in the explanation: neither statement alone fixes Ravi's age; together they give 24 years."
+    },
+    {
+      "id": "n2r2-14",
+      "q": {
+        "en": "Which letter pair is the odd one out?",
+        "hi": "कौन-सा अक्षर-जोड़ा बाकी से अलग है?"
+      },
+      "options": {
+        "en": [
+          "FH",
+          "JL",
+          "MP",
+          "BD"
+        ],
+        "hi": [
+          "FH",
+          "JL",
+          "MP",
+          "BD"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "In BD, FH and JL the second letter is 2 places after the first (B→D, F→H, J→L).\nIn MP the gap is 3 (M→P), so MP is the odd one out.",
+        "hi": "BD, FH और JL में दूसरा अक्षर पहले से 2 स्थान आगे है (B→D, F→H, J→L)।\nMP में अंतर 3 है (M→P), इसलिए MP अलग है।"
+      },
+      "check": "['MP','BD','FH','JL'].find(p=>pos(p[1])-pos(p[0])!==2)"
+    },
+    {
+      "id": "n2r2-15",
+      "q": {
+        "en": "Among P, Q, R, S and T, Q is taller than P but shorter than S. T is taller than S. R is the shortest. Who is the tallest?",
+        "hi": "P, Q, R, S और T में Q, P से लंबा है पर S से छोटा है। T, S से लंबा है। R सबसे छोटा है। सबसे लंबा कौन है?"
+      },
+      "options": {
+        "en": [
+          "S",
+          "Q",
+          "P",
+          "T"
+        ],
+        "hi": [
+          "S",
+          "Q",
+          "P",
+          "T"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "From the clues: S > Q > P, and T > S. R is the shortest.\nOrder from tallest: T, S, Q, P, R. The tallest is T.",
+        "hi": "संकेतों से: S > Q > P, और T > S। R सबसे छोटा है।\nलंबाई का क्रम: T, S, Q, P, R। सबसे लंबा T है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Hand-checked on 2026-12-18 by working the steps in the explanation: the clues give the full order T, S, Q, P, R."
+    }
+  ]
+}

@@ -15,6 +15,7 @@ Wrong answers destroy trust, and copied or thin pages fail AdSense. These rules 
   "topic": "percentage",
   "exams": ["rrb-group-d", "rrb-ntpc", "ssc-gd"],
   "level": "easy" | "medium" | "hard",
+  "stage": "cbt-2",   optional: only for a later stage (RRB NTPC CBT 2); such a set is used by that stage's pages and mock only
   "title":  { "en": "...", "hi": "..." },
   "topicName": { "en": "percentage", "hi": "प्रतिशत" },   used in the page description
   "intro":  { "en": ["paragraph", ...], "hi": [...] },   short topic explanation with the key formula

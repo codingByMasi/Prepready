@@ -1,5 +1,5 @@
 // Build time: the data for the daily quiz, typing test and mock test pages.
-import { examById, examsIn, setsIn } from '../content/catalog.js';
+import { examById, examsIn, sameStage, setsIn } from '../content/catalog.js';
 import { typingPassages } from '../content/typing/passages.js';
 import { pick } from '../shared/i18n/i18n.js';
 import { poolOf } from '../content/examGroups.js';
@@ -11,9 +11,9 @@ const localQ = (s, q, lang) => ({
   q: pick(q.q, lang), options: pick(q.options, lang), answer: q.answer, explain: pick(q.explain, lang),
 });
 
-// exam limits the pool to sets made for that exam or the exams it borrows from (mocks); without it, state-only sets (with a region) are left out (daily quiz).
+// exam limits the pool to sets made for that exam (and its stage) or the exams it borrows from (mocks); without it, state-only sets (with a region) are left out (daily quiz).
 const questionsOf = (country, subjects, lang, exam) => setsIn(country)
-  .filter((s) => subjects.includes(s.subject) && (exam ? poolOf(exam).some((id) => s.exams.includes(id)) : !s.region))
+  .filter((s) => subjects.includes(s.subject) && (exam ? sameStage(s, exam) && poolOf(exam).some((id) => s.exams.includes(id)) : !s.region))
   .flatMap((s) => s.questions.map((q) => localQ(s, q, lang)));
 
 // Daily quiz: every question by subject. The browser picks today's 10 from this pool.
@@ -69,6 +69,11 @@ export function pickMock(exam, n, lang) {
 export function mockData(country, examId, n, lang) {
   const e = examById(country, examId);
   if (!e || e.patternConfirmed === false || e.mock === false) return null;
+  return mockFromPack(e, n, lang);
+}
+
+// The mock of any pack with sections and marking: an exam, or a later stage of one (RRB NTPC CBT 2).
+export function mockFromPack(e, n, lang) {
   const { sections, skipped } = pickMock(e, n, lang);
   const basics = examBasics(e, lang);
   const count = sections.reduce((k, s) => k + s.questions.length, 0);

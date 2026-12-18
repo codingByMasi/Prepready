@@ -5,10 +5,14 @@ import { RelatedLinks } from '../shared/ui/RelatedLinks.jsx';
 import { Breadcrumbs } from '../shared/ui/Breadcrumbs.jsx';
 import { isTimed } from '../features/mock/sectionTiming.js';
 import { SaveOffline } from '../features/offline/SaveOffline.jsx';
+import { ExamFaq } from './ExamFaq.jsx';
 
 export function MockPage({ route, data, t }) {
   const { mock, mocks } = data;
   const { country, lang, exam } = route;
+  // A later stage's mock (RRB NTPC CBT 2) gives its own address start and has no marks calculator; exam mocks use the usual ones.
+  const base = data.mockBase || `/${country}/${lang}/${exam}/mock-test-`;
+  const others = mocks.filter((n) => n !== mock.n);
   // Exams whose sections carry different marks (IBPS PO) show each section's marks instead of one mark per question.
   const own = mock.sections.some((s) => s.sectionMarks != null);
   const ownMarks = (s) => round2((s.questions.length * s.sectionMarks) / s.sectionQuestions);
@@ -31,11 +35,13 @@ export function MockPage({ route, data, t }) {
       {mock.skipped.map((s) => <p key={s.name} className="notice">{t('mockSkipped', { name: s.name, q: s.questions })}</p>)}
       <ul className="facts">{t('mockRules').split('\n').map((p) => <li key={p}>{p}</li>)}</ul>
       {timed && <p className="notice" id="mock-timed">{t('mockTimedNote')}</p>}
-      <SaveOffline path={`/${country}/${lang}/${exam}/mock-test-${mock.n}/`} title={t('mockSeoTitle', { exam: mock.exam.name, n: mock.n })} lang={lang} t={t} />
+      {data.pwbd && <p className="notice">{t('stgPwbdNote', data.pwbd)}</p>}
+      <SaveOffline path={`${base}${mock.n}/`} title={t('mockSeoTitle', { exam: mock.exam.name, n: mock.n })} lang={lang} t={t} />
       <MockTest mock={mock} country={country} lang={lang} t={t} />
-      <p className="small">{t('mockOther')}{mocks.filter((n) => n !== mock.n).map((n) => (
-        <a key={n} href={`/${country}/${lang}/${exam}/mock-test-${n}/`}>{t('mockName', { n })}</a>
-      ))}. <a href={`/${country}/${lang}/marks-calculator/#${exam}`}>{t('marksTitle')}</a></p>
+      {(others.length > 0 || data.marks !== false) && <p className="small">{others.length > 0 && <>{t('mockOther')}{others.map((n) => (
+        <a key={n} href={`${base}${n}/`}>{t('mockName', { n })}</a>
+      ))}. </>}{data.marks !== false && <a href={`/${country}/${lang}/marks-calculator/#${exam}`}>{t('marksTitle')}</a>}</p>}
+      {data.faq && <ExamFaq faq={data.faq} exam={mock.exam.name} t={t} />}
       <RelatedLinks rows={data.related} t={t} />
     </>
   );

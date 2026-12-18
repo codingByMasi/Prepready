@@ -1,0 +1,569 @@
+{
+  "slug": "ntpc-cbt-2-maths-set-1",
+  "subject": "maths",
+  "topic": "ntpc-cbt-2-maths",
+  "level": "hard",
+  "exams": [
+    "rrb-ntpc"
+  ],
+  "stage": "cbt-2",
+  "title": {
+    "en": "RRB NTPC CBT 2 maths practice set 1",
+    "hi": "RRB NTPC CBT 2 गणित अभ्यास सेट 1"
+  },
+  "topicName": {
+    "en": "RRB NTPC CBT 2 mathematics",
+    "hi": "RRB NTPC CBT 2 गणित"
+  },
+  "intro": {
+    "en": [
+      "This set is at the level of the RRB NTPC second stage (CBT 2), which asks 35 maths questions. It mixes the topics the notice lists for CBT 2: interest, work, trains, profit and loss, ratio, mensuration, algebra, geometry, trigonometry and statistics. Try each question in about a minute, then read the worked answer."
+    ],
+    "hi": [
+      "यह सेट RRB NTPC के दूसरे चरण (CBT 2) के स्तर का है, जिसमें गणित के 35 प्रश्न आते हैं। इसमें CBT 2 की सूचना में दिए विषय मिले-जुले हैं: ब्याज, काम, ट्रेन, लाभ-हानि, अनुपात, क्षेत्रमिति, बीजगणित, ज्यामिति, त्रिकोणमिति और सांख्यिकी। हर प्रश्न लगभग एक मिनट में करने की कोशिश करें, फिर हल पढ़ें।"
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "questions": [
+    {
+      "id": "n2m1-01",
+      "q": {
+        "en": "What is the difference between the compound interest and the simple interest on ₹12,000 for 2 years at 15% per annum (compounded yearly)?",
+        "hi": "₹12,000 पर 15% वार्षिक दर से 2 वर्ष के चक्रवृद्धि ब्याज (वार्षिक संयोजन) और साधारण ब्याज का अंतर कितना है?"
+      },
+      "options": {
+        "en": [
+          "₹270",
+          "₹180",
+          "₹3,870",
+          "₹225"
+        ],
+        "hi": [
+          "₹270",
+          "₹180",
+          "₹3,870",
+          "₹225"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "For 2 years, CI − SI = P × (R/100)².\n= 12000 × (15/100)² = 12000 × 0.0225 = 270.\nCheck: SI = 3600, CI = 12000 × 1.15 × 1.15 − 12000 = 3870, and 3870 − 3600 = 270. The answer is ₹270.",
+        "hi": "2 वर्ष के लिए, चक्रवृद्धि ब्याज − साधारण ब्याज = P × (R/100)²।\n= 12000 × (15/100)² = 12000 × 0.0225 = 270।\nजाँच: साधारण ब्याज = 3600, चक्रवृद्धि ब्याज = 12000 × 1.15 × 1.15 − 12000 = 3870, और 3870 − 3600 = 270। उत्तर ₹270 है।"
+      },
+      "check": "12000*(15/100)**2"
+    },
+    {
+      "id": "n2m1-02",
+      "q": {
+        "en": "A can finish a work in 18 days and B in 24 days. They work together for 6 days, then A leaves. In how many more days will B finish the work?",
+        "hi": "A किसी काम को 18 दिन में और B उसे 24 दिन में पूरा कर सकता है। दोनों 6 दिन साथ काम करते हैं, फिर A चला जाता है। B बाकी काम कितने और दिनों में पूरा करेगा?"
+      },
+      "options": {
+        "en": [
+          "14 days",
+          "10 days",
+          "8 days",
+          "12 days"
+        ],
+        "hi": [
+          "14 दिन",
+          "10 दिन",
+          "8 दिन",
+          "12 दिन"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Take the work as 72 units (LCM of 18 and 24). A does 4 units a day, B does 3.\nIn 6 days together: 6 × 7 = 42 units. Left: 72 − 42 = 30 units.\nB alone: 30 ÷ 3 = 10 days.",
+        "hi": "कुल काम 72 इकाई मानें (18 और 24 का LCM)। A रोज़ 4 इकाई और B रोज़ 3 इकाई करता है।\n6 दिन साथ में: 6 × 7 = 42 इकाई। बाकी: 72 − 42 = 30 इकाई।\nB अकेला: 30 ÷ 3 = 10 दिन।"
+      },
+      "check": "(1-6*(1/18+1/24))*24"
+    },
+    {
+      "id": "n2m1-03",
+      "q": {
+        "en": "Two trains 180 m and 220 m long run on parallel tracks in opposite directions at 54 km/h and 66 km/h. How long do they take to cross each other?",
+        "hi": "180 मीटर और 220 मीटर लंबी दो ट्रेनें समानांतर पटरियों पर विपरीत दिशाओं में 54 किमी/घंटा और 66 किमी/घंटा से चल रही हैं। वे एक-दूसरे को कितने समय में पार करेंगी?"
+      },
+      "options": {
+        "en": [
+          "13.5 seconds",
+          "24 seconds",
+          "12 seconds",
+          "10 seconds"
+        ],
+        "hi": [
+          "13.5 सेकंड",
+          "24 सेकंड",
+          "12 सेकंड",
+          "10 सेकंड"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Opposite directions: add the speeds. 54 + 66 = 120 km/h = 120 × 5/18 = 100/3 m/s.\nDistance to cover = both lengths = 180 + 220 = 400 m.\nTime = 400 ÷ (100/3) = 12 seconds.",
+        "hi": "विपरीत दिशा में चाल जोड़ते हैं। 54 + 66 = 120 किमी/घंटा = 120 × 5/18 = 100/3 मीटर/सेकंड।\nतय करनी दूरी = दोनों लंबाइयाँ = 180 + 220 = 400 मीटर।\nसमय = 400 ÷ (100/3) = 12 सेकंड।"
+      },
+      "check": "(180+220)/((54+66)*5/18)"
+    },
+    {
+      "id": "n2m1-04",
+      "q": {
+        "en": "A shopkeeper marks his goods 40% above the cost price and then gives a discount of 15%. What is his profit percent?",
+        "hi": "एक दुकानदार अपने सामान पर क्रय मूल्य से 40% अधिक मूल्य अंकित करता है और फिर 15% छूट देता है। उसका लाभ प्रतिशत कितना है?"
+      },
+      "options": {
+        "en": [
+          "25%",
+          "21%",
+          "17%",
+          "19%"
+        ],
+        "hi": [
+          "25%",
+          "21%",
+          "17%",
+          "19%"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Let the cost be 100. Marked price = 140.\nAfter 15% discount: 140 × 0.85 = 119.\nProfit = 119 − 100 = 19 on 100, so 19%.",
+        "hi": "क्रय मूल्य 100 मानें। अंकित मूल्य = 140।\n15% छूट के बाद: 140 × 0.85 = 119।\nलाभ = 119 − 100 = 19, यानी 100 पर 19, तो 19%।"
+      },
+      "check": "(1.4*0.85-1)*100"
+    },
+    {
+      "id": "n2m1-05",
+      "q": {
+        "en": "₹6,500 is divided among A, B and C in the ratio 1/2 : 1/3 : 1/4. What is B's share?",
+        "hi": "₹6,500 को A, B और C में 1/2 : 1/3 : 1/4 के अनुपात में बाँटा जाता है। B का हिस्सा कितना है?"
+      },
+      "options": {
+        "en": [
+          "₹2,000",
+          "₹3,000",
+          "₹1,500",
+          "₹2,400"
+        ],
+        "hi": [
+          "₹2,000",
+          "₹3,000",
+          "₹1,500",
+          "₹2,400"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Multiply each fraction by 12 (LCM of 2, 3 and 4): 6 : 4 : 3. Total parts = 13.\nB's share = 6500 × 4/13 = 2000. The answer is ₹2,000.",
+        "hi": "हर भिन्न को 12 (2, 3 और 4 का LCM) से गुणा करें: 6 : 4 : 3। कुल भाग = 13।\nB का हिस्सा = 6500 × 4/13 = 2000। उत्तर ₹2,000 है।"
+      },
+      "check": "6500*4/13"
+    },
+    {
+      "id": "n2m1-06",
+      "q": {
+        "en": "The price of sugar goes up by 25%. By what percent must a family cut its use of sugar so that its spending on sugar stays the same?",
+        "hi": "चीनी का दाम 25% बढ़ जाता है। एक परिवार को चीनी की खपत कितने प्रतिशत घटानी होगी ताकि चीनी पर खर्च पहले जितना ही रहे?"
+      },
+      "options": {
+        "en": [
+          "22.5%",
+          "20%",
+          "25%",
+          "16%"
+        ],
+        "hi": [
+          "22.5%",
+          "20%",
+          "25%",
+          "16%"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Cut % = rise ÷ (100 + rise) × 100.\n= 25 ÷ 125 × 100 = 20%.\nCheck: price 100 → 125; use 100 → 80; spending 125 × 80 = 10000 = 100 × 100.",
+        "hi": "कमी % = बढ़ोतरी ÷ (100 + बढ़ोतरी) × 100।\n= 25 ÷ 125 × 100 = 20%।\nजाँच: दाम 100 → 125; खपत 100 → 80; खर्च 125 × 80 = 10000 = 100 × 100।"
+      },
+      "check": "25/125*100"
+    },
+    {
+      "id": "n2m1-07",
+      "q": {
+        "en": "A closed cylinder has a radius of 7 cm and a height of 10 cm. What is its total surface area? (Take π = 22/7)",
+        "hi": "एक बंद बेलन की त्रिज्या 7 सेमी और ऊँचाई 10 सेमी है। इसका कुल पृष्ठीय क्षेत्रफल कितना है? (π = 22/7 लें)"
+      },
+      "options": {
+        "en": [
+          "594 cm²",
+          "1,540 cm²",
+          "748 cm²",
+          "440 cm²"
+        ],
+        "hi": [
+          "594 सेमी²",
+          "1,540 सेमी²",
+          "748 सेमी²",
+          "440 सेमी²"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Total surface area = 2πr(r + h).\n= 2 × 22/7 × 7 × (7 + 10) = 44 × 17 = 748 cm².",
+        "hi": "कुल पृष्ठीय क्षेत्रफल = 2πr(r + h)।\n= 2 × 22/7 × 7 × (7 + 10) = 44 × 17 = 748 सेमी²।"
+      },
+      "check": "2*22/7*7*(7+10)"
+    },
+    {
+      "id": "n2m1-08",
+      "q": {
+        "en": "If x + 1/x = 5, what is the value of x³ + 1/x³?",
+        "hi": "यदि x + 1/x = 5 है, तो x³ + 1/x³ का मान क्या है?"
+      },
+      "options": {
+        "en": [
+          "125",
+          "115",
+          "140",
+          "110"
+        ],
+        "hi": [
+          "125",
+          "115",
+          "140",
+          "110"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Use (x + 1/x)³ = x³ + 1/x³ + 3(x + 1/x).\nSo x³ + 1/x³ = 5³ − 3 × 5 = 125 − 15 = 110.",
+        "hi": "(x + 1/x)³ = x³ + 1/x³ + 3(x + 1/x) का प्रयोग करें।\nइसलिए x³ + 1/x³ = 5³ − 3 × 5 = 125 − 15 = 110।"
+      },
+      "check": "5**3-3*5"
+    },
+    {
+      "id": "n2m1-09",
+      "q": {
+        "en": "If a + b = 10 and ab = 21, what is the value of a² + b²?",
+        "hi": "यदि a + b = 10 और ab = 21 है, तो a² + b² का मान क्या है?"
+      },
+      "options": {
+        "en": [
+          "58",
+          "79",
+          "100",
+          "42"
+        ],
+        "hi": [
+          "58",
+          "79",
+          "100",
+          "42"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "a² + b² = (a + b)² − 2ab.\n= 10² − 2 × 21 = 100 − 42 = 58.",
+        "hi": "a² + b² = (a + b)² − 2ab।\n= 10² − 2 × 21 = 100 − 42 = 58।"
+      },
+      "check": "10**2-2*21"
+    },
+    {
+      "id": "n2m1-10",
+      "q": {
+        "en": "The angles of a triangle are in the ratio 2 : 3 : 4. What is its largest angle?",
+        "hi": "किसी त्रिभुज के कोण 2 : 3 : 4 के अनुपात में हैं। उसका सबसे बड़ा कोण कितना है?"
+      },
+      "options": {
+        "en": [
+          "80°",
+          "60°",
+          "90°",
+          "100°"
+        ],
+        "hi": [
+          "80°",
+          "60°",
+          "90°",
+          "100°"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The angles add up to 180°. Total parts = 2 + 3 + 4 = 9.\nLargest angle = 180 × 4/9 = 80°.",
+        "hi": "त्रिभुज के कोणों का योग 180° होता है। कुल भाग = 2 + 3 + 4 = 9।\nसबसे बड़ा कोण = 180 × 4/9 = 80°।"
+      },
+      "check": "180*4/9"
+    },
+    {
+      "id": "n2m1-11",
+      "q": {
+        "en": "If sin θ = 3/5 and θ is an acute angle, what is tan θ?",
+        "hi": "यदि sin θ = 3/5 है और θ एक न्यून कोण है, तो tan θ क्या है?"
+      },
+      "options": {
+        "en": [
+          "5/3",
+          "3/4",
+          "4/3",
+          "4/5"
+        ],
+        "hi": [
+          "5/3",
+          "3/4",
+          "4/3",
+          "4/5"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "sin θ = opposite/hypotenuse = 3/5. Adjacent side = √(5² − 3²) = √16 = 4.\ntan θ = opposite/adjacent = 3/4.",
+        "hi": "sin θ = लंब/कर्ण = 3/5। आधार = √(5² − 3²) = √16 = 4।\ntan θ = लंब/आधार = 3/4।"
+      },
+      "check": "(()=>{const h=5,o=3,a=Math.sqrt(h*h-o*o);return o+'/'+a;})()"
+    },
+    {
+      "id": "n2m1-12",
+      "q": {
+        "en": "The average of 8 numbers is 25. If one number, 39, is replaced by 15, what is the new average?",
+        "hi": "8 संख्याओं का औसत 25 है। यदि एक संख्या 39 की जगह 15 रख दी जाए, तो नया औसत क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "21",
+          "24",
+          "22",
+          "23"
+        ],
+        "hi": [
+          "21",
+          "24",
+          "22",
+          "23"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Total = 8 × 25 = 200. New total = 200 − 39 + 15 = 176.\nNew average = 176 ÷ 8 = 22.",
+        "hi": "कुल योग = 8 × 25 = 200। नया योग = 200 − 39 + 15 = 176।\nनया औसत = 176 ÷ 8 = 22।"
+      },
+      "check": "(8*25-39+15)/8"
+    },
+    {
+      "id": "n2m1-13",
+      "q": {
+        "en": "What is the median of 12, 7, 19, 4, 15, 9, 22 and 11?",
+        "hi": "12, 7, 19, 4, 15, 9, 22 और 11 की माध्यिका क्या है?"
+      },
+      "options": {
+        "en": [
+          "12",
+          "11",
+          "13.5",
+          "11.5"
+        ],
+        "hi": [
+          "12",
+          "11",
+          "13.5",
+          "11.5"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Put them in order: 4, 7, 9, 11, 12, 15, 19, 22. There are 8 values, an even number.\nMedian = average of the 4th and 5th values = (11 + 12) ÷ 2 = 11.5.",
+        "hi": "क्रम में लिखें: 4, 7, 9, 11, 12, 15, 19, 22। कुल 8 मान हैं, यानी सम संख्या।\nमाध्यिका = चौथे और पाँचवें मान का औसत = (11 + 12) ÷ 2 = 11.5।"
+      },
+      "check": "(a=>(a[3]+a[4])/2)([12,7,19,4,15,9,22,11].sort((x,y)=>x-y))"
+    },
+    {
+      "id": "n2m1-14",
+      "q": {
+        "en": "Three bells ring at intervals of 12, 18 and 30 minutes. They ring together at 8:00 a.m. When will they next ring together?",
+        "hi": "तीन घंटियाँ 12, 18 और 30 मिनट के अंतर पर बजती हैं। वे सुबह 8:00 बजे एक साथ बजती हैं। वे फिर एक साथ कब बजेंगी?"
+      },
+      "options": {
+        "en": [
+          "11:00 a.m.",
+          "10:30 a.m.",
+          "9:30 a.m.",
+          "11:30 a.m."
+        ],
+        "hi": [
+          "सुबह 11:00 बजे",
+          "सुबह 10:30 बजे",
+          "सुबह 9:30 बजे",
+          "सुबह 11:30 बजे"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "They ring together again after the LCM of 12, 18 and 30.\n12 = 2² × 3, 18 = 2 × 3², 30 = 2 × 3 × 5. LCM = 4 × 9 × 5 = 180 minutes = 3 hours.\n8:00 a.m. + 3 hours = 11:00 a.m.",
+        "hi": "वे फिर 12, 18 और 30 के LCM के बाद एक साथ बजेंगी।\n12 = 2² × 3, 18 = 2 × 3², 30 = 2 × 3 × 5। LCM = 4 × 9 × 5 = 180 मिनट = 3 घंटे।\nसुबह 8:00 + 3 घंटे = सुबह 11:00 बजे।"
+      },
+      "check": "(()=>{const g=(a,b)=>b?g(b,a%b):a,l=(a,b)=>a*b/g(a,b);return (8+l(l(12,18),30)/60)+':00 a.m.';})()"
+    },
+    {
+      "id": "n2m1-15",
+      "q": {
+        "en": "What is the largest 4-digit number that is exactly divisible by 88?",
+        "hi": "4 अंकों की वह सबसे बड़ी संख्या कौन-सी है जो 88 से पूरी तरह विभाज्य है?"
+      },
+      "options": {
+        "en": [
+          "9856",
+          "9944",
+          "9988",
+          "9900"
+        ],
+        "hi": [
+          "9856",
+          "9944",
+          "9988",
+          "9900"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The largest 4-digit number is 9999. 9999 ÷ 88 = 113, remainder 55.\n9999 − 55 = 9944, and 9944 = 88 × 113.",
+        "hi": "4 अंकों की सबसे बड़ी संख्या 9999 है। 9999 ÷ 88 = 113, शेषफल 55।\n9999 − 55 = 9944, और 9944 = 88 × 113।"
+      },
+      "check": "Math.floor(9999/88)*88"
+    },
+    {
+      "id": "n2m1-16",
+      "q": {
+        "en": "What is the value of 0.25 × 0.4 ÷ 0.05?",
+        "hi": "0.25 × 0.4 ÷ 0.05 का मान क्या है?"
+      },
+      "options": {
+        "en": [
+          "20",
+          "0.02",
+          "2",
+          "0.2"
+        ],
+        "hi": [
+          "20",
+          "0.02",
+          "2",
+          "0.2"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Work from left to right: 0.25 × 0.4 = 0.1.\n0.1 ÷ 0.05 = 10 ÷ 5 = 2.",
+        "hi": "बाएँ से दाएँ हल करें: 0.25 × 0.4 = 0.1।\n0.1 ÷ 0.05 = 10 ÷ 5 = 2।"
+      },
+      "check": "0.25*0.4/0.05"
+    },
+    {
+      "id": "n2m1-17",
+      "q": {
+        "en": "A man goes from his home to the station at 40 km/h and comes back by the same road at 60 km/h. What is his average speed for the whole trip?",
+        "hi": "एक व्यक्ति घर से स्टेशन 40 किमी/घंटा की चाल से जाता है और उसी रास्ते से 60 किमी/घंटा की चाल से लौटता है। पूरी यात्रा में उसकी औसत चाल कितनी है?"
+      },
+      "options": {
+        "en": [
+          "50 km/h",
+          "45 km/h",
+          "52 km/h",
+          "48 km/h"
+        ],
+        "hi": [
+          "50 किमी/घंटा",
+          "45 किमी/घंटा",
+          "52 किमी/घंटा",
+          "48 किमी/घंटा"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "For the same distance both ways, average speed = 2xy ÷ (x + y).\n= 2 × 40 × 60 ÷ 100 = 48 km/h. (Not 50: he spends more time at the slower speed.)",
+        "hi": "दोनों ओर बराबर दूरी हो तो औसत चाल = 2xy ÷ (x + y)।\n= 2 × 40 × 60 ÷ 100 = 48 किमी/घंटा। (50 नहीं: धीमी चाल पर समय ज़्यादा लगता है।)"
+      },
+      "check": "2*40*60/(40+60)"
+    },
+    {
+      "id": "n2m1-18",
+      "q": {
+        "en": "What amount will ₹16,000 become in 3 years at 10% per annum compound interest, compounded yearly?",
+        "hi": "₹16,000 की राशि 10% वार्षिक चक्रवृद्धि ब्याज (वार्षिक संयोजन) पर 3 वर्ष में कितनी हो जाएगी?"
+      },
+      "options": {
+        "en": [
+          "₹21,296",
+          "₹20,800",
+          "₹21,000",
+          "₹22,400"
+        ],
+        "hi": [
+          "₹21,296",
+          "₹20,800",
+          "₹21,000",
+          "₹22,400"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Amount = P × (1 + R/100)ⁿ = 16000 × 1.1 × 1.1 × 1.1.\n16000 × 1.1 = 17600; × 1.1 = 19360; × 1.1 = 21296. The answer is ₹21,296.",
+        "hi": "मिश्रधन = P × (1 + R/100)ⁿ = 16000 × 1.1 × 1.1 × 1.1।\n16000 × 1.1 = 17600; × 1.1 = 19360; × 1.1 = 21296। उत्तर ₹21,296 है।"
+      },
+      "check": "16000*1.1**3"
+    },
+    {
+      "id": "n2m1-19",
+      "q": {
+        "en": "A and B start a business with ₹30,000 and ₹45,000. After 4 months, A puts in ₹15,000 more. Out of a profit of ₹34,000 at the end of the year, what is A's share?",
+        "hi": "A और B ₹30,000 और ₹45,000 लगाकर व्यापार शुरू करते हैं। 4 महीने बाद A ₹15,000 और लगाता है। साल के अंत में ₹34,000 के लाभ में A का हिस्सा कितना है?"
+      },
+      "options": {
+        "en": [
+          "₹17,000",
+          "₹16,000",
+          "₹18,000",
+          "₹13,600"
+        ],
+        "hi": [
+          "₹17,000",
+          "₹16,000",
+          "₹18,000",
+          "₹13,600"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Share goes by money × months.\nA: 30000 × 4 + 45000 × 8 = 120000 + 360000 = 480000. B: 45000 × 12 = 540000.\nRatio 480000 : 540000 = 8 : 9. A's share = 34000 × 8/17 = 16000. The answer is ₹16,000.",
+        "hi": "हिस्सा पूँजी × महीनों से तय होता है।\nA: 30000 × 4 + 45000 × 8 = 120000 + 360000 = 480000। B: 45000 × 12 = 540000।\nअनुपात 480000 : 540000 = 8 : 9। A का हिस्सा = 34000 × 8/17 = 16000। उत्तर ₹16,000 है।"
+      },
+      "check": "34000*(30000*4+45000*8)/(30000*4+45000*8+45000*12)"
+    },
+    {
+      "id": "n2m1-20",
+      "q": {
+        "en": "In what ratio must rice costing ₹42 per kg be mixed with rice costing ₹54 per kg so that the mixture costs ₹46 per kg?",
+        "hi": "₹42 प्रति किग्रा वाले चावल को ₹54 प्रति किग्रा वाले चावल के साथ किस अनुपात में मिलाया जाए कि मिश्रण ₹46 प्रति किग्रा का हो?"
+      },
+      "options": {
+        "en": [
+          "4:3",
+          "2:1",
+          "1:2",
+          "3:2"
+        ],
+        "hi": [
+          "4:3",
+          "2:1",
+          "1:2",
+          "3:2"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "By alligation: cheaper : dearer = (54 − 46) : (46 − 42) = 8 : 4 = 2 : 1.\nCheck: (2 × 42 + 1 × 54) ÷ 3 = 138 ÷ 3 = 46.",
+        "hi": "मिश्रण नियम से: सस्ता : महँगा = (54 − 46) : (46 − 42) = 8 : 4 = 2 : 1।\nजाँच: (2 × 42 + 1 × 54) ÷ 3 = 138 ÷ 3 = 46।"
+      },
+      "check": "(()=>{const g=(a,b)=>b?g(b,a%b):a,x=54-46,y=46-42,k=g(x,y);return x/k+':'+y/k;})()"
+    }
+  ]
+}
