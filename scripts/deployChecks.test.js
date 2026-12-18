@@ -50,8 +50,8 @@ describe('deploy checks', () => {
   });
 
   it('accepts only email-shaped contact addresses', () => {
-    expect(looksLikeEmail('help@readyprep.org')).toBe(true);
+    expect(looksLikeEmail('help@examtestify.com')).toBe(true);
     expect(looksLikeEmail('')).toBe(false);
-    expect(looksLikeEmail('help at readyprep')).toBe(false);
+    expect(looksLikeEmail('help at examtestify')).toBe(false);
   });
 });

@@ -35,7 +35,7 @@ describe('saved questions', () => {
   it.each(['en', 'hi'])('%s: the page is kept out of search, has one H1 and a canonical address', (lang) => {
     const { head, html } = renderPage({ ...pageRoute, lang });
     expect(head).toContain('<meta name="robots" content="noindex">');
-    expect(head).toContain(`rel="canonical" href="https://readyprep.org/in/${lang}/saved/"`);
+    expect(head).toContain(`rel="canonical" href="https://examtestify.com/in/${lang}/saved/"`);
     expect(html.match(/<h1/g)).toHaveLength(1);
   });
 

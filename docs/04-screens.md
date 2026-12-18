@@ -5,7 +5,7 @@ Five main screens. Sketches are at 360px phone width; on a desktop the same colu
 ## 1. Country home (`/in/hi/`, `/in/en/`)
 ```
 +----------------------------------+
-| ReadyPrep            [EN | हिं]  |
+| ExamTestify            [EN | हिं]  |
 +----------------------------------+
 | Free practice for Railway and    |
 | SSC exams                        |

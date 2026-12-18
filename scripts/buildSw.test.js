@@ -19,7 +19,7 @@ describe('service worker build', () => {
     expect(code).toContain('async function migrate(');
     expect(code).toContain('const VERSION = "abc123def456";');
     const events = [];
-    const self = { addEventListener: (type) => events.push(type), location: { origin: 'https://readyprep.org' }, caches: {}, fetch: () => null };
+    const self = { addEventListener: (type) => events.push(type), location: { origin: 'https://examtestify.com' }, caches: {}, fetch: () => null };
     new Function('self', code)(self); // eslint-disable-line no-new-func
     expect(events.sort()).toEqual(['activate', 'fetch', 'install', 'message']);
   });

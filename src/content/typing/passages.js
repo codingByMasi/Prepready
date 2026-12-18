@@ -1,4 +1,4 @@
-// Typing test passages, written for ReadyPrep. Everyday topics with no facts to check, in plain words. 10 per language.
+// Typing test passages, written for ExamTestify. Everyday topics with no facts to check, in plain words. 10 per language.
 export const typingPassages = {
   en: [
     {

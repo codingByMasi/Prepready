@@ -1,5 +1,5 @@
 // Fakes for the service worker tests: a browser-like cache store and a small fake site with an on/off network. Used only by tests.
-export const ORIGIN = 'https://readyprep.org';
+export const ORIGIN = 'https://examtestify.com';
 const urlOf = (k) => (typeof k === 'string' ? k : k.url);
 
 // A cache like the browser's: entries keep the order they were put in, and put replaces (moving the entry to the end).

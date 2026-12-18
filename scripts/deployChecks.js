@@ -15,7 +15,7 @@ export function canonicalOf(html) {
   return href ? decode(href[1]) : null;
 }
 
-// Turns a site address ("https://readyprep.org/in/hi/" or "/in/hi/") into a path on the site, or null if it is
+// Turns a site address ("https://examtestify.com/in/hi/" or "/in/hi/") into a path on the site, or null if it is
 // another site, a mail link or a page-internal "#" link. Query and "#part" are dropped.
 export function toSitePath(href, siteUrl) {
   let path = href;

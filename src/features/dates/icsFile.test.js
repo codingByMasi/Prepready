@@ -2,7 +2,7 @@
 import { describe, expect, it } from 'vitest';
 import { escapeText, fold, icsFile, icsName, nextDay } from './icsFile.js';
 
-const ev = { uid: 'cds-2027-apply-0@readyprep.org', start: '2026-12-22', title: 'CDS (I) 2027: last day to apply', description: 'Check the notice, then apply', url: 'https://upsc.gov.in/', stamp: '2026-12-18', app: 'ReadyPrep' };
+const ev = { uid: 'cds-2027-apply-0@examtestify.com', start: '2026-12-22', title: 'CDS (I) 2027: last day to apply', description: 'Check the notice, then apply', url: 'https://upsc.gov.in/', stamp: '2026-12-18', app: 'ExamTestify' };
 const bytes = (s) => new TextEncoder().encode(s).length;
 
 describe('ics file', () => {
@@ -12,7 +12,7 @@ describe('ics file', () => {
     expect(text.endsWith('\r\n')).toBe(true);
     expect(text.replace(/\r\n/g, '')).not.toMatch(/[\r\n]/);
     expect(lines[0]).toBe('BEGIN:VCALENDAR');
-    for (const l of ['VERSION:2.0', 'PRODID:-//ReadyPrep//Exam dates//EN', 'BEGIN:VEVENT', 'END:VEVENT', 'END:VCALENDAR', 'UID:cds-2027-apply-0@readyprep.org', 'DTSTAMP:20261218T000000Z']) expect(lines).toContain(l);
+    for (const l of ['VERSION:2.0', 'PRODID:-//ExamTestify//Exam dates//EN', 'BEGIN:VEVENT', 'END:VEVENT', 'END:VCALENDAR', 'UID:cds-2027-apply-0@examtestify.com', 'DTSTAMP:20261218T000000Z']) expect(lines).toContain(l);
   });
   it('writes one all-day date with the end on the next day', () => {
     expect(lines).toContain('DTSTART;VALUE=DATE:20261222');

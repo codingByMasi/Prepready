@@ -48,7 +48,7 @@ describe('search page', () => {
     for (const lang of ['en', 'hi']) {
       const { head } = renderPage(route(lang));
       expect(head).toContain('<meta name="robots" content="noindex">');
-      expect(head).toContain(`rel="canonical" href="https://readyprep.org/in/${lang}/search/"`);
+      expect(head).toContain(`rel="canonical" href="https://examtestify.com/in/${lang}/search/"`);
     }
     expect(allRoutes().filter((r) => r.kind === 'search')).toHaveLength(2);
     expect(buildSitemap(ssr, '2026-12-18')).not.toContain('/search/');

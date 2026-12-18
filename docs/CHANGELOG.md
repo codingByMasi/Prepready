@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.27.0 (not released)
+583 pages and 404.html, 575 in the sitemap. 3,542 tests pass.
+
+### Site renamed from ReadyPrep to ExamTestify
+- The site name is now ExamTestify and its address is https://examtestify.com (src/config.js `siteName` and `siteUrl`). Page titles, Open Graph and structured data names, the header and footer, About, How we check, Privacy and Contact text in English and Hindi, the install name in the web app manifest, the calendar file maker, the service worker header, canonical and hreflang links, the sitemap and robots.txt all follow from these two settings.
+- Page addresses (paths) are unchanged. Docs, README, CLAUDE.md and the deploy guide (docs/05-deploy.md: buy and connect examtestify.com, Cloudflare project `examtestify`) use the new name.
+- Because the name is two letters longer, 38 titles that had room for " | ReadyPrep" no longer have room for " | ExamTestify", so they show without the name; every title still fits 60 characters.
+- Browser storage keys keep their old `readyprep.` prefix (see docs/09-decisions.md). Older changelog entries keep the old name, because they record what was built then.
+
 ## 0.26.0 (not released)
 583 pages and 404.html (4 new), 575 in the sitemap. 3,542 tests pass.
 
@@ -178,9 +187,9 @@ Round 2: five parts built side by side and combined on one branch (claude/readyp
 - General awareness notes: 8 new topic pages in English and Hindi under /<country>/<lang>/notes/ (Indian Constitution basics, Indian history milestones, Indian geography, economy basics, Indian Railways facts, sports and awards, national symbols and important days, science and technology in India), shown in a new "General Awareness" section of the notes index. Each page has about 500 words of original notes, a quick facts box and a 15-question quiz with explanations on the shared practice engine (120 new questions, all checked by hand, each with a note naming the page read). Syllabus from RRB CEN 09/2025 para 14.1 and the SSC GD 2026 notice para 12.1.11.2; NTPC marked as not confirmed. The Constitution, history and geography pages link to the polity, modern history and geography sets, and those set pages link back. Linked from the general awareness section of the home and practice pages. No ad slot. 16 new pages in the sitemap.
 
 ## 0.10.0 (not released)
-- Ready to deploy on Cloudflare Pages (nothing deployed yet). `.nvmrc` (Node 22.23.4) and an `engines` field match what Vite 8 and Vitest 5 need. New `npm run check:deploy`, run after a build: checks dist has index.html, 404.html, robots.txt, sitemap.xml and _headers, every sitemap address has a page, every page's canonical is on readyprep.org and points to itself, no internal link is broken, and no page has inline code the security policy would block. An empty contact email is a warning. Today: 204 HTML files, 203 sitemap addresses, about 4,300 internal links, no errors.
-- `public/_headers`: `*.pages.dev` test addresses are now noindex, so only readyprep.org is listed by Google. No `_redirects` file is needed yet; www to readyprep.org is a Cloudflare Bulk Redirect.
-- docs/05-deploy.md rewritten as numbered steps for the owner (domain, Cloudflare account, GitHub connection, build settings, PR previews, readyprep.org and www, live checks, Search Console and Bing, AdSense later), with free plan limits and a pre-launch checklist, each Cloudflare fact linked to the Cloudflare page it came from.
+- Ready to deploy on Cloudflare Pages (nothing deployed yet). `.nvmrc` (Node 22.23.4) and an `engines` field match what Vite 8 and Vitest 5 need. New `npm run check:deploy`, run after a build: checks dist has index.html, 404.html, robots.txt, sitemap.xml and _headers, every sitemap address has a page, every page's canonical is on examtestify.com and points to itself, no internal link is broken, and no page has inline code the security policy would block. An empty contact email is a warning. Today: 204 HTML files, 203 sitemap addresses, about 4,300 internal links, no errors.
+- `public/_headers`: `*.pages.dev` test addresses are now noindex, so only examtestify.com is listed by Google. No `_redirects` file is needed yet; www to examtestify.com is a Cloudflare Bulk Redirect.
+- docs/05-deploy.md rewritten as numbered steps for the owner (domain, Cloudflare account, GitHub connection, build settings, PR previews, examtestify.com and www, live checks, Search Console and Bing, AdSense later), with free plan limits and a pre-launch checklist, each Cloudflare fact linked to the Cloudflare page it came from.
 
 ## 0.8.0 (not released)
 - UP Police Constable guide at /<country>/<lang>/up-police-constable/, in English and Hindi, linked from the India home and every linked set. Facts come only from uppbpb.gov.in: the written exam (150 questions, 300 marks, 2 hours, four subjects), age on 01.07.2023 and the race, from the 2023 constable notice (60,244 posts); the 2025 recruitment's stages and dates from the board's notices page. Questions per subject, negative marking, education and height and chest limits are shown as not confirmed, because the board's PDFs are scanned images we could not read clearly. So there is no UP Police mock test, marks calculator, dates or eligibility entry yet.

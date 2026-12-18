@@ -35,9 +35,9 @@ function common({ errors, data, page }, route) {
   }
   expect(page.head).toContain('"FAQPage"');
   expect(page.head).toContain('"BreadcrumbList"');
-  expect(page.head).toContain(`<link rel="canonical" href="https://readyprep.org${pathFor(route)}">`);
-  expect(page.head).toContain(`hreflang="hi-IN" href="https://readyprep.org${pathFor({ ...route, lang: 'hi' })}"`);
-  expect(page.head).toContain(`hreflang="en-IN" href="https://readyprep.org${pathFor({ ...route, lang: 'en' })}"`);
+  expect(page.head).toContain(`<link rel="canonical" href="https://examtestify.com${pathFor(route)}">`);
+  expect(page.head).toContain(`hreflang="hi-IN" href="https://examtestify.com${pathFor({ ...route, lang: 'hi' })}"`);
+  expect(page.head).toContain(`hreflang="en-IN" href="https://examtestify.com${pathFor({ ...route, lang: 'en' })}"`);
   expect(page.head).not.toContain('noindex');
   for (const a of document.querySelectorAll('main a[href^="/"]')) expect(pages.has(a.getAttribute('href').split('#')[0]), a.getAttribute('href')).toBe(true);
   expect(document.body.innerHTML).not.toContain('ad-slot');

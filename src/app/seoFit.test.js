@@ -8,7 +8,7 @@ describe('seo fit', () => {
     expect(textLength('हिंदी')).toBe(2);
   });
   it('takes the first title that fits, adding the site name only when it still fits', () => {
-    expect(fitTitle(['Short title'])).toEqual({ title: 'Short title', full: 'Short title | ReadyPrep' });
+    expect(fitTitle(['Short title'])).toEqual({ title: 'Short title', full: 'Short title | ExamTestify' });
     const long = 'x'.repeat(55);
     expect(fitTitle([long]).full).toBe(long);
     expect(fitTitle(['y'.repeat(70), 'z'.repeat(40)]).title).toBe('z'.repeat(40));

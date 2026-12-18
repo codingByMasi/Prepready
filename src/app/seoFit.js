@@ -10,7 +10,7 @@ export const DESC_MIN = 120;
 export const DESC_MAX = 160;
 
 // options: titles in order of preference. The first one that fits in 60 characters wins, because its search words matter more
-// than the site name. Returns { title, full }: full is what goes in <title>, with " | ReadyPrep" only when that still fits.
+// than the site name. Returns { title, full }: full is what goes in <title>, with " | ExamTestify" only when that still fits.
 export function fitTitle(options) {
   const list = options.map((o) => String(o).trim()).filter(Boolean);
   const o = list.find((x) => textLength(x) <= TITLE_MAX) || list[list.length - 1];
