@@ -4,6 +4,9 @@ import { AdSlot } from '../shared/ui/AdSlot.jsx';
 import { showDate } from '../shared/lib/dates.js';
 import { ExamFacts } from './ExamFacts.jsx';
 import { ExamSyllabus } from './ExamSyllabus.jsx';
+import { ExamFaq } from './ExamFaq.jsx';
+import { RelatedLinks } from '../shared/ui/RelatedLinks.jsx';
+import { Breadcrumbs } from '../shared/ui/Breadcrumbs.jsx';
 
 export function ExamPage({ route, data, t }) {
   const { exam, sets } = data;
@@ -16,8 +19,8 @@ export function ExamPage({ route, data, t }) {
   const ownSum = exam.sections.every((s) => s.marks != null) ? exam.sections.reduce((n, s) => n + s.marks, 0) : null;
   return (
     <>
-      <nav className="crumbs" aria-label="Breadcrumb"><a href={`/${country}/${lang}/`}>{t('home')}</a></nav>
-      <h1>{t('examSeoTitle', { exam: exam.name })}</h1>
+      <Breadcrumbs items={data.crumbs} />
+      <h1>{data.heading || t('examSeoTitle', { exam: exam.name })}</h1>
       <p className="muted">{exam.fullName}</p>
       {exam.intro.map((p) => <p key={p}>{p}</p>)}
 
@@ -39,12 +42,13 @@ export function ExamPage({ route, data, t }) {
       </ul>
       <p className="small">{t('examLastChecked', { date: showDate(exam.lastChecked, lang) })}<a href={exam.source.url} rel="noopener">{exam.source.name}</a></p>
       <ExamFacts exam={exam} t={t} />
-      <ExamSyllabus exam={exam} t={t} />
+      <ExamSyllabus exam={exam} t={t} wtHref={data.tools.weightage ? `/${country}/${lang}/${exam.id}/topic-weightage/` : null} />
       {data.tools.dates && <p><a href={`/${country}/${lang}/exam-dates/#${exam.id}`}>{t('examDatesLink', { exam: exam.name })}</a></p>}
       {data.tools.eligibility && <p><a href={`/${country}/${lang}/eligibility/#${exam.id}`}>{t('examEligLink', { exam: exam.name })}</a></p>}
       {exam.id === 'ssc-gd' && <p><a href={`/${country}/${lang}/ssc-gd-physical/`}>{t('examPhysLink')}</a></p>}
       {data.science && <p><a href={`/${country}/${lang}/science/`}>{t('examSciLink', { exam: exam.name })}</a></p>}
       {(data.notes || data.gaNotes) && <p><a href={`/${country}/${lang}/notes/`}>{t('examNotesLink', { exam: exam.name })}</a></p>}
+      {data.ca && <p><a href={`/${country}/${lang}/current-affairs/`}>{t('examCaLink', { exam: exam.name })}</a></p>}
       {(data.gaOwn || []).map((g) => <p key={g.slug}><a href={`/${country}/${lang}/notes/${g.slug}/`}>{t('examGaOwnLink', { topic: g.name, exam: exam.name })}</a></p>)}
       {data.pedNotes && <p><a href={`/${country}/${lang}/notes/#pedagogy-notes`}>{t(data.pedNotes === 'section' ? 'examPedLink' : 'examPedKvsLink', { exam: exam.name })}</a></p>}
       {data.langNotes && <p><a href={`/${country}/${lang}/notes/#english-notes`}>{t('examLangNotesLink', { exam: exam.name })}</a></p>}
@@ -63,12 +67,17 @@ export function ExamPage({ route, data, t }) {
         ))}
       </ul>}
       {data.tools.marks && <p><a href={`/${country}/${lang}/marks-calculator/#${exam.id}`}>{t('examMarksLink', { exam: exam.name })}</a></p>}
+      {data.tools.cutoff && <p><a href={`/${country}/${lang}/${exam.id}/cut-off/`}>{t('examCutoffLink', { exam: exam.name })}</a></p>}
+      {data.tools.weightage && <p><a href={`/${country}/${lang}/${exam.id}/topic-weightage/`}>{t('examWtLink', { exam: exam.name })}</a></p>}
+      {data.tools.standards && <p><a href={`/${country}/${lang}/physical-standards/#${exam.id}`}>{t('examStdLink', { exam: exam.name })}</a></p>}
 
       <h2>{t('examPrepTitle')}</h2>
       <ul>{exam.prepTips.map((p) => <li key={p}>{p}</li>)}</ul>
+      <ExamFaq faq={data.faq} exam={exam.name} t={t} />
 
       <h2>{t('examSetsTitle')}</h2>
       <SetList sets={sets} country={country} lang={lang} t={t} />
+      <RelatedLinks rows={data.related} t={t} />
       <AdSlot name="exam-bottom" />
     </>
   );

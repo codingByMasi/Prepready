@@ -42,7 +42,8 @@ function block(exam, bank, seed, size, n, lang) {
 }
 
 // A section with its own marks (IBPS PO maths: 30 marks for 35 questions) tells the scorer so; others score at the exam's one rate.
-const ownMarks = (sec) => (sec.marks != null ? { sectionMarks: sec.marks, sectionQuestions: sec.questions } : {});
+// A section with its own time (IBPS and SBI prelims: 20 minutes each) is timed on its own in the mock.
+const ownMarks = (sec) => ({ ...(sec.marks != null && { sectionMarks: sec.marks, sectionQuestions: sec.questions }), ...(sec.minutes != null && { minutes: sec.minutes }) });
 
 // Mock test n. A section with choices (SSC GD: English or Hindi) carries one block per choice; the visitor picks one.
 export function pickMock(exam, n, lang) {
@@ -71,7 +72,8 @@ export function mockData(country, examId, n, lang) {
   const { sections, skipped } = pickMock(e, n, lang);
   const basics = examBasics(e, lang);
   const count = sections.reduce((k, s) => k + s.questions.length, 0);
-  // With a section left out, the time shrinks in the same proportion.
-  const minutes = Math.round((e.minutes * count) / basics.questions);
+  // Separately timed sections add up their own times; otherwise, with a section left out, the time shrinks in the same proportion.
+  const timed = sections.length > 0 && sections.every((s) => s.minutes != null);
+  const minutes = timed ? sections.reduce((n, s) => n + s.minutes, 0) : Math.round((e.minutes * count) / basics.questions);
   return { exam: basics, n, minutes, count, sections, skipped };
 }

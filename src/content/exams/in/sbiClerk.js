@@ -11,9 +11,9 @@ export default {
   marksPerQuestion: 1,
   negative: { value: 0.25, label: { en: '−0.25 mark (one fourth of the mark)', hi: '−0.25 अंक (अंक का एक-चौथाई)' } },
   sections: [
-    { subject: 'english', name: { en: 'English Language', hi: 'अंग्रेज़ी भाषा' }, questions: 30 },
-    { subject: 'maths', name: { en: 'Numerical Ability', hi: 'संख्यात्मक योग्यता (Numerical Ability)' }, questions: 35 },
-    { subject: 'reasoning', name: { en: 'Reasoning Ability', hi: 'तर्कशक्ति (Reasoning Ability)' }, questions: 35 },
+    { subject: 'english', name: { en: 'English Language', hi: 'अंग्रेज़ी भाषा' }, questions: 30, minutes: 20 },
+    { subject: 'maths', name: { en: 'Numerical Ability', hi: 'संख्यात्मक योग्यता (Numerical Ability)' }, questions: 35, minutes: 20 },
+    { subject: 'reasoning', name: { en: 'Reasoning Ability', hi: 'तर्कशक्ति (Reasoning Ability)' }, questions: 35, minutes: 20 },
   ],
   setsFrom: ['ssc-gd', 'rrb-ntpc'],
   source: { name: 'SBI information handout for the Junior Associates preliminary exam, advertisement CRPD/CR/2026-27/17 (2026); same table in the special drive advertisement CRPD/CR/SPLDRIVE/2026-27/16 (07.08.2026)', url: handout2026 },

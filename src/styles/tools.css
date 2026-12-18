@@ -1,0 +1,17 @@
+/* Marks calculator sections, cut-off notes, normalisation formulas and the add-to-calendar button (all fit a 320px phone). */
+.marks-section { border: 1px solid var(--line); border-radius: var(--radius); padding: 8px 12px 12px; margin: 0 0 1rem; min-width: 0; }
+.marks-section legend { font-weight: 600; padding: 0 4px; }
+.marks-cutoff { border-top: 1px solid var(--line); padding-top: 8px; margin-top: 8px; text-align: left; }
+.marks-compare { text-align: left; }
+.formula { font-family: ui-monospace, Menlo, Consolas, monospace; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 8px 12px; overflow-wrap: anywhere; }
+.norm-steps li { margin-bottom: 0.5rem; overflow-wrap: anywhere; }
+.dates-row dd .cal-button { align-self: flex-start; margin-top: 4px; min-height: 52px; white-space: normal; text-align: left; }
+.dates-others li { margin-bottom: 0.5rem; }
+.dates-others a { display: inline-flex; align-items: center; min-height: 52px; }
+
+/* Topic weightage page: topic tables wrap their text instead of scrolling, and each practice link is a full tap target. */
+.topic-table td, .topic-table th { white-space: normal; overflow-wrap: anywhere; }
+.topic-table td:not(:first-child), .topic-table th:not(:first-child) { text-align: left; white-space: normal; }
+.topic-links { list-style: none; margin: 0; padding: 0; }
+.topic-links a { display: inline-flex; align-items: center; min-height: 52px; max-width: 100%; overflow-wrap: anywhere; }
+.study-order li { margin-bottom: 0.4rem; }

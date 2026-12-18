@@ -1,0 +1,75 @@
+{
+  "lastChecked": "2026-12-18",
+  "exams": [
+    {
+      "exam": "ssc-gd",
+      "tables": [
+        {
+          "id": "ssc-gd-2026-ssf-men",
+          "cycle": { "en": "SSC GD 2026", "hi": "SSC GD 2026" },
+          "stage": { "en": "Computer based exam, cut-off for the physical test (PET/PST)", "hi": "कंप्यूटर आधारित परीक्षा, शारीरिक परीक्षा (PET/PST) के लिए कट-ऑफ़" },
+          "scope": { "en": "All-India cut-off for SSF, men. Cut-offs for other forces, for women and for each state are in the annexures of the same notice.", "hi": "SSF, पुरुष, पूरे भारत का कट-ऑफ़। दूसरे बलों, महिलाओं और हर राज्य के कट-ऑफ़ उसी नोटिस के अनुलग्नकों में हैं।" },
+          "max": 160,
+          "marks": "normalised",
+          "source": {
+            "name": { "en": "SSC result notice HQ-C-3/2/2026-C-3", "hi": "SSC रिज़ल्ट नोटिस HQ-C-3/2/2026-C-3" },
+            "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_12102026.pdf",
+            "date": "2026-10-12",
+            "para": "7.2"
+          },
+          "columns": ["UR", "EWS", "OBC", "SC", "ST", "ESM"],
+          "rows": [
+            { "label": { "en": "SSF, men, all-India", "hi": "SSF, पुरुष, पूरे भारत" }, "values": { "UR": 146.17817, "EWS": 144.20658, "OBC": 145.55766, "SC": 140.95414, "ST": 135.03155, "ESM": 100.52099 } }
+          ]
+        }
+      ]
+    },
+    {
+      "exam": "rrb-ntpc",
+      "tables": [
+        {
+          "id": "rrb-ntpc-cen-05-2024-bhopal",
+          "cycle": { "en": "CEN 05/2024 (NTPC Graduate posts)", "hi": "CEN 05/2024 (NTPC स्नातक पद)" },
+          "stage": { "en": "CBT-1, cut-off for being shortlisted for CBT-2", "hi": "CBT-1, CBT-2 के लिए चुने जाने का कट-ऑफ़" },
+          "scope": { "en": "RRB Bhopal only. Each RRB publishes its own list, so check the result page of your own RRB. The list numbers each post group as a category number; the post names are not on this list.", "hi": "केवल RRB भोपाल। हर RRB अपनी अलग सूची देता है, इसलिए अपने RRB का रिज़ल्ट पेज देखें। सूची में हर पद समूह का एक कैटेगरी नंबर है; पदों के नाम इस सूची में नहीं हैं।" },
+          "max": 100,
+          "marks": "notStated",
+          "source": {
+            "name": { "en": "RRB Bhopal, cut-off marks for NTPC (Graduate) CBT-2 shortlisting, CEN 05/2024", "hi": "RRB भोपाल, NTPC (स्नातक) CBT-2 के लिए चुने गए उम्मीदवारों के कट-ऑफ़ अंक, CEN 05/2024" },
+            "url": "https://rrbbhopal.gov.in/2025/Cut%20off%20Marks%20CEN%2005-2024%20NTPC%20CBT-I_19Sep2025%20-.pdf",
+            "date": "2025-09-19"
+          },
+          "columns": ["UR", "EWS", "OBC", "SC", "ST", "ESM"],
+          "rows": [
+            { "label": { "en": "Category number 1", "hi": "कैटेगरी नंबर 1" }, "values": { "UR": 77.89434, "EWS": 73.72523, "OBC": 73.68599, "SC": 67.93644, "ST": 63.3897, "ESM": 30.20663 } },
+            { "label": { "en": "Category number 2", "hi": "कैटेगरी नंबर 2" }, "values": { "EWS": 71.40218, "SC": 66.02051, "ST": 62.63574, "ESM": 30.21998 } },
+            { "label": { "en": "Category number 3", "hi": "कैटेगरी नंबर 3" }, "values": { "UR": 73.14599, "EWS": 70.37908, "SC": 65.38834, "ESM": 30.89741 } },
+            { "label": { "en": "Category number 5", "hi": "कैटेगरी नंबर 5" }, "values": { "UR": 74.45205, "EWS": 70.6659, "OBC": 73.00877, "SC": 65.88238, "ST": 61.29171, "ESM": 35.12516 } }
+          ]
+        }
+      ]
+    },
+    {
+      "exam": "ctet",
+      "tables": [
+        {
+          "id": "ctet-sep-2026-pass",
+          "cycle": { "en": "CTET September 2026", "hi": "CTET सितंबर 2026" },
+          "stage": { "en": "Pass mark (CTET is qualifying, so there is no rank or cut-off list)", "hi": "पास अंक (CTET केवल पास करने वाली परीक्षा है, इसलिए कोई रैंक या कट-ऑफ़ सूची नहीं है)" },
+          "scope": { "en": "Paper I and Paper II each have 150 marks. 60% of 150 is 90 marks. The bulletin says school managements may give concessions to SC, ST, OBC and differently abled candidates under their own rules; it does not give a lower number.", "hi": "पेपर I और पेपर II दोनों 150-150 अंक के हैं। 150 का 60% यानी 90 अंक। बुलेटिन कहता है कि स्कूल प्रबंधन अपने नियमों के अनुसार SC, ST, OBC और दिव्यांग उम्मीदवारों को छूट दे सकते हैं; इसमें कोई कम अंक नहीं लिखा है।" },
+          "max": 150,
+          "marks": "raw",
+          "source": {
+            "name": { "en": "CBSE, CTET September 2026 information bulletin, section 9", "hi": "CBSE, CTET सितंबर 2026 सूचना बुलेटिन, खंड 9" },
+            "url": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf",
+            "para": "9"
+          },
+          "columns": ["ALL"],
+          "rows": [
+            { "label": { "en": "Pass mark, 60% or more", "hi": "पास अंक, 60% या अधिक" }, "values": { "ALL": 90 } }
+          ]
+        }
+      ]
+    }
+  ]
+}

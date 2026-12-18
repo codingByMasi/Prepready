@@ -105,3 +105,32 @@ describe('RRB NTPC CEN 07/2025', () => {
     expect(check('rrb-ntpc', '2005-03-15')).toEqual({ state: 'unconfirmed', age: { years: 20, months: 9, days: 17 } });
   });
 });
+
+describe('cycles where some relaxations are not on the site yet', () => {
+  const cgl = rules.find((r) => r.id === 'ssc-cgl-2026-18-27');
+  const steno = rules.find((r) => r.id === 'ssc-steno-2026-c');
+  const go = (r, dob, more = {}) => checkEligibility(r, { ...base, qual: 'graduate', dob, ...more });
+  it('SSC CGL 18 to 27 on 01-08-2026: edges and the OBC and SC relaxations', () => {
+    expect(go(cgl, '1999-08-02').state).toBe('yes');
+    expect(go(cgl, '1999-08-01').state).toBe('no');
+    expect(go(cgl, '2008-08-01').state).toBe('yes');
+    expect(go(cgl, '2008-08-02').reasons).toContain('young');
+    expect(go(cgl, '1996-08-02', { category: 'OBC' }).state).toBe('yes');
+    expect(go(cgl, '1996-08-01', { category: 'OBC' }).state).toBe('no');
+    expect(go(cgl, '1994-08-02', { category: 'SC' })).toMatchObject({ state: 'yes', upperAge: 32 });
+  });
+  it('a category whose relaxation is not on the site gives "check", never a wrong "no"', () => {
+    const r = go(cgl, '1998-01-01', { category: 'EWS' });
+    expect(r).toMatchObject({ state: 'check', unknownRelax: true });
+    expect(go(steno, '1990-01-01', { category: 'OBC' }).state).toBe('check');
+    expect(go(steno, '1990-01-01').state).toBe('no');
+  });
+  it('PwBD and ex-servicemen without rules on the site also give "check" when over age', () => {
+    expect(go(steno, '1990-01-01', { pwbd: true }).state).toBe('check');
+    expect(go(steno, '1990-01-01', { esm: true, serviceMonths: 60 }).state).toBe('check');
+    expect(go(steno, '2000-01-01', { pwbd: true }).state).toBe('yes');
+  });
+  it('qualification is still checked', () => {
+    expect(go(cgl, '2000-01-01', { qual: '12th' }).reasons).toEqual(['qual']);
+  });
+});

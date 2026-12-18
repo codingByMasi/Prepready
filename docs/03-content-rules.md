@@ -59,13 +59,16 @@ Each exam pack names its source and `lastChecked` date, and the guide page shows
 
 ## Exam dates
 - Data: `src/content/dates/in.json`, one row per stage, each with its source link and a top-level `lastChecked` date.
-- Sources: only notices and PDFs on ssc.gov.in and the RRB sites (rrbcdg.gov.in and the regional rrb*.gov.in sites). Coaching and news sites are leads only, never a source. The test rejects any other host.
+- Sources: only notices and PDFs on the official hosts accepted by `src/content/officialSource.js` (https on *.gov.in or *.nic.in, plus the named exam-body hosts listed there, such as ibps.in, rbi.org.in, sbi.co.in and licindia.in). Coaching and news sites are leads only, never a source. The test rejects any other host.
+- A row may carry `events` (start, optional end, a title in both languages) for "Add to calendar". Only confirmed rows may have events, and each date must appear in the row's own text. The page offers only dates on or after `lastChecked`; the .ics file is made in the browser.
+- Exams in the packs but not in this file are listed at the end of the page with their official site and the words "No official dates on our site yet".
 - Status: `confirmed` only when the official notice was opened and shows the date. `notAnnounced` when the official site says nothing yet. `unconfirmed` when a notice may exist but could not be read; the page then says so and links to the official site.
 - Hindi values must carry the same numbers as English ones (checked by the test).
 
 ## Eligibility rules
 - Data: `src/content/eligibility/<country>.json`, one entry per exam cycle with the notice number, link and check date.
-- Only official notice PDFs (ssc.gov.in, RRB sites). A cycle whose notice cannot be opened there is `unconfirmed` and carries no age limits, relaxations or qualifications.
+- Only official notice PDFs on the official hosts accepted by `src/content/officialSource.js` (https on *.gov.in or *.nic.in, plus the named exam-body hosts listed there, such as ibps.in, rbi.org.in, sbi.co.in and licindia.in). A cycle whose notice cannot be opened there is `unconfirmed` and carries no age limits, relaxations or qualifications. Each cycle names its notice year (`notice.year`).
+- Add a cycle only when the notice prints the birth date range. A category missing from `relax`, or `esm`/`pwbd` set to `null`, means we have not read that relaxation; the checker then says "check the notice" instead of "no". `relax.UR` is always 0.
 - `dobFrom` and `dobTo` are copied from the notice; the test checks they match the age limits and the age date.
 - `combine` is `max` when the notice says only the biggest relaxation applies, `unclear` when the notice is silent; then the checker says "depends" instead of guessing.
 - Edge tests in `src/features/eligibility/checkEligibility.test.js` cover the cut-off day, one day either side and every category relaxation.
@@ -83,6 +86,14 @@ Each exam pack names its source and `lastChecked` date, and the guide page shows
 - When a value cannot be read from an official file, the entry says "unconfirmed" and links the official page, and the calculator says so on that tab. An unconfirmed cut-off has no numbers.
 - The calculator shows raw marks only. It never predicts a normalised score, and the cut-off line says normalised marks can be higher or lower.
 - src/content/marking.test.js keeps a second copy of every number typed from the notices, and checks the file agrees with the question counts and marks in the exam packs.
+- Every exam pack with a confirmed pattern (sections with question counts, marks and a numeric negative mark) is scored by `src/content/calcExams.js`, section by section. Exam-specific rules (a different cut per section, qualifying-only sections, pass marks from a notice paragraph) live in `src/content/scoring/in.json` with their official source.
+- Past cut-offs live only in `src/content/cutoffs/in.json`: one table per cycle with the official result PDF, its date and paragraph, the full marks and whether the marks are normalised, raw or not stated. A category the notice does not give stays empty. Never use coaching site numbers. The same tables feed the cut-off history pages and the calculator.
+
+## Normalisation explainer
+- `src/content/normalisationSources.js` names each official notice and whether we could open it. The page quotes the method in our own words with the notice's point numbers. The worked example and the calculator's default numbers are made up and say so; the calculator never predicts anyone's marks.
+
+## Physical standards (police, RPF, CAPF, Agniveer)
+- Data lives in `src/content/standards/in.json`: one entry per recruitment notice with its official link and reference, the groups as the notice names them, and the limits for men and women. A group or measure we could not read clearly is left out with a note; it is never guessed.
 
 ## General science topic pages (`src/content/science/<country>/<topic>.json`)
 - Topics come only from the official notice: RRB CEN 09/2025 para 14.1(c) asks for Physics, Chemistry and Life Sciences of Class 10 (CBSE) level. Coaching topic lists are leads only.
@@ -125,3 +136,8 @@ Each exam pack names its source and `lastChecked` date, and the guide page shows
 - English: plain words and normal punctuation, no curly quotes or long dashes. Hindi: Devanagari only, simple words, correct matras, । at the end of a sentence.
 - About 200 words each, 10 per language. A test checks the count, the length, the spacing and the script.
 - Typing rules on the page (format, speed bars, mistakes) come only from an official RRB notice, named with its CEN number, date and point number. Anything a notice does not say (which errors are half mistakes, backspace) is said to be not confirmed.
+
+## Topic weightage pages (`src/content/weightage/<country>.js`)
+- Topics are the ones the official notice lists, in its order and words (maths and reasoning must equal the exam pack's `syllabus` lists; a test checks). Section question counts and marks come from the exam pack.
+- `perShift` (questions per topic in a shift) stays `null` until it is counted from official question papers or response sheets published on an RRB (or other exam body) site. Never from coaching tables or general knowledge. The page then says "Not yet checked from official papers".
+- Each topic links only to notes or practice pages that exist (a test checks); a topic with none shows "Coming soon" with no link. The study order is our suggestion, worked out only from the official section counts.

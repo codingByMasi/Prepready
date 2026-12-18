@@ -1,5 +1,70 @@
 # Changelog
 
+## 0.22.0 (not released)
+Round 2: five parts built side by side and combined on one branch (claude/readyprep-round-2). 553 pages and 404.html (was 513), 545 in the sitemap. 3,293 tests pass.
+
+### Site search (from 0.21.0, now with every new page)
+- The search index now also lists the cut-off pages, the normalisation explainer, the physical standards checker, saved questions and the current affairs hub, months, quizzes and daily quiz.
+- New Hinglish words: cutoff, katoff (cut-off); normalization, normalaijeshan (normalisation); manak (standards); karent, afeyars, samsamayiki (current affairs).
+- Equally good exam results are now ordered by the content itself, not by the order of the pack files: guides with full mock tests first, then the bigger pack, then by address. The Kolkata Police guide file now has the normal name (kolkataPoliceConstable.js).
+
+### SEO pass
+- SEO audit of the built site: `npm run audit:seo` (scripts/seoAudit.js, helpers in scripts/seoChecks.js with tests) checks every page for title, description, H1, canonical, hreflang pairs, sitemap and noindex, internal links in and out, pictures without alt, and JSON-LD.
+- `npm run check:deploy` now runs the same audit and fails on duplicate or missing titles, missing descriptions or canonicals, more than one H1, invalid JSON-LD, broken hreflang pairs, noindex pages in the sitemap, and breadcrumb or FAQ data that does not match what the page shows. Softer gaps show as warnings.
+- Titles written for real searches, in English and Hindi: exam guides "<exam> syllabus 2026" or "<exam> exam pattern" with "free mock test" or "free practice sets" (year only where the pack's source is that year's notice, src/app/examYears.js), mocks "<exam> free mock test <n> (Hindi and English)", sets "<topic> questions for SSC, RRB and police exams set <n>", notes "<topic> notes for competitive exams".
+- Every page's title is at most 60 letters and different from every other page; every description is 120 to 160 letters and different, built from the page's own facts. Plain pages may now give shorter versions on separate lines, and the build picks the first that fits (as guides, mocks and sets already did).
+- One breadcrumb system for the whole site: a visible trail on every page below a home page (src/shared/ui/Breadcrumbs.jsx) and the matching BreadcrumbList JSON-LD, both from src/app/crumbsData.js. The cut-off, normalisation, standards, current affairs, saved questions and offline pages use it too, so each page has exactly one trail and one BreadcrumbList. A cut-off page sits under the cut-off list; a current affairs quiz sits under its month.
+- Short FAQ on all exam guides (both languages), built only from pack fields, with the same text as FAQPage JSON-LD.
+- Organization and WebSite (with site search) JSON-LD on the world home, using the site name only.
+- "Related" block on exam guides (exams of the same group or state, free tools), mocks (the exam guide, free tools) and sets (other sets on the same topic); "Useful for" on sets and notes pages. Free tools now include the guide's own cut-off page where one exists (otherwise the cut-off list) and current affairs on guides whose syllabus names general awareness or current affairs.
+- sitemap.xml dates come from each page's own "last checked" date (never later than the build date).
+
+### Offline, saved questions, revision days and exam screen
+- Offline and installable: a web app manifest and app icons drawn at build time from the same "R" as favicon.svg. A small hand-written service worker (/sw.js, from src/sw/) keeps the home page, the offline pages, build files and icons; build files cache-first, pages and data stale-while-revalidate; at most 150 visited pages; /en/offline/ or /hi/offline/ when there is no internet and no kept copy. Caches are named by a hash of the build. Registered only in the production build and only where supported.
+- "Save for offline" on every practice set and mock test page (at most 60 pages). New offline page per language (noindex) lists them and can remove them.
+- Saved questions: "Save question" after answering, in practice sets, quizzes, the daily quiz and mock review. New Saved questions page per language (noindex) with remove, "Practise these" and clear all.
+- Revision days on My mistakes: 1 day, then 3, then 7, then off the list; a wrong answer starts again. "Due for revision today" and the daily quiz streak on the country home and My mistakes, with a clear button.
+- Exam screen practice mode on mock tests (off by default): timer, section tabs, a question palette with five states, Save & Next, Mark for review & Next, Clear response and a section summary. Our own neutral design and words.
+- IBPS PO, IBPS Clerk, SBI PO and SBI Clerk prelims mocks are timed section by section (20 minutes each, from each pack's official notice).
+
+### Tools for all exams, cut-offs and normalisation
+- Marks calculator for every exam with a confirmed pattern (30 exams): marks by section and in total with each section's own negative marking. Qualifying-only sections are scored but not added. Pass marks from the notice; past cut-offs only from official result PDFs.
+- Cut-off history pages: /in/<lang>/cut-off/ and one page each for SSC GD 2026, RRB NTPC CEN 05/2024 Graduate CBT-1 (RRB Bhopal list) and CTET. Each table names its official PDF, date and paragraph.
+- Normalisation explainer (/in/<lang>/normalisation/): the RRB percentile method from the notice of 04.11.2024 and the SSC formula from notice 1-1/2018-P&P-I of 07.02.2019, a worked example marked as made up, and a calculator that shows each step and predicts nothing.
+- Eligibility checker: 27 notice cycles across 21 exams (was 3), each result with its notice and year. A relaxation not read from the notice gives "check the notice", never a wrong "no".
+- Exam dates: 20 exams (was 3) with official dates and "Add to calendar" (.ics made in the browser); every other exam listed with its official site.
+- Physical standards checker (/in/<lang>/physical-standards/) for 14 notices: police, RPF, CAPF AC, Agniveervayu, Navy Agniveer, ICG Navik and RRB Group D (PET text only).
+- The English and Hindi word files are separate script files, so the main script stays small (367 KB after combining all parts, 107 KB compressed).
+
+### Current affairs from PIB
+- Current affairs for India, English and Hindi, only from PIB press releases: a hub, one page per month, a quiz per month and a daily 10-question quiz. First content: 53 items from 19 Nov to 17 Dec 2026, 105 questions, each item with its PIB link and credit line, and a "Source of these notes" box on every page.
+- The quizzes reuse the practice engine (score, best score, My mistakes). The daily quiz picks 10 questions by date, the same for everyone on one date.
+- Linked from the India home, the notes index and the guides of exams whose official syllabus names general awareness or current affairs. docs/10-current-affairs.md: checklist for adding a new day.
+
+### New state guides
+- Five exam guides from official notices, all guide only (pattern not confirmed, no mocks): TNPSC Group 4 (Notification 11/2026), TGPSC Group-II (Notification 28/2022, Paper I), Kerala PSC LDC (Cat. 503/2023 and 504/2023 syllabus), Kolkata Police Constable (WB Police Recruitment Board notices 2024/11, 2024/17, 2025/23) and Army Agniveer CEE (2027 intake notice, ARO Secunderabad). State language parts have no question bank and say so. 59 exam guides in all.
+
+### RRB Group D topic weightage page
+- New page per language at /in/<lang>/rrb-group-d/topic-weightage/ (route kind `weightage`, data in src/content/weightage/in.js, built by src/app/weightageData.js, shown by src/pages/WeightagePage.jsx). Linked from the RRB Group D guide and from its new syllabus section.
+- Built as a topic map: no official RRB question paper could be read (candidates see their questions and answer keys only through a time-limited link on the RRB sites), so every topic says "Not yet checked from official papers" instead of a number. Coaching copies of shift papers were not used.
+- Topics are the ones RRB CEN No. 09/2025 para 14.1 lists (19 maths, 15 reasoning, science as Physics, Chemistry and Life Sciences of Class 10 level, and the general awareness areas). Section counts and marks come from the exam pack and match para 14.1; the page repeats the notice's words that the split is indicative and the topic list illustrative.
+- The RRB Group D guide now shows that syllabus (pack fields `syllabus` and `syllabusSource`), so its FAQ also gains the syllabus question.
+- "Study first" order in our own words, only from the section question counts (Reasoning 30; Maths and Science 25 each; General Awareness 20), marked as our suggestion.
+- Each topic links to its notes page and first practice set where they exist; topics with no page say "Coming soon" with no link. Breadcrumb (Home › RRB Group D › Topic weightage), FAQPage built from the page's own numbers, sitemap date from the topic map file, Related links, no ad slot. Search finds it, with new Hinglish words weightage/vetej, topicwise/topik and vaar (wise).
+- Tests: every topic link resolves to a page in the sitemap, English and Hindi tables have the same rows, maths and reasoning topics equal the pack syllabus word for word, counts come from the pack, no per-topic count is filled in, general awareness rows link only to notes whose own syllabus line names that area, plus a fake-browser test of the page and the guide links.
+
+## 0.21.0 (not released)
+- Site search in English and Hindi at /<country>/<lang>/search/. One box finds exam guides, mock tests, practice sets, maths, reasoning, GA, language and pedagogy notes, science notes, list pages, tools (daily quiz, marks calculator, typing test, exam dates, eligibility, SSC GD physical checker, My mistakes) and the About, How we check, Privacy and Contact pages. Results show as you type, best first: pages that match more of the words, then title matches, then guides and tools before single sets and mocks. At most 30 are shown.
+- Hinglish: a hand-written list (src/content/searchAliases.js) of 91 meanings and about 290 ways of typing them, for example "railway bharti", "samanya gyan", "ganit", "police sipahi", "daroga", "bijli", "vigyan", each pointing to the English and Hindi words the site uses. A few Hindi words with the same meaning are on it too (सिपाही finds कांस्टेबल). Spellings are joined by a small rule (saamanya = samanya, gyaan = gyan, bhartee = bharti, ganith = ganit).
+- Matching ignores case and simple Hindi spelling differences (हिन्दी = हिंदी, अंग्रेज़ी = अंग्रेजी, ी = ि, ँ = ं), matches the start of a word ("perc" finds Percentage), and needs whole words for one or two letters and numbers ("Group D", "set 2"). Joining words (and, ki, के) and words that fit almost every page (bharti, exam, परीक्षा) only count when nothing else was typed. No fuzzy search library.
+- Each page's title is in the page language, and its other-language name is a search word, so a Hindi word works on the English page and the other way round.
+- The index is built at build time from the same page list as the sitemap, so a new exam, set or notes page is searchable with no extra step: /data/<country>/<lang>/search.json (about 105 KB English, 130 KB Hindi, about 17 KB compressed). The search page fetches it only when the box is used or the address has ?q=, so no other page gets heavier. The main script grew by about 3.5 KB compressed.
+- A search link (magnifier, with the word "Search" on wider screens) in the header of every country page, and a plain search box on the country home that opens the search page with the words (it works without JavaScript). The words go in the address (?q=), so a search can be shared or reloaded.
+- Empty state with 6 search ideas and links to all exams, practice sets, notes and science notes; a loading line; a no-results state with the same ideas; an error line with "Try again". The result count is read out by screen readers.
+- The search page is noindex, has a canonical address, no ad slot, and is not in the sitemap. 513 pages (was 511).
+- `npm run dev` now also serves the built data files (question bank and search index) on the fly.
+- New tests: search words (Hindi spelling pairs, romanised keys), the index builder (every page from the page list, both languages, addresses, size, the Hinglish list), the matcher on the real index (Hinglish, Hindi, English, bad index files) and the page in a fake browser. 2,709 tests pass.
+
 ## 0.20.0 (not released)
 - 9 new exam guides in English and Hindi, each from the official notice: IBPS PO (CRP PO/MT-XVI, 2026), RBI Grade A (Panel Year 2026), HTET (BSEH 2024 bulletin), UP Police SI (2026 notice), BSSC Inter Level (Advt 02/23(A)), BPSC 72nd CCE prelims, Bihar Police Special Branch Constable (CSBC Advt 01/2026), MAHA TET (2026) and UPPSC PCS prelims 2026. 54 exams in all (was 45).
 - Corrected from newer official notices: SSC CGL, GD, MTS, JE and Stenographer now cite the SSC notices themselves (read from copies on other official sites where ssc.gov.in would not open) instead of SATHEE; IBPS Clerk, IBPS RRB Office Assistant and Officer Scale I from the 2026 IBPS notices; RBI Grade B and RBI Assistant from the 2026 RBI handouts; NDA, CDS, CAPF AC and UPSC CSE Prelims question counts from the 2026 UPSC booklets; CTET Social Studies syllabus, KVS and NVS Tier-2 dates and NVS vacancies; UP Police Constable from its 2026 notice; Maharashtra Police Constable age from the Home Department orders; Bihar Police Constable now points to the separate Special Branch advert; SBI PO and SBI Clerk from the 2026-27 notices (SBI PO main exam is now 170 questions for 200 marks and its descriptive test 30 marks, not 50; SBI Clerk age on 01.04.2026, graduation by 31.12.2026 and local language test marks). Anything read only in part goes in the guide's "not confirmed" list.

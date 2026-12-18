@@ -12,7 +12,8 @@
     "preview": "vite preview",
     "test": "vitest run",
     "check:content": "vitest run src/content",
-    "check:deploy": "node scripts/checkDeploy.js"
+    "check:deploy": "node scripts/checkDeploy.js",
+    "audit:seo": "node scripts/seoAudit.js"
   },
   "dependencies": {
     "react": "^19.3.1",

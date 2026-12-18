@@ -20,3 +20,11 @@ describe('sitemap', () => {
     expect(buildRobots('https://x.org')).toContain('Sitemap: https://x.org/sitemap.xml');
   });
 });
+
+describe('sitemap dates', () => {
+  it('uses each page content date when the build gives one', () => {
+    const xml = buildSitemap({ ...ssr, lastmodFor: (r, today) => (r.kind === 'world' ? '2026-11-02' : today) }, '2026-12-17');
+    expect(xml).toContain('<loc>https://x.org/</loc>\n    <lastmod>2026-11-02</lastmod>');
+    expect(xml).toContain('<loc>https://x.org/in/hi/</loc>\n    <lastmod>2026-12-17</lastmod>');
+  });
+});

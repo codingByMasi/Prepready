@@ -1,82 +1,1614 @@
 {
-  "lastChecked": "2026-12-17",
+  "lastChecked": "2026-12-18",
   "cycles": [
     {
       "id": "rrb-group-d-cen-09-2025",
       "exam": "rrb-group-d",
-      "name": { "en": "RRB Group D, CEN 09/2025", "hi": "RRB ग्रुप डी, CEN 09/2025" },
+      "name": {
+        "en": "RRB Group D, CEN 09/2025",
+        "hi": "RRB ग्रुप डी, CEN 09/2025"
+      },
       "status": "confirmed",
-      "notice": { "no": "CEN No. 09/2025", "url": "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf", "checked": "2026-12-17" },
+      "notice": {
+        "no": "CEN No. 09/2025",
+        "url": "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf",
+        "checked": "2026-12-17",
+        "year": 2025
+      },
       "ageDate": "2026-01-01",
       "minAge": 18,
       "maxAge": 33,
       "dobFrom": "1993-01-02",
       "dobTo": "2008-01-01",
-      "relax": { "UR": 0, "EWS": 0, "OBC": 3, "SC": 5, "ST": 5 },
-      "esm": { "relax": { "UR": 3, "EWS": 3, "OBC": 6, "SC": 8, "ST": 8 }, "minServiceMonths": 6 },
-      "pwbd": { "allowed": true, "relax": { "UR": 10, "EWS": 10, "OBC": 13, "SC": 15, "ST": 15 } },
+      "relax": {
+        "UR": 0,
+        "EWS": 0,
+        "OBC": 3,
+        "SC": 5,
+        "ST": 5
+      },
+      "esm": {
+        "relax": {
+          "UR": 3,
+          "EWS": 3,
+          "OBC": 6,
+          "SC": 8,
+          "ST": 8
+        },
+        "minServiceMonths": 6
+      },
+      "pwbd": {
+        "allowed": true,
+        "relax": {
+          "UR": 10,
+          "EWS": 10,
+          "OBC": 13,
+          "SC": 15,
+          "ST": 15
+        }
+      },
       "combine": "max",
       "qualification": {
-        "accept": ["10th", "iti", "12th", "graduate"],
-        "text": { "en": "10th pass, or ITI, or National Apprenticeship Certificate (NAC), held by the last date of the online form. The notice gives 02.03.2026; Corrigendum 4 moved the last date to 09.03.2026.", "hi": "10वीं पास, या ITI, या नेशनल अप्रेंटिसशिप सर्टिफ़िकेट (NAC), जो ऑनलाइन फ़ॉर्म की आख़िरी तारीख़ तक हो। नोटिस में 02.03.2026 लिखा है; शुद्धिपत्र 4 ने आख़िरी तारीख़ 09.03.2026 कर दी।" }
+        "accept": [
+          "10th",
+          "iti",
+          "12th",
+          "graduate"
+        ],
+        "text": {
+          "en": "10th pass, or ITI, or National Apprenticeship Certificate (NAC), held by the last date of the online form. The notice gives 02.03.2026; Corrigendum 4 moved the last date to 09.03.2026.",
+          "hi": "10वीं पास, या ITI, या नेशनल अप्रेंटिसशिप सर्टिफ़िकेट (NAC), जो ऑनलाइन फ़ॉर्म की आख़िरी तारीख़ तक हो। नोटिस में 02.03.2026 लिखा है; शुद्धिपत्र 4 ने आख़िरी तारीख़ 09.03.2026 कर दी।"
+        }
       },
       "refs": {
-        "age": { "en": "CEN 09/2025, para 5.0 and 5.1", "hi": "CEN 09/2025, पैरा 5.0 और 5.1" },
-        "relax": { "en": "CEN 09/2025, para 5.2", "hi": "CEN 09/2025, पैरा 5.2" },
-        "qual": { "en": "CEN 09/2025, para 6.0 and Annexure-A; Corrigendum 4 of 02.03.2026", "hi": "CEN 09/2025, पैरा 6.0 और अनुलग्नक-A; 02.03.2026 का शुद्धिपत्र 4" }
+        "age": {
+          "en": "CEN 09/2025, para 5.0 and 5.1",
+          "hi": "CEN 09/2025, पैरा 5.0 और 5.1"
+        },
+        "relax": {
+          "en": "CEN 09/2025, para 5.2",
+          "hi": "CEN 09/2025, पैरा 5.2"
+        },
+        "qual": {
+          "en": "CEN 09/2025, para 6.0 and Annexure-A; Corrigendum 4 of 02.03.2026",
+          "hi": "CEN 09/2025, पैरा 6.0 और अनुलग्नक-A; 02.03.2026 का शुद्धिपत्र 4"
+        }
       },
       "notes": [
-        { "en": "If you fit more than one relaxation, you get the biggest one. They are not added together (para 5.2).", "hi": "अगर आपको एक से ज़्यादा छूट मिलती है, तो सबसे बड़ी छूट मिलती है। छूटें जोड़ी नहीं जातीं (पैरा 5.2)।" },
-        { "en": "SC, ST and OBC candidates who apply for unreserved posts get no age relaxation (para 5.2).", "hi": "SC, ST और OBC उम्मीदवार अगर अनारक्षित पदों के लिए आवेदन करें, तो उन्हें उम्र में छूट नहीं मिलती (पैरा 5.2)।" },
-        { "en": "Ex-servicemen need at least 6 months of service after attestation, and the service is taken off the age.", "hi": "पूर्व सैनिक के लिए अटेस्टेशन के बाद कम से कम 6 महीने की सेवा ज़रूरी है, और सेवा का समय उम्र में से घटाया जाता है।" },
-        { "en": "The notice has more relaxations that this checker does not cover, for example for serving railway staff, apprentices and widowed or divorced women.", "hi": "नोटिस में और भी छूटें हैं जो यह जाँच नहीं करती, जैसे रेलवे कर्मचारी, अप्रेंटिस और विधवा या तलाक़शुदा महिलाएँ।" }
+        {
+          "en": "If you fit more than one relaxation, you get the biggest one. They are not added together (para 5.2).",
+          "hi": "अगर आपको एक से ज़्यादा छूट मिलती है, तो सबसे बड़ी छूट मिलती है। छूटें जोड़ी नहीं जातीं (पैरा 5.2)।"
+        },
+        {
+          "en": "SC, ST and OBC candidates who apply for unreserved posts get no age relaxation (para 5.2).",
+          "hi": "SC, ST और OBC उम्मीदवार अगर अनारक्षित पदों के लिए आवेदन करें, तो उन्हें उम्र में छूट नहीं मिलती (पैरा 5.2)।"
+        },
+        {
+          "en": "Ex-servicemen need at least 6 months of service after attestation, and the service is taken off the age.",
+          "hi": "पूर्व सैनिक के लिए अटेस्टेशन के बाद कम से कम 6 महीने की सेवा ज़रूरी है, और सेवा का समय उम्र में से घटाया जाता है।"
+        },
+        {
+          "en": "The notice has more relaxations that this checker does not cover, for example for serving railway staff, apprentices and widowed or divorced women.",
+          "hi": "नोटिस में और भी छूटें हैं जो यह जाँच नहीं करती, जैसे रेलवे कर्मचारी, अप्रेंटिस और विधवा या तलाक़शुदा महिलाएँ।"
+        }
       ]
     },
     {
       "id": "rrb-ntpc-cen-07-2025",
       "exam": "rrb-ntpc",
-      "name": { "en": "RRB NTPC Undergraduate, CEN 07/2025", "hi": "RRB NTPC स्नातक से नीचे के पद, CEN 07/2025" },
+      "name": {
+        "en": "RRB NTPC Undergraduate, CEN 07/2025",
+        "hi": "RRB NTPC स्नातक से नीचे के पद, CEN 07/2025"
+      },
       "status": "unconfirmed",
-      "notice": { "no": "CEN No. 07/2025, Corrigendum 1", "url": "https://www.rrbcdg.gov.in/uploads/2025/07-NTPCUG/072025NTPCUG-Corrigendum1.pdf", "checked": "2026-12-17" },
+      "notice": {
+        "no": "CEN No. 07/2025, Corrigendum 1",
+        "url": "https://www.rrbcdg.gov.in/uploads/2025/07-NTPCUG/072025NTPCUG-Corrigendum1.pdf",
+        "checked": "2026-12-17",
+        "year": 2025
+      },
       "ageDate": "2026-01-01",
       "qualification": {
         "accept": [],
-        "text": { "en": "Must be held by 04.12.2025, the last date of the online form after Corrigendum 1. The qualification itself is in the main notice, which we could not open on an official RRB site.", "hi": "04.12.2025 तक होनी चाहिए, जो शुद्धिपत्र 1 के बाद ऑनलाइन फ़ॉर्म की आख़िरी तारीख़ है। योग्यता मुख्य नोटिस में है, जिसे हम आधिकारिक RRB साइट पर नहीं खोल सके।" }
+        "text": {
+          "en": "Must be held by 04.12.2025, the last date of the online form after Corrigendum 1. The qualification itself is in the main notice, which we could not open on an official RRB site.",
+          "hi": "04.12.2025 तक होनी चाहिए, जो शुद्धिपत्र 1 के बाद ऑनलाइन फ़ॉर्म की आख़िरी तारीख़ है। योग्यता मुख्य नोटिस में है, जिसे हम आधिकारिक RRB साइट पर नहीं खोल सके।"
+        }
       },
       "refs": {
-        "age": { "en": "CEN 07/2025, Corrigendum 1 of 27.11.2025 (age is counted on 01.01.2026)", "hi": "CEN 07/2025, 27.11.2025 का शुद्धिपत्र 1 (उम्र 01.01.2026 को गिनी जाती है)" }
+        "age": {
+          "en": "CEN 07/2025, Corrigendum 1 of 27.11.2025 (age is counted on 01.01.2026)",
+          "hi": "CEN 07/2025, 27.11.2025 का शुद्धिपत्र 1 (उम्र 01.01.2026 को गिनी जाती है)"
+        }
       },
       "notes": []
     },
     {
       "id": "ssc-gd-2026",
       "exam": "ssc-gd",
-      "name": { "en": "SSC GD Constable 2026", "hi": "SSC GD कांस्टेबल 2026" },
+      "name": {
+        "en": "SSC GD Constable 2026",
+        "hi": "SSC GD कांस्टेबल 2026"
+      },
       "status": "confirmed",
-      "notice": { "no": "F. No. HQ-C-3007/10/2025-C-3", "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf", "checked": "2026-12-17" },
+      "notice": {
+        "no": "F. No. HQ-C-3007/10/2025-C-3",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf",
+        "checked": "2026-12-17",
+        "year": 2026
+      },
       "ageDate": "2026-01-01",
       "minAge": 18,
       "maxAge": 23,
       "dobFrom": "2003-01-02",
       "dobTo": "2008-01-01",
-      "relax": { "UR": 0, "EWS": 0, "OBC": 3, "SC": 5, "ST": 5 },
-      "esm": { "relax": { "UR": 3, "EWS": 3, "OBC": 3, "SC": 3, "ST": 3 }, "minServiceMonths": 0 },
-      "pwbd": { "allowed": false },
+      "relax": {
+        "UR": 0,
+        "EWS": 0,
+        "OBC": 3,
+        "SC": 5,
+        "ST": 5
+      },
+      "esm": {
+        "relax": {
+          "UR": 3,
+          "EWS": 3,
+          "OBC": 3,
+          "SC": 3,
+          "ST": 3
+        },
+        "minServiceMonths": 0
+      },
+      "pwbd": {
+        "allowed": false
+      },
       "combine": "unclear",
       "qualification": {
-        "accept": ["10th", "iti", "12th", "graduate"],
-        "text": { "en": "10th pass (Matriculation) from a recognised board, passed on or before 01.01.2026. A result still being processed on that day does not count.", "hi": "किसी मान्य बोर्ड से 10वीं (मैट्रिक) पास, 01.01.2026 या उससे पहले। उस दिन तक सिर्फ़ परिणाम तैयार हो रहा हो, तो वह नहीं गिना जाता।" }
+        "accept": [
+          "10th",
+          "iti",
+          "12th",
+          "graduate"
+        ],
+        "text": {
+          "en": "10th pass (Matriculation) from a recognised board, passed on or before 01.01.2026. A result still being processed on that day does not count.",
+          "hi": "किसी मान्य बोर्ड से 10वीं (मैट्रिक) पास, 01.01.2026 या उससे पहले। उस दिन तक सिर्फ़ परिणाम तैयार हो रहा हो, तो वह नहीं गिना जाता।"
+        }
       },
       "refs": {
-        "age": { "en": "SSC GD 2026 notice, para 5", "hi": "SSC GD 2026 नोटिस, पैरा 5" },
-        "relax": { "en": "SSC GD 2026 notice, para 5.1", "hi": "SSC GD 2026 नोटिस, पैरा 5.1" },
-        "pwbd": { "en": "SSC GD 2026 notice, para 20 point 8", "hi": "SSC GD 2026 नोटिस, पैरा 20 बिंदु 8" },
-        "qual": { "en": "SSC GD 2026 notice, para 7.1 and 7.4", "hi": "SSC GD 2026 नोटिस, पैरा 7.1 और 7.4" }
+        "age": {
+          "en": "SSC GD 2026 notice, para 5",
+          "hi": "SSC GD 2026 नोटिस, पैरा 5"
+        },
+        "relax": {
+          "en": "SSC GD 2026 notice, para 5.1",
+          "hi": "SSC GD 2026 नोटिस, पैरा 5.1"
+        },
+        "pwbd": {
+          "en": "SSC GD 2026 notice, para 20 point 8",
+          "hi": "SSC GD 2026 नोटिस, पैरा 20 बिंदु 8"
+        },
+        "qual": {
+          "en": "SSC GD 2026 notice, para 7.1 and 7.4",
+          "hi": "SSC GD 2026 नोटिस, पैरा 7.1 और 7.4"
+        }
       },
       "notes": [
-        { "en": "Persons with disabilities cannot apply for this exam (para 20).", "hi": "दिव्यांग उम्मीदवार इस परीक्षा के लिए आवेदन नहीं कर सकते (पैरा 20)।" },
-        { "en": "Ex-servicemen get 3 years after their military service is taken off their age (para 5.1). The notice does not say whether this adds to the SC, ST or OBC relaxation.", "hi": "पूर्व सैनिकों को सेना की सेवा का समय उम्र से घटाने के बाद 3 साल की छूट मिलती है (पैरा 5.1)। नोटिस यह नहीं बताता कि यह SC, ST या OBC की छूट में जुड़ती है या नहीं।" },
-        { "en": "The notice has more relaxations that this checker does not cover, for example for children of 1984 riot victims.", "hi": "नोटिस में और भी छूटें हैं जो यह जाँच नहीं करती, जैसे 1984 के दंगा पीड़ितों के बच्चे।" }
+        {
+          "en": "Persons with disabilities cannot apply for this exam (para 20).",
+          "hi": "दिव्यांग उम्मीदवार इस परीक्षा के लिए आवेदन नहीं कर सकते (पैरा 20)।"
+        },
+        {
+          "en": "Ex-servicemen get 3 years after their military service is taken off their age (para 5.1). The notice does not say whether this adds to the SC, ST or OBC relaxation.",
+          "hi": "पूर्व सैनिकों को सेना की सेवा का समय उम्र से घटाने के बाद 3 साल की छूट मिलती है (पैरा 5.1)। नोटिस यह नहीं बताता कि यह SC, ST या OBC की छूट में जुड़ती है या नहीं।"
+        },
+        {
+          "en": "The notice has more relaxations that this checker does not cover, for example for children of 1984 riot victims.",
+          "hi": "नोटिस में और भी छूटें हैं जो यह जाँच नहीं करती, जैसे 1984 के दंगा पीड़ितों के बच्चे।"
+        }
+      ]
+    },
+    {
+      "id": "ssc-cgl-2026-18-27",
+      "exam": "ssc-cgl",
+      "name": {
+        "en": "SSC CGL 2026, posts with age limit 18 to 27",
+        "hi": "SSC CGL 2026, आयु सीमा 18 से 27 वाले पद"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "SSC CGL 2026 notice",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf",
+        "checked": "2026-12-18",
+        "year": 2026
+      },
+      "ageDate": "2026-08-01",
+      "minAge": 18,
+      "maxAge": 27,
+      "dobFrom": "1999-08-02",
+      "dobTo": "2008-08-01",
+      "relax": {
+        "UR": 0,
+        "OBC": 3,
+        "SC": 5,
+        "ST": 5
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "graduate"
+        ],
+        "text": {
+          "en": "Bachelor's degree from a recognised university, held by 01-08-2026. Junior Statistical Officer and Statistical Investigator Grade-II need extra subjects (see the notice).",
+          "hi": "किसी मान्यता प्राप्त विश्वविद्यालय से स्नातक डिग्री, 01-08-2026 तक। जूनियर सांख्यिकी अधिकारी और सांख्यिकी अन्वेषक ग्रेड-II के लिए अतिरिक्त विषय ज़रूरी हैं (नोटिस देखें)।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "2026 notice, para 5.1",
+          "hi": "2026 की अधिसूचना, पैरा 5.1"
+        },
+        "relax": {
+          "en": "2026 notice, para 5.2: SC/ST 5 years, OBC 3 years",
+          "hi": "2026 की अधिसूचना, पैरा 5.2: SC/ST 5 वर्ष, OBC 3 वर्ष"
+        },
+        "qual": {
+          "en": "2026 notice, para 8.4.1 and 8.5",
+          "hi": "2026 की अधिसूचना, पैरा 8.4.1 और 8.5"
+        }
+      },
+      "notes": [
+        {
+          "en": "Each post in the notice has one of four age limits. Check which limit your post has in the notice's post table.",
+          "hi": "नोटिस में हर पद की चार में से एक आयु सीमा है। अपने पद की सीमा नोटिस की पद तालिका में देखें।"
+        },
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "ssc-cgl-2026-20-30",
+      "exam": "ssc-cgl",
+      "name": {
+        "en": "SSC CGL 2026, posts with age limit 20 to 30",
+        "hi": "SSC CGL 2026, आयु सीमा 20 से 30 वाले पद"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "SSC CGL 2026 notice",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf",
+        "checked": "2026-12-18",
+        "year": 2026
+      },
+      "ageDate": "2026-08-01",
+      "minAge": 20,
+      "maxAge": 30,
+      "dobFrom": "1996-08-02",
+      "dobTo": "2006-08-01",
+      "relax": {
+        "UR": 0,
+        "OBC": 3,
+        "SC": 5,
+        "ST": 5
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "graduate"
+        ],
+        "text": {
+          "en": "Bachelor's degree from a recognised university, held by 01-08-2026. Junior Statistical Officer and Statistical Investigator Grade-II need extra subjects (see the notice).",
+          "hi": "किसी मान्यता प्राप्त विश्वविद्यालय से स्नातक डिग्री, 01-08-2026 तक। जूनियर सांख्यिकी अधिकारी और सांख्यिकी अन्वेषक ग्रेड-II के लिए अतिरिक्त विषय ज़रूरी हैं (नोटिस देखें)।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "2026 notice, para 5.1",
+          "hi": "2026 की अधिसूचना, पैरा 5.1"
+        },
+        "relax": {
+          "en": "2026 notice, para 5.2: SC/ST 5 years, OBC 3 years",
+          "hi": "2026 की अधिसूचना, पैरा 5.2: SC/ST 5 वर्ष, OBC 3 वर्ष"
+        },
+        "qual": {
+          "en": "2026 notice, para 8.4.1 and 8.5",
+          "hi": "2026 की अधिसूचना, पैरा 8.4.1 और 8.5"
+        }
+      },
+      "notes": [
+        {
+          "en": "Each post in the notice has one of four age limits. Check which limit your post has in the notice's post table.",
+          "hi": "नोटिस में हर पद की चार में से एक आयु सीमा है। अपने पद की सीमा नोटिस की पद तालिका में देखें।"
+        },
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "ssc-cgl-2026-18-30",
+      "exam": "ssc-cgl",
+      "name": {
+        "en": "SSC CGL 2026, posts with age limit 18 to 30",
+        "hi": "SSC CGL 2026, आयु सीमा 18 से 30 वाले पद"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "SSC CGL 2026 notice",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf",
+        "checked": "2026-12-18",
+        "year": 2026
+      },
+      "ageDate": "2026-08-01",
+      "minAge": 18,
+      "maxAge": 30,
+      "dobFrom": "1996-08-02",
+      "dobTo": "2008-08-01",
+      "relax": {
+        "UR": 0,
+        "OBC": 3,
+        "SC": 5,
+        "ST": 5
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "graduate"
+        ],
+        "text": {
+          "en": "Bachelor's degree from a recognised university, held by 01-08-2026. Junior Statistical Officer and Statistical Investigator Grade-II need extra subjects (see the notice).",
+          "hi": "किसी मान्यता प्राप्त विश्वविद्यालय से स्नातक डिग्री, 01-08-2026 तक। जूनियर सांख्यिकी अधिकारी और सांख्यिकी अन्वेषक ग्रेड-II के लिए अतिरिक्त विषय ज़रूरी हैं (नोटिस देखें)।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "2026 notice, para 5.1",
+          "hi": "2026 की अधिसूचना, पैरा 5.1"
+        },
+        "relax": {
+          "en": "2026 notice, para 5.2: SC/ST 5 years, OBC 3 years",
+          "hi": "2026 की अधिसूचना, पैरा 5.2: SC/ST 5 वर्ष, OBC 3 वर्ष"
+        },
+        "qual": {
+          "en": "2026 notice, para 8.4.1 and 8.5",
+          "hi": "2026 की अधिसूचना, पैरा 8.4.1 और 8.5"
+        }
+      },
+      "notes": [
+        {
+          "en": "Each post in the notice has one of four age limits. Check which limit your post has in the notice's post table.",
+          "hi": "नोटिस में हर पद की चार में से एक आयु सीमा है। अपने पद की सीमा नोटिस की पद तालिका में देखें।"
+        },
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "ssc-cgl-2026-18-32",
+      "exam": "ssc-cgl",
+      "name": {
+        "en": "SSC CGL 2026, posts with age limit 18 to 32",
+        "hi": "SSC CGL 2026, आयु सीमा 18 से 32 वाले पद"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "SSC CGL 2026 notice",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf",
+        "checked": "2026-12-18",
+        "year": 2026
+      },
+      "ageDate": "2026-08-01",
+      "minAge": 18,
+      "maxAge": 32,
+      "dobFrom": "1994-08-02",
+      "dobTo": "2008-08-01",
+      "relax": {
+        "UR": 0,
+        "OBC": 3,
+        "SC": 5,
+        "ST": 5
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "graduate"
+        ],
+        "text": {
+          "en": "Bachelor's degree from a recognised university, held by 01-08-2026. Junior Statistical Officer and Statistical Investigator Grade-II need extra subjects (see the notice).",
+          "hi": "किसी मान्यता प्राप्त विश्वविद्यालय से स्नातक डिग्री, 01-08-2026 तक। जूनियर सांख्यिकी अधिकारी और सांख्यिकी अन्वेषक ग्रेड-II के लिए अतिरिक्त विषय ज़रूरी हैं (नोटिस देखें)।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "2026 notice, para 5.1",
+          "hi": "2026 की अधिसूचना, पैरा 5.1"
+        },
+        "relax": {
+          "en": "2026 notice, para 5.2: SC/ST 5 years, OBC 3 years",
+          "hi": "2026 की अधिसूचना, पैरा 5.2: SC/ST 5 वर्ष, OBC 3 वर्ष"
+        },
+        "qual": {
+          "en": "2026 notice, para 8.4.1 and 8.5",
+          "hi": "2026 की अधिसूचना, पैरा 8.4.1 और 8.5"
+        }
+      },
+      "notes": [
+        {
+          "en": "Each post in the notice has one of four age limits. Check which limit your post has in the notice's post table.",
+          "hi": "नोटिस में हर पद की चार में से एक आयु सीमा है। अपने पद की सीमा नोटिस की पद तालिका में देखें।"
+        },
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "ssc-steno-2026-c",
+      "exam": "ssc-stenographer",
+      "name": {
+        "en": "SSC Stenographer Grade C 2026",
+        "hi": "SSC स्टेनोग्राफ़र ग्रेड C 2026"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "SSC Stenographer 2026 notice (copy on nth.gov.in)",
+        "url": "https://nth.gov.in/storage/recruitment-notices/30bbc4c51c3693d4fea74205ea9a7982b7b3e74e_34.pdf",
+        "checked": "2026-12-18",
+        "year": 2026
+      },
+      "ageDate": "2026-08-01",
+      "minAge": 18,
+      "maxAge": 30,
+      "dobFrom": "1996-08-02",
+      "dobTo": "2008-08-01",
+      "relax": {
+        "UR": 0
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "12th",
+          "graduate"
+        ],
+        "text": {
+          "en": "12th standard or equivalent passed from a recognised board or university on or before 01.08.2026.",
+          "hi": "किसी मान्यता प्राप्त बोर्ड या विश्वविद्यालय से 12वीं या समकक्ष पास, 01.08.2026 तक।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "2026 notice, para 5.1",
+          "hi": "2026 की अधिसूचना, पैरा 5.1"
+        },
+        "relax": {
+          "en": "Relaxation for other categories is in the notice; this site has not added it yet.",
+          "hi": "दूसरे वर्गों की छूट नोटिस में है; यह साइट उसे अभी नहीं जोड़ पाई है।"
+        },
+        "qual": {
+          "en": "2026 notice, para 8.1",
+          "hi": "2026 की अधिसूचना, पैरा 8.1"
+        }
+      },
+      "notes": [
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "ssc-steno-2026-d",
+      "exam": "ssc-stenographer",
+      "name": {
+        "en": "SSC Stenographer Grade D 2026",
+        "hi": "SSC स्टेनोग्राफ़र ग्रेड D 2026"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "SSC Stenographer 2026 notice (copy on nth.gov.in)",
+        "url": "https://nth.gov.in/storage/recruitment-notices/30bbc4c51c3693d4fea74205ea9a7982b7b3e74e_34.pdf",
+        "checked": "2026-12-18",
+        "year": 2026
+      },
+      "ageDate": "2026-08-01",
+      "minAge": 18,
+      "maxAge": 27,
+      "dobFrom": "1999-08-02",
+      "dobTo": "2008-08-01",
+      "relax": {
+        "UR": 0
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "12th",
+          "graduate"
+        ],
+        "text": {
+          "en": "12th standard or equivalent passed from a recognised board or university on or before 01.08.2026.",
+          "hi": "किसी मान्यता प्राप्त बोर्ड या विश्वविद्यालय से 12वीं या समकक्ष पास, 01.08.2026 तक।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "2026 notice, para 5.1",
+          "hi": "2026 की अधिसूचना, पैरा 5.1"
+        },
+        "relax": {
+          "en": "Relaxation for other categories is in the notice; this site has not added it yet.",
+          "hi": "दूसरे वर्गों की छूट नोटिस में है; यह साइट उसे अभी नहीं जोड़ पाई है।"
+        },
+        "qual": {
+          "en": "2026 notice, para 8.1",
+          "hi": "2026 की अधिसूचना, पैरा 8.1"
+        }
+      },
+      "notes": [
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "ssc-mts-2025-mts",
+      "exam": "ssc-mts",
+      "name": {
+        "en": "SSC MTS 2025",
+        "hi": "SSC MTS 2025"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "SSC MTS and Havaldar 2025 notice",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf",
+        "checked": "2026-12-18",
+        "year": 2025
+      },
+      "ageDate": "2025-08-01",
+      "minAge": 18,
+      "maxAge": 25,
+      "dobFrom": "2000-08-02",
+      "dobTo": "2007-08-01",
+      "relax": {
+        "UR": 0
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "10th",
+          "iti",
+          "12th",
+          "graduate"
+        ],
+        "text": {
+          "en": "Matriculation (10th) or equivalent passed from a recognised board on or before 01-08-2025.",
+          "hi": "किसी मान्यता प्राप्त बोर्ड से मैट्रिक (10वीं) या समकक्ष पास, 01-08-2025 तक।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "2025 notice, para 6.1",
+          "hi": "2025 की अधिसूचना, पैरा 6.1"
+        },
+        "relax": {
+          "en": "Relaxation for other categories is in the notice; this site has not added it yet.",
+          "hi": "दूसरे वर्गों की छूट नोटिस में है; यह साइट उसे अभी नहीं जोड़ पाई है।"
+        },
+        "qual": {
+          "en": "2025 notice, para 9.1",
+          "hi": "2025 की अधिसूचना, पैरा 9.1"
+        }
+      },
+      "notes": [
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "ssc-mts-2025-havaldar",
+      "exam": "ssc-mts",
+      "name": {
+        "en": "SSC Havaldar (CBIC and CBN) 2025",
+        "hi": "SSC हवलदार (CBIC और CBN) 2025"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "SSC MTS and Havaldar 2025 notice",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf",
+        "checked": "2026-12-18",
+        "year": 2025
+      },
+      "ageDate": "2025-08-01",
+      "minAge": 18,
+      "maxAge": 27,
+      "dobFrom": "1998-08-02",
+      "dobTo": "2007-08-01",
+      "relax": {
+        "UR": 0
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "10th",
+          "iti",
+          "12th",
+          "graduate"
+        ],
+        "text": {
+          "en": "Matriculation (10th) or equivalent passed from a recognised board on or before 01-08-2025.",
+          "hi": "किसी मान्यता प्राप्त बोर्ड से मैट्रिक (10वीं) या समकक्ष पास, 01-08-2025 तक।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "2025 notice, para 6.1",
+          "hi": "2025 की अधिसूचना, पैरा 6.1"
+        },
+        "relax": {
+          "en": "Relaxation for other categories is in the notice; this site has not added it yet.",
+          "hi": "दूसरे वर्गों की छूट नोटिस में है; यह साइट उसे अभी नहीं जोड़ पाई है।"
+        },
+        "qual": {
+          "en": "2025 notice, para 9.1",
+          "hi": "2025 की अधिसूचना, पैरा 9.1"
+        }
+      },
+      "notes": [
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "delhi-police-constable-2025",
+      "exam": "delhi-police-constable",
+      "name": {
+        "en": "Delhi Police Constable (Executive) 2025",
+        "hi": "दिल्ली पुलिस कांस्टेबल (कार्यकारी) 2025"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "SSC notice, Constable (Executive) in Delhi Police 2025",
+        "url": "https://delhipolice.gov.in/RecruitmentFile/63193_NoticeConstable2025.pdf",
+        "checked": "2026-12-18",
+        "year": 2025
+      },
+      "ageDate": "2025-07-01",
+      "minAge": 18,
+      "maxAge": 25,
+      "dobFrom": "2000-07-02",
+      "dobTo": "2007-07-01",
+      "relax": {
+        "UR": 0
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "12th",
+          "graduate"
+        ],
+        "text": {
+          "en": "10+2 (Senior Secondary) from a recognised board by 21-10-2025.",
+          "hi": "किसी मान्यता प्राप्त बोर्ड से 10+2 (सीनियर सेकेंडरी), 21-10-2025 तक।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "2025 notice, para 5",
+          "hi": "2025 की अधिसूचना, पैरा 5"
+        },
+        "relax": {
+          "en": "Relaxation for other categories is in the notice; this site has not added it yet.",
+          "hi": "दूसरे वर्गों की छूट नोटिस में है; यह साइट उसे अभी नहीं जोड़ पाई है।"
+        },
+        "qual": {
+          "en": "2025 notice, para 7.1",
+          "hi": "2025 की अधिसूचना, पैरा 7.1"
+        }
+      },
+      "notes": [
+        {
+          "en": "Men must also hold a valid driving licence for a motorcycle or car (LMV) on the day of the physical test; a learner licence is not accepted (para 7.2).",
+          "hi": "पुरुषों के पास शारीरिक परीक्षा के दिन मोटरसाइकिल या कार (LMV) का वैध ड्राइविंग लाइसेंस भी होना चाहिए; लर्नर लाइसेंस नहीं चलेगा (पैरा 7.2)।"
+        },
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "ibps-clerk-2026",
+      "exam": "ibps-clerk",
+      "name": {
+        "en": "IBPS Clerk, CRP CSA-XVI (2026)",
+        "hi": "IBPS क्लर्क, CRP CSA-XVI (2026)"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "IBPS CRP CSA-XVI notice",
+        "url": "https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf",
+        "checked": "2026-12-18",
+        "year": 2026
+      },
+      "ageDate": "2026-08-01",
+      "minAge": 20,
+      "maxAge": 28,
+      "dobFrom": "1998-08-02",
+      "dobTo": "2006-08-01",
+      "relax": {
+        "UR": 0,
+        "OBC": 3,
+        "SC": 5,
+        "ST": 5
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "graduate"
+        ],
+        "text": {
+          "en": "A degree in any discipline, as on 21.08.2026, plus the local language of the State/UT you apply for and computer literacy.",
+          "hi": "किसी भी विषय में स्नातक डिग्री, 21.08.2026 तक, साथ में जिस राज्य/UT के लिए आवेदन करें उसकी स्थानीय भाषा और कंप्यूटर साक्षरता।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "2026 notice, page 3",
+          "hi": "2026 की अधिसूचना, पेज 3"
+        },
+        "relax": {
+          "en": "2026 notice, page 3: SC/ST 5 years, OBC 3 years",
+          "hi": "2026 की अधिसूचना, पेज 3: SC/ST 5 वर्ष, OBC 3 वर्ष"
+        },
+        "qual": {
+          "en": "2026 notice, page 12",
+          "hi": "2026 की अधिसूचना, पेज 12"
+        }
+      },
+      "notes": [
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "ibps-po-2026",
+      "exam": "ibps-po",
+      "name": {
+        "en": "IBPS PO/MT, CRP PO/MT-XVI (2026)",
+        "hi": "IBPS PO/MT, CRP PO/MT-XVI (2026)"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "IBPS CRP PO/MT-XVI notice",
+        "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
+        "checked": "2026-12-18",
+        "year": 2026
+      },
+      "ageDate": "2026-07-01",
+      "minAge": 20,
+      "maxAge": 30,
+      "dobFrom": "1996-07-02",
+      "dobTo": "2006-07-01",
+      "relax": {
+        "UR": 0,
+        "OBC": 3,
+        "SC": 5,
+        "ST": 5
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "graduate"
+        ],
+        "text": {
+          "en": "A degree in any discipline from a recognised university, as on 21.07.2026. You must be a graduate on the day you register.",
+          "hi": "किसी मान्यता प्राप्त विश्वविद्यालय से किसी भी विषय में स्नातक डिग्री, 21.07.2026 तक। रजिस्ट्रेशन के दिन आपका स्नातक होना ज़रूरी है।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "2026 notice, page 3",
+          "hi": "2026 की अधिसूचना, पेज 3"
+        },
+        "relax": {
+          "en": "2026 notice, page 3: SC/ST 5 years, OBC (non-creamy layer) 3 years",
+          "hi": "2026 की अधिसूचना, पेज 3: SC/ST 5 वर्ष, OBC (नॉन-क्रीमी लेयर) 3 वर्ष"
+        },
+        "qual": {
+          "en": "2026 notice, page 10",
+          "hi": "2026 की अधिसूचना, पेज 10"
+        }
+      },
+      "notes": [
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "ibps-rrb-oa-2026",
+      "exam": "ibps-rrb-office-assistant",
+      "name": {
+        "en": "IBPS RRB Office Assistant, CRP RRBs-XV (2026)",
+        "hi": "IBPS RRB ऑफ़िस असिस्टेंट, CRP RRBs-XV (2026)"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "IBPS CRP RRBs-XV revised notice",
+        "url": "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf",
+        "checked": "2026-12-18",
+        "year": 2026
+      },
+      "ageDate": "2026-09-01",
+      "minAge": 18,
+      "maxAge": 28,
+      "dobFrom": "1998-09-02",
+      "dobTo": "2008-09-01",
+      "relax": {
+        "UR": 0,
+        "OBC": 3,
+        "SC": 5,
+        "ST": 5
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "graduate"
+        ],
+        "text": {
+          "en": "A bachelor's degree in any discipline, as on 21.09.2026, and the local language of the state you apply for.",
+          "hi": "किसी भी विषय में स्नातक डिग्री, 21.09.2026 तक, और जिस राज्य के लिए आवेदन करें उसकी स्थानीय भाषा।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "2026 notice, page 5",
+          "hi": "2026 की अधिसूचना, पेज 5"
+        },
+        "relax": {
+          "en": "2026 notice, page 5: SC/ST 5 years, OBC 3 years",
+          "hi": "2026 की अधिसूचना, पेज 5: SC/ST 5 वर्ष, OBC 3 वर्ष"
+        },
+        "qual": {
+          "en": "2026 notice, pages 16 and 17",
+          "hi": "2026 की अधिसूचना, पेज 16 और 17"
+        }
+      },
+      "notes": [
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "ibps-rrb-officer-2026",
+      "exam": "ibps-rrb-officer-scale-1",
+      "name": {
+        "en": "IBPS RRB Officer Scale I, CRP RRBs-XV (2026)",
+        "hi": "IBPS RRB ऑफ़िसर स्केल I, CRP RRBs-XV (2026)"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "IBPS CRP RRBs-XV revised notice",
+        "url": "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf",
+        "checked": "2026-12-18",
+        "year": 2026
+      },
+      "ageDate": "2026-09-01",
+      "minAge": 18,
+      "maxAge": 30,
+      "dobFrom": "1996-09-02",
+      "dobTo": "2008-09-01",
+      "relax": {
+        "UR": 0,
+        "OBC": 3,
+        "SC": 5,
+        "ST": 5
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "graduate"
+        ],
+        "text": {
+          "en": "A bachelor's degree in any discipline, as on 21.09.2026, and the local language of the state you apply for.",
+          "hi": "किसी भी विषय में स्नातक डिग्री, 21.09.2026 तक, और जिस राज्य के लिए आवेदन करें उसकी स्थानीय भाषा।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "2026 notice, page 5",
+          "hi": "2026 की अधिसूचना, पेज 5"
+        },
+        "relax": {
+          "en": "2026 notice, page 5: SC/ST 5 years, OBC 3 years",
+          "hi": "2026 की अधिसूचना, पेज 5: SC/ST 5 वर्ष, OBC 3 वर्ष"
+        },
+        "qual": {
+          "en": "2026 notice, pages 16 and 17",
+          "hi": "2026 की अधिसूचना, पेज 16 और 17"
+        }
+      },
+      "notes": [
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "rbi-grade-a-2026",
+      "exam": "rbi-grade-a",
+      "name": {
+        "en": "RBI Grade 'A' (DR) Panel Year 2026",
+        "hi": "RBI ग्रेड 'A' (DR) पैनल वर्ष 2026"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "RBI Grade 'A' Panel Year 2026 advertisement",
+        "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5241",
+        "checked": "2026-12-18",
+        "year": 2026
+      },
+      "ageDate": "2026-12-01",
+      "minAge": 21,
+      "maxAge": 28,
+      "dobFrom": "1998-12-02",
+      "dobTo": "2005-12-01",
+      "relax": {
+        "UR": 0
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "graduate"
+        ],
+        "text": {
+          "en": "Graduation in any discipline with at least 55% marks (45% for SC/ST/PwBD), or a postgraduate degree with a pass. This checker cannot see your percentage, so check it yourself.",
+          "hi": "किसी भी विषय में कम से कम 55% अंकों के साथ स्नातक (SC/ST/PwBD के लिए 45%), या पास के साथ स्नातकोत्तर डिग्री। यह जाँच आपके प्रतिशत नहीं देख सकती, इसलिए उसे ख़ुद देखें।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "Panel Year 2026 advertisement, age",
+          "hi": "पैनल वर्ष 2026 विज्ञापन, आयु"
+        },
+        "relax": {
+          "en": "Relaxation for other categories is in the notice; this site has not added it yet.",
+          "hi": "दूसरे वर्गों की छूट नोटिस में है; यह साइट उसे अभी नहीं जोड़ पाई है।"
+        },
+        "qual": {
+          "en": "Panel Year 2026 advertisement, educational qualification",
+          "hi": "पैनल वर्ष 2026 विज्ञापन, शैक्षणिक योग्यता"
+        }
+      },
+      "notes": [
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "rbi-grade-b-2026",
+      "exam": "rbi-grade-b",
+      "name": {
+        "en": "RBI Grade B (DR) General, Panel Year 2026",
+        "hi": "RBI ग्रेड B (DR) सामान्य, पैनल वर्ष 2026"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "RBI Grade B Panel Year 2026 notice",
+        "url": "https://www.rbi.org.in/scripts/BS_ViewContent.aspx?Id=4997",
+        "checked": "2026-12-18",
+        "year": 2026
+      },
+      "ageDate": "2026-04-01",
+      "minAge": 21,
+      "maxAge": 30,
+      "dobFrom": "1996-04-02",
+      "dobTo": "2005-04-01",
+      "relax": {
+        "UR": 0
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "graduate"
+        ],
+        "text": {
+          "en": "Graduation in any discipline with at least 60% marks, or post-graduation with at least 55% (lower minimums for SC/ST/PwBD). This checker cannot see your percentage, so check it yourself.",
+          "hi": "किसी भी विषय में कम से कम 60% अंकों के साथ स्नातक, या कम से कम 55% के साथ स्नातकोत्तर (SC/ST/PwBD के लिए कम)। यह जाँच आपके प्रतिशत नहीं देख सकती, इसलिए उसे ख़ुद देखें।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "Panel Year 2026 notice, para 4(a)",
+          "hi": "पैनल वर्ष 2026 अधिसूचना, पैरा 4(a)"
+        },
+        "relax": {
+          "en": "Relaxation is in para 4(b) of the notice; this site has not added it yet.",
+          "hi": "छूट नोटिस के पैरा 4(b) में है; यह साइट उसे अभी नहीं जोड़ पाई है।"
+        },
+        "qual": {
+          "en": "Panel Year 2026 notice, para 5",
+          "hi": "पैनल वर्ष 2026 अधिसूचना, पैरा 5"
+        }
+      },
+      "notes": [
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "rbi-assistant-2025",
+      "exam": "rbi-assistant",
+      "name": {
+        "en": "RBI Assistant, Panel Year 2025",
+        "hi": "RBI असिस्टेंट, पैनल वर्ष 2025"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "RBI Assistant Panel Year 2025 notice (16.02.2026)",
+        "url": "https://www.rbi.org.in/Scripts/BS_ViewContent.aspx?Id=4912",
+        "checked": "2026-12-18",
+        "year": 2026
+      },
+      "ageDate": "2026-02-01",
+      "minAge": 20,
+      "maxAge": 28,
+      "dobFrom": "1998-02-02",
+      "dobTo": "2006-02-01",
+      "relax": {
+        "UR": 0
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "graduate"
+        ],
+        "text": {
+          "en": "A bachelor's degree in any discipline with at least 50% marks (pass class for SC/ST/PwBD), word processing on a PC, and the language of the state of the recruiting office. This checker cannot see your percentage, so check it yourself.",
+          "hi": "किसी भी विषय में कम से कम 50% अंकों के साथ स्नातक (SC/ST/PwBD के लिए पास), कंप्यूटर पर वर्ड प्रोसेसिंग, और भर्ती कार्यालय वाले राज्य की भाषा। यह जाँच आपके प्रतिशत नहीं देख सकती, इसलिए उसे ख़ुद देखें।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "2025 panel notice, para 2.2",
+          "hi": "2025 पैनल अधिसूचना, पैरा 2.2"
+        },
+        "relax": {
+          "en": "Relaxation for other categories is in the notice; this site has not added it yet.",
+          "hi": "दूसरे वर्गों की छूट नोटिस में है; यह साइट उसे अभी नहीं जोड़ पाई है।"
+        },
+        "qual": {
+          "en": "2025 panel notice, para 2.3",
+          "hi": "2025 पैनल अधिसूचना, पैरा 2.3"
+        }
+      },
+      "notes": [
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "sbi-clerk-2026",
+      "exam": "sbi-clerk",
+      "name": {
+        "en": "SBI Junior Associate (Clerk) 2026 special drive",
+        "hi": "SBI जूनियर एसोसिएट (क्लर्क) 2026 विशेष भर्ती"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "SBI Junior Associates 2026 special drive advertisement",
+        "url": "https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Backlog_Detailed_Advt_ENG.pdf",
+        "checked": "2026-12-18",
+        "year": 2026
+      },
+      "ageDate": "2026-04-01",
+      "minAge": 20,
+      "maxAge": 28,
+      "dobFrom": "1998-04-02",
+      "dobTo": "2006-04-01",
+      "relax": {
+        "UR": 0
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "graduate"
+        ],
+        "text": {
+          "en": "Graduation in any discipline from a recognised university, passed by 31.12.2026. Final year students may apply provisionally.",
+          "hi": "किसी मान्यता प्राप्त विश्वविद्यालय से किसी भी विषय में स्नातक, 31.12.2026 तक पास। अंतिम वर्ष के छात्र अस्थायी रूप से आवेदन कर सकते हैं।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "2026 advertisement, age limit",
+          "hi": "2026 विज्ञापन, आयु सीमा"
+        },
+        "relax": {
+          "en": "Relaxation for other categories is in the notice; this site has not added it yet.",
+          "hi": "दूसरे वर्गों की छूट नोटिस में है; यह साइट उसे अभी नहीं जोड़ पाई है।"
+        },
+        "qual": {
+          "en": "2026 advertisement, educational qualification",
+          "hi": "2026 विज्ञापन, शैक्षणिक योग्यता"
+        }
+      },
+      "notes": [
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "sbi-po-2024",
+      "exam": "sbi-po",
+      "name": {
+        "en": "SBI PO 2024 (CRPD/PO/2024-25/22)",
+        "hi": "SBI PO 2024 (CRPD/PO/2024-25/22)"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "SBI advertisement CRPD/PO/2024-25/22",
+        "url": "https://sbi.co.in/documents/77530/43947057/26122024_Detailed_Adv.2024_27.12.2024.pdf",
+        "checked": "2026-12-18",
+        "year": 2024
+      },
+      "ageDate": "2024-04-01",
+      "minAge": 21,
+      "maxAge": 30,
+      "dobFrom": "1994-04-02",
+      "dobTo": "2003-04-01",
+      "relax": {
+        "UR": 0,
+        "OBC": 3,
+        "SC": 5,
+        "ST": 5
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "graduate"
+        ],
+        "text": {
+          "en": "Graduation in any discipline from a recognised university. Final year students could apply provisionally.",
+          "hi": "किसी मान्यता प्राप्त विश्वविद्यालय से किसी भी विषय में स्नातक। अंतिम वर्ष के छात्र अस्थायी रूप से आवेदन कर सकते थे।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "2024 advertisement, section 1.A",
+          "hi": "2024 विज्ञापन, खंड 1.A"
+        },
+        "relax": {
+          "en": "2024 advertisement, section 1.A: OBC 3 years, SC/ST 5 years",
+          "hi": "2024 विज्ञापन, खंड 1.A: OBC 3 वर्ष, SC/ST 5 वर्ष"
+        },
+        "qual": {
+          "en": "2024 advertisement, section 1.B",
+          "hi": "2024 विज्ञापन, खंड 1.B"
+        }
+      },
+      "notes": [
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "lic-aao-2025",
+      "exam": "lic-aao",
+      "name": {
+        "en": "LIC AAO (Generalist) 2025",
+        "hi": "LIC AAO (जनरलिस्ट) 2025"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "LIC AAO (Generalist) 2025 notice",
+        "url": "https://licindia.in/documents/d/guest/aao-generalist-notification-2025-final",
+        "checked": "2026-12-18",
+        "year": 2025
+      },
+      "ageDate": "2025-08-01",
+      "minAge": 21,
+      "maxAge": 30,
+      "dobFrom": "1995-08-02",
+      "dobTo": "2004-08-01",
+      "relax": {
+        "UR": 0
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "graduate"
+        ],
+        "text": {
+          "en": "A bachelor's degree in any discipline from a recognised Indian university or institution, with the result declared on or before 01.08.2025.",
+          "hi": "किसी मान्यता प्राप्त भारतीय विश्वविद्यालय या संस्थान से किसी भी विषय में स्नातक डिग्री, जिसका परिणाम 01.08.2025 तक आ गया हो।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "2025 notice, age limit",
+          "hi": "2025 की अधिसूचना, आयु सीमा"
+        },
+        "relax": {
+          "en": "Relaxation for other categories is in the notice; this site has not added it yet.",
+          "hi": "दूसरे वर्गों की छूट नोटिस में है; यह साइट उसे अभी नहीं जोड़ पाई है।"
+        },
+        "qual": {
+          "en": "2025 notice, educational qualification",
+          "hi": "2025 की अधिसूचना, शैक्षणिक योग्यता"
+        }
+      },
+      "notes": [
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "upsc-cse-2026",
+      "exam": "upsc-cse-prelims",
+      "name": {
+        "en": "UPSC Civil Services 2026",
+        "hi": "UPSC सिविल सेवा 2026"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "UPSC Civil Services (Preliminary) Examination 2026 notice",
+        "url": "https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf",
+        "checked": "2026-12-18",
+        "year": 2026
+      },
+      "ageDate": "2026-08-01",
+      "minAge": 21,
+      "maxAge": 32,
+      "dobFrom": "1994-08-02",
+      "dobTo": "2005-08-01",
+      "relax": {
+        "UR": 0
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "graduate"
+        ],
+        "text": {
+          "en": "A graduate degree from a recognised university.",
+          "hi": "किसी मान्यता प्राप्त विश्वविद्यालय से स्नातक डिग्री।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "2026 notice, section 3(II)",
+          "hi": "2026 की अधिसूचना, खंड 3(II)"
+        },
+        "relax": {
+          "en": "Relaxation for other categories is in the notice; this site has not added it yet.",
+          "hi": "दूसरे वर्गों की छूट नोटिस में है; यह साइट उसे अभी नहीं जोड़ पाई है।"
+        },
+        "qual": {
+          "en": "2026 notice, section 3(III)",
+          "hi": "2026 की अधिसूचना, खंड 3(III)"
+        }
+      },
+      "notes": [
+        {
+          "en": "The number of attempts is limited too: six for general candidates, nine for OBC, no limit for SC/ST (section 3(IV)). This checker does not count attempts.",
+          "hi": "प्रयासों की संख्या भी सीमित है: सामान्य के लिए छह, OBC के लिए नौ, SC/ST के लिए कोई सीमा नहीं (खंड 3(IV))। यह जाँच प्रयास नहीं गिनती।"
+        },
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "capf-ac-2026",
+      "exam": "capf-ac",
+      "name": {
+        "en": "UPSC CAPF Assistant Commandants 2026",
+        "hi": "UPSC CAPF असिस्टेंट कमांडेंट 2026"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "UPSC CAPF (ACs) Examination 2026 notice",
+        "url": "https://upsc.gov.in/uploads/2026/05/Central-Armed-Police-Forces-ACs-Examination-2026-Notice-E.pdf",
+        "checked": "2026-12-18",
+        "year": 2026
+      },
+      "ageDate": "2026-08-01",
+      "minAge": 20,
+      "maxAge": 25,
+      "dobFrom": "2001-08-02",
+      "dobTo": "2006-08-01",
+      "relax": {
+        "UR": 0
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "graduate"
+        ],
+        "text": {
+          "en": "A bachelor's degree from a recognised university.",
+          "hi": "किसी मान्यता प्राप्त विश्वविद्यालय से स्नातक डिग्री।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "2026 notice, para 4(III)",
+          "hi": "2026 की अधिसूचना, पैरा 4(III)"
+        },
+        "relax": {
+          "en": "Relaxation for other categories is in the notice; this site has not added it yet.",
+          "hi": "दूसरे वर्गों की छूट नोटिस में है; यह साइट उसे अभी नहीं जोड़ पाई है।"
+        },
+        "qual": {
+          "en": "2026 notice, para 4(IV)",
+          "hi": "2026 की अधिसूचना, पैरा 4(IV)"
+        }
+      },
+      "notes": [
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "up-police-constable-2026-men",
+      "exam": "up-police-constable",
+      "name": {
+        "en": "UP Police Constable 2026, men",
+        "hi": "UP पुलिस कांस्टेबल 2026, पुरुष"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "UPPRPB Constable 2026 notice",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+        "checked": "2026-12-18",
+        "year": 2026
+      },
+      "ageDate": "2026-07-01",
+      "minAge": 18,
+      "maxAge": 22,
+      "dobFrom": "2004-07-02",
+      "dobTo": "2008-07-01",
+      "relax": {
+        "UR": 0,
+        "OBC": 5,
+        "SC": 5,
+        "ST": 5
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "12th",
+          "graduate"
+        ],
+        "text": {
+          "en": "Class 12 (intermediate) from a board set up by law, or equal. You must already have it when you apply.",
+          "hi": "क़ानून से बने किसी बोर्ड से 12वीं (इंटरमीडिएट) या समकक्ष। आवेदन के समय यह पहले से होनी चाहिए।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "2026 notice, para 2.9, pages 4-5",
+          "hi": "2026 की अधिसूचना, पैरा 2.9, पेज 4-5"
+        },
+        "relax": {
+          "en": "2026 notice, age relaxation table: SC, ST and OBC 5 years",
+          "hi": "2026 की अधिसूचना, आयु छूट तालिका: SC, ST और OBC 5 वर्ष"
+        },
+        "qual": {
+          "en": "2026 notice, para 2.7, page 3",
+          "hi": "2026 की अधिसूचना, पैरा 2.7, पेज 3"
+        }
+      },
+      "notes": [
+        {
+          "en": "UP state government employees also get 5 years, and ex-servicemen get 3 years over their service (age relaxation table). This checker does not work those out.",
+          "hi": "UP राज्य सरकार के कर्मचारियों को भी 5 वर्ष मिलते हैं, और पूर्व सैनिकों को उनकी सेवा के ऊपर 3 वर्ष (आयु छूट तालिका)। यह जाँच इन्हें नहीं गिनती।"
+        },
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "up-police-constable-2026-women",
+      "exam": "up-police-constable",
+      "name": {
+        "en": "UP Police Constable 2026, women",
+        "hi": "UP पुलिस कांस्टेबल 2026, महिला"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "UPPRPB Constable 2026 notice",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+        "checked": "2026-12-18",
+        "year": 2026
+      },
+      "ageDate": "2026-07-01",
+      "minAge": 18,
+      "maxAge": 25,
+      "dobFrom": "2001-07-02",
+      "dobTo": "2008-07-01",
+      "relax": {
+        "UR": 0,
+        "OBC": 5,
+        "SC": 5,
+        "ST": 5
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "12th",
+          "graduate"
+        ],
+        "text": {
+          "en": "Class 12 (intermediate) from a board set up by law, or equal. You must already have it when you apply.",
+          "hi": "क़ानून से बने किसी बोर्ड से 12वीं (इंटरमीडिएट) या समकक्ष। आवेदन के समय यह पहले से होनी चाहिए।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "2026 notice, para 2.9, pages 4-5",
+          "hi": "2026 की अधिसूचना, पैरा 2.9, पेज 4-5"
+        },
+        "relax": {
+          "en": "2026 notice, age relaxation table: SC, ST and OBC 5 years",
+          "hi": "2026 की अधिसूचना, आयु छूट तालिका: SC, ST और OBC 5 वर्ष"
+        },
+        "qual": {
+          "en": "2026 notice, para 2.7, page 3",
+          "hi": "2026 की अधिसूचना, पैरा 2.7, पेज 3"
+        }
+      },
+      "notes": [
+        {
+          "en": "UP state government employees also get 5 years, and ex-servicemen get 3 years over their service (age relaxation table). This checker does not work those out.",
+          "hi": "UP राज्य सरकार के कर्मचारियों को भी 5 वर्ष मिलते हैं, और पूर्व सैनिकों को उनकी सेवा के ऊपर 3 वर्ष (आयु छूट तालिका)। यह जाँच इन्हें नहीं गिनती।"
+        },
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
+      ]
+    },
+    {
+      "id": "up-police-si-2026",
+      "exam": "up-police-si",
+      "name": {
+        "en": "UP Police Sub-Inspector 2026",
+        "hi": "UP पुलिस सब-इंस्पेक्टर 2026"
+      },
+      "status": "confirmed",
+      "notice": {
+        "no": "UPPRPB SI notice of 04.12.2026",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
+        "checked": "2026-12-18",
+        "year": 2026
+      },
+      "ageDate": "2026-07-01",
+      "minAge": 21,
+      "maxAge": 28,
+      "dobFrom": "1998-07-02",
+      "dobTo": "2005-07-01",
+      "relax": {
+        "UR": 0,
+        "OBC": 5,
+        "SC": 5,
+        "ST": 5
+      },
+      "esm": null,
+      "pwbd": null,
+      "combine": "unclear",
+      "qualification": {
+        "accept": [
+          "graduate"
+        ],
+        "text": {
+          "en": "A graduate degree from a university set up by law in India, or equal. You must already have it when you apply.",
+          "hi": "भारत में क़ानून से बने किसी विश्वविद्यालय से स्नातक डिग्री या समकक्ष। आवेदन के समय यह पहले से होनी चाहिए।"
+        }
+      },
+      "refs": {
+        "age": {
+          "en": "2026 notice, para 2.9, pages 4-5",
+          "hi": "2026 की अधिसूचना, पैरा 2.9, पेज 4-5"
+        },
+        "relax": {
+          "en": "2026 notice, para 2.10: SC, ST and OBC 5 years",
+          "hi": "2026 की अधिसूचना, पैरा 2.10: SC, ST और OBC 5 वर्ष"
+        },
+        "qual": {
+          "en": "2026 notice, para 2.7, page 4",
+          "hi": "2026 की अधिसूचना, पैरा 2.7, पेज 4"
+        }
+      },
+      "notes": [
+        {
+          "en": "UP state government employees also get 5 years, and ex-servicemen have their own rule in the notice. This checker does not work those out.",
+          "hi": "UP राज्य सरकार के कर्मचारियों को भी 5 वर्ष मिलते हैं, और पूर्व सैनिकों का अपना नियम नोटिस में है। यह जाँच इन्हें नहीं गिनती।"
+        },
+        {
+          "en": "This checker covers the age limit, the category relaxations named here and the qualification. The notice has other relaxations (for example for persons with disabilities and ex-servicemen) that this site has not added yet, so read the notice if one applies to you.",
+          "hi": "यह जाँच आयु सीमा, यहाँ लिखी वर्ग छूट और योग्यता देखती है। नोटिस में और छूटें भी हैं (जैसे दिव्यांग और पूर्व सैनिकों के लिए) जो इस साइट पर अभी नहीं जोड़ी गईं, इसलिए अगर कोई छूट आप पर लागू हो तो नोटिस पढ़ें।"
+        }
       ]
     }
   ]

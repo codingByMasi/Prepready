@@ -1,6 +1,6 @@
 # Check later: facts and official sites we could not confirm
 
-Everything here is skipped or marked "not confirmed" on the site because the official source could not be read from our build machine. Updated 18 Dec 2026. Each line can be closed by reading the official notice (for example, the owner downloading the PDF in India) and updating the exam pack in src/content/exams/in/.
+Everything here is skipped or marked "not confirmed" on the site because the official source could not be read from our build machine. Updated 18 Dec 2026 (states round 2 added). Each line can be closed by reading the official notice (for example, the owner downloading the PDF in India) and updating the exam pack in src/content/exams/in/.
 
 ## How we read official sites
 - Many Indian government sites refuse connections from servers outside India, so they time out for our tools. This hits ssc.gov.in, the defence recruitment sites and many state sites.
@@ -21,10 +21,14 @@ Everything here is skipped or marked "not confirmed" on the site because the off
 - mppsc.mp.gov.in, esb.mp.gov.in.
 - gpsc.gujarat.gov.in, gsssb.gujarat.gov.in, wbpsc.gov.in, kolkatapolice.gov.in.
 - bseh.org.in (showed "under maintenance"), bsebstet.org links (lead to a page that refuses access).
-- Not tried again this round: psc.cg.gov.in, hpsc.gov.in, hppsc.hp.gov.in, sssb.punjab.gov.in, punjabpolice.gov.in, psc.uk.gov.in, jpsc.gov.in; rrbcdg.gov.in English RPF notices and rrbmumbai.gov.in (Hindi copies used for RPF).
+- Tried again on 18 Dec 2026 (page reader, one try each; all failed with "site rules could not be read", the usual sign of a server that does not answer from outside India): police.rajasthan.gov.in, rssb.rajasthan.gov.in notice PDFs, rajeduboard.rajasthan.gov.in, mppsc.mp.gov.in (including the State Service Exam 2026 advertisement PDF dated 31.12.2025), esb.mp.gov.in, gpsc.gujarat.gov.in, gprb.gujarat.gov.in, ojas.gujarat.gov.in notice PDFs (police recruitment board files GPRB_202627_1 and GPRB_202324_1), wbpsc.gov.in and its new address psc.wb.gov.in (WBCS 2025 and Clerkship PDFs; only an old stored list of titles opened), wbpolice.gov.in "Information to Applicants" PDFs, kpsc.kar.nic.in, kea.kar.nic.in, psc.ap.gov.in and its PDFs (portal-psc.ap.gov.in pages open but the Group-II documents are on psc.ap.gov.in), jssc.jharkhand.gov.in and jssc.nic.in, punjabpolice.gov.in, slrcg3.sebaonline.org and assam.gov.in department copies of the ADRE papers, joinindianarmy.nic.in, joinindiannavy.gov.in, afcat.edcil.co.in (site error).
+- ossc.gov.in opens, but its lists give no address for the CGL advertisement PDFs (Advt 5751/OSSC of 12.12.2025).
+- Not tried again this round: psc.cg.gov.in, hpsc.gov.in, hppsc.hp.gov.in, sssb.punjab.gov.in, psc.uk.gov.in, jpsc.gov.in; rrbcdg.gov.in English RPF notices and rrbmumbai.gov.in (Hindi copies used for RPF).
 
 ## Exams not built yet (no readable official notice)
-NABARD Grade A, Army Agniveer CEE, AFCAT, UPSSSC PET, Rajasthan Police Constable, RSSB CET and Patwari, MPPSC, MP Police Constable, MPSC State Services and Group-C, GPSC, GSSSB, WBCS, Kolkata Police, UPTET, REET, MP TET, Bihar STET and TRE, Bihar Police Constable (Operator) Advt 02/2026, and the other states.
+NABARD Grade A, AFCAT, UPSSSC PET, Rajasthan Police Constable, RSSB CET and Patwari, REET, MPPSC Prelims, MP Police Constable, MP TET, MPSC State Services and Group-C, GPSC Class 1-2, Gujarat Police Lokrakshak (LRD), GSSSB, WBCS, WBPSC Clerkship, Karnataka KPSC and KEA exams, APPSC Group 2, OSSC CGL, JSSC CGL, Punjab Police Constable, Assam ADRE, UPTET, Bihar STET and TRE, Bihar Police Constable (Operator) Advt 02/2026, and the other states.
+
+Added on 18 Dec 2026 as guides only (see "States, round 2" below): TNPSC Group 4, TGPSC Group-II, Kerala PSC LDC, Kolkata Police Constable, Army Agniveer CEE.
 
 ## Facts to re-check in the official notice
 
@@ -75,6 +79,54 @@ NABARD Grade A, Army Agniveer CEE, AFCAT, UPSSSC PET, Rajasthan Police Constable
 - MPSC: Group-C 2026 pattern, age and pay (only posts, 16,717, and cadre-choice dates were read); State Services prelims pattern.
 - Maharashtra Police Constable: question count and negative marking; education, height and chest; the NCC bonus amendment (scanned).
 - RPSC RAS exact negative marking ("1/3 mark"), age and education; Haryana CET questions per subject; Haryana Police knowledge test count and time; DSSSB MTS and WB Police question counts worked out from marks; WB Police notices after 2024.
+
+### States, round 2 (18 Dec 2026)
+- TNPSC Group 4 (Notification 11/2026): negative marking (not mentioned anywhere in the notification); the marks of Part B and Part C on their own (one shared cell of 150 marks); the new upper age limit for each post after G.O. No. 68 of 30.10.2026 (the press release gives only "five years for all categories").
+- TGPSC Group-II: negative marking (not in Notification 28/2022 or the scheme); whether a Group-II notification newer than 28/2022 exists (none on the notifications page, read from a stored copy of 15 Dec 2026); exam dates and results of the 28/2022 round.
+- Kerala PSC LDC: number of questions per part and the time (the syllabus for Cat. 503/2023 and 504/2023 gives only marks); the 1/3 negative mark is from Kerala PSC's general OMR instructions, which do not name the exam; age, education, posts and dates (LDC notification not read); any newer LDC notification.
+- Kolkata Police Constable 2024: the whole test pattern, physical standards, later stages and pay (the "Information to Applicants" PDFs on wbpolice.gov.in and prb.wb.gov.in did not open); the one hour shown comes from the test schedule of 21.12.2025.
+- Army Agniveer CEE (2027 year, ARO Secunderabad notice on telangana.gov.in): which categories take 50 questions in an hour and which 100 in two hours; subjects and their split; negative marking (not in the marking clauses); the 9 ft ditch and zig-zag balance rules; height and chest for other regions.
+
+### Tools for all exams (18 Dec 2026)
+- SSC CGL past cut-offs: no official result PDF with category cut-offs could be read (ssc.gov.in times out from our servers).
+- RRB Group D past cut-offs: no official result PDF with category cut-offs could be opened on the RRB regional sites tried.
+- UP Police Constable past cut-offs: no official result notice with cut-offs could be read on uppbpb.gov.in.
+- RRB normalisation notice of 09.02.2026 (rrbchennai, rrbbilaspur, rrbkolkata copies all timed out). The page follows the 04.11.2024 notice and says a newer one exists.
+- SSC normalisation procedure for exams from June 2025 (ssc.gov.in only, timed out). The page shows the 2019 formula and says a newer procedure exists.
+- SSC CPO and SSC MTS Havaldar physical standards: only SATHEE copies were readable, so they are left out of the standards checker.
+- Bihar Police SI physical standards: notice not readable.
+- Bihar exams eligibility: the BC/EBC relaxation categories do not fit the checker's category list yet.
+- Eligibility for RRB JE (engineering qualification list), RPF Constable/SI, WB Police, DSSSB and Haryana Police: the notices read so far give no birth-date range, so no cycle was added.
+- RRB NTPC marking (sections and negative mark) is still from SATHEE and shown as "not confirmed"; SSC CPO marking is from SATHEE and shown as such.
+
+### Offline, saved questions and exam screen (18 Dec 2026)
+- IBPS PO, IBPS Clerk, SBI PO and SBI Clerk section pass marks: the packs say a candidate must qualify in each test, but give no fixed numbers. No pass mark is applied in the mocks. Add one only if an official notice gives a number.
+- Whether a candidate can end a section early in the real IBPS and SBI prelims is not confirmed. Our mock allows it (with a confirm step).
+- A visitor offline across two new builds loses pages kept from two builds back (only the build before is kept), so a few kept pages may need saving again. Chosen on purpose to keep storage small.
+- Apple devices: iOS shows no install prompt (Share, then "Add to Home Screen"). The site does not explain this yet.
+- Consider loading the exam screen only when it is chosen, if page speed needs it.
+
+### Current affairs (18 Dec 2026)
+- The Hindi PRIDs (urlHi) were found by search as the Hindi versions of the same releases; open a few and confirm they match. Items with no Hindi release found link the English one with "(in English)": 2338498, 2339164, 2343387, 2344962, 2345844, 2346403, 2346724, 2348282, 2348852, 2349238.
+- PIB release 2348852 (women's reservation amendment) says "becomes" in its title but its text says the President has given assent; our item follows the text. Recheck when the Gazette notification is out.
+- PIB release 2351129 (Youth Olympic Games) spells the boys' 50 kg boxing gold medallist's name differently in different places, so the item does not name him.
+- PIB release 2351051 (Amini and A22) gives conflicting builder details for A22, so the item names only Amini's builder.
+- India's Human Development Report rank is left out: it was seen only in a link address, not in the release text that was read.
+- PIB's list pages (allRel.aspx) and RSS feeds did not load from our servers; releases were found by web search on pib.gov.in. Some releases of these 30 days may be missing.
+- The daily current affairs quiz moves forward only when the site is rebuilt, so content must be added and the site rebuilt each day.
+
+### SEO (18 Dec 2026)
+- src/app/examYears.js must be updated whenever an exam pack moves to a new notice; until then that exam's title has no year or the old one.
+- Rich results were not tested in Google's Rich Results Test (it needs the live site). Run it on one guide, one mock and the home page after launch. Google shows FAQ rich results mainly for government and health sites and no longer shows the sitelinks search box, so that markup may never show as extras.
+- Hindi lengths are counted in letters as seen (grapheme clusters). Google cuts by pixel width, so a few Hindi titles near 60 may still be cut.
+- All sitemap dates are the build date for now, because every pack was checked in the last few days.
+
+### Not checked in a real browser (all round 2 parts)
+- No real browser was used for any round 2 part. Phone widths (320px and up), tap sizes, focus, the install prompt, offline behaviour, the service worker update path, exam screen mode at 320px, breadcrumbs, FAQ and Related blocks, and the new tool and current affairs pages were checked only by tests in a fake browser (jsdom) and by reading the CSS. Check on a real Android phone (Chrome, Samsung Internet) and an iPhone (Safari) after deploy.
+
+### RRB Group D topic weightage (17 Dec 2026)
+- Questions per topic per shift: no official question paper could be read. RRB shows CBT questions, responses and answer keys to each candidate only through a time-limited link (for CEN 08/2024, notices on rrbsecunderabad.gov.in and rrbahmedabad.gov.in; the 17.02.2026 to 23.02.2026 window is closed) and as a candidate's own response sheet. Pages tried with no public paper: rrbcdg.gov.in (CEN 08/2024 page), rrbkolkata.gov.in (CEN 08/2024 page), rrbsecunderabad.gov.in (Level-1 page), rrbahmedabad.gov.in (answer key notice), rrbchennai.gov.in (FAQ), rrbguwahati.gov.in (answer key notice did not open). Shift papers seen only on coaching sites were not used. When an official paper or master question paper can be read on an RRB site, count each topic in at least a few shifts, write the ranges in `perShift` in src/content/weightage/in.js and name the papers.
+- The RRB Group D exam pack's own source is still SATHEE; its section counts match CEN 09/2025 para 14.1. Moving the pack source to the CEN (and adding a year in examYears.js) is a separate decision.
 
 ## Shared-file notes
 - HTET uses group 'state' (state 'haryana'), not 'teaching', because exams.test.js forbids a state on non-state groups. If HTET should also show under Teaching exams, the group model needs a change.

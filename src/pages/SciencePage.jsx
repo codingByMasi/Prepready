@@ -2,6 +2,8 @@
 import { PracticeSet } from '../features/practice/PracticeSet.jsx';
 import { SetList } from '../shared/ui/SetList.jsx';
 import { showDate } from '../shared/lib/dates.js';
+import { Breadcrumbs } from '../shared/ui/Breadcrumbs.jsx';
+import { UsefulFor } from '../shared/ui/UsefulFor.jsx';
 
 export function SciencePage({ route, data, t }) {
   const { topic, quiz, related, nextTopic, syllabus } = data;
@@ -9,9 +11,7 @@ export function SciencePage({ route, data, t }) {
   const base = `/${country}/${lang}`;
   return (
     <>
-      <nav className="crumbs" aria-label="Breadcrumb">
-        <a href={`${base}/`}>{t('home')}</a> › <a href={`${base}/science/`}>{t('sciIndexShort')}</a>
-      </nav>
+      <Breadcrumbs items={data.crumbs} />
       <h1>{t('sciTopicTitle', { topic: topic.name })}</h1>
       <p className="muted">{t(`sciArea_${topic.area}`)} · {t('sciTopicMeta', { n: topic.count })}</p>
 
@@ -41,8 +41,7 @@ export function SciencePage({ route, data, t }) {
 
       <h2>{t('sciAboutTitle')}</h2>
       <p className="small">
-        {t('setUsefulFor')}
-        {topic.exams.map((e, i) => <span key={e.id}>{i ? ', ' : ''}<a href={`${base}/${e.id}/`}>{e.name}</a></span>)}
+        <UsefulFor useful={data.usefulFor} fallback={topic.exams} base={base} t={t} />
         {'. '}{t('setLastChecked', { date: showDate(topic.lastChecked, lang) })}
       </p>
       {syllabus && (

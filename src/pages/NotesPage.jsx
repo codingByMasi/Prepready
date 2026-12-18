@@ -2,6 +2,8 @@
 import { SetList } from '../shared/ui/SetList.jsx';
 import { AwarenessPage } from './AwarenessPage.jsx';
 import { showDate } from '../shared/lib/dates.js';
+import { Breadcrumbs } from '../shared/ui/Breadcrumbs.jsx';
+import { UsefulFor } from '../shared/ui/UsefulFor.jsx';
 
 export function NotesPage({ route, data, t }) {
   if (data.quiz) return <AwarenessPage route={route} data={data} t={t} />;
@@ -10,9 +12,7 @@ export function NotesPage({ route, data, t }) {
   const base = `/${country}/${lang}`;
   return (
     <>
-      <nav className="crumbs" aria-label="Breadcrumb">
-        <a href={`${base}/`}>{t('home')}</a> › <a href={`${base}/notes/`}>{t('notesIndexShort')}</a>
-      </nav>
+      <Breadcrumbs items={data.crumbs} />
       <h1>{t('notesTopicTitle', { topic: topic.name })}</h1>
       <p className="muted">{t(`notesArea_${topic.area}`)} · {t('notesTopicMeta', { n: topic.examples.length })}</p>
       {related.length > 0 && <p><a className="button" href="#practice">{t('notesJump', { n: related.length })}</a></p>}
@@ -56,8 +56,7 @@ export function NotesPage({ route, data, t }) {
 
       <h2>{t('notesAboutTitle')}</h2>
       <p className="small">
-        {t('setUsefulFor')}
-        {topic.exams.map((e, i) => <span key={e.id}>{i ? ', ' : ''}<a href={`${base}/${e.id}/`}>{e.name}</a></span>)}
+        <UsefulFor useful={data.usefulFor} fallback={topic.exams} base={base} t={t} />
         {'. '}{t('setLastChecked', { date: showDate(topic.lastChecked, lang) })}
       </p>
       {syllabus && (

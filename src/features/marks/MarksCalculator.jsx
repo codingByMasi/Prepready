@@ -1,48 +1,36 @@
-// The answer key marks calculator: a tab per exam, right / wrong / not attempted counts, raw marks, accuracy and an optional category check.
+// The answer key marks calculator: pick an exam, type right and wrong answers per section, see raw marks, pass marks and official cut-offs.
 import { useEffect, useState } from 'react';
-import { ExamTabs } from './ExamTabs.jsx';
+import { ExamPicker } from './ExamPicker.jsx';
 import { MarksCompare } from './MarksCompare.jsx';
 import { MarksNotes } from './MarksNotes.jsx';
-import { marksFor } from './marksFor.js';
+import { MarksResult } from './MarksResult.jsx';
+import { SectionInputs } from './SectionInputs.jsx';
+import { scorePaper } from './sectionMarks.js';
 
-const catsOf = (exam, all) => all.filter((c) => exam.qualifying?.percent?.[c] !== undefined || exam.cutoff?.values?.[c] !== undefined);
+// The categories this exam can be compared in: those with a pass mark or a cut-off column.
+const catsOf = (exam, all) => all.filter((c) => exam.pass?.percent[c] !== undefined || (exam.cutoffs || []).some((x) => x.columns.includes(c)));
 
-function Count({ id, label, value, max, onChange }) {
-  return (
-    <div>
-      <label className="field" htmlFor={id}>{label}</label>
-      <input id={id} className="input" type="number" inputMode="numeric" min="0" max={max} step="1" value={value} onChange={(e) => onChange(e.target.value)} />
-    </div>
-  );
-}
-
-export function MarksCalculator({ exams, categories, lang, t }) {
+export function MarksCalculator({ exams, groups, categories, lang, t }) {
   const [examId, setExamId] = useState(exams[0].id);
-  const [right, setRight] = useState('');
-  const [wrong, setWrong] = useState('');
-  const [blank, setBlank] = useState('');
+  const [inputs, setInputs] = useState({});
   const [cat, setCat] = useState('');
-  // An exam page links here as #exam-id, so that exam's tab starts open.
+  // An exam page links here as #exam-id, so that exam starts picked.
   useEffect(() => {
     const id = window.location.hash.slice(1);
     if (exams.some((e) => e.id === id)) setExamId(id);
   }, [exams]);
   const exam = exams.find((e) => e.id === examId) || exams[0];
+  const pick = (id) => { setExamId(id); setInputs({}); };
   const cats = catsOf(exam, categories);
-  const r = marksFor(exam, right, wrong, blank);
-  const typed = right !== '' || wrong !== '' || blank !== '';
+  const r = scorePaper(exam, inputs);
+  const typed = Object.values(inputs).some((v) => (v.right ?? '') !== '' || (v.wrong ?? '') !== '');
 
   return (
     <form className="calc" onSubmit={(e) => e.preventDefault()}>
-      <ExamTabs exams={exams} examId={exam.id} onPick={setExamId} label={t('marksExam')} />
-      <div id="calc-panel" role="tabpanel" aria-labelledby={`tab-${exam.id}`}>
-        <p className="small">{t('marksExamRule', { q: exam.questions, m: exam.marksPerQuestion, neg: exam.neg })}</p>
-        <div className="field-row marks-counts">
-          <Count id="calc-right" label={t('marksRight')} value={right} max={exam.questions} onChange={setRight} />
-          <Count id="calc-wrong" label={t('marksWrong')} value={wrong} max={exam.questions} onChange={setWrong} />
-          <Count id="calc-blank" label={t('marksBlank')} value={blank} max={exam.questions} onChange={setBlank} />
-        </div>
-        <p className="small">{t('marksBlankHint', { q: exam.questions })}</p>
+      <ExamPicker id="calc-exam" exams={exams} groups={groups} value={exam.id} onPick={pick} label={t('marksExam')} />
+      <div id="calc-panel">
+        <p className="small">{t('marksExamRule2', { q: exam.sections.reduce((n, s) => n + s.questions, 0), neg: exam.neg })}</p>
+        <SectionInputs key={exam.id} exam={exam} inputs={inputs} onChange={setInputs} t={t} />
         {cats.length > 0 && (
           <>
             <label className="field" htmlFor="calc-cat">{t('marksCategory')}</label>
@@ -53,16 +41,8 @@ export function MarksCalculator({ exams, categories, lang, t }) {
           </>
         )}
         <div className="calc-result" aria-live="polite">
-          {r.error
-            ? <p className="verdict-wrong" role="alert">{t(r.error, { q: exam.questions, sum: r.sum })}</p>
-            : (
-              <>
-                <p className="result-score">{t('marksRaw')}: <strong>{r.total}</strong> / {r.max}</p>
-                <p>{t('marksBreakdown', { plus: r.plus, minus: r.minus, left: r.left })}</p>
-                <p>{r.accuracy === null ? t('marksAccuracyNone') : t('marksAccuracy', { acc: r.accuracy, n: r.attempted })}</p>
-              </>
-            )}
-          {cats.includes(cat) && <MarksCompare exam={exam} cat={cat} total={r.error || !typed ? null : r.total} lang={lang} t={t} />}
+          {typed ? <MarksResult exam={exam} r={r} t={t} /> : <p>{t('marksEnterCounts')}</p>}
+          <MarksCompare exam={exam} cat={cats.includes(cat) ? cat : ''} total={r.error || !typed ? null : r.total} max={exam.sections.filter((s) => s.counted).reduce((n, s) => n + s.max, 0)} lang={lang} t={t} />
         </div>
         <MarksNotes exam={exam} lang={lang} t={t} />
       </div>

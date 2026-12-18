@@ -2,6 +2,8 @@
 import { PracticeSet } from '../features/practice/PracticeSet.jsx';
 import { SetList } from '../shared/ui/SetList.jsx';
 import { showDate } from '../shared/lib/dates.js';
+import { Breadcrumbs } from '../shared/ui/Breadcrumbs.jsx';
+import { UsefulFor } from '../shared/ui/UsefulFor.jsx';
 
 export function AwarenessPage({ route, data, t }) {
   const { topic, quiz, related, nextTopic, syllabus } = data;
@@ -12,9 +14,7 @@ export function AwarenessPage({ route, data, t }) {
   const allKey = { awareness: 'gaAllTopics', pedagogy: 'pedAllTopics' }[topic.area] || `langAllTopics_${topic.area}`;
   return (
     <>
-      <nav className="crumbs" aria-label="Breadcrumb">
-        <a href={`${base}/`}>{t('home')}</a> › <a href={`${base}/notes/`}>{t('notesIndexShort')}</a>
-      </nav>
+      <Breadcrumbs items={data.crumbs} />
       <h1>{t('gaTopicTitle', { topic: topic.name })}</h1>
       <p className="muted">{t(`notesArea_${topic.area}`)} · {t('gaTopicMeta', { n: quiz.questions.length })}</p>
       <p><a className="button" href="#practice">{t('gaJump', { n: quiz.questions.length })}</a></p>
@@ -46,8 +46,7 @@ export function AwarenessPage({ route, data, t }) {
 
       <h2>{t('notesAboutTitle')}</h2>
       <p className="small">
-        {t('setUsefulFor')}
-        {topic.exams.map((e, i) => <span key={e.id}>{i ? ', ' : ''}<a href={`${base}/${e.id}/`}>{e.name}</a></span>)}
+        <UsefulFor useful={data.usefulFor} fallback={topic.exams} base={base} t={t} />
         {'. '}{t('setLastChecked', { date: showDate(topic.lastChecked, lang) })}
       </p>
       <p className="small">{t(syllabus.length ? `${k}SyllabusIntro` : 'gaSyllabusOnly', { item: topic.syllabusItem })}</p>

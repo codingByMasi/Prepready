@@ -1,11 +1,12 @@
 // All practice sets for a country, grouped by subject.
 import { SetList, bySubject } from '../shared/ui/SetList.jsx';
+import { Breadcrumbs } from '../shared/ui/Breadcrumbs.jsx';
 
 export function PracticeIndex({ route, data, t }) {
   const { country, lang } = route;
   return (
     <>
-      <nav className="crumbs" aria-label="Breadcrumb"><a href={`/${country}/${lang}/`}>{t('home')}</a></nav>
+      <Breadcrumbs items={data.crumbs} />
       <h1>{t('practiceTitle')}</h1>
       <p className="lead">{t('practiceIntro')}</p>
       {bySubject(data.sets).map((g) => (

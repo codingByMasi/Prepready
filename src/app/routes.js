@@ -19,24 +19,40 @@ export function pathFor(r) {
     case 'eligibility': return `/${r.country}/${r.lang}/eligibility/`;
     case 'dates': return `/${r.country}/${r.lang}/exam-dates/`;
     case 'gdPhysical': return `/${r.country}/${r.lang}/ssc-gd-physical/`;
+    case 'standards': return `/${r.country}/${r.lang}/physical-standards/`;
+    case 'normalisation': return `/${r.country}/${r.lang}/normalisation/`;
+    case 'cutoffIndex': return `/${r.country}/${r.lang}/cut-off/`;
+    case 'cutoff': return `/${r.country}/${r.lang}/${r.exam}/cut-off/`;
+    case 'weightage': return `/${r.country}/${r.lang}/${r.exam}/topic-weightage/`;
     case 'scienceIndex': return `/${r.country}/${r.lang}/science/`;
     case 'scienceTopic': return `/${r.country}/${r.lang}/science/${r.topic}/`;
     case 'notesIndex': return `/${r.country}/${r.lang}/notes/`;
     case 'notesTopic': return `/${r.country}/${r.lang}/notes/${r.topic}/`;
     case 'mistakes': return `/${r.country}/${r.lang}/mistakes/`;
+    case 'saved': return `/${r.country}/${r.lang}/saved/`;
+    case 'search': return `/${r.country}/${r.lang}/search/`;
+    case 'caHub': return `/${r.country}/${r.lang}/current-affairs/`;
+    case 'caDaily': return `/${r.country}/${r.lang}/current-affairs/daily-quiz/`;
+    case 'caMonth': return `/${r.country}/${r.lang}/current-affairs/${r.month}/`;
+    case 'caQuiz': return `/${r.country}/${r.lang}/current-affairs/${r.month}/quiz/`;
     case 'mock': return `/${r.country}/${r.lang}/${r.exam}/mock-test-${r.mock}/`;
     case 'info': return `/${r.lang}/${r.page}/`;
+    case 'offline': return `/${r.lang}/offline/`;
     default: return '/404';
   }
 }
 
-// Private pages (built from this browser's own data) that search engines should not list.
-export const isNoindex = (r) => r.kind === 'notFound' || r.kind === 'mistakes';
+// Pages search engines should not list: private pages built from this browser's own data (mistakes, saved questions, the offline page), and the site search page (its results are made in the browser).
+const hidden = new Set(['notFound', 'mistakes', 'saved', 'search', 'offline']);
+export const isNoindex = (r) => hidden.has(r.kind);
+
+// Where the browser fetches the site search index from: one file per country and language.
+export const searchIndexUrl = (country, lang) => `/data/${country}/${lang}/search.json`;
 
 // Languages this page exists in.
 export function langsFor(r) {
   if (r.kind === 'world' || r.kind === 'notFound') return [];
-  if (r.kind === 'info') return siteLangs;
+  if (r.kind === 'info' || r.kind === 'offline') return siteLangs;
   return countryById(r.country)?.langs || [];
 }
 

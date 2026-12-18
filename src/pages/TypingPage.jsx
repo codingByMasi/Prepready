@@ -1,5 +1,6 @@
 // Typing test page: the test (practice or RRB exam mode), then a plain guide to the RRB NTPC typing test with its official sources.
 import { TypingTest } from '../features/typing/TypingTest.jsx';
+import { Breadcrumbs } from '../shared/ui/Breadcrumbs.jsx';
 
 const NOTICE_05 = 'https://www.rrbchennai.gov.in/downloads/Notice-CBTST.pdf';
 const NOTICE_06 = 'https://rrbahmedabad.gov.in/wp-content/uploads/2024/09/Special-Instructions-to-CBTST-CEN-06-2024-6.2.2026.pdf';
@@ -9,7 +10,7 @@ export function TypingPage({ route, data, t }) {
   const { country, lang } = route;
   return (
     <>
-      <nav className="crumbs" aria-label="Breadcrumb"><a href={`/${country}/${lang}/`}>{t('home')}</a></nav>
+      <Breadcrumbs items={data.crumbs} />
       <h1>{t('typingTitle')}</h1>
       <p className="lead">{t('typingIntro')}</p>
       <TypingTest passages={data.passages} pageLang={lang} t={t} />

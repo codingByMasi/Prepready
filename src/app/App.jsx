@@ -21,12 +21,26 @@ import { SciencePage } from '../pages/SciencePage.jsx';
 import { NotesIndex } from '../pages/NotesIndex.jsx';
 import { NotesPage } from '../pages/NotesPage.jsx';
 import { MistakesPage } from '../pages/MistakesPage.jsx';
+import { SearchPage } from '../pages/SearchPage.jsx';
+import { CutoffPage } from '../pages/CutoffPage.jsx';
+import { CutoffIndex } from '../pages/CutoffIndex.jsx';
+import { WeightagePage } from '../pages/WeightagePage.jsx';
+import { NormalisationPage } from '../pages/NormalisationPage.jsx';
+import { StandardsPage } from '../pages/StandardsPage.jsx';
+import { SavedPage } from '../pages/SavedPage.jsx';
+import { OfflinePage } from '../pages/OfflinePage.jsx';
+import { CaHubPage } from '../pages/CaHubPage.jsx';
+import { CaMonthPage } from '../pages/CaMonthPage.jsx';
+import { CaQuizPage } from '../pages/CaQuizPage.jsx';
+import { CaDailyPage } from '../pages/CaDailyPage.jsx';
 
 const pages = {
   world: WorldHome, country: CountryHome, exam: ExamPage, practiceIndex: PracticeIndex, set: SetPage, info: InfoPage,
   daily: DailyPage, marks: MarksPage, typing: TypingPage, mock: MockPage, dates: DatesPage, eligibility: EligibilityPage,
   gdPhysical: PhysicalPage, scienceIndex: ScienceIndex, scienceTopic: SciencePage,
-  notesIndex: NotesIndex, notesTopic: NotesPage, mistakes: MistakesPage,
+  notesIndex: NotesIndex, notesTopic: NotesPage, mistakes: MistakesPage, search: SearchPage, saved: SavedPage, offline: OfflinePage,
+  cutoff: CutoffPage, cutoffIndex: CutoffIndex, weightage: WeightagePage, normalisation: NormalisationPage, standards: StandardsPage,
+  caHub: CaHubPage, caMonth: CaMonthPage, caQuiz: CaQuizPage, caDaily: CaDailyPage,
 };
 
 export function App({ route, data }) {
@@ -36,8 +50,10 @@ export function App({ route, data }) {
   const other = inLang(route, lang === 'hi' ? 'en' : 'hi');
   // Info pages are shared by all countries, so their logo goes to the world home.
   const homeHref = route.country ? `/${route.country}/${lang}/` : '/';
+  // The header search link, on every country page except the search page itself.
+  const searchHref = route.country && route.kind !== 'search' ? pathFor({ kind: 'search', country: route.country, lang }) : null;
   return (
-    <Layout lang={lang} t={t} homeHref={homeHref} switchHref={other ? pathFor(other) : null} mistakesHref={route.country ? pathFor({ kind: 'mistakes', country: route.country, lang }) : null}>
+    <Layout lang={lang} t={t} homeHref={homeHref} switchHref={other ? pathFor(other) : null} searchHref={searchHref} mistakesHref={route.country ? pathFor({ kind: 'mistakes', country: route.country, lang }) : null}>
       <Page route={route} data={data} t={t} />
     </Layout>
   );

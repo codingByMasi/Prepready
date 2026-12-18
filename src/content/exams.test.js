@@ -55,6 +55,13 @@ describe('exam packs', () => {
         }
         if (e.totalMarks != null) expect(own.reduce((n, s) => n + s.marks, 0), 'section marks add up to totalMarks').toBeCloseTo(e.totalMarks, 6);
       });
+      it('gives section times, when it has them, on every section, adding up to the exam time', () => {
+        const timed = e.sections.filter((s) => s.minutes !== undefined);
+        if (!timed.length) return;
+        expect(timed.length, 'minutes on every section or none').toBe(e.sections.length);
+        for (const s of timed) expect(Number.isInteger(s.minutes) && s.minutes > 0, `${s.subject} minutes`).toBe(true);
+        expect(timed.reduce((n, s) => n + s.minutes, 0), 'section minutes add up to the exam minutes').toBe(e.minutes);
+      });
       if (e.patternConfirmed === false) {
         it('says what could not be confirmed', () => both(e.notConfirmed, 'notConfirmed'));
       } else {

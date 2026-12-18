@@ -13,9 +13,9 @@ export default {
   marksPerQuestion: 1,
   negative: { value: 0.25, label: { en: '−0.25 mark (one fourth of the mark)', hi: '−0.25 अंक (अंक का एक-चौथाई)' } },
   sections: [
-    { subject: 'english', name: { en: 'English Language', hi: 'अंग्रेज़ी भाषा' }, questions: 40 },
-    { subject: 'maths', name: { en: 'Quantitative Aptitude', hi: 'संख्यात्मक अभियोग्यता (Quantitative Aptitude)' }, questions: 30 },
-    { subject: 'reasoning', name: { en: 'Reasoning Ability', hi: 'तर्कशक्ति (Reasoning Ability)' }, questions: 30 },
+    { subject: 'english', name: { en: 'English Language', hi: 'अंग्रेज़ी भाषा' }, questions: 40, minutes: 20 },
+    { subject: 'maths', name: { en: 'Quantitative Aptitude', hi: 'संख्यात्मक अभियोग्यता (Quantitative Aptitude)' }, questions: 30, minutes: 20 },
+    { subject: 'reasoning', name: { en: 'Reasoning Ability', hi: 'तर्कशक्ति (Reasoning Ability)' }, questions: 30, minutes: 20 },
   ],
   setsFrom: ['ssc-gd', 'rrb-ntpc'],
   source: { name: 'SBI advertisement CRPD/PO/2024-25/22 (December 2024), selection procedure; the same section counts and times appear in the Hindi advertisement CRPD/PO/2026-27/09 (18.06.2026)', url: advt },

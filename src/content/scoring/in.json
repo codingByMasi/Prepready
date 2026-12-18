@@ -1,0 +1,118 @@
+{
+  "lastChecked": "2026-12-18",
+  "exams": {
+    "ssc-mts": {
+      "sectionCut": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "note": {
+        "en": "Session I (the first two parts) has no negative marking; Session II cuts 1 mark for each wrong answer (2025 notice, para 14.5.1 and 14.5.5).",
+        "hi": "सत्र I (पहले दो भाग) में नेगेटिव मार्किंग नहीं है; सत्र II में हर गलत उत्तर पर 1 अंक कटता है (2025 की अधिसूचना, पैरा 14.5.1 और 14.5.5)।"
+      }
+    },
+    "lic-aao": {
+      "notCounted": [
+        2
+      ],
+      "note": {
+        "en": "English is qualifying only: you must pass it, but its marks are not added to the ranking total of 70 (2025 notice).",
+        "hi": "अंग्रेज़ी में सिर्फ़ पास होना है: इसके अंक रैंकिंग के 70 अंकों में नहीं जुड़ते (2025 की विज्ञप्ति)।"
+      }
+    },
+    "ctet": {
+      "note": {
+        "en": "This is Paper I (classes I to V). Paper II has the same marking: 150 questions, 1 mark each, no negative marking.",
+        "hi": "यह पेपर I (कक्षा I से V) है। पेपर II की मार्किंग भी यही है: 150 प्रश्न, हर प्रश्न 1 अंक, कोई नेगेटिव मार्किंग नहीं।"
+      }
+    },
+    "htet": {
+      "note": {
+        "en": "This is Level 1 (PRT). Levels 2 and 3 also have 150 one-mark questions with no negative marking.",
+        "hi": "यह लेवल 1 (PRT) है। लेवल 2 और 3 में भी 1-1 अंक के 150 प्रश्न हैं और कोई नेगेटिव मार्किंग नहीं।"
+      }
+    },
+    "rrb-je": {
+      "pass": {
+        "percent": {
+          "UR": 40,
+          "EWS": 40,
+          "OBC": 30,
+          "SC": 30,
+          "ST": 25
+        },
+        "ref": {
+          "en": "CEN 05/2025, para 13.1",
+          "hi": "CEN 05/2025, पैरा 13.1"
+        },
+        "url": "https://rrbranchi.gov.in/upload/files/pdf/04_14_24pm142384bf87cab8ba2918a287b376265c.pdf"
+      }
+    },
+    "rrb-isolated-categories": {
+      "pass": {
+        "percent": {
+          "UR": 40,
+          "EWS": 40,
+          "OBC": 30,
+          "SC": 30,
+          "ST": 25
+        },
+        "ref": {
+          "en": "CEN 08/2025, para 13.8",
+          "hi": "CEN 08/2025, पैरा 13.8"
+        },
+        "url": "https://www.rrbcdg.gov.in/uploads/2025/08-ISOL/082025-ISOL_CEN-Hi.pdf"
+      }
+    },
+    "rrb-paramedical": {
+      "pass": {
+        "percent": {
+          "UR": 40,
+          "EWS": 40,
+          "OBC": 30,
+          "SC": 30,
+          "ST": 25
+        },
+        "ref": {
+          "en": "CEN 03/2025, para 13.0",
+          "hi": "CEN 03/2025, पैरा 13.0"
+        },
+        "url": "https://rrbahmedabad.gov.in/wp-content/uploads/2025/08/Final-CEN-03_2025-Hindi.pdf"
+      }
+    },
+    "rpf-constable": {
+      "pass": {
+        "percent": {
+          "UR": 35,
+          "EWS": 35,
+          "OBC": 35,
+          "SC": 30,
+          "ST": 30
+        },
+        "ref": {
+          "en": "CEN RPF 02/2024, para 12.1",
+          "hi": "CEN RPF 02/2024, पैरा 12.1"
+        },
+        "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2024/04/Final-notice-Constable-RPF-02-2024_Hindi.pdf"
+      }
+    },
+    "rpf-si": {
+      "pass": {
+        "percent": {
+          "UR": 35,
+          "EWS": 35,
+          "OBC": 35,
+          "SC": 30,
+          "ST": 30
+        },
+        "ref": {
+          "en": "CEN RPF 01/2024, para 12.1",
+          "hi": "CEN RPF 01/2024, पैरा 12.1"
+        },
+        "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2024/04/Final-notice-Sub-Inspector-RPF-01-2024_Hindi.pdf"
+      }
+    }
+  }
+}

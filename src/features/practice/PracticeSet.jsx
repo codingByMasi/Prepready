@@ -6,7 +6,8 @@ import { scoreSet } from './scoreSet.js';
 import { saveAttempt } from './progressStore.js';
 import { noteAnswer } from '../mistakes/mistakesStore.js';
 
-export function PracticeSet({ set, country, lang, t }) {
+// footerFor (optional) gives a line to show under each question, such as where a current affairs question came from.
+export function PracticeSet({ set, country, lang, t, footerFor }) {
   const [chosen, setChosen] = useState({});
   const [best, setBest] = useState(null);
   const [round, setRound] = useState(0);
@@ -38,7 +39,7 @@ export function PracticeSet({ set, country, lang, t }) {
       </div>
       <ol className="question-list" id="questions" key={round}>
         {set.questions.map((q, i) => (
-          <QuestionCard key={q.id} q={q} index={i} chosen={chosen[q.id]} onChoose={choose} t={t} setTitle={set.title} />
+          <QuestionCard key={q.id} q={q} index={i} chosen={chosen[q.id]} onChoose={choose} t={t} setTitle={set.title} footer={footerFor ? footerFor(q) : null} />
         ))}
       </ol>
       {score.done

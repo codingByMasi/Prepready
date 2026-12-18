@@ -1,7 +1,7 @@
 // Build time: lists every page and picks only the data each page needs (plus its title and description).
 import { countries, examById, examsIn, setBySlug, setsForExam, setsIn } from '../content/catalog.js';
 import { makeT, pick } from '../shared/i18n/i18n.js';
-import { infoPages, mockNumbers } from './routes.js';
+import { infoPages, mockNumbers, searchIndexUrl } from './routes.js';
 import { dailyData, mockData, typingData } from './toolData.js';
 import { marksData } from './marksData.js';
 import { siteLangs } from '../content/countries.js';
@@ -18,9 +18,15 @@ import { languageIn } from '../content/language.js';
 import { pedagogyGuides, pedagogyIn } from '../content/pedagogy.js';
 import { datesFor } from '../content/examDates.js';
 import { eligibilityFor } from '../content/eligibility.js';
-import { markingFor } from '../content/marking.js';
 import { bankUrl } from './questionBank.js';
 import { examGroupsFor } from './examGroupsData.js';
+import { cutoffExams, cutoffIndexData } from './cutoffData.js';
+import { weightageRoutes } from './weightageData.js';
+import { weightageExams } from '../content/weightage.js';
+import { standardsData } from './standardsData.js';
+import { calcExams } from '../content/calcExams.js';
+import { toolPageData } from './toolPageData.js';
+import { caForExam, caPageData, caRoutes, hasCurrentAffairs } from './currentAffairsData.js';
 
 // True when any of these notes is for this exam or an exam it borrows practice from.
 const forPool = (e, list) => list.some((s) => poolOf(e).some((id) => s.exams.includes(id)));
@@ -38,13 +44,22 @@ export function allRoutes() {
       list.push({ kind: 'marks', country: c.id, lang });
       list.push({ kind: 'typing', country: c.id, lang });
       list.push({ kind: 'mistakes', country: c.id, lang });
+      list.push({ kind: 'saved', country: c.id, lang });
+      list.push({ kind: 'search', country: c.id, lang });
       if (datesData(c.id, lang)) list.push({ kind: 'dates', country: c.id, lang });
       if (eligibilityData(c.id, lang)) list.push({ kind: 'eligibility', country: c.id, lang });
       if (physicalData(c.id, lang)) list.push({ kind: 'gdPhysical', country: c.id, lang });
+      if (standardsData(c.id, lang)) list.push({ kind: 'standards', country: c.id, lang });
+      // The normalisation explainer cites Indian exam boards only.
+      if (c.id === 'in') list.push({ kind: 'normalisation', country: c.id, lang });
+      if (cutoffIndexData(c.id, lang)) list.push({ kind: 'cutoffIndex', country: c.id, lang });
+      for (const exam of cutoffExams(c.id)) list.push({ kind: 'cutoff', country: c.id, lang, exam });
+      list.push(...weightageRoutes(c.id, lang));
       if (scienceIn(c.id).length) list.push({ kind: 'scienceIndex', country: c.id, lang });
       for (const s of scienceIn(c.id)) list.push({ kind: 'scienceTopic', country: c.id, lang, topic: s.slug });
       if (notesPages(c.id).length) list.push({ kind: 'notesIndex', country: c.id, lang });
       for (const slug of notesPages(c.id)) list.push({ kind: 'notesTopic', country: c.id, lang, topic: slug });
+      list.push(...caRoutes(c.id, lang));
       for (const e of examsIn(c.id)) {
         list.push({ kind: 'exam', country: c.id, lang, exam: e.id });
         for (const mock of mocksFor(e)) list.push({ kind: 'mock', country: c.id, lang, exam: e.id, mock });
@@ -53,6 +68,7 @@ export function allRoutes() {
     }
   }
   for (const lang of siteLangs) for (const page of infoPages) list.push({ kind: 'info', lang, page });
+  for (const lang of siteLangs) list.push({ kind: 'offline', lang });
   return list;
 }
 
@@ -91,11 +107,14 @@ const localSet = (s, lang) => {
   };
 };
 
-// Which exam tools (dates, eligibility, marks calculator) carry this exam; only those are linked from its guide.
+// Which exam tools (dates, eligibility, marks calculator, cut-offs, topic weightage, physical standards) carry this exam; only those are linked from its guide.
 const examTools = (country, id) => ({
   dates: Boolean(datesFor(country)?.exams.some((x) => x.exam === id)),
   eligibility: Boolean(eligibilityFor(country)?.cycles.some((x) => x.exam === id)),
-  marks: Boolean(markingFor(country)?.exams.some((x) => x.exam === id)),
+  marks: calcExams(country).some((x) => x.id === id),
+  cutoff: cutoffExams(country).includes(id),
+  weightage: weightageExams(country).includes(id),
+  standards: Boolean(standardsData(country, 'en')?.entries.some((e) => e.exams.some((x) => x.id === id))),
 });
 
 // Returns { seo: { title, description }, ...data } or null if the page does not exist.
@@ -108,7 +127,7 @@ export function dataFor(r) {
     case 'country':
       return {
         seo: { title: t('countrySeoTitle'), description: t('countrySeoDesc') },
-        exams: examsIn(r.country).map((e) => examSummary(e, lang)), groups: examGroupsFor(r.country, lang), sets: setsIn(r.country).map((s) => setSummary(s, lang)), mocks: mockNumbers, science: scienceIn(r.country).length > 0, notes: notesIn(r.country).length > 0, gaNotes: awarenessIn(r.country).length > 0, langNotes: languageIn(r.country).length > 0, pedNotes: pedagogyIn(r.country).length > 0,
+        exams: examsIn(r.country).map((e) => examSummary(e, lang)), groups: examGroupsFor(r.country, lang), sets: setsIn(r.country).map((s) => setSummary(s, lang)), mocks: mockNumbers, science: scienceIn(r.country).length > 0, notes: notesIn(r.country).length > 0, gaNotes: awarenessIn(r.country).length > 0, langNotes: languageIn(r.country).length > 0, pedNotes: pedagogyIn(r.country).length > 0, ca: hasCurrentAffairs(r.country),
       };
     case 'practiceIndex':
       return { seo: { title: t('practiceSeoTitle'), description: t('practiceSeoDesc') }, sets: setsIn(r.country).map((s) => setSummary(s, lang)), science: scienceIn(r.country).length > 0, notes: notesIn(r.country).length > 0, gaNotes: awarenessIn(r.country).length > 0, langNotes: languageIn(r.country).length > 0, pedNotes: pedagogyIn(r.country).length > 0 };
@@ -116,7 +135,7 @@ export function dataFor(r) {
       const e = examById(r.country, r.exam);
       if (!e) return null;
       const name = pick(e.name, lang);
-      return { seo: { title: t('examSeoTitle', { exam: name }), description: t('examSeoDesc', { exam: name }) }, exam: localExam(e, lang), sets: setsForExam(e).map((s) => setSummary(s, lang)), mocks: mocksFor(e), tools: examTools(r.country, e.id), science: forPool(e, scienceIn(r.country)), notes: forPool(e, notesIn(r.country)), gaNotes: forPool(e, awarenessIn(r.country)), langNotes: forPool(e, languageIn(r.country)), gaOwn: gaOwnFor(r.country, e.id, lang), pedNotes: pedNotesFor(r.country, e) };
+      return { seo: { title: t('examSeoTitle', { exam: name }), description: t('examSeoDesc', { exam: name }) }, exam: localExam(e, lang), sets: setsForExam(e).map((s) => setSummary(s, lang)), mocks: mocksFor(e), tools: examTools(r.country, e.id), science: forPool(e, scienceIn(r.country)), notes: forPool(e, notesIn(r.country)), gaNotes: forPool(e, awarenessIn(r.country)), langNotes: forPool(e, languageIn(r.country)), gaOwn: gaOwnFor(r.country, e.id, lang), pedNotes: pedNotesFor(r.country, e), ca: hasCurrentAffairs(r.country) && caForExam(e) };
     }
     case 'set': {
       const s = setBySlug(r.country, r.set);
@@ -130,6 +149,12 @@ export function dataFor(r) {
       return { seo: { title: t('marksSeoTitle'), description: t('marksSeoDesc') }, ...marksData(r.country, lang) };
     case 'mistakes':
       return { seo: { title: t('mistakesSeoTitle'), description: t('mistakesSeoDesc') }, bankUrl: bankUrl(r.country, lang) };
+    case 'saved':
+      return { seo: { title: t('savedSeoTitle'), description: t('savedSeoDesc') }, bankUrl: bankUrl(r.country, lang) };
+    case 'offline':
+      return { seo: { title: t('offlineTitle'), description: t('offlineSeoDesc') } };
+    case 'search':
+      return { seo: { title: t('searchSeoTitle'), description: t('searchSeoDesc') }, indexUrl: searchIndexUrl(r.country, lang), notes: notesPages(r.country).length > 0, science: scienceIn(r.country).length > 0 };
     case 'typing':
       return { seo: { title: t('typingSeoTitle'), description: t('typingSeoDesc') }, ...typingData() };
     case 'dates': {
@@ -156,7 +181,7 @@ export function dataFor(r) {
     }
     case 'notesIndex': {
       const d = notesIndexData(r.country, lang);
-      return d ? { seo: { title: t('notesSeoTitle'), description: t('notesSeoDesc') }, ...d } : null;
+      return d ? { seo: { title: t('notesSeoTitle'), description: t('notesSeoDesc') }, ...d, ca: hasCurrentAffairs(r.country) } : null;
     }
     case 'notesTopic': {
       const d = notesTopicData(r.country, r.topic, lang);
@@ -175,11 +200,15 @@ export function dataFor(r) {
       const vars = { exam: m.exam.name, n: r.mock };
       return { seo: { title: t('mockSeoTitle', vars), description: t('mockSeoDesc', { ...vars, q: m.count, min: m.minutes }) }, mock: m, mocks: mockNumbers };
     }
+    case 'caHub': case 'caMonth': case 'caQuiz': case 'caDaily':
+      return caPageData(r);
     case 'info': {
       const key = { about: 'about', 'how-we-check': 'how', privacy: 'privacy', contact: 'contact' }[r.page];
       return key ? { seo: { title: t(`${key}Title`), description: t(`${key}SeoDesc`) }, key } : null;
     }
-    default:
-      return { seo: { title: t('nfTitle'), description: t('nfText') } };
+    default: {
+      const d = toolPageData(r, t);
+      return d !== undefined ? d : { seo: { title: t('nfTitle'), description: t('nfText') } };
+    }
   }
 }

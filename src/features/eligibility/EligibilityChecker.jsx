@@ -24,7 +24,7 @@ export function EligibilityChecker({ cycles, t }) {
   const setD = (key) => (e) => setDob({ ...dob, [key]: e.target.value });
   const date = makeDate(dob.d, dob.m, dob.y);
   const filled = dob.d !== '' && dob.m !== '' && String(dob.y).length === 4;
-  const pwbdBlocked = rule.status === 'confirmed' && !rule.pwbd.allowed;
+  const pwbdBlocked = rule.status === 'confirmed' && rule.pwbd?.allowed === false;
   const result = date && checkEligibility(rule, {
     dob: date, category: form.category, esm: form.esm, pwbd: form.pwbd, qual: form.qual,
     serviceMonths: num(form.years) * 12 + num(form.months),

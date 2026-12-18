@@ -1,5 +1,6 @@
-// One question: four option buttons, right/wrong message, and the solution in a "Show answer" box (works without JavaScript too).
+// One question: four option buttons, right/wrong message, the solution in a "Show answer" box (works without JavaScript too), and a Save button after answering.
 import { config } from '../../config.js';
+import { SaveQuestion } from '../saved/SaveQuestion.jsx';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 
@@ -34,6 +35,7 @@ export function QuestionCard({ q, index, chosen, onChoose, t, setTitle, footer }
         <p className="answer-line">{t('answerIs', { letter: LETTERS[q.answer], opt: right })}</p>
         {q.explain.split('\n').map((line, i) => <p key={i}>{line}</p>)}
       </details>
+      {answered && <SaveQuestion id={q.id} t={t} />}
       {report && <a className="report-link" href={report}>{t('reportMistake')}</a>}
       {footer}
     </li>

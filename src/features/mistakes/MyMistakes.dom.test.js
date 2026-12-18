@@ -62,22 +62,52 @@ describe('my mistakes', () => {
     act(() => page.root.unmount());
   });
 
-  it('retry: a right answer leaves the list, a wrong one stays', async () => {
+  it('revise due today: a right answer moves the question to a later day, a wrong one starts again, the last right one removes it', async () => {
     const bank = questionBank('in', 'en');
-    const ids = Object.keys(bank).slice(0, 3);
-    localStorage.setItem('readyprep.mistakes.v1', JSON.stringify(ids.map((id, i) => ({ id, at: 10 - i }))));
+    const ids = Object.keys(bank).slice(0, 4);
+    const stored = () => JSON.parse(localStorage.getItem('readyprep.mistakes.v1'));
+    // Three are due (old dates), the fourth not until 2999; the third is on its last step.
+    localStorage.setItem('readyprep.mistakes.v1', JSON.stringify([
+      { id: ids[0], at: 10, box: 0, due: '2000-01-01' }, { id: ids[1], at: 9, box: 1, due: '2000-01-01' },
+      { id: ids[2], at: 8, box: 2, due: '2000-01-02' }, { id: ids[3], at: 7, box: 0, due: '2999-01-01' },
+    ]));
     serveBank();
     const page = mount(pageRoute);
     await flush();
-    act(() => document.querySelector('#main .button-primary').click());
+    expect(document.getElementById('study-status').textContent).toContain('Due for revision today: 3');
+    expect(document.querySelectorAll('.mistake-due')[3].textContent).toContain('Next revision: 1 Jan 2999');
+    act(() => document.getElementById('revise-due').click());
     expect(document.querySelectorAll('.question-list .question')).toHaveLength(3);
     act(() => document.querySelectorAll(`#${ids[0]} .option`)[bank[ids[0]].answer].click());
     act(() => document.querySelectorAll(`#${ids[1]} .option`)[(bank[ids[1]].answer + 1) % 4].click());
-    expect(saved()).toEqual([ids[1], ids[2]]);
     act(() => document.querySelectorAll(`#${ids[2]} .option`)[bank[ids[2]].answer].click());
+    const after = stored();
+    expect(after.map((e) => e.id)).toEqual([ids[1], ids[0], ids[3]]);
+    expect(after[0].box).toBe(0);
+    expect(after[1].box).toBe(1);
+    expect(after[1].due > '2026-01-01').toBe(true);
     expect(document.getElementById('retry-result')).not.toBeNull();
     act(() => document.querySelector('#main .button-primary:last-of-type').click());
-    expect(document.querySelectorAll('.mistake')).toHaveLength(1);
+    expect(document.querySelectorAll('.mistake')).toHaveLength(3);
+    expect(document.getElementById('revise-due')).toBeNull();
+    act(() => page.root.unmount());
+  });
+
+  it('clears mistakes and the daily streak only after a second tap', async () => {
+    const id = Object.keys(questionBank('in', 'en'))[0];
+    localStorage.setItem('readyprep.mistakes.v1', JSON.stringify([{ id, at: 1 }]));
+    localStorage.setItem('readyprep.daily.v1', JSON.stringify({ '2026-12-17': { best: 5, total: 10 } }));
+    localStorage.setItem('readyprep.saved.v1', JSON.stringify([{ id, at: 1 }]));
+    serveBank();
+    const page = mount(pageRoute);
+    await flush();
+    act(() => document.getElementById('clear-revision').click());
+    expect(saved()).toEqual([id]);
+    act(() => document.querySelector('#clear-revision .button-danger').click());
+    expect(saved()).toEqual([]);
+    expect(localStorage.getItem('readyprep.daily.v1')).toBe('{}');
+    expect(JSON.parse(localStorage.getItem('readyprep.saved.v1'))).toHaveLength(1);
+    expect(document.getElementById('mistakes-empty')).not.toBeNull();
     act(() => page.root.unmount());
   });
 
