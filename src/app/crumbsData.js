@@ -32,6 +32,7 @@ export function crumbsFor(r, data) {
     case 'caQuiz': return [home, under('caHub', 'caHubTitle'), { name: monthName(r.month, r.lang), href: pathFor({ ...r, kind: 'caMonth' }) }, here(t('caQuizCrumb'))];
     case 'saved': return [home, under('mistakes', 'mistakesTitle'), here(t('savedTitle'))];
     case 'weightage': return [home, { name: data.exam.name, href: pathFor({ ...r, kind: 'exam' }) }, here(t('wtCrumb'))];
+    case 'studyPlan': return [home, { name: data.exam.name, href: pathFor({ ...r, kind: 'exam' }) }, here(t('spCrumb'))];
     case 'cutoff': return [home, under('cutoffIndex', 'cutIndexShort'), here(t('cutTitle', { exam: data.exam.name }))];
     default: return single[r.kind] ? [home, here(t(single[r.kind]))] : [];
   }

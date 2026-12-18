@@ -1,7 +1,7 @@
 // Build time: lists every page and picks only the data each page needs (plus its title and description).
 import { countries, examById, examsIn, setBySlug, setsForExam, setsIn } from '../content/catalog.js';
 import { makeT, pick } from '../shared/i18n/i18n.js';
-import { infoPages, mockNumbers, searchIndexUrl } from './routes.js';
+import { infoPages, mockNumbers, mocksFor, searchIndexUrl } from './routes.js';
 import { dailyData, mockData, typingData } from './toolData.js';
 import { marksData } from './marksData.js';
 import { siteLangs } from '../content/countries.js';
@@ -23,6 +23,7 @@ import { examGroupsFor } from './examGroupsData.js';
 import { cutoffExams, cutoffIndexData } from './cutoffData.js';
 import { weightageRoutes } from './weightageData.js';
 import { weightageExams } from '../content/weightage.js';
+import { hasStudyPlan, studyPlanRoutes } from './studyPlanData.js';
 import { standardsData } from './standardsData.js';
 import { calcExams } from '../content/calcExams.js';
 import { toolPageData } from './toolPageData.js';
@@ -30,9 +31,6 @@ import { caForExam, caPageData, caRoutes, hasCurrentAffairs } from './currentAff
 
 // True when any of these notes is for this exam or an exam it borrows practice from.
 const forPool = (e, list) => list.some((s) => poolOf(e).some((id) => s.exams.includes(id)));
-
-// Mock tests only for exams whose full pattern was confirmed from an official notice and whose sections have enough practice questions (mock: false otherwise).
-const mocksFor = (e) => (e.patternConfirmed === false || e.mock === false ? [] : mockNumbers);
 
 export function allRoutes() {
   const list = [{ kind: 'world' }];
@@ -55,6 +53,7 @@ export function allRoutes() {
       if (cutoffIndexData(c.id, lang)) list.push({ kind: 'cutoffIndex', country: c.id, lang });
       for (const exam of cutoffExams(c.id)) list.push({ kind: 'cutoff', country: c.id, lang, exam });
       list.push(...weightageRoutes(c.id, lang));
+      list.push(...studyPlanRoutes(c.id, lang));
       if (scienceIn(c.id).length) list.push({ kind: 'scienceIndex', country: c.id, lang });
       for (const s of scienceIn(c.id)) list.push({ kind: 'scienceTopic', country: c.id, lang, topic: s.slug });
       if (notesPages(c.id).length) list.push({ kind: 'notesIndex', country: c.id, lang });
@@ -107,13 +106,14 @@ const localSet = (s, lang) => {
   };
 };
 
-// Which exam tools (dates, eligibility, marks calculator, cut-offs, topic weightage, physical standards) carry this exam; only those are linked from its guide.
+// Which exam tools (dates, eligibility, marks calculator, cut-offs, topic weightage, study plan, physical standards) carry this exam; only those are linked from its guide.
 const examTools = (country, id) => ({
   dates: Boolean(datesFor(country)?.exams.some((x) => x.exam === id)),
   eligibility: Boolean(eligibilityFor(country)?.cycles.some((x) => x.exam === id)),
   marks: calcExams(country).some((x) => x.id === id),
   cutoff: cutoffExams(country).includes(id),
   weightage: weightageExams(country).includes(id),
+  studyPlan: hasStudyPlan(country, id),
   standards: Boolean(standardsData(country, 'en')?.entries.some((e) => e.exams.some((x) => x.id === id))),
 });
 

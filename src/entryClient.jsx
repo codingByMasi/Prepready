@@ -15,6 +15,7 @@ import './styles/offline.css';
 import './styles/examscreen.css';
 import { registerServiceWorker } from './shared/lib/offlineClient.js';
 import './styles/currentAffairs.css';
+import './styles/studyPlan.css';
 
 const block = document.getElementById('page-data');
 const root = document.getElementById('root');

@@ -55,7 +55,8 @@ export function pageExtras(r, data, heading) {
       if (same.length) out.related = [{ label: t('relSameTopic'), links: same }];
       break;
     }
-    case 'weightage': {
+    case 'weightage':
+    case 'studyPlan': {
       const guide = { href: pathFor({ ...r, kind: 'exam' }), name: t('relGuide', { exam: data.exam.name }) };
       out.related = [{ label: '', links: [guide] }, { label: t('relTools'), links: toolLinks(r, t) }];
       break;

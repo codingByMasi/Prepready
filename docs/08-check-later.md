@@ -128,5 +128,10 @@ Added on 18 Dec 2026 as guides only (see "States, round 2" below): TNPSC Group 4
 - Questions per topic per shift: no official question paper could be read. RRB shows CBT questions, responses and answer keys to each candidate only through a time-limited link (for CEN 08/2024, notices on rrbsecunderabad.gov.in and rrbahmedabad.gov.in; the 17.02.2026 to 23.02.2026 window is closed) and as a candidate's own response sheet. Pages tried with no public paper: rrbcdg.gov.in (CEN 08/2024 page), rrbkolkata.gov.in (CEN 08/2024 page), rrbsecunderabad.gov.in (Level-1 page), rrbahmedabad.gov.in (answer key notice), rrbchennai.gov.in (FAQ), rrbguwahati.gov.in (answer key notice did not open). Shift papers seen only on coaching sites were not used. When an official paper or master question paper can be read on an RRB site, count each topic in at least a few shifts, write the ranges in `perShift` in src/content/weightage/in.js and name the papers.
 - The RRB Group D exam pack's own source is still SATHEE; its section counts match CEN 09/2025 para 14.1. Moving the pack source to the CEN (and adding a year in examYears.js) is a separate decision.
 
+### Study plans (18 Dec 2026)
+- RRB NTPC and SSC GD have no official topic map in the packs, so their plans follow our practice list order (each topic's notes, then sets easy to hard), not an official topic order. Add a topic map for them only from an official notice.
+- Phone layout (stacked days under 480px), print layout and the 48px link taps were not checked in a real browser or on paper. Check on a real Android phone and an iPhone, and print one plan from Chrome.
+- Titles carry a year only for SSC GD (examYears.js). RRB Group D and RRB NTPC have none until their packs cite a dated notice.
+
 ## Shared-file notes
 - HTET uses group 'state' (state 'haryana'), not 'teaching', because exams.test.js forbids a state on non-state groups. If HTET should also show under Teaching exams, the group model needs a change.

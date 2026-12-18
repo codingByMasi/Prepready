@@ -137,6 +137,10 @@ Each exam pack names its source and `lastChecked` date, and the guide page shows
 - About 200 words each, 10 per language. A test checks the count, the length, the spacing and the script.
 - Typing rules on the page (format, speed bars, mistakes) come only from an official RRB notice, named with its CEN number, date and point number. Anything a notice does not say (which errors are half mistakes, backspace) is said to be not confirmed.
 
+## Study plan pages (`src/content/studyPlans/<country>.js`)
+- The guide is our own short advice. Every number in it (questions, minutes, marks, negative marking) must be in the exam pack; `counts` repeats the section counts the guide names and a test checks them against the pack.
+- The plan only links to pages that exist (a test builds every choice in both languages). Section time comes only from the pack's official section counts. Topic order comes from the official topic map where one exists (RRB Group D); otherwise it is our practice list order and the page says so.
+
 ## Topic weightage pages (`src/content/weightage/<country>.js`)
 - Topics are the ones the official notice lists, in its order and words (maths and reasoning must equal the exam pack's `syllabus` lists; a test checks). Section question counts and marks come from the exam pack.
 - `perShift` (questions per topic in a shift) stays `null` until it is counted from official question papers or response sheets published on an RRB (or other exam body) site. Never from coaching tables or general knowledge. The page then says "Not yet checked from official papers".

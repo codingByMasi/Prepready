@@ -67,6 +67,7 @@ export function WeightagePage({ route, data, t }) {
       {data.sections.map((s) => <TopicTable key={s.subject} s={s} t={t} />)}
       <p className="small">{t('wtIllustrative')}</p>
       {data.ca && <p><a href={`/${country}/${lang}/current-affairs/`}>{t('wtCaLink')}</a></p>}
+      {data.studyPlan && <p><a href={`/${country}/${lang}/${e.id}/study-plan/`}>{t('wtSpLink', { exam: e.name })}</a></p>}
 
       <ExamFaq faq={data.faq} exam={e.name} t={t} />
       <RelatedLinks rows={data.related} t={t} />
