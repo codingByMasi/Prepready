@@ -48,7 +48,22 @@ export default {
   syllabusSource: { name: 'Railway Recruitment Boards, CEN No. 09/2025 (Level 1), para 14.1', url: 'https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf' },
   source: { name: 'SATHEE (IIT Kanpur), RRB Group D exam pattern', url: 'https://rrb.iitk.ac.in/sathee-railway-exams/rrb-exams/rrb-group-d/rrb-details/exam-pattern' },
   official: { name: { en: 'Your regional RRB website, for example rrbahmedabad.gov.in', hi: 'आपके क्षेत्र की RRB वेबसाइट, जैसे rrbahmedabad.gov.in' }, url: 'https://rrbahmedabad.gov.in/' },
-  lastChecked: '2026-12-17',
+  lastChecked: '2026-12-18',
+  // Where the latest cycle stands, each line from one official notice; the next steps link only to pages on this site (a test checks they exist).
+  cycleNow: [
+    {
+      label: { en: 'CEN 09/2025 computer based test', hi: 'CEN 09/2025 कंप्यूटर आधारित टेस्ट' },
+      value: {
+        en: 'Held on 3–6, 9–14, 17–21 and 25 August 2026 (16 days), as set in RRB\'s revised schedule. The answer key, result and the list for the physical test (PET) come on your regional RRB website.',
+        hi: '3–6, 9–14, 17–21 और 25 अगस्त 2026 को हुआ (16 दिन), RRB के संशोधित कार्यक्रम के अनुसार। उत्तर कुंजी, परिणाम और शारीरिक परीक्षा (PET) की सूची आपके क्षेत्र की RRB वेबसाइट पर आती है।',
+      },
+      ref: { en: 'RRB revised CBT schedule, 30.07.2026', hi: 'RRB का संशोधित CBT कार्यक्रम, 30.07.2026' },
+      url: 'https://rrbahmedabad.gov.in/wp-content/uploads/2026/01/REVISED-TENTATIVE-CBT-SCHEDULE-FOR-CEN-09_2025_Hindi.pdf',
+    },
+  ],
+  nextSteps: [
+    { path: 'physical-standards/#rrb-group-d-cen-09-2025', label: { en: 'Waiting for the PET list? See what the physical test (PET) asks and start practising now', hi: 'PET की सूची का इंतज़ार है? देखें कि शारीरिक परीक्षा (PET) में क्या होता है, और अभी से तैयारी शुरू करें' } },
+  ],
   intro: {
     en: [
       'RRB Group D is the railway exam for Level 1 posts such as track maintainer and helper. It is one computer based test of 100 questions in 90 minutes, and a wrong answer costs one third of a mark.',

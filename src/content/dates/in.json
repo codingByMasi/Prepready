@@ -36,13 +36,21 @@
             },
             {
               "stage": "exam",
-              "status": "unconfirmed",
-              "source": "https://www.rrbcdg.gov.in/2025-09-level1.php"
+              "status": "confirmed",
+              "value": {
+                "en": "Held on 3–6, 9–14, 17–21 and 25 August 2026 (16 days), as set in RRB's revised schedule of 30.07.2026",
+                "hi": "3–6, 9–14, 17–21 और 25 अगस्त 2026 को हुई (16 दिन), RRB के 30.07.2026 के संशोधित कार्यक्रम के अनुसार"
+              },
+              "source": "https://rrbahmedabad.gov.in/wp-content/uploads/2026/01/REVISED-TENTATIVE-CBT-SCHEDULE-FOR-CEN-09_2025_Hindi.pdf"
             },
             {
               "stage": "admit",
-              "status": "unconfirmed",
-              "source": "https://www.rrbcdg.gov.in/2025-09-level1.php"
+              "status": "confirmed",
+              "value": {
+                "en": "RRB's notice of 30.07.2026: the exam city and date link opens 10 days before the exam, and the e-call letter (admit card) about 4 days before the exam date shown in that link.",
+                "hi": "RRB की 30.07.2026 की सूचना: परीक्षा शहर और तारीख़ का लिंक परीक्षा से 10 दिन पहले खुलता है, और ई-कॉल लेटर (प्रवेश पत्र) उस लिंक में दी गई परीक्षा तारीख़ से लगभग 4 दिन पहले।"
+              },
+              "source": "https://rrbahmedabad.gov.in/wp-content/uploads/2026/01/REVISED-TENTATIVE-CBT-SCHEDULE-FOR-CEN-09_2025_Hindi.pdf"
             },
             {
               "stage": "answerKey",
@@ -139,13 +147,21 @@
             },
             {
               "stage": "exam",
-              "status": "unconfirmed",
-              "source": "https://rrbbhopal.gov.in/hcen0625.htm"
+              "status": "confirmed",
+              "value": {
+                "en": "CBT 1 scheduled 16–27 March 2026 (RRB's tentative schedule of 13.02.2026)",
+                "hi": "CBT 1: 16–27 मार्च 2026 के लिए तय (RRB का 13.02.2026 का अस्थायी कार्यक्रम)"
+              },
+              "source": "https://www.rrbchennai.gov.in/downloads/CBT-1%20Tentative%20Exam%20Date%2006%202025%20NTPC%20Graduate-combined.pdf"
             },
             {
               "stage": "admit",
-              "status": "unconfirmed",
-              "source": "https://rrbbhopal.gov.in/hcen0625.htm"
+              "status": "confirmed",
+              "value": {
+                "en": "RRB's notice of 13.02.2026: the exam city and date link opens 10 days before the exam, and the e-call letter (admit card) about 4 days before the exam date shown in that link.",
+                "hi": "RRB की 13.02.2026 की सूचना: परीक्षा शहर और तारीख़ का लिंक परीक्षा से 10 दिन पहले खुलता है, और ई-कॉल लेटर (प्रवेश पत्र) उस लिंक में दी गई परीक्षा तारीख़ से लगभग 4 दिन पहले।"
+              },
+              "source": "https://www.rrbchennai.gov.in/downloads/CBT-1%20Tentative%20Exam%20Date%2006%202025%20NTPC%20Graduate-combined.pdf"
             },
             {
               "stage": "answerKey",
@@ -191,13 +207,21 @@
             },
             {
               "stage": "exam",
-              "status": "unconfirmed",
-              "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/"
+              "status": "confirmed",
+              "value": {
+                "en": "CBT 1 held on 7–9 May and 13–20 June 2026, as set in RRB's revised schedule of 01.06.2026",
+                "hi": "CBT 1: 7–9 मई और 13–20 जून 2026 को हुई, RRB के 01.06.2026 के संशोधित कार्यक्रम के अनुसार"
+              },
+              "source": "https://www.rrbcdg.gov.in/uploads/2025/07-NTPCUG/072025NTPCUG-CBT1_RevisedSchedule.pdf"
             },
             {
               "stage": "admit",
-              "status": "unconfirmed",
-              "source": "https://rrbsecunderabad.gov.in/advertisement_category/cen-07-2025-ntpc-under-graduate/"
+              "status": "confirmed",
+              "value": {
+                "en": "RRB's notice of 01.06.2026: the exam city and date link opens 10 days before the exam, and the e-call letter (admit card) about 4 days before the exam date shown in that link.",
+                "hi": "RRB की 01.06.2026 की सूचना: परीक्षा शहर और तारीख़ का लिंक परीक्षा से 10 दिन पहले खुलता है, और ई-कॉल लेटर (प्रवेश पत्र) उस लिंक में दी गई परीक्षा तारीख़ से लगभग 4 दिन पहले।"
+              },
+              "source": "https://www.rrbcdg.gov.in/uploads/2025/07-NTPCUG/072025NTPCUG-CBT1_RevisedSchedule.pdf"
             },
             {
               "stage": "answerKey",

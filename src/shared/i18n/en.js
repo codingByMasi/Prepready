@@ -42,6 +42,8 @@ export const en = {
   examNotConfirmed: 'Not confirmed',
   examFactsTitle: 'Eligibility and selection: what the official notices say',
   examFactRef: 'source: ',
+  examNowTitle: 'Where the latest cycle stands',
+  examNowLater: 'Preparing for the next cycle? The pattern, practice sets and mock tests on this page are for you.',
   examPendingTitle: 'Not confirmed yet',
   examPendingNote: 'We could not read these in an official notice, so we do not guess them here. Check the official notice before you apply.',
   examNoMockUnconfirmed: 'No full mock test for this exam yet, because its pattern (questions and marks in each part) is not confirmed from an official notice. Use the practice sets below.',

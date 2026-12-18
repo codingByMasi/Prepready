@@ -6,6 +6,7 @@ import { hydrateRoot } from 'react-dom/client';
 import { App } from '../app/App.jsx';
 import { renderPage } from '../entryServer.jsx';
 import { allRoutes } from '../app/pageData.js';
+import { pathFor } from '../app/routes.js';
 
 globalThis.IS_REACT_ACT_ENVIRONMENT = true;
 
@@ -78,6 +79,27 @@ describe('exam guides with section marks and without mocks', () => {
     ({ root } = mount({ kind: 'exam', country: 'in', lang: 'en', exam: 'up-police-constable' }));
     expect(document.body.textContent).toContain('is not confirmed from an official notice');
     expect(document.body.textContent).not.toContain('The pattern above is confirmed');
+    act(() => root.unmount());
+  });
+});
+
+describe('railway guides say where the latest cycle stands', () => {
+  const cases = [
+    ['rrb-group-d', ['17–21', '30.07.2026'], ['physical-standards/#rrb-group-d-cen-09-2025']],
+    ['rrb-ntpc', ['13–20', '10.07.2026'], ['rrb-ntpc/cbt-2/']],
+  ];
+  it.each(cases.flatMap(([exam, words, next]) => ['en', 'hi'].map((lang) => [exam, lang, words, next])))('%s %s: CBT held, with links to pages that exist', (exam, lang, words, next) => {
+    const { errors, root } = mount({ kind: 'exam', country: 'in', lang, exam });
+    expect(errors).not.toHaveBeenCalled();
+    const text = document.body.textContent;
+    expect(text).toContain(lang === 'en' ? 'Where the latest cycle stands' : 'ताज़ा भर्ती अभी कहाँ है');
+    for (const w of words) expect(text).toContain(w);
+    const paths = new Set(allRoutes().map(pathFor));
+    for (const n of next) {
+      const href = `/in/${lang}/${n}`;
+      expect(links()).toContain(href);
+      expect(paths.has(href.split('#')[0]), href).toBe(true);
+    }
     act(() => root.unmount());
   });
 });

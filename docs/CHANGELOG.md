@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.25.0 (not released)
+579 pages and 404.html (no new pages), 571 in the sitemap. 3,501 tests pass.
+
+### RRB exam dates from official schedules
+- Exam dates page (src/content/dates/in.json): three current railway cycles had the exam row as "unconfirmed" though RRB had published the dates. Each date was read in the official PDF and the row now links that PDF:
+  - RRB Group D CEN 09/2025: held 3–6, 9–14, 17–21 and 25 August 2026 (16 days), RRB Ahmedabad revised CBT schedule of 30.07.2026.
+  - RRB NTPC UG CEN 07/2025: CBT 1 held 7–9 May and 13–20 June 2026, RRB Chandigarh revised CBT 1 schedule of 01.06.2026.
+  - RRB NTPC Graduate CEN 06/2025: CBT 1 scheduled 16–27 March 2026, RRB Chennai tentative schedule of 13.02.2026.
+  - The admit card row of each now says what the same notice says: exam city and date link 10 days before the exam, e-call letter about 4 days before. Answer key and result rows stay unconfirmed.
+- RRB Group D and RRB NTPC guides: new "Where the latest cycle stands" block under the intro (optional pack fields `cycleNow` and `nextSteps`, shown by ExamPage.jsx), with the official schedule for each line. Group D points students waiting for the PET list to the PET standards; NTPC points shortlisted students to the CBT 2 guide and shows the Graduate CBT 2 date (10.07.2026, RRB Chennai tentative schedule of 12.06.2026). Packs checked 18.12.2026.
+- Guard test in src/content/examDates.test.js: a current cycle whose notice is more than 6 months older than the file's lastChecked and whose exam row is still "unconfirmed" fails, naming the cycle. Cycles with no notice row (RRB ALP, Section Controller) are not covered; ALP's CBT 1 date is on the check-later list.
+- Tests: pack checks for `cycleNow` (official host, same numbers in both languages) and `nextSteps` paths; fake-browser test that both guides show the block in English and Hindi and link only to pages the build makes. The CBT 2 link test now finds the guide's link among both CBT 2 links.
+
 ## 0.24.0 (not released)
 579 pages and 404.html (20 new), 571 in the sitemap. 3,496 tests pass.
 
