@@ -80,6 +80,12 @@ function describe(r, lang) {
       const e = examById(r.country, r.exam);
       return { title: t('spTitle', { exam: pick(e.name, lang) }), kind: 'page', words: [...examWords(e), ...bothT('spCrumb'), ...bothT('spSearchWords')] };
     }
+    case 'stage': case 'stagePractice': case 'stageMock': {
+      // A later stage (RRB NTPC CBT 2): found by its exam's words and "cbt 2", "second stage", "dusra charan" (the Hinglish list adds more).
+      const e = examById(r.country, r.exam);
+      const kind = r.kind === 'stageMock' ? 'mock' : 'page';
+      return { title: fittedSeo(r).title, kind, words: [...examWords(e), ...bothT('stgSearchWords'), ...(kind === 'mock' ? bothT('searchKind_mock') : [])] };
+    }
     case 'info':
       return { title: t(infoTitles[r.page]), kind: 'page', words: bothT(infoTitles[r.page]) };
     default: {

@@ -21,6 +21,8 @@ export const examsIn = (country) => exams.filter((e) => e.country === country);
 export const examById = (country, id) => exams.find((e) => e.country === country && e.id === id);
 export const setsIn = (country) => sets.filter((s) => s.country === country);
 export const setBySlug = (country, slug) => sets.find((s) => s.country === country && s.slug === slug);
-export const setsForExam = (exam) => sets.filter((s) => s.country === exam.country && poolOf(exam).some((id) => s.exams.includes(id)));
+// A set made for one stage of an exam ("stage": "cbt-2") belongs only to that stage's pack, so first-stage lists and mocks never take it.
+export const sameStage = (s, exam) => (s.stage || null) === (exam.stage || null);
+export const setsForExam = (exam) => sets.filter((s) => s.country === exam.country && sameStage(s, exam) && poolOf(exam).some((id) => s.exams.includes(id)));
 
 export { countries, countryById };

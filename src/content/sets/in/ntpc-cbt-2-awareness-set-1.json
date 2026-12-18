@@ -1,0 +1,589 @@
+{
+  "slug": "ntpc-cbt-2-awareness-set-1",
+  "subject": "awareness",
+  "topic": "ntpc-cbt-2-awareness",
+  "level": "hard",
+  "exams": [
+    "rrb-ntpc"
+  ],
+  "stage": "cbt-2",
+  "title": {
+    "en": "RRB NTPC CBT 2 general awareness practice set 1",
+    "hi": "RRB NTPC CBT 2 सामान्य जागरूकता अभ्यास सेट 1"
+  },
+  "topicName": {
+    "en": "RRB NTPC CBT 2 general awareness",
+    "hi": "RRB NTPC CBT 2 सामान्य जागरूकता"
+  },
+  "intro": {
+    "en": [
+      "CBT 2 asks 50 general awareness questions, 10 more than CBT 1. This set mixes polity, history, geography, science, computers, space, world organisations and current affairs, the areas the notice lists. Static facts are ones that do not change; current affairs questions come only from our PIB news summaries."
+    ],
+    "hi": [
+      "CBT 2 में सामान्य जागरूकता के 50 प्रश्न आते हैं, CBT 1 से 10 ज़्यादा। इस सेट में राजव्यवस्था, इतिहास, भूगोल, विज्ञान, कंप्यूटर, अंतरिक्ष, विश्व संगठन और करंट अफ़ेयर्स मिले-जुले हैं, जो सूचना में दिए क्षेत्र हैं। स्थिर तथ्य ऐसे हैं जो बदलते नहीं; करंट अफ़ेयर्स के प्रश्न केवल हमारे PIB समाचार सारांशों से हैं।"
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "questions": [
+    {
+      "id": "n2g1-01",
+      "q": {
+        "en": "By which Constitutional Amendment were the Fundamental Duties added to the Constitution of India?",
+        "hi": "भारत के संविधान में मौलिक कर्तव्य किस संविधान संशोधन से जोड़े गए?"
+      },
+      "options": {
+        "en": [
+          "52nd Amendment",
+          "73rd Amendment",
+          "42nd Amendment",
+          "44th Amendment"
+        ],
+        "hi": [
+          "52वाँ संशोधन",
+          "73वाँ संशोधन",
+          "42वाँ संशोधन",
+          "44वाँ संशोधन"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The Constitution (Forty-second Amendment) Act, 1976 added Part IVA, Article 51A, which lists the Fundamental Duties.",
+        "hi": "संविधान (बयालीसवाँ संशोधन) अधिनियम, 1976 ने भाग IVA, अनुच्छेद 51A जोड़ा, जिसमें मौलिक कर्तव्य दिए हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against the Constitution of India as published on legislative.gov.in (https://legislative.gov.in/constitution-of-india/), Part IVA, Article 51A and its footnote on the Forty-second Amendment, 1976."
+    },
+    {
+      "id": "n2g1-02",
+      "q": {
+        "en": "Article 21A, the right to free and compulsory education, was inserted by which Constitutional Amendment?",
+        "hi": "अनुच्छेद 21A, निःशुल्क और अनिवार्य शिक्षा का अधिकार, किस संविधान संशोधन से जोड़ा गया?"
+      },
+      "options": {
+        "en": [
+          "73rd Amendment",
+          "61st Amendment",
+          "91st Amendment",
+          "86th Amendment"
+        ],
+        "hi": [
+          "73वाँ संशोधन",
+          "61वाँ संशोधन",
+          "91वाँ संशोधन",
+          "86वाँ संशोधन"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The Constitution (Eighty-sixth Amendment) Act, 2002 inserted Article 21A for children aged 6 to 14.",
+        "hi": "संविधान (छियासीवाँ संशोधन) अधिनियम, 2002 ने 6 से 14 वर्ष के बच्चों के लिए अनुच्छेद 21A जोड़ा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against the Constitution of India as published on legislative.gov.in (https://legislative.gov.in/constitution-of-india/), Article 21A and its footnote on the Eighty-sixth Amendment, 2002."
+    },
+    {
+      "id": "n2g1-03",
+      "q": {
+        "en": "Who presides over a joint sitting of the two Houses of Parliament?",
+        "hi": "संसद के दोनों सदनों की संयुक्त बैठक की अध्यक्षता कौन करता है?"
+      },
+      "options": {
+        "en": [
+          "Speaker of the Lok Sabha",
+          "Vice-President of India",
+          "President of India",
+          "Prime Minister"
+        ],
+        "hi": [
+          "लोकसभा अध्यक्ष",
+          "भारत के उपराष्ट्रपति",
+          "भारत के राष्ट्रपति",
+          "प्रधानमंत्री"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Under Article 118(4), the Speaker of the Lok Sabha presides over a joint sitting. The President only calls it (Article 108).",
+        "hi": "अनुच्छेद 118(4) के अनुसार संयुक्त बैठक की अध्यक्षता लोकसभा अध्यक्ष करते हैं। राष्ट्रपति केवल बैठक बुलाते हैं (अनुच्छेद 108)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against the Constitution of India as published on legislative.gov.in (https://legislative.gov.in/constitution-of-india/), Articles 108 and 118(4)."
+    },
+    {
+      "id": "n2g1-04",
+      "q": {
+        "en": "What is the minimum age to become a member of the Rajya Sabha?",
+        "hi": "राज्यसभा का सदस्य बनने के लिए न्यूनतम आयु कितनी है?"
+      },
+      "options": {
+        "en": [
+          "21 years",
+          "30 years",
+          "25 years",
+          "35 years"
+        ],
+        "hi": [
+          "21 वर्ष",
+          "30 वर्ष",
+          "25 वर्ष",
+          "35 वर्ष"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Article 84(b): at least 30 years for the Council of States (Rajya Sabha) and 25 years for the House of the People (Lok Sabha).",
+        "hi": "अनुच्छेद 84(b): राज्यसभा के लिए कम से कम 30 वर्ष और लोकसभा के लिए 25 वर्ष।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against the Constitution of India as published on legislative.gov.in (https://legislative.gov.in/constitution-of-india/), Article 84(b)."
+    },
+    {
+      "id": "n2g1-05",
+      "q": {
+        "en": "In which year was the Battle of Plassey fought?",
+        "hi": "प्लासी का युद्ध किस वर्ष लड़ा गया?"
+      },
+      "options": {
+        "en": [
+          "1761",
+          "1857",
+          "1757",
+          "1764"
+        ],
+        "hi": [
+          "1761",
+          "1857",
+          "1757",
+          "1764"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The Battle of Plassey was fought in 1757 between Siraj-ud-daulah and the East India Company under Robert Clive. 1764 is the Battle of Buxar.",
+        "hi": "प्लासी का युद्ध 1757 में सिराजुद्दौला और रॉबर्ट क्लाइव के नेतृत्व वाली ईस्ट इंडिया कंपनी के बीच हुआ। 1764 बक्सर का युद्ध है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against NCERT Class 8 History, Our Pasts III, chapter 2 'From Trade to Territory' (ncert.nic.in textbooks)."
+    },
+    {
+      "id": "n2g1-06",
+      "q": {
+        "en": "In which year did Mahatma Gandhi lead the Salt March from Sabarmati to Dandi?",
+        "hi": "महात्मा गांधी ने साबरमती से दांडी तक नमक यात्रा किस वर्ष निकाली?"
+      },
+      "options": {
+        "en": [
+          "1920",
+          "1942",
+          "1919",
+          "1930"
+        ],
+        "hi": [
+          "1920",
+          "1942",
+          "1919",
+          "1930"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The Salt March began on 12 March 1930 and reached Dandi on 6 April 1930, starting the Civil Disobedience Movement.",
+        "hi": "नमक यात्रा 12 मार्च 1930 को शुरू हुई और 6 अप्रैल 1930 को दांडी पहुँची, जिससे सविनय अवज्ञा आंदोलन शुरू हुआ।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against NCERT Class 10 History, India and the Contemporary World II, chapter 2 'Nationalism in India', section on the Salt March."
+    },
+    {
+      "id": "n2g1-07",
+      "q": {
+        "en": "Who presided over the first session of the Indian National Congress in 1885?",
+        "hi": "1885 में भारतीय राष्ट्रीय कांग्रेस के पहले अधिवेशन की अध्यक्षता किसने की?"
+      },
+      "options": {
+        "en": [
+          "W. C. Bonnerjee",
+          "Dadabhai Naoroji",
+          "A. O. Hume",
+          "Surendranath Banerjee"
+        ],
+        "hi": [
+          "डब्ल्यू. सी. बनर्जी",
+          "दादाभाई नौरोजी",
+          "ए. ओ. ह्यूम",
+          "सुरेंद्रनाथ बनर्जी"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The first session met in Bombay in December 1885 with W. C. Bonnerjee as President. A. O. Hume helped found the Congress but did not preside.",
+        "hi": "पहला अधिवेशन दिसंबर 1885 में बंबई में हुआ, जिसके अध्यक्ष डब्ल्यू. सी. बनर्जी थे। ए. ओ. ह्यूम ने कांग्रेस की स्थापना में मदद की, पर अध्यक्षता नहीं की।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against the Indian National Congress list of past presidents and NCERT Class 8 History, Our Pasts III, chapter 9 'The Making of the National Movement'."
+    },
+    {
+      "id": "n2g1-08",
+      "q": {
+        "en": "Which is the longest river of peninsular India?",
+        "hi": "प्रायद्वीपीय भारत की सबसे लंबी नदी कौन-सी है?"
+      },
+      "options": {
+        "en": [
+          "Kaveri",
+          "Godavari",
+          "Krishna",
+          "Narmada"
+        ],
+        "hi": [
+          "कावेरी",
+          "गोदावरी",
+          "कृष्णा",
+          "नर्मदा"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Godavari, about 1,500 km long, is the largest peninsular river and is often called the Dakshin Ganga.",
+        "hi": "लगभग 1,500 किमी लंबी गोदावरी प्रायद्वीप की सबसे बड़ी नदी है और इसे अक्सर दक्षिण गंगा कहा जाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against NCERT Class 9 Geography, Contemporary India I, chapter 3 'Drainage', section on the Godavari basin."
+    },
+    {
+      "id": "n2g1-09",
+      "q": {
+        "en": "The Tropic of Cancer does NOT pass through which of these states?",
+        "hi": "कर्क रेखा इनमें से किस राज्य से होकर नहीं गुजरती?"
+      },
+      "options": {
+        "en": [
+          "Tripura",
+          "Jharkhand",
+          "Odisha",
+          "Gujarat"
+        ],
+        "hi": [
+          "त्रिपुरा",
+          "झारखंड",
+          "ओडिशा",
+          "गुजरात"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The Tropic of Cancer passes through Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram. It does not pass through Odisha.",
+        "hi": "कर्क रेखा गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिज़ोरम से होकर गुजरती है। यह ओडिशा से नहीं गुजरती।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against NCERT Class 9 Geography, Contemporary India I, chapter 1 'India: Size and Location' (map of the Tropic of Cancer across India)."
+    },
+    {
+      "id": "n2g1-10",
+      "q": {
+        "en": "Which vitamin is made in the human skin in the presence of sunlight?",
+        "hi": "सूर्य के प्रकाश में मानव त्वचा में कौन-सा विटामिन बनता है?"
+      },
+      "options": {
+        "en": [
+          "Vitamin C",
+          "Vitamin K",
+          "Vitamin D",
+          "Vitamin A"
+        ],
+        "hi": [
+          "विटामिन C",
+          "विटामिन K",
+          "विटामिन D",
+          "विटामिन A"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The skin makes vitamin D in sunlight. It helps the body use calcium for bones and teeth; lack of it causes rickets.",
+        "hi": "सूर्य के प्रकाश में त्वचा विटामिन D बनाती है। यह हड्डियों और दाँतों के लिए कैल्शियम के उपयोग में मदद करता है; इसकी कमी से रिकेट्स होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against NCERT Class 6 Science, chapter 2 'Components of Food', table of vitamins and the note on vitamin D and sunlight."
+    },
+    {
+      "id": "n2g1-11",
+      "q": {
+        "en": "What is the pH of a neutral solution such as pure water at 25 °C?",
+        "hi": "25 °C पर शुद्ध जल जैसे उदासीन विलयन का pH कितना होता है?"
+      },
+      "options": {
+        "en": [
+          "1",
+          "14",
+          "10",
+          "7"
+        ],
+        "hi": [
+          "1",
+          "14",
+          "10",
+          "7"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "On the pH scale from 0 to 14, 7 is neutral; below 7 is acidic and above 7 is basic.",
+        "hi": "0 से 14 के pH पैमाने पर 7 उदासीन है; 7 से कम अम्लीय और 7 से अधिक क्षारीय है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against NCERT Class 10 Science, chapter 2 'Acids, Bases and Salts', section on the pH scale."
+    },
+    {
+      "id": "n2g1-12",
+      "q": {
+        "en": "Which part of the human eye controls how much light enters it?",
+        "hi": "मानव आँख का कौन-सा भाग नियंत्रित करता है कि उसमें कितना प्रकाश जाए?"
+      },
+      "options": {
+        "en": [
+          "Iris",
+          "Retina",
+          "Cornea",
+          "Lens"
+        ],
+        "hi": [
+          "परितारिका (आइरिस)",
+          "रेटिना",
+          "कॉर्निया",
+          "लेंस"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The iris controls the size of the pupil, and so the amount of light that enters the eye.",
+        "hi": "परितारिका (आइरिस) पुतली का आकार नियंत्रित करती है, और इसी से आँख में जाने वाले प्रकाश की मात्रा तय होती है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against NCERT Class 10 Science, chapter 'The Human Eye and the Colourful World', section 'The Human Eye'."
+    },
+    {
+      "id": "n2g1-13",
+      "q": {
+        "en": "In computer basics, what does HTTP stand for?",
+        "hi": "कंप्यूटर की बुनियादी बातों में HTTP का पूरा नाम क्या है?"
+      },
+      "options": {
+        "en": [
+          "Host Text Transfer Protocol",
+          "HyperText Transfer Protocol",
+          "High Transfer Text Protocol",
+          "HyperText Transmission Program"
+        ],
+        "hi": [
+          "Host Text Transfer Protocol",
+          "HyperText Transfer Protocol",
+          "High Transfer Text Protocol",
+          "HyperText Transmission Program"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "HTTP is the HyperText Transfer Protocol, the set of rules a browser uses to fetch web pages from a server.",
+        "hi": "HTTP का पूरा नाम HyperText Transfer Protocol है, यानी वे नियम जिनसे ब्राउज़र सर्वर से वेब पेज लाता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against IETF RFC 9110 'HTTP Semantics' (https://www.rfc-editor.org/rfc/rfc9110), title and introduction."
+    },
+    {
+      "id": "n2g1-14",
+      "q": {
+        "en": "What was the name of the lander of ISRO's Chandrayaan-3 mission?",
+        "hi": "इसरो के चंद्रयान-3 मिशन के लैंडर का नाम क्या था?"
+      },
+      "options": {
+        "en": [
+          "Aryabhata",
+          "Mangalyaan",
+          "Vikram",
+          "Pragyan"
+        ],
+        "hi": [
+          "आर्यभट",
+          "मंगलयान",
+          "विक्रम",
+          "प्रज्ञान"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Chandrayaan-3's lander was Vikram and its rover was Pragyan. The lander touched down near the Moon's south pole on 23 August 2023.",
+        "hi": "चंद्रयान-3 का लैंडर विक्रम और रोवर प्रज्ञान था। लैंडर 23 अगस्त 2023 को चंद्रमा के दक्षिणी ध्रुव के पास उतरा।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against ISRO's Chandrayaan-3 mission page on isro.gov.in (lander Vikram, rover Pragyan, landing 23 August 2023)."
+    },
+    {
+      "id": "n2g1-15",
+      "q": {
+        "en": "Where is the headquarters of the International Court of Justice?",
+        "hi": "अंतरराष्ट्रीय न्यायालय (ICJ) का मुख्यालय कहाँ है?"
+      },
+      "options": {
+        "en": [
+          "Geneva",
+          "New York",
+          "Vienna",
+          "The Hague"
+        ],
+        "hi": [
+          "जिनेवा",
+          "न्यूयॉर्क",
+          "वियना",
+          "द हेग"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The International Court of Justice, the main court of the United Nations, sits in the Peace Palace in The Hague, Netherlands.",
+        "hi": "संयुक्त राष्ट्र का मुख्य न्यायालय, अंतरराष्ट्रीय न्यायालय, नीदरलैंड के द हेग में पीस पैलेस में स्थित है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against the International Court of Justice website icj-cij.org, page 'The Court' (seat at the Peace Palace, The Hague)."
+    },
+    {
+      "id": "n2g1-16",
+      "q": {
+        "en": "The women's reservation amendment that received the President's assent in December 2026 became which Act?",
+        "hi": "दिसंबर 2026 में राष्ट्रपति की स्वीकृति पाने वाला महिला आरक्षण संशोधन कौन-सा अधिनियम बना?"
+      },
+      "options": {
+        "en": [
+          "Constitution (107th Amendment) Act, 2026",
+          "Constitution (106th Amendment) Act, 2026",
+          "Constitution (132nd Amendment) Act, 2026",
+          "Constitution (105th Amendment) Act, 2026"
+        ],
+        "hi": [
+          "संविधान (107वाँ संशोधन) अधिनियम, 2026",
+          "संविधान (106वाँ संशोधन) अधिनियम, 2026",
+          "संविधान (132वाँ संशोधन) अधिनियम, 2026",
+          "संविधान (105वाँ संशोधन) अधिनियम, 2026"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The Constitution (132nd Amendment) Bill, 2026 became the Constitution (107th Amendment) Act, 2026. It allows one-third reservation for women in the Lok Sabha and the assemblies. Source: PIB press release (Government of India).",
+        "hi": "संविधान (132वाँ संशोधन) विधेयक, 2026 संविधान (107वाँ संशोधन) अधिनियम, 2026 बना। इससे लोकसभा और विधानसभाओं में महिलाओं को एक-तिहाई आरक्षण मिलेगा। स्रोत: PIB प्रेस विज्ञप्ति (भारत सरकार)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Current affairs: from this site's PIB current affairs bank, item ca-2026-12-12-women-reservation-amendment, written from PIB press release https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348852. Hand-checked against the bank item on 2026-12-18."
+    },
+    {
+      "id": "n2g1-17",
+      "q": {
+        "en": "According to the UNDP Human Development Report 2026, what is India's Human Development Index value?",
+        "hi": "UNDP मानव विकास रिपोर्ट 2026 के अनुसार भारत का मानव विकास सूचकांक मान कितना है?"
+      },
+      "options": {
+        "en": [
+          "0.685",
+          "0.700",
+          "0.436",
+          "0.799"
+        ],
+        "hi": [
+          "0.685",
+          "0.700",
+          "0.436",
+          "0.799"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "India's HDI value is 0.700, up from 0.436 in 1990, which places India in the High human development group for the first time. Source: PIB press release (Government of India).",
+        "hi": "भारत का मानव विकास सूचकांक मान 0.700 है, जो 1990 में 0.436 था; इससे भारत पहली बार उच्च मानव विकास समूह में आया। स्रोत: PIB प्रेस विज्ञप्ति (भारत सरकार)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Current affairs: from this site's PIB current affairs bank, item ca-2026-12-02-human-development-report, written from PIB press release https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344817. Hand-checked against the bank item on 2026-12-18."
+    },
+    {
+      "id": "n2g1-18",
+      "q": {
+        "en": "Which traditional martial art of Telangana is a demonstration sport at the 8th Khelo India Youth Games?",
+        "hi": "8वें खेलो इंडिया यूथ गेम्स में तेलंगाना की कौन-सी पारंपरिक मार्शल आर्ट प्रदर्शन खेल है?"
+      },
+      "options": {
+        "en": [
+          "Thang-Ta",
+          "Gatka",
+          "Karra Samu",
+          "Kalaripayattu"
+        ],
+        "hi": [
+          "थांग-टा",
+          "गतका",
+          "करा सामू",
+          "कलारीपयट्टू"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The 8th Khelo India Youth Games in Telangana have 2 demonstration sports: sailing and Karra Samu, Telangana's traditional martial art. Source: PIB press release (Government of India).",
+        "hi": "तेलंगाना में हो रहे 8वें खेलो इंडिया यूथ गेम्स में 2 प्रदर्शन खेल हैं: सेलिंग और तेलंगाना की पारंपरिक मार्शल आर्ट करा सामू। स्रोत: PIB प्रेस विज्ञप्ति (भारत सरकार)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Current affairs: from this site's PIB current affairs bank, item ca-2026-12-09-khelo-india-youth-games, written from PIB press release https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347383. Hand-checked against the bank item on 2026-12-18."
+    },
+    {
+      "id": "n2g1-19",
+      "q": {
+        "en": "Which Vande Bharat Sleeper route had the highest occupancy, 122%, as reported by Indian Railways in December 2026?",
+        "hi": "दिसंबर 2026 में भारतीय रेल के अनुसार किस वंदे भारत स्लीपर मार्ग की ऑक्यूपेंसी सबसे ज़्यादा, 122%, रही?"
+      },
+      "options": {
+        "en": [
+          "Howrah-Guwahati (Kamakhya)",
+          "Banaras-Delhi",
+          "Jammu Tawi-Srinagar",
+          "Mumbai-Bengaluru"
+        ],
+        "hi": [
+          "हावड़ा-गुवाहाटी (कामाख्या)",
+          "बनारस-दिल्ली",
+          "जम्मू तवी-श्रीनगर",
+          "मुंबई-बेंगलुरु"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The 6 Vande Bharat Sleeper services ran at 112% occupancy overall; the Mumbai-Bengaluru route was the highest at 122%. Source: PIB press release (Government of India).",
+        "hi": "6 वंदे भारत स्लीपर सेवाओं की कुल ऑक्यूपेंसी 112% रही; मुंबई-बेंगलुरु मार्ग सबसे ऊपर 122% पर रहा। स्रोत: PIB प्रेस विज्ञप्ति (भारत सरकार)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Current affairs: from this site's PIB current affairs bank, item ca-2026-12-05-vande-bharat-sleeper, written from PIB press release https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345903. Hand-checked against the bank item on 2026-12-18."
+    },
+    {
+      "id": "n2g1-20",
+      "q": {
+        "en": "After 'Henna: Rituals, Aesthetic and Social Practices' was added in December 2026, how many elements does India have on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity?",
+        "hi": "दिसंबर 2026 में 'Henna: Rituals, Aesthetic and Social Practices' के जुड़ने के बाद यूनेस्को की मानवता की अमूर्त सांस्कृतिक विरासत की प्रतिनिधि सूची में भारत के कितने तत्व हैं?"
+      },
+      "options": {
+        "en": [
+          "15",
+          "21",
+          "16",
+          "17"
+        ],
+        "hi": [
+          "15",
+          "21",
+          "16",
+          "17"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Henna was added on 3 December 2026 in a nomination led by the UAE that India joined. India now has 17 elements on the list. Source: PIB press release (Government of India).",
+        "hi": "मेहंदी (Henna) को 3 दिसंबर 2026 को UAE के नेतृत्व वाले नामांकन में जोड़ा गया, जिसमें भारत भी शामिल था। अब इस सूची में भारत के 17 तत्व हैं। स्रोत: PIB प्रेस विज्ञप्ति (भारत सरकार)।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Current affairs: from this site's PIB current affairs bank, item ca-2026-12-04-henna-unesco, written from PIB press release https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345493. Hand-checked against the bank item on 2026-12-18."
+    }
+  ]
+}

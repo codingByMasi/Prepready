@@ -1,0 +1,449 @@
+{
+  "slug": "ntpc-cbt-2-awareness-set-2",
+  "subject": "awareness",
+  "topic": "ntpc-cbt-2-awareness",
+  "level": "hard",
+  "exams": [
+    "rrb-ntpc"
+  ],
+  "stage": "cbt-2",
+  "title": {
+    "en": "RRB NTPC CBT 2 general awareness practice set 2",
+    "hi": "RRB NTPC CBT 2 सामान्य जागरूकता अभ्यास सेट 2"
+  },
+  "topicName": {
+    "en": "RRB NTPC CBT 2 general awareness",
+    "hi": "RRB NTPC CBT 2 सामान्य जागरूकता"
+  },
+  "intro": {
+    "en": [
+      "A second general awareness set at CBT 2 level, on art and culture, monuments, Indian literature, the economy, transport, the environment, flora and fauna, the Constitution, science, famous personalities and sports."
+    ],
+    "hi": [
+      "CBT 2 स्तर का दूसरा सामान्य जागरूकता सेट: कला और संस्कृति, स्मारक, भारतीय साहित्य, अर्थव्यवस्था, परिवहन, पर्यावरण, वनस्पति और जीव, संविधान, विज्ञान, प्रसिद्ध व्यक्तित्व और खेल।"
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "questions": [
+    {
+      "id": "n2g2-01",
+      "q": {
+        "en": "Kathakali is a classical dance form of which state?",
+        "hi": "कथकली किस राज्य का शास्त्रीय नृत्य है?"
+      },
+      "options": {
+        "en": [
+          "Tamil Nadu",
+          "Odisha",
+          "Manipur",
+          "Kerala"
+        ],
+        "hi": [
+          "तमिलनाडु",
+          "ओडिशा",
+          "मणिपुर",
+          "केरल"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Kathakali, a dance-drama with elaborate make-up and masks, comes from Kerala. Bharatanatyam is from Tamil Nadu, Odissi from Odisha and Manipuri from Manipur.",
+        "hi": "कथकली, विस्तृत श्रृंगार और मुखौटों वाला नृत्य-नाट्य, केरल का है। भरतनाट्यम तमिलनाडु, ओडिसी ओडिशा और मणिपुरी मणिपुर का है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against the Ministry of Culture page on classical dances (indiaculture.gov.in) and the Sangeet Natak Akademi list of classical dance forms."
+    },
+    {
+      "id": "n2g2-02",
+      "q": {
+        "en": "The Sun Temple at Konark is in which state?",
+        "hi": "कोणार्क का सूर्य मंदिर किस राज्य में है?"
+      },
+      "options": {
+        "en": [
+          "Odisha",
+          "Gujarat",
+          "Andhra Pradesh",
+          "West Bengal"
+        ],
+        "hi": [
+          "ओडिशा",
+          "गुजरात",
+          "आंध्र प्रदेश",
+          "पश्चिम बंगाल"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The Konark Sun Temple, built in the 13th century in the shape of a giant chariot, is in Odisha and is a UNESCO World Heritage Site. (Modhera's Sun Temple is in Gujarat.)",
+        "hi": "विशाल रथ के आकार का 13वीं सदी का कोणार्क सूर्य मंदिर ओडिशा में है और यूनेस्को विश्व धरोहर स्थल है। (मोढेरा का सूर्य मंदिर गुजरात में है।)"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against the UNESCO World Heritage List entry 'Sun Temple, Konârak' (whc.unesco.org/en/list/246) and the Archaeological Survey of India (asi.nic.in)."
+    },
+    {
+      "id": "n2g2-03",
+      "q": {
+        "en": "Who wrote 'Gitanjali', for which the Nobel Prize in Literature was given in 1913?",
+        "hi": "'गीतांजलि' किसने लिखी, जिसके लिए 1913 में साहित्य का नोबेल पुरस्कार मिला?"
+      },
+      "options": {
+        "en": [
+          "Premchand",
+          "Rabindranath Tagore",
+          "Bankim Chandra Chattopadhyay",
+          "Sarojini Naidu"
+        ],
+        "hi": [
+          "प्रेमचंद",
+          "रवींद्रनाथ टैगोर",
+          "बंकिम चंद्र चट्टोपाध्याय",
+          "सरोजिनी नायडू"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Rabindranath Tagore won the 1913 Nobel Prize in Literature, the first given to an Asian, mainly for 'Gitanjali'.",
+        "hi": "रवींद्रनाथ टैगोर को 1913 में साहित्य का नोबेल पुरस्कार मिला, जो किसी एशियाई को पहली बार मिला, मुख्यतः 'गीतांजलि' के लिए।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against nobelprize.org, 'The Nobel Prize in Literature 1913' (Rabindranath Tagore)."
+    },
+    {
+      "id": "n2g2-04",
+      "q": {
+        "en": "In which year was the Reserve Bank of India set up?",
+        "hi": "भारतीय रिज़र्व बैंक की स्थापना किस वर्ष हुई?"
+      },
+      "options": {
+        "en": [
+          "1949",
+          "1969",
+          "1935",
+          "1947"
+        ],
+        "hi": [
+          "1949",
+          "1969",
+          "1935",
+          "1947"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "The RBI started work on 1 April 1935 under the Reserve Bank of India Act, 1934. It was nationalised in 1949.",
+        "hi": "RBI ने भारतीय रिज़र्व बैंक अधिनियम, 1934 के तहत 1 अप्रैल 1935 को काम शुरू किया। 1949 में इसका राष्ट्रीयकरण हुआ।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against rbi.org.in, About Us, 'Overview' (established 1 April 1935; nationalised 1949)."
+    },
+    {
+      "id": "n2g2-05",
+      "q": {
+        "en": "From which date did the Goods and Services Tax (GST) come into force in India?",
+        "hi": "भारत में वस्तु एवं सेवा कर (GST) किस तारीख़ से लागू हुआ?"
+      },
+      "options": {
+        "en": [
+          "1 April 2017",
+          "1 July 2016",
+          "1 January 2018",
+          "1 July 2017"
+        ],
+        "hi": [
+          "1 अप्रैल 2017",
+          "1 जुलाई 2016",
+          "1 जनवरी 2018",
+          "1 जुलाई 2017"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "GST came into force across India on 1 July 2017, after the Constitution (One Hundred and First Amendment) Act, 2016.",
+        "hi": "संविधान (एक सौ एकवाँ संशोधन) अधिनियम, 2016 के बाद GST पूरे भारत में 1 जुलाई 2017 से लागू हुआ।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against the GST Council website gstcouncil.gov.in and the CBIC GST portal cbic-gst.gov.in (GST in force from 1 July 2017)."
+    },
+    {
+      "id": "n2g2-06",
+      "q": {
+        "en": "India's first passenger train ran between Bombay (Bori Bunder) and Thane in which year?",
+        "hi": "भारत की पहली यात्री ट्रेन बंबई (बोरी बंदर) और ठाणे के बीच किस वर्ष चली?"
+      },
+      "options": {
+        "en": [
+          "1853",
+          "1857",
+          "1869",
+          "1835"
+        ],
+        "hi": [
+          "1853",
+          "1857",
+          "1869",
+          "1835"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "The first passenger train ran on 16 April 1853 between Bori Bunder (Bombay) and Thane, about 34 km.",
+        "hi": "पहली यात्री ट्रेन 16 अप्रैल 1853 को बोरी बंदर (बंबई) और ठाणे के बीच लगभग 34 किमी चली।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against the Indian Railways history pages on indianrailways.gov.in (first train, 16 April 1853, Bori Bunder to Thane)."
+    },
+    {
+      "id": "n2g2-07",
+      "q": {
+        "en": "The Montreal Protocol is an international agreement to protect what?",
+        "hi": "मॉन्ट्रियल प्रोटोकॉल किसकी रक्षा के लिए अंतरराष्ट्रीय समझौता है?"
+      },
+      "options": {
+        "en": [
+          "Ocean coral reefs",
+          "The ozone layer",
+          "Wetlands",
+          "Migratory birds"
+        ],
+        "hi": [
+          "समुद्री प्रवाल भित्तियाँ",
+          "ओज़ोन परत",
+          "आर्द्रभूमि",
+          "प्रवासी पक्षी"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "The Montreal Protocol (1987) phases out substances such as CFCs that deplete the ozone layer. Wetlands are covered by the Ramsar Convention.",
+        "hi": "मॉन्ट्रियल प्रोटोकॉल (1987) CFC जैसे पदार्थों को धीरे-धीरे बंद करता है जो ओज़ोन परत को नुकसान पहुँचाते हैं। आर्द्रभूमि के लिए रामसर समझौता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against the UNEP Ozone Secretariat page on the Montreal Protocol (ozone.unep.org)."
+    },
+    {
+      "id": "n2g2-08",
+      "q": {
+        "en": "Kaziranga National Park in Assam is best known for which animal?",
+        "hi": "असम का काज़ीरंगा राष्ट्रीय उद्यान किस जानवर के लिए सबसे प्रसिद्ध है?"
+      },
+      "options": {
+        "en": [
+          "Snow leopard",
+          "Great Indian bustard",
+          "One-horned rhinoceros",
+          "Asiatic lion"
+        ],
+        "hi": [
+          "हिम तेंदुआ",
+          "गोडावण (ग्रेट इंडियन बस्टर्ड)",
+          "एक सींग वाला गैंडा",
+          "एशियाई शेर"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Kaziranga, a UNESCO World Heritage Site, has the world's largest population of the one-horned rhinoceros. Asiatic lions live in Gir, Gujarat.",
+        "hi": "यूनेस्को विश्व धरोहर स्थल काज़ीरंगा में दुनिया में सबसे ज़्यादा एक सींग वाले गैंडे हैं। एशियाई शेर गुजरात के गिर में रहते हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against the UNESCO World Heritage List entry 'Kaziranga National Park' (whc.unesco.org/en/list/337)."
+    },
+    {
+      "id": "n2g2-09",
+      "q": {
+        "en": "Which Article of the Constitution provides for the Comptroller and Auditor General of India?",
+        "hi": "संविधान का कौन-सा अनुच्छेद भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) का प्रावधान करता है?"
+      },
+      "options": {
+        "en": [
+          "Article 280",
+          "Article 324",
+          "Article 76",
+          "Article 148"
+        ],
+        "hi": [
+          "अनुच्छेद 280",
+          "अनुच्छेद 324",
+          "अनुच्छेद 76",
+          "अनुच्छेद 148"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Article 148 provides for the CAG. Article 280 is the Finance Commission, Article 324 the Election Commission and Article 76 the Attorney-General.",
+        "hi": "अनुच्छेद 148 CAG का प्रावधान करता है। अनुच्छेद 280 वित्त आयोग, अनुच्छेद 324 निर्वाचन आयोग और अनुच्छेद 76 महान्यायवादी से जुड़ा है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against the Constitution of India as published on legislative.gov.in (https://legislative.gov.in/constitution-of-india/), Articles 76, 148, 280 and 324."
+    },
+    {
+      "id": "n2g2-10",
+      "q": {
+        "en": "Which Schedule of the Constitution lists the languages of India?",
+        "hi": "संविधान की कौन-सी अनुसूची भारत की भाषाओं की सूची देती है?"
+      },
+      "options": {
+        "en": [
+          "Seventh Schedule",
+          "Tenth Schedule",
+          "Ninth Schedule",
+          "Eighth Schedule"
+        ],
+        "hi": [
+          "सातवीं अनुसूची",
+          "दसवीं अनुसूची",
+          "नौवीं अनुसूची",
+          "आठवीं अनुसूची"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "The Eighth Schedule lists the languages (22 at present). The Seventh has the Union, State and Concurrent Lists, and the Tenth deals with anti-defection.",
+        "hi": "आठवीं अनुसूची में भाषाएँ हैं (अभी 22)। सातवीं में संघ, राज्य और समवर्ती सूचियाँ हैं, और दसवीं दल-बदल विरोधी है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against the Constitution of India as published on legislative.gov.in (https://legislative.gov.in/constitution-of-india/), Eighth Schedule (Articles 344(1) and 351)."
+    },
+    {
+      "id": "n2g2-11",
+      "q": {
+        "en": "The Palk Strait separates India from which country?",
+        "hi": "पाक जलडमरूमध्य भारत को किस देश से अलग करता है?"
+      },
+      "options": {
+        "en": [
+          "Sri Lanka",
+          "Maldives",
+          "Myanmar",
+          "Bangladesh"
+        ],
+        "hi": [
+          "श्रीलंका",
+          "मालदीव",
+          "म्यांमार",
+          "बांग्लादेश"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "Sri Lanka is separated from India by a narrow channel of sea formed by the Palk Strait and the Gulf of Mannar.",
+        "hi": "श्रीलंका, पाक जलडमरूमध्य और मन्नार की खाड़ी से बने समुद्र के संकरे भाग द्वारा भारत से अलग होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against NCERT Class 9 Geography, Contemporary India I, chapter 1 'India: Size and Location', section 'India and the World' / neighbours."
+    },
+    {
+      "id": "n2g2-12",
+      "q": {
+        "en": "Which blood vessels carry blood away from the heart to the organs of the body?",
+        "hi": "कौन-सी रक्त वाहिकाएँ रक्त को हृदय से शरीर के अंगों तक ले जाती हैं?"
+      },
+      "options": {
+        "en": [
+          "Lymph vessels",
+          "Arteries",
+          "Veins",
+          "Capillaries"
+        ],
+        "hi": [
+          "लसीका वाहिकाएँ",
+          "धमनियाँ",
+          "शिराएँ",
+          "केशिकाएँ"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "en": "Arteries carry blood away from the heart; they have thick elastic walls because the blood leaves under high pressure. Veins bring blood back.",
+        "hi": "धमनियाँ रक्त को हृदय से दूर ले जाती हैं; उनकी दीवारें मोटी और लचीली होती हैं क्योंकि रक्त ऊँचे दाब पर निकलता है। शिराएँ रक्त वापस लाती हैं।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against NCERT Class 10 Science, chapter 'Life Processes', section on transportation in human beings (blood vessels)."
+    },
+    {
+      "id": "n2g2-13",
+      "q": {
+        "en": "What is the chemical formula of baking soda?",
+        "hi": "खाने के सोडे (बेकिंग सोडा) का रासायनिक सूत्र क्या है?"
+      },
+      "options": {
+        "en": [
+          "NaCl",
+          "CaCO3",
+          "NaHCO3",
+          "Na2CO3"
+        ],
+        "hi": [
+          "NaCl",
+          "CaCO3",
+          "NaHCO3",
+          "Na2CO3"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "en": "Baking soda is sodium hydrogencarbonate, NaHCO3. Washing soda is Na2CO3·10H2O, common salt is NaCl and limestone is CaCO3.",
+        "hi": "बेकिंग सोडा सोडियम हाइड्रोजनकार्बोनेट, NaHCO3 है। धोने का सोडा Na2CO3·10H2O, साधारण नमक NaCl और चूना पत्थर CaCO3 है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against NCERT Class 10 Science, chapter 2 'Acids, Bases and Salts', section on baking soda."
+    },
+    {
+      "id": "n2g2-14",
+      "q": {
+        "en": "Who is widely known as the 'Missile Man of India'?",
+        "hi": "किसे व्यापक रूप से 'भारत का मिसाइल मैन' कहा जाता है?"
+      },
+      "options": {
+        "en": [
+          "Dr Vikram Sarabhai",
+          "Dr Homi J. Bhabha",
+          "Dr C. V. Raman",
+          "Dr A. P. J. Abdul Kalam"
+        ],
+        "hi": [
+          "डॉ. विक्रम साराभाई",
+          "डॉ. होमी जे. भाभा",
+          "डॉ. सी. वी. रमन",
+          "डॉ. ए. पी. जे. अब्दुल कलाम"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "en": "Dr A. P. J. Abdul Kalam led India's missile programme (Agni, Prithvi) at DRDO and was President of India from 2002 to 2007.",
+        "hi": "डॉ. ए. पी. जे. अब्दुल कलाम ने DRDO में भारत के मिसाइल कार्यक्रम (अग्नि, पृथ्वी) का नेतृत्व किया और 2002 से 2007 तक भारत के राष्ट्रपति रहे।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against the PIB and DRDO tributes to Dr A. P. J. Abdul Kalam (drdo.gov.in) and the Rashtrapati Bhavan list of former Presidents (presidentofindia.gov.in)."
+    },
+    {
+      "id": "n2g2-15",
+      "q": {
+        "en": "How many players does each team have on the field in a game of field hockey?",
+        "hi": "फ़ील्ड हॉकी के खेल में मैदान पर हर टीम के कितने खिलाड़ी होते हैं?"
+      },
+      "options": {
+        "en": [
+          "11",
+          "9",
+          "7",
+          "6"
+        ],
+        "hi": [
+          "11",
+          "9",
+          "7",
+          "6"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "en": "In field hockey each team has 11 players on the field, one of them the goalkeeper.",
+        "hi": "फ़ील्ड हॉकी में हर टीम के मैदान पर 11 खिलाड़ी होते हैं, जिनमें से एक गोलकीपर होता है।"
+      },
+      "checkedBy": "hand",
+      "checkNote": "Static fact, hand-checked on 2026-12-18. Verify against the International Hockey Federation (FIH) Rules of Hockey, section on the composition of teams (fih.hockey)."
+    }
+  ]
+}

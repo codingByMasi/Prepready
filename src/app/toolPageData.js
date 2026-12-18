@@ -1,4 +1,4 @@
-// Page data and SEO for the cut-off, topic weightage, study plan, normalisation and physical standards pages (the tools that cover every exam).
+// Page data and SEO for the cut-off, topic weightage, study plan, normalisation and physical standards pages, and the later exam stage pages.
 import { cutoffData, cutoffIndexData } from './cutoffData.js';
 import { standardsData } from './standardsData.js';
 import { normalisationSources } from '../content/normalisationSources.js';
@@ -6,6 +6,9 @@ import { weightageData } from './weightageData.js';
 import { studyPlanData } from './studyPlanData.js';
 import { examById } from '../content/catalog.js';
 import { examYear } from './examYears.js';
+import { stageLinks, stagePageData, stageRoutes } from './stageData.js';
+
+export { stageLinks, stageRoutes };
 
 // Returns { seo, ...data } for one of these pages, null when it does not exist, or undefined for any other kind.
 export function toolPageData(r, t) {
@@ -39,7 +42,10 @@ export function toolPageData(r, t) {
       // A year only where the exam pack's source is that year's notice (the same rule as exam guide titles).
       const y = examYear(examById(r.country, r.exam));
       const vars = { exam: d.exam.name, year: y ? ` ${y.year}` : '', q: d.exam.questions, min: d.exam.minutes, mocks: d.exam.mocks };
-      return { seo: { title: t('spSeoTitle', vars), description: t(d.exam.mocks ? 'spSeoDesc' : 'spSeoDescNoMock', vars) }, ...d };
+      return { seo: { title: t('spSeoTitle', vars), description: t(d.exam.mocks ? 'spSeoDesc' : 'spSeoDescNoMock', vars) }, ...d, stages: stageLinks(r.country, r.exam, lang) };
+    }
+    case 'stage': case 'stagePractice': case 'stageMock': {
+      return stagePageData(r, t);
     }
     default:
       return undefined;

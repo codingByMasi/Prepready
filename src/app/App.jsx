@@ -34,6 +34,8 @@ import { CaHubPage } from '../pages/CaHubPage.jsx';
 import { CaMonthPage } from '../pages/CaMonthPage.jsx';
 import { CaQuizPage } from '../pages/CaQuizPage.jsx';
 import { CaDailyPage } from '../pages/CaDailyPage.jsx';
+import { StagePage } from '../pages/StagePage.jsx';
+import { StagePracticePage } from '../pages/StagePracticePage.jsx';
 
 const pages = {
   world: WorldHome, country: CountryHome, exam: ExamPage, practiceIndex: PracticeIndex, set: SetPage, info: InfoPage,
@@ -42,6 +44,7 @@ const pages = {
   notesIndex: NotesIndex, notesTopic: NotesPage, mistakes: MistakesPage, search: SearchPage, saved: SavedPage, offline: OfflinePage,
   cutoff: CutoffPage, cutoffIndex: CutoffIndex, weightage: WeightagePage, studyPlan: StudyPlanPage, normalisation: NormalisationPage, standards: StandardsPage,
   caHub: CaHubPage, caMonth: CaMonthPage, caQuiz: CaQuizPage, caDaily: CaDailyPage,
+  stage: StagePage, stagePractice: StagePracticePage, stageMock: MockPage,
 };
 
 export function App({ route, data }) {

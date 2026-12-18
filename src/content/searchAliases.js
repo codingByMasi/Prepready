@@ -87,6 +87,7 @@ export const searchAliases = [
   ['abhyas abhyaas practice', ['practice', 'अभ्यास']],
   ['prashn prashna sawal savaal question questions', ['questions', 'प्रश्न']],
   ['mock mok', ['mock', 'मॉक']],
+  ['cbt2 dusra doosra dusri charan chran stage दूसरा दूसरी चरण', ['cbt', '2', 'second', 'stage', 'दूसरा', 'चरण']],
   ['test', ['test', 'टेस्ट']],
   ['quiz kvij daily dainik roj rozana क्विज़ दैनिक', ['daily', 'quiz', 'दैनिक', 'क्विज़']],
   ['typing taiping tankan टाइपिंग टंकण', ['typing', 'टाइपिंग', 'टंकण']],

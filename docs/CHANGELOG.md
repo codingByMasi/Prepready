@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.24.0 (not released)
+579 pages and 404.html (20 new), 571 in the sitemap. 3,496 tests pass.
+
+### RRB NTPC CBT 2 (second stage) pages
+- New pages per language: /in/<lang>/rrb-ntpc/cbt-2/ (pattern guide), /in/<lang>/rrb-ntpc/cbt-2/practice/ (sets by section) and /in/<lang>/rrb-ntpc/cbt-2/mock-1/ (full timed mock). Route kinds `stage`, `stagePractice`, `stageMock`.
+- Pattern from the official notice only: CEN No. 05/2024 (NTPC Graduate), para 13.2.1, on rrbahmedabad.gov.in (published 13.09.2024, read 18.12.2026). CBT 2 is 120 questions in 90 minutes: General Awareness 50, Mathematics 35, General Intelligence and Reasoning 35; 1 mark each; −1/3 for each wrong answer; 120 minutes for eligible PwBD with a scribe (shown as text only; the mock keeps 90 minutes). Source, paragraph and dates are shown on the page.
+- The guide compares CBT 1 (para 13.1: 40/30/30, 100 questions, screening only) with CBT 2 (merit), including time per question (54 vs 45 seconds), and lists selection facts from para 13.2, 13.2.2, 13.3, 13.4 and 13.5 (who is called, minimum qualifying marks, Station Master CBAT, typing test, posts without a skill test), the CBT 2 syllabus from para 13.2.1 and what is not confirmed.
+- New stage pack src/content/stages/in.js (own id rrb-ntpc-cbt-2, so saved mock scores never mix with CBT 1 mock 1), loaded by src/content/stages.js; page data in src/app/stageData.js and src/app/stageFaq.js; pages src/pages/StagePage.jsx, StageCompare.jsx and StagePracticePage.jsx. The mock reuses the normal mock page, timer, exam screen and scoring (mockFromPack in toolData.js); MockPage now takes the mock address start from the data and hides the marks calculator link and an empty "Also try" for CBT 2.
+- 7 new practice sets, 120 original questions at CBT 2 level in English and Hindi: General Awareness 3 sets (50: 38 static facts hand-checked with a named official or NCERT source, 12 current affairs from the site's PIB bank with the bank item and PIB release named), Maths 2 sets (35, every answer recomputed by its `check`), Reasoning 2 sets (35: 24 recomputed by `check`, 11 hand-checked with a checkNote). Mock 1 uses exactly these 120.
+- Sets marked `"stage": "cbt-2"` stay out of the CBT 1 guide, study plan and mocks and out of every exam that borrows RRB NTPC sets; their "Useful for" and titles name RRB NTPC only, and they link back to the CBT 2 practice page and mock.
+- SEO: titles such as "RRB NTPC CBT 2 Mock Test 1 (Free, Hindi & English)" (no year: the only notice read is from 2024), descriptions 120 to 160 letters in both languages, breadcrumb Home › RRB NTPC › CBT 2 › page, FAQPage on all three pages built only from pack numbers, hreflang, canonical, sitemap with the pack date, Related links. Site search finds them by "cbt 2", "cbt2", "second stage", "mains" and Hinglish "dusra charan" (new alias row).
+- Linked from the RRB NTPC guide (mock section) and the RRB NTPC study plan (a note that the plan is for CBT 1, with the CBT 2 link).
+- Tests: stage pack (official RRB source, paragraph, dates, both languages, 50/35/35 in 90 minutes with −1/3, the CBT 1 column equal to the CBT 1 pack, enough questions, CA questions tied to real bank items), page data (addresses, sitemap, search, mock counts, time and marking equal to the pack, CBT 1 and borrowing mocks free of CBT 2 questions, FAQ numbers, titles and descriptions, breadcrumb, links) and a fake-browser test of the three pages, the exam screen and the links from the guide and study plan.
+
 ## 0.23.0 (not released)
 559 pages and 404.html (6 new), 551 in the sitemap. 3,340 tests pass.
 

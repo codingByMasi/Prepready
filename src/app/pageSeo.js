@@ -5,7 +5,7 @@ import { stateById } from '../content/examGroups.js';
 import { makeT, pick } from '../shared/i18n/i18n.js';
 import { examSeo } from './seoExam.js';
 import { capFirst, fitDescription, fitTitle, joinList } from './seoFit.js';
-import { examFamilies, examsUsing } from './relatedData.js';
+import { examFamilies, setUsers } from './relatedData.js';
 
 const lines = (text) => text.split('\n');
 const titleCase = (s, lang) => (lang === 'en' ? capFirst(s) : s);
@@ -15,7 +15,7 @@ function setSeo(r, data, t) {
   const lang = r.lang;
   const topic = pick(s.topicName, lang);
   const n = (s.slug.match(/-set-(\d+)$/) || [])[1];
-  const fams = s.region ? [pick(stateById(s.region)?.name, lang)] : examFamilies(examsUsing(r.country, s.exams)).map((g) => t(`seoGroup_${g}`));
+  const fams = s.region ? [pick(stateById(s.region)?.name, lang)] : examFamilies(setUsers(r.country, s)).map((g) => t(`seoGroup_${g}`));
   const and = t('seoAnd');
   const titles = n ? [
     ...[3, 2, 1].filter((k) => k <= fams.length).map((k) => t('seoSetTitle', { topic: titleCase(topic, lang), exams: joinList(fams.slice(0, k), and), n })),
