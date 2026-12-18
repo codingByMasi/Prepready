@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.26.0 (not released)
+583 pages and 404.html (4 new), 575 in the sitemap. 3,542 tests pass.
+
+### RRB Group D PET guide and 1000 m run time checker
+- New pages per language: /in/<lang>/rrb-group-d/pet/ (PET guide) and /in/<lang>/rrb-group-d/pet/checker/ (run time checker). Route kinds `pet` and `petChecker`, built for any physical standards entry with a `pet` block (src/app/petData.js, petFaq.js; pages PetPage.jsx and PetCheckerPage.jsx; parts in src/features/pet/).
+- Standards only from the official notice CEN 09/2025 para 14.2 (RRB Chandigarh PDF), read again on 18.12.2026: men carry 35 kg for 100 m in 2 minutes and run 1000 m in 4 min 15 s; women 20 kg for 100 m in 2 minutes and 1000 m in 5 min 40 s; one chance each; PET is qualifying only. The entry `rrb-group-d-cen-09-2025` in src/content/standards/in.json now also has these as numbers, the notice wording, seven facts from para 14.2 (order of tests, sandbag, who is called, transgender standards, exemptions, pregnancy re-test, fitness) and what follows from para 14.3.
+- The guide shows the standards table, the notice's own words, how PET works, the PET dates (not yet announced officially, from a new `physical` row in the exam dates file with the notice as source), what comes after, our own training and safety advice (marked as general advice, not medical advice), links and an FAQ (FAQPage).
+- The checker takes minutes and seconds (numeric keyboard, a label on every box, 52px taps) and men or women; it says pass or not and by how many seconds; a time equal to the limit passes. Blank, letters, below zero, parts of a second, 60 or more seconds, 0 and impossible times get a plain message. The fastest time per standard is kept in this browser (localStorage `readyprep.pet.v1`) and shown on the checker and in "Your progress" on the country home. No ads on either page.
+- Links: the Group D guide's next step now goes to the PET guide (the physical standards link stays); the Group D study plan, the exam dates page and site search (new Hinglish rows for "PET" and "checker") link both pages; sitemap with the standards date.
+- Fix: exam guides linked the physical standards page with the exam id as the anchor, which matched no section; they now use the standards entry's own id (for example #up-police-constable-2026).
+- SEO: English guide title "RRB Group D PET 2026: Physical Test Standards, Run Checker" (the full "...and Run Time Checker" is the H1; as a title it is 66 letters), checker title "RRB Group D 1000 m Run Time Checker: PET Pass or Not", Hindi titles, descriptions 120 to 160 letters, breadcrumbs, canonical and hreflang. SEO audit: no errors, no warnings.
+- Tests: content (numbers equal the notice wording and the one-line text, facts in both languages, official dates source), page data (routes, links, SEO lengths, FAQ numbers), run time logic (4:15 and 5:40 exactly pass, one second over fails, seconds over and under, every bad input), the best-time store, and fake-browser tests of both pages in both languages, the saved best time, "Your progress" and the links from the guide, study plan and exam dates page.
+
 ## 0.25.0 (not released)
 579 pages and 404.html (no new pages), 571 in the sitemap. 3,501 tests pass.
 

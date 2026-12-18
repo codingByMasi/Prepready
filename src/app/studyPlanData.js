@@ -3,6 +3,7 @@ import { examById } from '../content/catalog.js';
 import { studyPlanEntry, studyPlanExams, studyPlansFor } from '../content/studyPlans.js';
 import { weightageEntry } from '../content/weightage.js';
 import { physicalFor } from '../content/physical.js';
+import { petFor } from '../content/standards.js';
 import { makeT, pick } from '../shared/i18n/i18n.js';
 import { buildPlan, DEFAULT_CHOICE, DAY_OPTIONS, HOUR_OPTIONS } from '../features/studyPlan/buildPlan.js';
 import { mocksFor, pathFor } from './routes.js';
@@ -63,6 +64,8 @@ export function studyPlanData(country, exam, lang) {
     source: { name: e.source.name, url: e.source.url },
     topicMap: map ? pick(map.source.name, lang) : null,
     physical: exam === 'ssc-gd' && Boolean(physicalFor(country)),
+    // The exam's PET guide, where it has one (RRB Group D): the physical stage after the CBT that this plan covers.
+    pet: petFor(country, exam) ? pathFor({ kind: 'pet', country, lang, exam }) : null,
     guide: pick(entry.guide, lang),
     options: { days: DAY_OPTIONS, hours: HOUR_OPTIONS, start: DEFAULT_CHOICE },
     plan: input,

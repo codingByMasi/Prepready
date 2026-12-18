@@ -1,4 +1,4 @@
-// Page data and SEO for the cut-off, topic weightage, study plan, normalisation and physical standards pages, and the later exam stage pages.
+// Page data and SEO for the cut-off, topic weightage, study plan, normalisation and physical standards pages, the later exam stage pages and the PET pages.
 import { cutoffData, cutoffIndexData } from './cutoffData.js';
 import { standardsData } from './standardsData.js';
 import { normalisationSources } from '../content/normalisationSources.js';
@@ -7,6 +7,7 @@ import { studyPlanData } from './studyPlanData.js';
 import { examById } from '../content/catalog.js';
 import { examYear } from './examYears.js';
 import { stageLinks, stagePageData, stageRoutes } from './stageData.js';
+import { petPageData } from './petData.js';
 
 export { stageLinks, stageRoutes };
 
@@ -47,6 +48,8 @@ export function toolPageData(r, t) {
     case 'stage': case 'stagePractice': case 'stageMock': {
       return stagePageData(r, t);
     }
+    case 'pet': case 'petChecker':
+      return petPageData(r, t);
     default:
       return undefined;
   }

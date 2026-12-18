@@ -62,7 +62,7 @@ export default {
     },
   ],
   nextSteps: [
-    { path: 'physical-standards/#rrb-group-d-cen-09-2025', label: { en: 'Waiting for the PET list? See what the physical test (PET) asks and start practising now', hi: 'PET की सूची का इंतज़ार है? देखें कि शारीरिक परीक्षा (PET) में क्या होता है, और अभी से तैयारी शुरू करें' } },
+    { path: 'rrb-group-d/pet/', label: { en: 'Waiting for the PET list? See the physical test (PET) standards, check your 1000 m run time and start training now', hi: 'PET की सूची का इंतज़ार है? शारीरिक परीक्षा (PET) के मानक देखें, अपना 1000 मीटर दौड़ का समय जाँचें और अभी से तैयारी शुरू करें' } },
   ],
   intro: {
     en: [

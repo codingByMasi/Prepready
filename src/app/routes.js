@@ -28,6 +28,8 @@ export function pathFor(r) {
     case 'cutoff': return `/${r.country}/${r.lang}/${r.exam}/cut-off/`;
     case 'weightage': return `/${r.country}/${r.lang}/${r.exam}/topic-weightage/`;
     case 'studyPlan': return `/${r.country}/${r.lang}/${r.exam}/study-plan/`;
+    case 'pet': return `/${r.country}/${r.lang}/${r.exam}/pet/`;
+    case 'petChecker': return `/${r.country}/${r.lang}/${r.exam}/pet/checker/`;
     case 'scienceIndex': return `/${r.country}/${r.lang}/science/`;
     case 'scienceTopic': return `/${r.country}/${r.lang}/science/${r.topic}/`;
     case 'notesIndex': return `/${r.country}/${r.lang}/notes/`;

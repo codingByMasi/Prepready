@@ -1,0 +1,16 @@
+/* PET guide and run checker: the men or women choice with large taps, the time boxes, the verdict, and the notice's own words. */
+.pet-choice { border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); padding: 12px 14px; margin: 0 0 12px; }
+.pet-choice legend { padding: 0 6px; font-weight: 600; }
+.pet-choice .choice { display: flex; align-items: center; gap: 10px; min-height: 52px; cursor: pointer; }
+.pet-choice input { width: 22px; height: 22px; flex: none; accent-color: var(--brand); }
+.pet-time { border: 0; padding: 0; margin: 0; min-width: 0; }
+.pet-time .field-row > div { min-width: 0; }
+.pet-submit { width: 100%; margin-top: 0.5rem; }
+.pet-verdict { font-size: 1.4rem; margin: 0.25rem 0; }
+.pet-best { margin-top: 0.75rem; }
+.pet-table th, .pet-table td, .pet-table td:not(:first-child), .pet-table th:not(:first-child) { white-space: normal; text-align: left; overflow-wrap: anywhere; }
+.pet-quote { margin: 0.75rem 0; padding: 8px 14px; border-left: 4px solid var(--line); background: var(--card); }
+.pet-quote ul { margin: 0.25rem 0; padding-left: 1.1rem; }
+@media (min-width: 560px) {
+  .pet-submit { width: auto; }
+}

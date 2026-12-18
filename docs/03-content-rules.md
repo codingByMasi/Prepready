@@ -96,6 +96,7 @@ Each exam pack names its source and `lastChecked` date, and the guide page shows
 
 ## Physical standards (police, RPF, CAPF, Agniveer)
 - Data lives in `src/content/standards/in.json`: one entry per recruitment notice with its official link and reference, the groups as the notice names them, and the limits for men and women. A group or measure we could not read clearly is left out with a note; it is never guessed.
+- An entry may also carry `pet` (RRB Group D): the PET numbers in kg, metres and seconds for men and women, `noticeDate`, the notice's own English wording of the standards, `facts` (each with an id, paragraph and both languages, same numbers) and `after` (what follows PET). The PET guide and the 1000 m run checker are built only from it; a test checks it equals the one-line `tests` text and the notice wording. The PET dates come from the exam dates file (stage `physical` of the current cycle), never from the entry.
 
 ## General science topic pages (`src/content/science/<country>/<topic>.json`)
 - Topics come only from the official notice: RRB CEN 09/2025 para 14.1(c) asks for Physics, Chemistry and Life Sciences of Class 10 (CBSE) level. Coaching topic lists are leads only.
