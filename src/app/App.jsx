@@ -25,6 +25,7 @@ import { SearchPage } from '../pages/SearchPage.jsx';
 import { CutoffPage } from '../pages/CutoffPage.jsx';
 import { CutoffIndex } from '../pages/CutoffIndex.jsx';
 import { WeightagePage } from '../pages/WeightagePage.jsx';
+import { StudyPlanPage } from '../pages/StudyPlanPage.jsx';
 import { NormalisationPage } from '../pages/NormalisationPage.jsx';
 import { StandardsPage } from '../pages/StandardsPage.jsx';
 import { SavedPage } from '../pages/SavedPage.jsx';
@@ -39,7 +40,7 @@ const pages = {
   daily: DailyPage, marks: MarksPage, typing: TypingPage, mock: MockPage, dates: DatesPage, eligibility: EligibilityPage,
   gdPhysical: PhysicalPage, scienceIndex: ScienceIndex, scienceTopic: SciencePage,
   notesIndex: NotesIndex, notesTopic: NotesPage, mistakes: MistakesPage, search: SearchPage, saved: SavedPage, offline: OfflinePage,
-  cutoff: CutoffPage, cutoffIndex: CutoffIndex, weightage: WeightagePage, normalisation: NormalisationPage, standards: StandardsPage,
+  cutoff: CutoffPage, cutoffIndex: CutoffIndex, weightage: WeightagePage, studyPlan: StudyPlanPage, normalisation: NormalisationPage, standards: StandardsPage,
   caHub: CaHubPage, caMonth: CaMonthPage, caQuiz: CaQuizPage, caDaily: CaDailyPage,
 };
 

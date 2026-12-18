@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.23.0 (not released)
+559 pages and 404.html (6 new), 551 in the sitemap. 3,340 tests pass.
+
+### Study plan pages for RRB Group D, RRB NTPC and SSC GD
+- New page per exam and language at /in/<lang>/<exam>/study-plan/ (route kind `studyPlan`): 6 pages. Guides in src/content/studyPlans/in.js (our own words, simple Hindi), section pages built by src/app/studyPlanQueue.js, page data and FAQ by src/app/studyPlanData.js, shown by src/pages/StudyPlanPage.jsx.
+- Plan maker (src/features/studyPlan/): pick 30, 60 or 90 days and 2, 4 or 6 hours a day; a day-by-day table of our notes pages, practice sets, the daily quiz, My mistakes and saved questions. One item is about one hour. Before the last 30 days every 7th day is a revision day; in the last 30 days a full mock comes every 7 days (only the exam's own 3 mocks; the 4th mock day repeats mock 1); the last day is light revision. Once a section's pages run out, its sets come round again ("Practise again").
+- Daily time per section in proportion to the official section counts in the exam pack (for example RRB Group D at 4 hours: Science 60, Maths 60, Reasoning 70, GA 50 minutes). RRB Group D topics follow its official topic map (CEN 09/2025 para 14.1) and show "coming soon" (no link) for syllabus topics we have no page for. RRB NTPC and SSC GD follow our own practice list order and the page says so. SSC GD language days show one English and one Hindi page.
+- The plan is the same every time for the same choice (no randomness), so the build writes the 60 day, 4 hour plan into the HTML and the page works without JavaScript. The choice is saved in this browser only (localStorage key readyprep.studyplan.v1, the same pattern as mock scores); the Privacy page now says so.
+- Print button (window.print) with print CSS that hides the header, footer, breadcrumb, pickers, guide, FAQ and Related links. On phones under 480px wide each day becomes a stacked card, so the page does not scroll sideways.
+- SEO: titles "<exam> study plan: 30, 60 and 90 days" (year only for SSC GD, following src/app/examYears.js), descriptions 120 to 160 letters, breadcrumb (Home › exam › Study plan), FAQPage from the plan's own numbers, sitemap with hreflang, site search (new Hinglish words study/stady, plan/plaan, time table/taim tebal, yojana). Linked from the three exam guides (prep section), the RRB Group D syllabus block and the RRB Group D topic weightage page.
+- Tests: plan builder (same input same plan, one row per day, mocks every 7 days in the last 30 days only, time split adds up, sets come round again), saved choice, real-data checks that every link of every plan choice (90 days at 6 hours included) is a page the build makes in both languages, and a fake-browser test of the page, the pickers, the saved choice and Print.
+
 ## 0.22.0 (not released)
 Round 2: five parts built side by side and combined on one branch (claude/readyprep-round-2). 553 pages and 404.html (was 513), 545 in the sitemap. 3,293 tests pass.
 

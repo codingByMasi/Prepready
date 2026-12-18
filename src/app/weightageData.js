@@ -8,6 +8,7 @@ import { makeT, pick } from '../shared/i18n/i18n.js';
 import { pathFor } from './routes.js';
 import { hasCurrentAffairs } from './currentAffairsData.js';
 import { joinList } from './seoFit.js';
+import { studyPlanExams } from '../content/studyPlans.js';
 
 // The page a topic link points to, or null when that page does not exist (a test makes sure that never happens).
 export function linkTarget(country, l, lang) {
@@ -75,6 +76,7 @@ export function weightageData(country, exam, lang) {
     source: { name: pick(w.source.name, lang), url: w.source.url }, indicative: Boolean(w.indicative),
     sections, total: { questions: sum('questions'), marks: sum('marks') }, order: orderText(studyOrder(sections), lang),
     ca: hasCurrentAffairs(country) && sections.some((s) => s.subject === 'awareness'),
+    studyPlan: studyPlanExams(country).includes(exam),
   };
   return { ...d, faq: weightageFaq(d, lang) };
 }

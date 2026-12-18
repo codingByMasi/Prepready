@@ -66,6 +66,8 @@
 - [x] RRB Group D topic weightage page as a topic map from CEN 09/2025 para 14.1 (English and Hindi)
 - [ ] Questions per topic on the RRB Group D topic weightage page, counted from official RRB question papers (see docs/08-check-later.md)
 - [ ] Notes or practice for the Group D topics shown as "Coming soon" (decimals, fractions, algebra, geometry and trigonometry, square root, pipes and cistern, relationships, syllogism, jumbling, Venn diagram, data interpretation, conclusions, similarities, analytical reasoning, statement and assumptions)
+- [x] Study plan pages (30, 60 or 90 days; 2, 4 or 6 hours) for RRB Group D, RRB NTPC and SSC GD, English and Hindi
+- [ ] Study plans for more exams once each has enough practice sets and confirmed section counts
 - [x] Normalisation explainer for SSC and RRB with a method calculator
 - [x] Eligibility checker for 21 exams with notice year
 - [x] Exam dates for 20 exams with Add to calendar

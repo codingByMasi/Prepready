@@ -63,10 +63,13 @@ describe('search matcher: Hindi and English', () => {
     expect(urls('hi', 'अंग्रेजी')).toEqual(urls('hi', 'अंग्रेज़ी'));
     expect(urls('hi', 'हिन्दी').length).toBeGreaterThan(5);
   });
-  it('puts the exam guide and its mocks first for an exam name', () => {
-    const first = top('en', 'ssc gd', 5);
+  it('puts the exam guide, its study plan and its mocks first for an exam name', () => {
+    const first = top('en', 'ssc gd', 6);
     expect(first).toContain('/in/en/ssc-gd/');
+    expect(first).toContain('/in/en/ssc-gd/study-plan/');
     expect(first).toContain('/in/en/ssc-gd/mock-test-1/');
+    expect(top('en', 'rrb group d study plan', 1)).toEqual(['/in/en/rrb-group-d/study-plan/']);
+    expect(top('hi', 'ntpc time table', 1)).toEqual(['/in/hi/rrb-ntpc/study-plan/']);
     expect(top('en', 'rrb group d mock 2', 1)).toEqual(['/in/en/rrb-group-d/mock-test-2/']);
     expect(top('en', 'percentage set 3', 1)).toEqual(['/in/en/practice/percentage-set-3/']);
   });

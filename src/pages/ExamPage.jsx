@@ -11,6 +11,7 @@ import { Breadcrumbs } from '../shared/ui/Breadcrumbs.jsx';
 export function ExamPage({ route, data, t }) {
   const { exam, sets } = data;
   const { country, lang } = route;
+  const planHref = `/${country}/${lang}/${exam.id}/study-plan/`;
   // A number the notice does not give shows as "not confirmed", never as 0.
   const known = (v) => (v == null ? t('examNotConfirmed') : v);
   const marks = (q) => (q == null || exam.marksPerQuestion == null ? t('examNotConfirmed') : q * exam.marksPerQuestion);
@@ -42,7 +43,7 @@ export function ExamPage({ route, data, t }) {
       </ul>
       <p className="small">{t('examLastChecked', { date: showDate(exam.lastChecked, lang) })}<a href={exam.source.url} rel="noopener">{exam.source.name}</a></p>
       <ExamFacts exam={exam} t={t} />
-      <ExamSyllabus exam={exam} t={t} wtHref={data.tools.weightage ? `/${country}/${lang}/${exam.id}/topic-weightage/` : null} />
+      <ExamSyllabus exam={exam} t={t} wtHref={data.tools.weightage ? `/${country}/${lang}/${exam.id}/topic-weightage/` : null} spHref={data.tools.studyPlan ? planHref : null} />
       {data.tools.dates && <p><a href={`/${country}/${lang}/exam-dates/#${exam.id}`}>{t('examDatesLink', { exam: exam.name })}</a></p>}
       {data.tools.eligibility && <p><a href={`/${country}/${lang}/eligibility/#${exam.id}`}>{t('examEligLink', { exam: exam.name })}</a></p>}
       {exam.id === 'ssc-gd' && <p><a href={`/${country}/${lang}/ssc-gd-physical/`}>{t('examPhysLink')}</a></p>}
@@ -73,6 +74,7 @@ export function ExamPage({ route, data, t }) {
 
       <h2>{t('examPrepTitle')}</h2>
       <ul>{exam.prepTips.map((p) => <li key={p}>{p}</li>)}</ul>
+      {data.tools.studyPlan && <p><a href={planHref}>{t('examSpLink', { exam: exam.name })}</a></p>}
       <ExamFaq faq={data.faq} exam={exam.name} t={t} />
 
       <h2>{t('examSetsTitle')}</h2>

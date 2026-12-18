@@ -6,6 +6,9 @@ export const infoPages = ['about', 'how-we-check', 'privacy', 'contact'];
 // How many full mock tests each exam has.
 export const mockNumbers = [1, 2, 3];
 
+// Mock tests only for exams whose full pattern was confirmed from an official notice and whose sections have enough practice questions (mock: false otherwise).
+export const mocksFor = (e) => (e.patternConfirmed === false || e.mock === false ? [] : mockNumbers);
+
 export function pathFor(r) {
   switch (r.kind) {
     case 'world': return '/';
@@ -24,6 +27,7 @@ export function pathFor(r) {
     case 'cutoffIndex': return `/${r.country}/${r.lang}/cut-off/`;
     case 'cutoff': return `/${r.country}/${r.lang}/${r.exam}/cut-off/`;
     case 'weightage': return `/${r.country}/${r.lang}/${r.exam}/topic-weightage/`;
+    case 'studyPlan': return `/${r.country}/${r.lang}/${r.exam}/study-plan/`;
     case 'scienceIndex': return `/${r.country}/${r.lang}/science/`;
     case 'scienceTopic': return `/${r.country}/${r.lang}/science/${r.topic}/`;
     case 'notesIndex': return `/${r.country}/${r.lang}/notes/`;
