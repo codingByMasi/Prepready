@@ -77,6 +77,8 @@
 - [x] RRB Group D and RRB NTPC exam dates from official RRB schedules (CBT held / scheduled), "Where the latest cycle stands" on both guides, and a test that fails when a current cycle's exam date stays unconfirmed 6 months after its notice
 - [ ] RRB ALP CEN 01/2026 CBT 1 date from an official RRB notice
 - [x] Physical standards checker for police, RPF, CAPF and Agniveer
+- [x] RRB Group D PET guide (standards from CEN 09/2025 para 14.2, how PET works, dates, training and safety advice) and 1000 m run time checker with the fastest time saved and shown in "Your progress"
+- [ ] RRB Group D CEN 09/2025 PET dates from an official RRB or RRC notice
 - [ ] Load only the page's own language file
 - [x] Offline and installable: manifest, icons, service worker with versioned caches, offline page in both languages, "Save for offline" on practice and mock pages
 - [x] Saved questions: Save button after answering, Saved questions page per language (noindex) with remove, practise again and clear

@@ -61,6 +61,15 @@
               "stage": "result",
               "status": "unconfirmed",
               "source": "https://www.rrbcdg.gov.in/2025-09-level1.php"
+            },
+            {
+              "stage": "physical",
+              "status": "notAnnounced",
+              "value": {
+                "en": "The notice says the PET dates will be given from time to time on the RRC websites.",
+                "hi": "नोटिस के अनुसार PET की तारीख़ें समय-समय पर RRC की वेबसाइटों पर दी जाएँगी।"
+              },
+              "source": "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf"
             }
           ]
         },

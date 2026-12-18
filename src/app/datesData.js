@@ -2,6 +2,7 @@
 import { datesFor, stageOrder } from '../content/examDates.js';
 import { examById, examsIn } from '../content/catalog.js';
 import { pick } from '../shared/i18n/i18n.js';
+import { petLink } from './petData.js';
 
 const local = (x, lang) => (typeof x === 'string' ? x : pick(x, lang));
 
@@ -20,6 +21,7 @@ export function datesData(country, lang) {
       id: e.exam,
       name: pick(examById(country, e.exam).name, lang),
       site: { name: local(e.site.name, lang), url: e.site.url },
+      pet: petLink(country, e.exam, lang),
       cycles: e.cycles.map((c) => ({
         id: c.id, name: pick(c.name, lang), current: c.current,
         rows: [...c.rows]

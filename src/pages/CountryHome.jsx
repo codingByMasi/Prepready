@@ -39,7 +39,7 @@ export function CountryHome({ route, data, t }) {
         ))}
       </ul>
 
-      <MyProgress sets={data.sets} country={country} lang={lang} t={t} />
+      <MyProgress sets={data.sets} pet={data.pet} country={country} lang={lang} t={t} />
 
       <h2>{t('countryBySubject')}</h2>
       {bySubject(data.sets).map((g) => (

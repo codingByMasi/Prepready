@@ -86,6 +86,13 @@ function describe(r, lang) {
       const kind = r.kind === 'stageMock' ? 'mock' : 'page';
       return { title: fittedSeo(r).title, kind, words: [...examWords(e), ...bothT('stgSearchWords'), ...(kind === 'mock' ? bothT('searchKind_mock') : [])] };
     }
+    case 'pet': case 'petChecker': {
+      // The PET guide (a page) and the run checker (a tool): found by the exam's words and "PET", "physical test", "run", "daud".
+      const e = examById(r.country, r.exam);
+      const name = pick(e.name, lang);
+      const title = r.kind === 'pet' ? t('petGuideLink', { exam: name }) : t('petCkTitle', { exam: name });
+      return { title, kind: r.kind === 'pet' ? 'page' : 'tool', words: [...examWords(e), ...bothT('petSearchWords')] };
+    }
     case 'info':
       return { title: t(infoTitles[r.page]), kind: 'page', words: bothT(infoTitles[r.page]) };
     default: {

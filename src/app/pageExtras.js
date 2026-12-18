@@ -78,6 +78,17 @@ export function pageExtras(r, data, heading) {
       out.related = [{ label: '', links: own }, { label: t('relTools'), links: toolLinks(r, t, { ca: true }) }];
       break;
     }
+    case 'pet': case 'petChecker': {
+      const l = data.links;
+      const own = [
+        r.kind === 'pet' ? { href: l.checker, name: t('petCkTitle', { exam: data.exam.name }) } : { href: l.guide, name: t('petGuideLink', { exam: data.exam.name }) },
+        { href: l.exam, name: t('relGuide', { exam: data.exam.name }) },
+        { href: l.standards.split('#')[0], name: t('stdTitle') },
+        l.studyPlan && { href: l.studyPlan, name: t('spTitle', { exam: data.exam.name }) },
+      ].filter(Boolean);
+      out.related = [{ label: '', links: own }, { label: t('relTools'), links: toolLinks(r, t) }];
+      break;
+    }
     case 'notesTopic':
     case 'scienceTopic':
       out.usefulFor = usefulFor(r, data.topic.exams.map((e) => e.id));

@@ -27,6 +27,7 @@ import { hasStudyPlan, studyPlanRoutes } from './studyPlanData.js';
 import { standardsData } from './standardsData.js';
 import { calcExams } from '../content/calcExams.js';
 import { stageLinks, stageRoutes, toolPageData } from './toolPageData.js';
+import { petProgressList, petRoutes } from './petData.js';
 import { caForExam, caPageData, caRoutes, hasCurrentAffairs } from './currentAffairsData.js';
 
 // True when any of these notes is for this exam or an exam it borrows practice from.
@@ -53,7 +54,7 @@ export function allRoutes() {
       if (cutoffIndexData(c.id, lang)) list.push({ kind: 'cutoffIndex', country: c.id, lang });
       for (const exam of cutoffExams(c.id)) list.push({ kind: 'cutoff', country: c.id, lang, exam });
       list.push(...weightageRoutes(c.id, lang));
-      list.push(...studyPlanRoutes(c.id, lang), ...stageRoutes(c.id, lang));
+      list.push(...studyPlanRoutes(c.id, lang), ...stageRoutes(c.id, lang), ...petRoutes(c.id, lang));
       if (scienceIn(c.id).length) list.push({ kind: 'scienceIndex', country: c.id, lang });
       for (const s of scienceIn(c.id)) list.push({ kind: 'scienceTopic', country: c.id, lang, topic: s.slug });
       if (notesPages(c.id).length) list.push({ kind: 'notesIndex', country: c.id, lang });
@@ -116,7 +117,8 @@ const examTools = (country, id) => ({
   cutoff: cutoffExams(country).includes(id),
   weightage: weightageExams(country).includes(id),
   studyPlan: hasStudyPlan(country, id),
-  standards: Boolean(standardsData(country, 'en')?.entries.some((e) => e.exams.some((x) => x.id === id))),
+  // The standards page anchor is the entry's own id (such as 'rrb-group-d-cen-09-2025'), or false.
+  standards: standardsData(country, 'en')?.entries.find((e) => e.exams.some((x) => x.id === id))?.id || false,
 });
 
 // Returns { seo: { title, description }, ...data } or null if the page does not exist.
@@ -129,7 +131,7 @@ export function dataFor(r) {
     case 'country':
       return {
         seo: { title: t('countrySeoTitle'), description: t('countrySeoDesc') },
-        exams: examsIn(r.country).map((e) => examSummary(e, lang)), groups: examGroupsFor(r.country, lang), sets: setsIn(r.country).map((s) => setSummary(s, lang)), mocks: mockNumbers, science: scienceIn(r.country).length > 0, notes: notesIn(r.country).length > 0, gaNotes: awarenessIn(r.country).length > 0, langNotes: languageIn(r.country).length > 0, pedNotes: pedagogyIn(r.country).length > 0, ca: hasCurrentAffairs(r.country),
+        exams: examsIn(r.country).map((e) => examSummary(e, lang)), groups: examGroupsFor(r.country, lang), sets: setsIn(r.country).map((s) => setSummary(s, lang)), mocks: mockNumbers, science: scienceIn(r.country).length > 0, notes: notesIn(r.country).length > 0, gaNotes: awarenessIn(r.country).length > 0, langNotes: languageIn(r.country).length > 0, pedNotes: pedagogyIn(r.country).length > 0, ca: hasCurrentAffairs(r.country), pet: petProgressList(r.country, lang),
       };
     case 'practiceIndex':
       return { seo: { title: t('practiceSeoTitle'), description: t('practiceSeoDesc') }, sets: setsIn(r.country).map((s) => setSummary(s, lang)), science: scienceIn(r.country).length > 0, notes: notesIn(r.country).length > 0, gaNotes: awarenessIn(r.country).length > 0, langNotes: languageIn(r.country).length > 0, pedNotes: pedagogyIn(r.country).length > 0 };

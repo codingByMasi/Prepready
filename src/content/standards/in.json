@@ -894,7 +894,93 @@
           "en": "RRB Group D has no height or chest test; the PET above is the physical stage.",
           "hi": "RRB ग्रुप डी में लंबाई या सीने की जाँच नहीं है; ऊपर दी गई PET ही शारीरिक चरण है।"
         }
-      ]
+      ],
+      "pet": {
+        "para": "14.2",
+        "noticeDate": "2026-01-31",
+        "male": {
+          "carry": {
+            "kg": 35,
+            "metres": 100,
+            "seconds": 120
+          },
+          "run": {
+            "metres": 1000,
+            "seconds": 255
+          }
+        },
+        "female": {
+          "carry": {
+            "kg": 20,
+            "metres": 100,
+            "seconds": 120
+          },
+          "run": {
+            "metres": 1000,
+            "seconds": 340
+          }
+        },
+        "wording": {
+          "male": [
+            "Should be able to lift and carry 35 Kg of weight for a distance of 100 meters in 2 minutes in one chance without putting the weight down; and",
+            "Should be able to run for a distance of 1000 meters in 4 minutes and 15 seconds in one chance."
+          ],
+          "female": [
+            "Should be able to lift and carry 20 Kg of weight for a distance of 100 meters in 2 minutes in one chance without putting the weight down; and",
+            "Should be able to run for a distance of 1000 meters in 5 minutes and 40 seconds in one chance."
+          ],
+          "qualifying": "Passing Physical Efficiency Test (PET) is mandatory and the same will be qualifying in nature."
+        },
+        "facts": [
+          {
+            "id": "order",
+            "para": "14.2",
+            "en": "The weight carry comes first. If you fail it, you are out at that stage. Those who pass run the 1000 m after a recovery gap.",
+            "hi": "पहले वज़न उठाकर चलने की परीक्षा होती है। इसमें फ़ेल होने पर आप उसी चरण में बाहर हो जाते हैं। जो पास होते हैं, वे कुछ देर आराम के बाद 1000 मीटर दौड़ते हैं।"
+          },
+          {
+            "id": "sandbag",
+            "para": "14.2",
+            "en": "The weight is a sandbag. You must carry it all the way without dropping it on the ground.",
+            "hi": "वज़न रेत का बोरा (सैंडबैग) होता है। इसे पूरे रास्ते ज़मीन पर गिराए बिना ले जाना होता है।"
+          },
+          {
+            "id": "called",
+            "para": "14.2",
+            "en": "Candidates are called for PET on CBT merit: three times the community-wise total vacancies of the posts.",
+            "hi": "CBT मेरिट के आधार पर पदों की समुदाय-वार कुल रिक्तियों के तीन गुना उम्मीदवार PET के लिए बुलाए जाते हैं।"
+          },
+          {
+            "id": "transgender",
+            "para": "14.2",
+            "en": "Transgender candidates have relaxed standards, the same as the standards for women.",
+            "hi": "ट्रांसजेंडर उम्मीदवारों के लिए छूट वाले मानक हैं, जो महिलाओं के मानकों जैसे ही हैं।"
+          },
+          {
+            "id": "exempt",
+            "para": "14.2",
+            "en": "PwBD candidates, Ex-Servicemen and Course Completed Act Apprentices are exempted from PET.",
+            "hi": "PwBD उम्मीदवार, भूतपूर्व सैनिक और कोर्स पूरा कर चुके एक्ट अप्रेंटिस (CCAA) को PET से छूट है।"
+          },
+          {
+            "id": "pregnancy",
+            "para": "14.2",
+            "en": "A woman found pregnant at PET is held temporarily unfit. Her vacancy is kept, and she is tested again for PET six weeks after the date of confinement.",
+            "hi": "PET के समय गर्भवती पाई गई महिला को अस्थायी रूप से अनफ़िट माना जाता है। उसकी रिक्ति रोककर रखी जाती है, और प्रसव की तारीख़ से छह हफ़्ते बाद उसकी PET फिर से होती है।"
+          },
+          {
+            "id": "fitness",
+            "para": "14.2",
+            "en": "It is your responsibility to be medically fit enough for PET. Railways will not be responsible for any injury or harm during it.",
+            "hi": "PET के लिए स्वास्थ्य के हिसाब से फ़िट होना आपकी अपनी ज़िम्मेदारी है। इस दौरान किसी चोट या नुकसान के लिए रेलवे ज़िम्मेदार नहीं होगा।"
+          }
+        ],
+        "after": {
+          "para": "14.3",
+          "en": "After PET, candidates who qualify are shortlisted by CBT merit for document verification, in the ratio 1:1 of the vacancies. The medical examination comes after document verification.",
+          "hi": "PET पास करने वालों में से CBT मेरिट के आधार पर रिक्तियों के 1:1 अनुपात में दस्तावेज़ सत्यापन (DV) के लिए चुना जाता है। DV के बाद मेडिकल जाँच होती है।"
+        }
+      }
     }
   ]
 }

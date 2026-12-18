@@ -96,6 +96,8 @@ export const searchAliases = [
   ['yogyata patrata eligibility योग्यता पात्रता', ['eligibility', 'पात्रता', 'योग्यता']],
   ['tithi tarikh tareekh date dates तिथि तारीख़', ['dates', 'तिथि', 'तारीख']],
   ['sharirik physical daud race', ['physical', 'race', 'शारीरिक', 'दौड़']],
+  ['piiti pitee पीईटी', ['pet']],
+  ['chekar checkar चेकर', ['checker', 'चेकर']],
   ['lambai height', ['height', 'लंबाई']],
   ['galti galtiyan galtiya mistake mistakes गलती गलतियाँ', ['mistakes', 'गलतियाँ']],
   ['notes nots', ['notes', 'नोट्स']],

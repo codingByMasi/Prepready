@@ -40,6 +40,8 @@ export function crumbsFor(r, data) {
       return [...trail, { name: s.short, href: s.links.guide }, here(r.kind === 'stageMock' ? t('mockName', { n: r.mock }) : t('stgPracCrumb'))];
     }
     case 'cutoff': return [home, under('cutoffIndex', 'cutIndexShort'), here(t('cutTitle', { exam: data.exam.name }))];
+    case 'pet': return [home, { name: data.exam.name, href: data.links.exam }, here(t('petCrumb'))];
+    case 'petChecker': return [home, { name: data.exam.name, href: data.links.exam }, { name: t('petCrumb'), href: data.links.guide }, here(t('petCkCrumb'))];
     default: return single[r.kind] ? [home, here(t(single[r.kind]))] : [];
   }
 }

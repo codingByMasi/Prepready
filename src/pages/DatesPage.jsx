@@ -43,7 +43,9 @@ export function DatesPage({ route, data, t }) {
               </dl>
             </section>
           ))}
-          <p className="small">{t('datesOfficialSite')}<a href={e.site.url} rel="noopener">{e.site.name}</a>. <a href={`/${country}/${lang}/${e.id}/`}>{t('datesGuide', { exam: e.name })}</a></p>
+          <p className="small">{t('datesOfficialSite')}<a href={e.site.url} rel="noopener">{e.site.name}</a>. <a href={`/${country}/${lang}/${e.id}/`}>{t('datesGuide', { exam: e.name })}</a>
+            {e.pet && <> · <a href={e.pet}>{t('petGuideLink', { exam: e.name })}</a></>}
+          </p>
         </section>
       ))}
 

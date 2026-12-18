@@ -21,6 +21,7 @@ export function StudyPlanPage({ route, data, t }) {
         <h2 id="guide-title">{t('spGuideTitle', { exam: e.name })}</h2>
         {data.guide.map((p) => <p key={p}>{p}</p>)}
         {data.physical && <p><a href={`/${country}/${lang}/ssc-gd-physical/`}>{t('examPhysLink')}</a></p>}
+        {data.pet && <p>{t('spPetNote')}<a href={data.pet}>{t('petGuideLink', { exam: e.name })}</a></p>}
         {(data.stages || []).map((x) => <p key={x.href}>{t('spStageNote')}<a href={x.href}>{t('examStageLink', { name: x.name })}</a></p>)}
       </section>
 
