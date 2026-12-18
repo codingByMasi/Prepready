@@ -24,6 +24,21 @@ export function ExamPage({ route, data, t }) {
       <h1>{data.heading || t('examSeoTitle', { exam: exam.name })}</h1>
       <p className="muted">{exam.fullName}</p>
       {exam.intro.map((p) => <p key={p}>{p}</p>)}
+      {exam.cycleNow.length > 0 && (
+        <>
+          <h2>{t('examNowTitle')}</h2>
+          <ul className="facts">
+            {exam.cycleNow.map((f) => (
+              <li key={f.label}>
+                <strong>{f.label}:</strong> {f.value}{' '}
+                <span className="small">({t('examFactRef')}<a href={f.url} rel="noopener">{f.ref}</a>)</span>
+              </li>
+            ))}
+          </ul>
+          {exam.nextSteps.map((x) => <p key={x.path}><a href={`/${country}/${lang}/${x.path}`}>{x.label}</a></p>)}
+          <p>{t('examNowLater')}</p>
+        </>
+      )}
 
       <h2>{t('examPattern')}</h2>
       <div className="table-wrap">

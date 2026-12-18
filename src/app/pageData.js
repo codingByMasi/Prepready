@@ -93,6 +93,8 @@ const localExam = (e, lang) => ({
   lastChecked: e.lastChecked, intro: pick(e.intro, lang), prepTips: pick(e.prepTips, lang),
   syllabus: (e.syllabus || []).map((s) => ({ name: pick(s.name, lang), topics: pick(s.topics, lang) })), syllabusSource: e.syllabusSource || null,
   pay: (e.pay || []).map((f) => localFact(f, lang)),
+  cycleNow: (e.cycleNow || []).map((f) => localFact(f, lang)),
+  nextSteps: (e.nextSteps || []).map((x) => ({ path: x.path, label: pick(x.label, lang) })),
 });
 
 const localSet = (s, lang) => {

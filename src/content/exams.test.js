@@ -2,6 +2,7 @@
 import { describe, expect, it } from 'vitest';
 import { countryById, exams, setsForExam } from './catalog.js';
 import { groupById, stateById } from './examGroups.js';
+import { officialSource } from './officialSource.js';
 
 const both = (o, label) => {
   expect(Array.isArray(o?.en), `${label} en/hi same kind`).toBe(Array.isArray(o?.hi));
@@ -11,6 +12,7 @@ const both = (o, label) => {
 };
 const https = (url, label) => expect(/^https:\/\/[a-z0-9.-]+\.[a-z]{2,}(\/|$)/.test(url || ''), `${label} https link`).toBe(true);
 const fact = (f, label) => { both(f.label, `${label} label`); both(f.value, `${label} value`); both(f.ref, `${label} ref`); https(f.url, label); };
+const nums = (x) => (x.match(/\d+/g) || []).join(' ');
 const banksOf = (s) => (s.choices ? s.choices.map((c) => c.bank) : [s.bank || [s.subject]]);
 
 describe('exam packs', () => {
@@ -39,6 +41,17 @@ describe('exam packs', () => {
         for (const s of e.sections) both(s.name, 'section');
         (e.facts || []).forEach((f, i) => fact(f, `fact ${i}`));
         (e.pay || []).forEach((f, i) => fact(f, `pay ${i}`));
+        // Where the latest cycle stands: official sources, the same numbers in both languages, and next steps as plain site paths.
+        (e.cycleNow || []).forEach((f, i) => {
+          fact(f, `cycleNow ${i}`);
+          expect(officialSource(f.url), f.url).toBe(true);
+          for (const k of ['label', 'value', 'ref']) expect(nums(f[k].hi), `cycleNow ${i} ${k}`).toBe(nums(f[k].en));
+        });
+        for (const x of e.nextSteps || []) {
+          both(x.label, 'next step');
+          expect(x.path, 'next step path').toMatch(/^[a-z0-9-]+(\/[a-z0-9-]+)*\/(#[a-z0-9-]+)?$/);
+        }
+        if (e.nextSteps) expect(e.cycleNow?.length, 'next steps come with cycleNow').toBeGreaterThan(0);
         for (const s of e.syllabus || []) { both(s.name, 'syllabus subject'); both(s.topics, 'syllabus topics'); }
         if (e.syllabus) { expect(e.syllabusSource.name.length).toBeGreaterThan(0); https(e.syllabusSource.url, 'syllabus source'); }
       });

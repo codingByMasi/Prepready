@@ -47,6 +47,23 @@ describe('exam dates', () => {
       });
     }
   }
+  // A current cycle whose notice is more than six months old should have its exam date by now; a stale "unconfirmed" means we stopped checking.
+  it('has no current cycle with an old notice and an unconfirmed exam date', () => {
+    const cutoff = new Date(`${data.lastChecked}T00:00:00Z`);
+    cutoff.setUTCMonth(cutoff.getUTCMonth() - 6);
+    const stale = [];
+    for (const e of data.exams) {
+      for (const c of e.cycles.filter((x) => x.current)) {
+        const notice = c.rows.find((r) => r.stage === 'notice');
+        const exam = c.rows.find((r) => r.stage === 'exam');
+        const m = notice?.value?.en.match(/(\d{2})[.-](\d{2})[.-](\d{4})/);
+        if (!m || exam?.status !== 'unconfirmed') continue;
+        const published = new Date(`${m[3]}-${m[2]}-${m[1]}T00:00:00Z`);
+        if (published < cutoff) stale.push(`${e.exam} ${c.id} (notice ${m[0]})`);
+      }
+    }
+    expect(stale, `Exam date still "unconfirmed" more than 6 months after the notice, as of ${data.lastChecked}. Find the CBT schedule on an official site and confirm it, or mark the cycle as not current: ${stale.join(', ')}`).toEqual([]);
+  });
   it('covers more than the first three exams', () => {
     expect(data.exams.length).toBeGreaterThanOrEqual(15);
     for (const id of ['cds', 'nda-na', 'rbi-grade-a', 'up-police-constable', 'up-police-si']) expect(data.exams.some((e) => e.exam === id), id).toBe(true);

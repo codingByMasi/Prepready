@@ -104,8 +104,9 @@ describe('RRB NTPC CBT 2 pages in a browser', () => {
     for (const route of [{ kind: 'exam', country: 'in', lang, exam: 'rrb-ntpc' }, { kind: 'studyPlan', country: 'in', lang, exam: 'rrb-ntpc' }]) {
       const m = mount(route);
       expect(m.errors).not.toHaveBeenCalled();
-      const link = [...document.querySelectorAll('a')].find((a) => a.getAttribute('href') === `/in/${lang}/rrb-ntpc/cbt-2/`);
-      expect(link?.textContent, route.kind).toBe(t('examStageLink', { name: 'RRB NTPC CBT 2' }));
+      // The guide also links CBT 2 from "Where the latest cycle stands", so look for this link among all of them.
+      const texts = [...document.querySelectorAll('a')].filter((a) => a.getAttribute('href') === `/in/${lang}/rrb-ntpc/cbt-2/`).map((a) => a.textContent);
+      expect(texts, route.kind).toContain(t('examStageLink', { name: 'RRB NTPC CBT 2' }));
       act(() => m.root.unmount());
     }
   });

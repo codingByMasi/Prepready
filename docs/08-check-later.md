@@ -143,5 +143,21 @@ Added on 18 Dec 2026 as guides only (see "States, round 2" below): TNPSC Group 4
 - The CBT 2 questions also join the daily quiz pool, My mistakes and site search like every other set; only mocks and exam lists keep them to CBT 2.
 - Not checked in a real browser: the CBT 2 guide's comparison table at 320px, the practice page and the mock on the exam screen. They reuse the existing table, set list and mock CSS and were checked only in a fake browser (jsdom).
 
+### RRB exam dates (18 Dec 2026)
+Three current railway cycles showed the exam date as "unconfirmed" though RRB had published it. They now show the dates from these official PDFs, each opened and read on 18 Dec 2026 through the page reader (it said it read a stored copy of the official address; our servers cannot reach RRB hosts directly):
+- RRB Group D CEN 09/2025: revised tentative CBT schedule (Hindi), RRB Ahmedabad, dated 30.07.2026, amends the notice of 03.07.2026: 3–6, 9–14, 17–21 and 25 August 2026 (16 days). https://rrbahmedabad.gov.in/wp-content/uploads/2026/01/REVISED-TENTATIVE-CBT-SCHEDULE-FOR-CEN-09_2025_Hindi.pdf
+- RRB NTPC UG CEN 07/2025: revised CBT 1 schedule, RRB Chandigarh, dated 01.06.2026: 7–9 May (already held) and 13–20 June 2026. https://www.rrbcdg.gov.in/uploads/2025/07-NTPCUG/072025NTPCUG-CBT1_RevisedSchedule.pdf
+- RRB NTPC Graduate CEN 06/2025: tentative CBT 1 schedule, RRB Chennai, dated 13.02.2026: 16–27 March 2026. CBT 2: tentative schedule, RRB Chennai, dated 12.06.2026: 10.07.2026. https://www.rrbchennai.gov.in/downloads/Notice_CEN_06_2025_CBT-II%20English%20&%20Hindi.pdf
+- The Group D notice is a schedule, not a report that the exam was held; we write "held" because the days have passed. The Hindi text of that PDF read partly garbled: it said the city and date link opens 10 days before the exam (one reading said "before the last exam date"). Open the PDF once and check that line.
+- The exam dates page has one source per row and no row for CBT 2, so the NTPC Graduate CBT 2 date (10.07.2026) shows only on the RRB NTPC guide ("Where the latest cycle stands"), not on the exam dates page.
+- Read but not shown (no field for it): RRB Secunderabad notice on Group D application status (earlier notice 08.07.2026, revised status link from 09.08.2026, 21:00), https://rrbsecunderabad.gov.in/wp-content/uploads/2026/08/Notice.pdf; two RRB Chandigarh notices moving the 08.05.2026 NTPC UG CBT 1 at single centres (Faridabad TC-9245 shift 1, Muzaffarnagar TC-7952) to a date "to be told later".
+- Still to find on an official RRB site:
+  - RRB Group D CEN 09/2025: answer key and objection dates, result, and the PET shortlist and PET dates. (News sites say the answer key objections closed on 17 September 2026; not read on an RRB site.)
+  - RRB NTPC UG CEN 07/2025: answer key, CBT 1 result, CBT 2 dates.
+  - RRB NTPC Graduate CEN 06/2025: CBT 1 answer key and result dates, CBT 2 answer key and result, and whether CBT 2 ran only on 10.07.2026.
+  - RRB ALP CEN 01/2026: CBT 1 date. News sites say CBT 1 began on 3 November 2026; the RRB Chandigarh ALP page we read listed only the notice and the indicative notice. The exam dates page still says "not found". The guard test below does not cover ALP or Section Controller, because those cycles have no notice row (only an apply row).
+  - SSC GD 2027: the notice (SSC's calendar planned it for September 2026; not found on ssc.gov.in).
+- Guard test (src/content/examDates.test.js): a current cycle whose notice row is dated more than 6 months before the file's lastChecked and whose exam row is still "unconfirmed" fails the tests.
+
 ## Shared-file notes
 - HTET uses group 'state' (state 'haryana'), not 'teaching', because exams.test.js forbids a state on non-state groups. If HTET should also show under Teaching exams, the group model needs a change.

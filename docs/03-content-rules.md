@@ -56,6 +56,7 @@ The test in `src/content/sets.test.js` runs every check on every `npm test`.
 Each exam pack names its source and `lastChecked` date, and the guide page shows both. Re-check when a new notice comes out.
 - A number that could not be read in an official notice is `null` (a section's `questions`, or `negative.value`) and the page says "Not confirmed". Such a pack sets `patternConfirmed: false`, `totalQuestions` and `totalMarks`; it gets no mock test and no marks calculator entry until the full pattern is confirmed.
 - `facts` (label, value, paragraph, link) lists eligibility and selection facts read in official notices; `notConfirmed` lists what could not be read. Both show on the guide.
+- `cycleNow` (optional; label, value, ref, url, like `facts`) says where the latest cycle stands, each line from one official notice (official host only, same numbers in both languages). `nextSteps` (optional; `path` after `/<country>/<lang>/`, `label`) links students to the next page on this site; a fake-browser test checks the page exists. Both show under "Where the latest cycle stands" near the top of the guide. Update them, and `lastChecked`, when a stage passes.
 - A set about one state (for example UP GK) has `"region": "up"`; it lists only that state's exams and stays out of the daily quiz. Mocks only use sets that list the exam.
 
 ## Exam dates

@@ -74,6 +74,8 @@
 - [x] Normalisation explainer for SSC and RRB with a method calculator
 - [x] Eligibility checker for 21 exams with notice year
 - [x] Exam dates for 20 exams with Add to calendar
+- [x] RRB Group D and RRB NTPC exam dates from official RRB schedules (CBT held / scheduled), "Where the latest cycle stands" on both guides, and a test that fails when a current cycle's exam date stays unconfirmed 6 months after its notice
+- [ ] RRB ALP CEN 01/2026 CBT 1 date from an official RRB notice
 - [x] Physical standards checker for police, RPF, CAPF and Agniveer
 - [ ] Load only the page's own language file
 - [x] Offline and installable: manifest, icons, service worker with versioned caches, offline page in both languages, "Save for offline" on practice and mock pages
