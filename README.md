@@ -1,4 +1,4 @@
-# ReadyPrep
+# ExamTestify
 
 Free exam practice: topic practice sets with worked answers, a daily quiz, full mock tests, a marks calculator and a typing test, in Hindi and English. Starts with Indian railway and SSC exams.
 

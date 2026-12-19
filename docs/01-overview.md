@@ -1,6 +1,6 @@
 # 01 Overview
 
-ReadyPrep is a free exam practice site. Anyone can open a link (often from WhatsApp) and start practising in one tap, with no sign-up.
+ExamTestify is a free exam practice site. Anyone can open a link (often from WhatsApp) and start practising in one tap, with no sign-up.
 
 ## Who it is for
 Students preparing for big Indian government exams first: RRB Group D, RRB NTPC and SSC GD Constable. Together these drew about 2.8 crore applications in their latest rounds, and they test the same school-level maths, reasoning and general knowledge. Most students use cheap Android phones on slow data and many prefer Hindi.

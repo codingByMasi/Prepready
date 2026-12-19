@@ -1,4 +1,4 @@
-ReadyPrep uses the following open source material.
+ExamTestify uses the following open source material.
 
 1. Remington GAIL key data (src/features/typing/layouts/remingtonGail.js)
    From the Keyman keyboard remington_gail: https://github.com/keymanapp/keyboards/tree/master/release/r/remington_gail

@@ -63,7 +63,7 @@ describe('offline use', () => {
   it.each(['en', 'hi'])('%s: the offline page is noindex, has one H1 and a link home, and needs no server data', (lang) => {
     const { head, html } = renderPage({ kind: 'offline', lang });
     expect(head).toContain('<meta name="robots" content="noindex">');
-    expect(head).toContain(`href="https://readyprep.org/${lang}/offline/"`);
+    expect(head).toContain(`href="https://examtestify.com/${lang}/offline/"`);
     expect(html.match(/<h1/g)).toHaveLength(1);
     expect(html).toContain('href="/"');
   });

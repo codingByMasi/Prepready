@@ -1,4 +1,4 @@
-# CLAUDE.md - Project rules for ReadyPrep
+# CLAUDE.md - Project rules for ExamTestify
 
 A free exam practice website. Practice sets with worked answers, mock tests and small exam tools. No login, nothing to pay, no backend in version 1. Launch with India (RRB Group D, RRB NTPC, SSC GD) in Hindi and English, then add other countries a little every day.
 

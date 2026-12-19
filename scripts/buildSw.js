@@ -39,7 +39,7 @@ export function buildServiceWorker(sources, version, precache) {
     .replace(/^export (?=(async function|function|const) )/gm, '');
   if (/^\s*(export|import)\b/m.test(core)) throw new Error('src/sw files may only use "export function", "export const" and imports from each other');
   return [
-    `// ReadyPrep service worker, written at build time by scripts/buildSw.js from src/sw/. Version ${version}.`,
+    `// ExamTestify service worker, written at build time by scripts/buildSw.js from src/sw/. Version ${version}.`,
     "'use strict';",
     `const VERSION = ${JSON.stringify(version)};`,
     `const PRECACHE = ${JSON.stringify(precache)};`,

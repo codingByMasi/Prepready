@@ -17,7 +17,7 @@
 /manifest.webmanifest
   Cache-Control: no-cache
 
-# Keep the Cloudflare test addresses (*.pages.dev) out of Google; only readyprep.org should be found.
+# Keep the Cloudflare test addresses (*.pages.dev) out of Google; only examtestify.com should be found.
 https://:project.pages.dev/*
   X-Robots-Tag: noindex
 
