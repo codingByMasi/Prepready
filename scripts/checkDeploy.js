@@ -4,6 +4,8 @@ import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { config } from '../src/config.js';
 import { seoAudit, summary } from './seoAudit.js';
+import { cloudflareProblems } from './cloudflareLimits.js';
+import { buildAdsTxt } from './adsTxt.js';
 import { candidateFiles, canonicalOf, fileToPath, inlineCodeProblems, linksIn, looksLikeEmail, sitemapLocs, toSitePath } from './deployChecks.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -87,11 +89,26 @@ const seo = seoAudit(dist, siteUrl);
 for (const line of summary(seo.errors)) fail(`SEO: ${line}`);
 for (const line of summary(seo.warnings)) warnings.push(`SEO: ${line}`);
 
-// 7. Contact email: a warning only, because the site can go up before the inbox exists.
+// 7. Cloudflare Pages free-plan limits: file count, file size, _headers rules and line length.
+function listAll(dir) {
+  return readdirSync(dir, { withFileTypes: true }).flatMap((e) => {
+    const full = join(dir, e.name);
+    return e.isDirectory() ? listAll(full) : [{ path: relative(dist, full).replace(/\\/g, '/'), size: statSync(full).size }];
+  });
+}
+const allFiles = listAll(dist);
+for (const p of cloudflareProblems(allFiles, exists('_headers') ? read('_headers') : '')) fail(`Cloudflare limit: ${p}`);
+
+// 8. ads.txt matches the AdSense publisher id: present with Google's line when there is one, absent when there is none.
+const wantAds = buildAdsTxt(config.ads.publisherId);
+if (wantAds && (!exists('ads.txt') || read('ads.txt') !== wantAds)) fail('ads.txt is missing or does not match ads.publisherId');
+if (!wantAds && exists('ads.txt')) fail('ads.txt exists but ads.publisherId is empty');
+
+// 9. Contact email: a warning only, because the site can go up before the inbox exists.
 if (!contactEmail) warnings.push('contactEmail in src/config.js is empty: the Contact page has no address and "Report a mistake" is hidden. Set it before launch.');
 else if (!looksLikeEmail(contactEmail)) fail(`contactEmail does not look like an email address: ${contactEmail}`);
 
-console.log(`Checked ${htmlFiles.length} HTML files, ${locs.length} sitemap addresses, ${linkCount} internal links.`);
+console.log(`Checked ${allFiles.length} files (${htmlFiles.length} HTML), largest ${(Math.max(...allFiles.map((f) => f.size)) / 1048576).toFixed(1)} MiB, ${locs.length} sitemap addresses, ${linkCount} internal links.`);
 for (const w of warnings) console.log(`WARNING: ${w}`);
 for (const e of errors) console.log(`ERROR: ${e}`);
 if (errors.length) {

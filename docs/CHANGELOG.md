@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.28.0 (not released)
+583 pages and 404.html, 575 in the sitemap. 3,550 tests pass.
+
+### Ready for Cloudflare Pages
+- `npm run check:deploy` now also checks the build against Cloudflare Pages free-plan limits: 20,000 files, 25 MiB per file, 100 `_headers` rules and 2,000 characters per header line (scripts/cloudflareLimits.js). Today: 603 files, largest 1.2 MiB.
+- ads.txt is written by the build only when `ads.publisherId` is set, with Google's line (scripts/adsTxt.js); there is no placeholder file before that. check:deploy fails if ads.txt and the publisher id disagree.
+- docs/05-deploy.md is now a step list: what is ready in the code, what is still empty before launch (contact email, domain, Cloudflare account, repo public or private), and each dashboard step marked as the owner's.
+
 ## 0.27.0 (not released)
 583 pages and 404.html, 575 in the sitemap. 3,542 tests pass.
 
